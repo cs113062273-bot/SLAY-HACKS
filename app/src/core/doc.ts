@@ -125,16 +125,48 @@ export function findReferenceRange(lines: Line[]): [number, number] | null {
     }
   }
   let first = start + 1;
+  // no heading (REVTeX, AIP and some APS styles omit it): a numbered list anywhere in the paper
+  const h = findHeadinglessStart(lines);
   if (start < 0) {
-    // no heading (REVTeX, AIP and some APS styles omit it): a numbered list that runs to the back of the paper
-    const h = findHeadinglessStart(lines);
-    if (h < 0) return null;
-    start = h - 1;
-    first = h;
+    if (h.start < 0) return null;
+    start = h.start - 1;
+    first = h.start;
+  } else if (h.start >= 0 && h.start < start) {
+    // a headed list may be only the supplement's short list ("References" after the supplementary material), while
+    // the main bibliography earlier in the paper has no heading: keep the main list when it is far longer
+    const end = findReferenceRangeFrom(lines, first);
+    const re = LABEL_RES.find((r) => r.test(lines[first]?.text ?? ''));
+    const headed = re ? lines.slice(first, end).filter((l) => re.test(l.text)).length : 0;
+    if (re && h.hits >= 2 * headed && h.hits - headed >= 10) {
+      start = h.start - 1;
+      first = h.start;
+    }
   }
-  const refSize = median(lines.slice(start + 1, start + 40).map((l) => l.size));
+  const end = findReferenceRangeFrom(lines, start + 1);
+  // the heading can sit at the top of the next column while the list began at the foot of the previous one
+  // ("[13] …" | "REFERENCES" "[14] …"): walk back to entry 1 when the earlier entries are there in sequence
+  const k = lines.slice(first, first + 3).findIndex((l) => LABEL_RES.some((r) => r.test(l.text)));
+  if (k >= 0) {
+    const re = LABEL_RES.find((r) => r.test(lines[first + k].text))!;
+    const n = Number(lines[first + k].text.match(re)![1]);
+    if (n > 1 && n <= 60) {
+      let expect = n - 1;
+      let i = first - 1;
+      for (; i >= Math.max(0, first - 400) && expect >= 1; i--) {
+        const m = Number(lines[i].text.match(re)?.[1] ?? NaN);
+        if (m === expect) expect--;
+      }
+      if (expect === 0) return [i + 1, end];
+    }
+  }
+  return [first, end];
+}
+
+/** Where a reference list that starts at line `from` ends: a caption, an appendix or a back-matter heading. */
+function findReferenceRangeFrom(lines: Line[], from: number): number {
+  const refSize = median(lines.slice(from, from + 39).map((l) => l.size));
   let end = lines.length;
-  for (let i = start + 1; i < lines.length; i++) {
+  for (let i = from; i < lines.length; i++) {
     const t = lines[i].text.trim();
     // captions and ALL-CAPS appendix headings (ICLR style: "A FURTHER DETAILS ON …") end the list
     if (/^(?:Table|Figure|Fig\.|Algorithm)\s+[A-Z]?\d+[:.]/.test(t) || /^(?:[A-Z]|\d{1,2})(?:\.\d+)*\.?\s+[A-Z][A-Z0-9 ,:'’()\-]{6,}$/.test(t)) {
@@ -147,35 +179,100 @@ export function findReferenceRange(lines: Line[]): [number, number] | null {
       break;
     }
   }
-  return [first, end];
+  return end;
 }
 
 /** Labels of numbered reference lists: "[1]", "1. ", and AIP's label glued to the first initial ("24P. Kunert"). */
 const LABEL_RES = [/^\s*\[(\d{1,4})\]/, /^\s*(\d{1,3})\.\s/, /^\s*(\d{1,3}) ?(?=\p{Lu}\.)/u];
 
-function findHeadinglessStart(lines: Line[]): number {
+/**
+ * Journals that set back matter (Funding, Conflict of interest, Publisher's note) in the column beside the start of
+ * the reference list (Frontiers, some MDPI layouts) end the list early. If the numbering continues after the back
+ * matter, skip that block and keep collecting.
+ */
+// the first line of an author–year entry: "Fröberg, G., …" / "van der Berg, A. B., …" (the year often wraps)
+const AY_START = /^(?:(?:van|von|de|der|den|da|di|du|la|le)\s)*\p{Lu}[\p{L}'’-]+(?:\s\p{Lu}[\p{L}'’-]+)?,\s\p{Lu}\.(?:\s?-?\p{Lu}\.)*,?\s/u;
+
+function continueAcrossBackMatter(lines: Line[], range: [number, number]): Line[] {
+  const out = lines.slice(range[0], range[1]);
+  let end = range[1];
+  for (let guard = 0; guard < 8 && end < lines.length; guard++) {
+    // the label style of the list; a list cut after its first two entries (it starts at the foot of a column and
+    // the next column holds the conclusions) is recognised by its first line
+    const nLab = (r: RegExp) => out.filter((l) => r.test(l.text)).length;
+    const re = LABEL_RES.find((r) => nLab(r) >= 3) ?? LABEL_RES.find((r) => r.test(out[0]?.text ?? '') && nLab(r) >= 2);
+    const ahead = lines.slice(end, end + 400);
+    let j = -1;
+    if (re) {
+      // numbered: the next labels in sequence (followed from the first label, so a citation "[48]" that starts a
+      // line of text set beside the list is not taken for its end)
+      let last = 0;
+      for (const l of out) {
+        const n = Number(l.text.match(re)?.[1] ?? NaN);
+        if (n > last && (last === 0 || n <= last + 3)) last = n;
+      }
+      j = ahead.findIndex((l) => {
+        const n = Number(l.text.match(re)?.[1] ?? NaN);
+        return n > last && n <= last + 3;
+      });
+    } else {
+      // author–year: entry starts ("Surname, A. B., … (2023).") that continue the alphabetical order
+      const starts = out.filter((l) => AY_START.test(l.text));
+      if (starts.length < 3) break;
+      const lastKey = fold(starts[starts.length - 1].text).slice(0, 3);
+      j = ahead.findIndex((l, k) => AY_START.test(l.text) && fold(l.text).slice(0, 3) >= lastKey && ahead.slice(k + 1, k + 12).filter((m) => AY_START.test(m.text)).length >= 2);
+    }
+    if (j < 0) break;
+    const sub = findReferenceRangeFrom(lines, end + j);
+    out.push(...lines.slice(end + j, sub));
+    end = sub;
+  }
+  // a numbered list is set in one size: lines in a larger font are body text from the column beside it
+  const lab = LABEL_RES.find((r) => out.filter((l) => r.test(l.text)).length >= 3);
+  if (lab) {
+    const size = median(out.filter((l) => lab.test(l.text)).map((l) => l.size));
+    const kept = out.filter((l) => l.size <= size * 1.08);
+    if (kept.length >= out.length * 0.5) return kept;
+  }
+  return out;
+}
+
+// a label line that begins with a person's name: "[1] Y. Cao, V. Fatemi", "1. Smith, J.", "[2] S. Peotta and …"
+const NAMEY = /^\s*(?:\[\d{1,4}\]|\d{1,3}\.?)\s?(?:\p{Lu}\p{Ll}?\.\s?(?:-?\p{Lu}\p{Ll}?\.\s?)*(?:(?:van|von|de|der|da|di|le|la)\s)?\p{Lu}[\p{L}'’-]+|\p{Lu}[\p{L}'’-]+,\s\p{Lu}\.|\p{Lu}[\p{L}'’-]+\s\p{Lu}{1,3}[,.\s]|\p{Lu}\p{Ll}+\s\p{Lu}[\p{L}'’-]+[,\s])/u;
+
+function findHeadinglessStart(lines: Line[]): { start: number; hits: number } {
+  // anywhere in the document (REVTeX papers often put supplementary material after the references): the longest
+  // sequential run of labels whose lines start with names and whose entries carry years
+  let best = -1;
+  let bestHits = 0;
   for (const re of LABEL_RES) {
-    for (let i = lines.length - 1; i >= lines.length * 0.3; i--) {
+    for (let i = lines.length - 1; i >= 0; i--) {
       const m = lines[i].text.match(re);
       if (!m || m[1] !== '1') continue;
       let expect = 1;
       let hits = 1;
       let last = i;
+      const labelled = [lines[i]];
       for (let j = i + 1; j < lines.length; j++) {
         const n = Number(lines[j].text.match(re)?.[1] ?? NaN);
         if (n > expect && n <= expect + 3) {
           expect = n;
           hits++;
           last = j;
+          labelled.push(lines[j]);
         }
       }
       // a reference list, not an enumerated list in the text: several entries, most labels in sequence, years inside
       const span = lines.slice(i, last + 1);
       const years = span.filter((l) => /\b(?:1[89]\d\d|20[0-3]\d)\b/.test(l.text)).length;
-      if (hits >= 5 && hits >= expect * 0.7 && years >= hits * 0.5) return i;
+      const named = labelled.filter((l) => NAMEY.test(l.text)).length;
+      if (hits >= 5 && hits >= expect * 0.7 && years >= hits * 0.5 && named >= hits * 0.6 && hits > bestHits) {
+        best = i;
+        bestHits = hits;
+      }
     }
   }
-  return -1;
+  return { start: best, hits: bestHits };
 }
 
 function median(xs: number[]): number {
@@ -194,7 +291,10 @@ export function splitEntries(lines: Line[]): string[] {
     if (cur.trim()) entries.push(cur.trim());
     cur = '';
   };
-  const join = (a: string, b: string) => (a.endsWith('-') && /^\p{Ll}/u.test(b) ? a.slice(0, -1) + b : a + (a ? ' ' : '') + b);
+  // a word broken at a line end: "regular-" + "ization" → "regularization"; a compound name keeps its hyphen:
+  // "Hutsebaut-" + "Buysse" → "Hutsebaut-Buysse"
+  const join = (a: string, b: string) =>
+    a.endsWith('-') && /^\p{Ll}/u.test(b) ? a.slice(0, -1) + b : a.endsWith('-') && /\p{L}{2}-$/u.test(a) && /^\p{Lu}\p{Ll}/u.test(b) ? a + b : a + (a ? ' ' : '') + b;
 
   if (numbered >= Math.max(3, lines.length * 0.15)) {
     // dominant label style, and labels must be sequential ("2024. Association…" is not entry 2024)
@@ -231,7 +331,11 @@ export function splitEntries(lines: Line[]): string[] {
   const margin = new Map<string, number>();
   for (const [k, ls] of byCol) margin.set(k, Math.min(...ls.map((l) => l.x)));
   const indented = lines.filter((l) => l.x - margin.get(`${l.page}:${l.col ?? 0}`)! > l.size * 0.6).length;
-  const hanging = indented > lines.length * 0.2;
+  // hanging indents; when most entries fit on one line few lines are indented, so also accept a layout whose
+  // unindented lines nearly all begin like an entry ("Benz, A. O. 2017, …")
+  const flush = lines.filter((l) => l.x - margin.get(`${l.page}:${l.col ?? 0}`)! <= l.size * 0.6);
+  const entryLike = flush.filter((l) => AY_START.test(l.text)).length;
+  const hanging = indented > lines.length * 0.2 || (indented >= 2 && flush.length >= 5 && entryLike >= flush.length * 0.8);
   const gaps: number[] = [];
   for (let i = 1; i < lines.length; i++) if (lines[i].page === lines[i - 1].page && lines[i].col === lines[i - 1].col) gaps.push(lines[i].y - lines[i - 1].y);
   const g = median(gaps);
@@ -436,7 +540,11 @@ function stripBackrefs(s: string): string {
 
 /** The last entry has nothing after it to end it, so appendix/figure text can leak in: cut an unusually
  *  long final entry at its first natural reference ending (year, page range, DOI or URL + period). */
-function trimLastEntry(entries: string[]): string[] {
+function trimLastEntry(entriesIn: string[]): string[] {
+  // journal boilerplate collected after the last entry ("astro-ph section of the arXiv, making the …"): references
+  // do not start with a lowercase word, except name particles ("van der Berg", "de Vries", "d'Alembert")
+  const entries = [...entriesIn];
+  while (entries.length > 3 && /^\p{Ll}/u.test(entries[entries.length - 1]) && !/^(?:van|von|de|der|den|da|di|du|la|le|d['’]|al-|el-|dos|das|ter|ten)\b/i.test(entries[entries.length - 1])) entries.pop();
   if (entries.length < 3) return entries;
   const lens = entries.slice(0, -1).map((e) => e.length).sort((a, b) => a - b);
   const med = lens[Math.floor(lens.length / 2)];
@@ -451,7 +559,7 @@ function keepReferenceLike(entries: string[]): string[] {
   const out: string[] = [];
   let bad = 0;
   for (const e of entries) {
-    const looks = e.length > 15 && e.length < 1600 && (/\b(1[89]\d\d|20[0-3]\d)[a-z]?\b/.test(e) || /\b10\.\d{4,}\/|arxiv|https?:\/\//i.test(e)) && /\p{L}{3}/u.test(e);
+    const looks = e.length > 15 && e.length < 1600 && (/\b(1[89]\d\d|20[0-3]\d)[a-z]?\b/.test(e) || /\b10\.\d{4,}\/|arxiv|https?:\/\//i.test(e) || /\b(?:[0-2]\d[01]\d\.\d{4,5}|[a-z-]+(?:\.[A-Z]{2})?\/\d{7})(?:v\d+)?\b|\b(?:work in progress|in preparation|to appear|unpublished|(?:private|personal) communication)\b/i.test(e)) && /\p{L}{3}/u.test(e);
     if (looks) {
       out.push(e);
       bad = 0;
@@ -467,7 +575,7 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
   const lines = orderLines(dropFurniture(attachLabels(linesIn), nPages), pageWidths);
   const range = findReferenceRange(lines);
   const bodyLines = range ? lines.slice(0, range[0] - 1) : lines;
-  const refLines = range ? lines.slice(range[0], range[1]) : [];
+  const refLines = range ? continueAcrossBackMatter(lines, range).filter((l) => !REF_HEAD.test(l.text.trim())) : [];
   const rawReferences = trimLastEntry(keepReferenceLike(splitEntries(refLines).map(stripBackrefs).map(cleanRefString)));
   const references = rawReferences.map(parseReference);
   // body text: join lines, fix hyphenation
