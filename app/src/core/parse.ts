@@ -2,12 +2,33 @@ import type { ParsedRef, Person, RefKind } from './types';
 import { fold } from './text';
 
 const DOI_RE = /\b(10\.\d{4,9}\/[^\s"<>]+)/gi;
+const OLD_ARXIV = String.raw`(?:astro-ph|cond-mat|gr-qc|hep-(?:ex|lat|ph|th)|math-ph|nlin|nucl-(?:ex|th)|physics|quant-ph|math|cs|q-bio|chao-dyn|solv-int|patt-sol|adap-org|cmp-lg|supr-con|mtrl-th|acc-phys|alg-geom|dg-ga|funct-an|q-alg|chem-ph|atom-ph|plasm-ph)(?:\.[A-Z]{2})?\/\d{7}`;
+
+/**
+ * PDF text layers often space out a DOI or URL ("DOI: 10 . 1109 / Py HPC49452.2019.00006", "https : / / host").
+ * Rejoin a DOI only when it ends the entry (optionally followed by a PMID) and every piece looks like a DOI
+ * fragment, so ordinary words after a DOI are never glued on.
+ */
+export function joinSpacedIds(s: string): string {
+  s = s.replace(/\bhttps?\s*:\s*\/\s*\/\s*/gi, (m) => m.replace(/\s+/g, ''));
+  return s.replace(/(\b(?:doi|DOI)\s*:?\s*|https?:\/\/(?:dx\.)?doi\.org\/\s*)(1\s?0\s?\.[\s\S]+?)(\s+PMID:?\s*\d{5,9})?\s*\.?\s*$/, (all, marker: string, tail: string, pmid?: string) => {
+    // "doi:10.18653/v1/D16-1250. URL https://…" is a DOI followed by a URL, not one DOI split by the text layer
+    if (!/\s/.test(tail) || /[,;[\]"“”]|:\/\/|\b(?:url|www|available|accessed|retrieved)\b/i.test(tail)) return all;
+    const pieces = tail.split(/\s+/);
+    if (!pieces.slice(1).every((x) => /[\d./\-_]/.test(x) || x.length <= 3)) return all;
+    const joined = pieces.join('');
+    if (!/^10\.\d{4,9}\/\S+$/.test(joined)) return all;
+    return `${marker}${joined}${pmid ?? ''}`;
+  });
+}
 const ARXIV_RES = [
   /arxiv(?:\s*preprint)?(?:\s*,)?\s*(?:arxiv)?\s*[:\s]\s*(\d{4}\.\d{4,5})(v\d+)?/gi,
   /arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5})(v\d+)?/gi,
   /\babs\/(\d{4}\.\d{4,5})(v\d+)?/gi,
   /10\.48550\/arxiv\.(\d{4}\.\d{4,5})/gi,
   /arxiv[^0-9]{0,30}?(\d{4}\.\d{4,5})(v\d+)?/gi,
+  // pre-2007 identifiers: "arXiv:gr-qc/0703035", "hep-ph/0406184", "math.AG/0101001"
+  new RegExp(String.raw`(?<![\w/])(${OLD_ARXIV})(v\d+)?`, 'gi'),
 ];
 const URL_RE = /\b(?:https?:\/\/|www\.)[^\s<>"]+/gi;
 
@@ -99,10 +120,15 @@ const YEAR_RE = /(?<![\p{L}\d./-])(1[89]\d\d|20[0-3]\d)[a-z]?(?![\d])/gu;
 
 function extractYears(s: string): { years: number[]; cited?: number } {
   // remove identifiers & urls & page ranges first
-  const t = s
+  let t = s
     .replace(URL_RE, ' ')
     .replace(DOI_RE, ' ')
-    .replace(/\d{4}\.\d{4,5}/g, ' ')
+    .replace(/\d{4}\.\d{4,5}/g, ' ');
+  // an ISO date ("accessed 2024-05-01", a page-footer stamp "2026-11-19") is not the publication year when one is cited
+  const noIso = t.replace(/\b(?:1[89]|20)\d\d-[01]\d-[0-3]\d\b/g, ' ');
+  if (noIso !== t && YEAR_RE.test(noIso)) t = noIso;
+  YEAR_RE.lastIndex = 0;
+  t = t
     .replace(/\b\d+\s*[-–]\s*\d+\b/g, (m) => (/^(1[89]|20)\d\d\s*[-–]\s*(1[89]|20)?\d\d$/.test(m) ? m : ' '));
   const years: number[] = [];
   for (const m of t.matchAll(YEAR_RE)) years.push(parseInt(m[1], 10));
@@ -288,6 +314,7 @@ export function parseReference(input: string): ParsedRef {
     label = lab[1] ?? lab[2] ?? lab[3] ?? lab[4] ?? lab[5];
     s = s.slice(lab[0].length);
   }
+  s = joinSpacedIds(s);
   const dois = extractDois(s);
   const arxivIds = extractArxiv(s);
   const urls = [...s.matchAll(URL_RE)].map((m) => stripTrailingPunct(m[0]));
@@ -309,6 +336,11 @@ export function parseReference(input: string): ParsedRef {
     .replace(URL_RE, ' ')
     .replace(/\b(?:url|URL|Available (?:at|from)|Retrieved from|Accessed|\(visited on [^)]*\))\s*:?/g, ' ')
     .replace(/(?:,\s*)?\b(?:in\s+)?(?:arxiv\s+preprint|corr|arxiv)\b[\s,:]*(?:arxiv)?[\s,:]*(?:abs\/)?\d{4}\.[\dXx?_]{3,5}(?:v\d+)?(?:\s*\[[^\]]*\])?/gi, '. arXiv. ')
+    .replace(new RegExp(String.raw`(?:,\s*)?\b(?:arxiv\s+preprint|arxiv)\b[\s,:]*${OLD_ARXIV}(?:v\d+)?`, 'gi'), '. arXiv. ')
+    .replace(/\bPMID:?\s*\d{5,9}|\bPMCID:?\s*PMC\d+/gi, ' ')
+    // "LHCb collaboration, R. Aaij et al., Title" / "Heavy Flavor Averaging Group, S. Banerjee et al.": the group
+    // name precedes the person list; keep the persons
+    .replace(/^(?:[\p{Lu}][\p{L}\d-]*\s+){1,4}(?:and\s+(?:[\p{Lu}][\p{L}\d-]*\s+){1,3})?(?:[Cc]ollaborations?|[Gg]roup|[Cc]onsortium),\s+(?=\p{Lu}\.)/u, '')
     .replace(/(\p{Ll})\.(\p{Lu}\p{Ll}{2,})/gu, '$1. $2')
     .replace(/\s+/g, ' ')
     .replace(/(?:\.\s*){2,}/g, '. ')
@@ -322,7 +354,10 @@ export function parseReference(input: string): ParsedRef {
 
   // (a) quoted title
   const q = [...body.matchAll(/[“"‘«]([^”"’»]{8,400})[”"’»]/g)].sort((a, b) => b[1].length - a[1].length)[0];
-  if (q && (q[1].trim().split(/\s+/).length >= 2 || (q[1].trim().length >= 6 && /^[,.]/.test(body.slice((q.index ?? 0) + q[0].length))))) {
+  // a quote inside a title ("Co-infection with “Candidatus N. mikurensis” and ...") is not the title: the
+  // words before it, after the last sentence break, end in a lowercase title word
+  const beforeQuote = q ? body.slice(0, q.index).split(/\.\s+/).pop()! : '';
+  if (q && (/[“"‘«]/.test(beforeQuote) || !/(?:^|\s)(?!(?:and|et|al|van|von|der|den|de|del|da|la|le|du|di|dos|ter|ten|zu)\s*$)\p{Ll}[\p{L}-]{1,}\s*$/u.test(beforeQuote)) && (q[1].trim().split(/\s+/).length >= 2 ||(q[1].trim().length >= 6 && /^[,.]/.test(body.slice((q.index ?? 0) + q[0].length))))) {
     title = q[1].trim().replace(/[,.]$/, '');
     authorsText = body.slice(0, q.index).replace(/[\s,:.]+$/, '');
     after = body.slice((q.index ?? 0) + q[0].length);
@@ -383,7 +418,8 @@ export function parseReference(input: string): ParsedRef {
   // (c) ACM style: Authors. 2020. Title. Venue
   if (!title) {
     const acm = body.match(/^(.{2,1500}?)\.\s(?:1[89]\d\d|20[0-3]\d)[a-z]?\.\s(.+)$/);
-    if (acm && authorLikeness(acm[1]) > 0.6) {
+    // (an organization, "Tencent Hunyuan3D Team. 2025a. Title", is not person-like but sits in the same place)
+    if (acm && (authorLikeness(acm[1]) > 0.6 || (/^[\p{L}\d&'’ -]{2,80}$/u.test(acm[1]) && acm[1].trim().split(/\s+/).length <= 8))) {
       authorsText = acm[1];
       const segs = segments(acm[2]);
       title = segs[0];
@@ -544,10 +580,20 @@ export function parseReference(input: string): ParsedRef {
       && /^[\s.,;:(]*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(?:\d{1,2},?\s+)?(?:1[89]|20)\d\d\b/i.test(after)) venue = undefined;
   }
 
+  // a "title" that carries a DOI is the tail of an untitled entry ("A. Sukys and R. Grima, Bioinformatics 10.1093/…")
+  if (title && /\b10\.\d{4,9}\//.test(title)) title = undefined;
   let kind = classifyKind(raw, urls, dois, arxivIds, venue);
+  // a GitHub "owner/repo" name cited without a URL ("Raspberrypi/rp2350_hacking_challenge_2, Raspberry Pi, 2026")
+  if (kind === 'article' && !dois.length && !arxivIds.length && /^(?:\[\d+\]\s*|\d+\.\s*)?[A-Za-z][\w.-]*\/[\w.-]*[_-][\w.-]*[,.\s]/.test(raw)) kind = 'software';
   if (kind === 'article' && !arxivIds.length && (publisherParen || (venue && looksLikePublisher(venue)) || (!dois.length && PUBLISHER_RE.test(raw) && !/journal|proceedings|conference|transactions|\d+\s*\(\d+\)/i.test(raw)))) kind = 'book';
   // "…, Dubna: JINR" / ". Kyiv: Phenix": ends in City: Publisher with no volume or pages after the year
   if (kind === 'article' && !arxivIds.length && !dois.length && !urls.length && year && CITY_PUBLISHER_END_RE.test(raw) && !/\d/.test(raw.slice(raw.indexOf(String(year)) + 4).replace(/\(\s*in [A-Z][a-z]+\s*\)/g, '')) && !/journal|proceedings|conference|transactions/i.test(raw)) kind = 'book';
+  // grey literature: an institution as author ("FMoH", "Uganda Bureau of Statistics", "SciPy developers") or as
+  // publisher ("Washington (DC): Pew Research Center"), with no DOI, arXiv ID, journal volume or pages
+  if (kind === 'article' && !arxivIds.length && !dois.length && !volume && !pages && !/journal|proceedings|conference|transactions/i.test(raw)) {
+    const firstAuthor = (authorsText ?? (authors.length ? '' : (title ? raw.slice(0, Math.max(0, raw.indexOf(title))) : ''))).replace(/^\s*(?:\[[^\]]*\]|\d{1,3}\.)\s*/, '').split(/[,;]|\band\b/)[0].replace(/[.\s]+$/, '').trim();
+    if (ORG_AUTHOR_RE.test(firstAuthor) || /^(?:[A-Z]{3,8}|[A-Z][a-z]?[A-Z][A-Za-z]{1,5})$/.test(firstAuthor) || (venue && ORG_PUBLISHER_RE.test(venue))) kind = 'report';
+  }
 
   return {
     raw,
@@ -607,6 +653,8 @@ function splitTitleComma(rest: string): { title: string; after: string; publishe
   return { title: pieces.slice(0, cut).join(', ').replace(/[.\s]+$/, ''), after: [pieces.slice(cut).join(', '), tail].filter(Boolean).join(', '), publisher };
 }
 
+const ORG_AUTHOR_RE = /\b(?:ministry|ministerie|minist[eè]re|minister|bureau|department|agency|office|council|commission|organi[sz]ation|cent(?:er|re)|institute|foundation|fund|programme|authority|administration|government|republic|federal|statistics|developers|secretariat|survey)\b/i;
+const ORG_PUBLISHER_RE = /(?:^|[.,]\s*)\p{Lu}[\p{L}-]+(?:\s*\([A-Z]{2}\))?\s*:\s*[\p{L}&.'’\s-]*\b(?:Cent(?:er|re)|Institute|Organi[sz]ation|Ministry|Bureau|Agency|Office|Council|Foundation|Fund|Bank|Programme|Commission)\b/u;
 const CITY_PUBLISHER_END_RE = /[.,]\s*\p{Lu}[\p{L}-]+(?:[\s-]\p{Lu}[\p{L}-]+)?\s*:\s*\p{Lu}[\p{L}&.'’\s-]{1,40}?\.?(?:\s*\(\s*in [A-Z][a-z]+\s*\))?\.?\s*$/u;
 const PUBLISHER_RE = /\b(?:press|publishers?|publishing|books|verlag|ltd|wiley|springer|elsevier|routledge|sage|norton|penguin|viking|vintage|chapman|crc|blackwell|mcgraw|prentice|addison|pearson|kluwer|birkh[aä]user|dover|freeman|van nostrand|simon (?:and|&) schuster|random house|harper|knopf|allen lane|hamish hamilton|odile jacob|north-holland|basicbooks|siam)\b/i;
 /** "London: Allen Lane", "Wiley, Chichester", "New Haven & London: Yale University Press" — a book's imprint, not a venue. */
@@ -622,13 +670,17 @@ function classifyKind(raw: string, urls: string[], dois: string[], arxiv: string
   if (arxiv.length) return 'article';
   // standards and specifications
   if (/\b(?:ansi|niso|iso(?:\/iec)?|ieee std|rfc|w3c|ietf|astm)\s*[/\s]?\s*[a-z]?\d/i.test(raw) && !dois.length) return 'web';
-  if (urls.some((u) => SOFTWARE_HOSTS.test(u) && !/huggingface\.co\/(?:blog|docs|papers|learn|posts)\b/i.test(u)) || /\[computer software\]|\(version [\d.]+\)/.test(r)) {
+  // "owner/repo: v1.2" is how Zenodo titles archived GitHub releases
+  if (urls.some((u) => SOFTWARE_HOSTS.test(u) && !/huggingface\.co\/(?:blog|docs|papers|learn|posts)\b/i.test(u)) || /\[computer software\]|\(version [\d.]+\)/.test(r) || /(?:^|[\s“"])[\w.-]+\/[\w.-]+:\s*v?\d+\.\d+/.test(raw)) {
     if (/\bdataset\b/.test(r)) return 'dataset';
     return 'software';
   }
   if (/\bdataset\b|\bdata set\b|\bcorpus\b/.test(r) && (dois.some((d) => /zenodo|figshare|dryad|ordo|5061|6084|21954/.test(d)) || urls.length)) return 'dataset';
   if (/\b(?:ph\.?\s?d\.?|master'?s|doctoral)\s+(?:thesis|dissertation)|\bdissertation\b|\bthesis\b/.test(r)) return 'thesis';
   if (/\btech(?:nical)?\.?\s*rep(?:ort)?\b|white\s*paper|working paper/.test(r)) return 'report';
+  // institutional report numbers ("CERN-LHCC-2012-007", "LHCb-CONF-2022-003", "ATL-PHYS-PUB-2020-001") on an
+  // entry that carries no DOI and no journal volume/page: a laboratory report, which scholarly indexes rarely hold
+  if (!dois.length && (/\b[A-Z][A-Za-z]{1,9}(?:-[A-Z]{2,8}){1,3}-(?:19|20)\d\d-\d{2,4}\b/.test(raw) || /\b[A-Z][A-Za-z]{1,8} Report,? (?:No\.? ?)?\d{1,5}\b/.test(raw)) && !/\b[A-Z]?\d{1,4}\s*\((?:19|20)\d\d\)\s*[A-Z]?\d/.test(raw)) return 'report';
   const scholarlyVenue = /proceedings|journal|conference|transactions|\bin:/.test(r);
   // encyclopedia / dictionary entries are not indexed as scholarly works
   if (/encyclop(?:a)?edia|\bdictionary\b|wikipedia|\bglossary\b/.test(r) && !dois.length) return 'web';
