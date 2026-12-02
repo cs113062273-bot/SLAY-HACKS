@@ -33,27 +33,29 @@ def normalize_claim(c: str) -> str:
 
 
 _corpus = None
-_raw = None
+_raw = {}
 
 
 def raw_labels(split: str):
     """claim text -> annotator label from the raw annotations (annotations.zip). The multivers-format files drop the
     label of citations without evidence segments (ETIQUETTE and IRRELEVANT both become 'no evidence'); the paper
     maps ETIQUETTE to NOT_ACCURATE and IRRELEVANT to NEI."""
-    global _raw
-    if _raw is None:
-        import zipfile
-        z = zipfile.ZipFile(ROOT.parent / "annotations.zip")
-        _raw = {}
-        for f in z.namelist():
-            if "/citations/" not in f or not f.endswith(".json") or "__MACOSX" in f:
-                continue
-            d = json.loads(z.read(f))
-            sp = f.split("/")[1].lower()
-            ctx = d["citing_paragraph"][min(c["start"] for c in d["citation_context"]) : max(c["end"] for c in d["citation_context"])].strip()
-            for key in (" ".join(c["text"] for c in d["citation_context"]).strip(), ctx):
-                _raw[(sp, key)] = d["label"]
-    return {k[1]: v for k, v in _raw.items() if k[0] == split}
+    if split not in _raw:
+        from zipfile import ZipFile
+
+        annotations = {}
+        with ZipFile(ROOT.parent / "annotations.zip") as source:
+            for path in source.namelist():
+                parts = path.split("/")
+                if len(parts) < 4 or parts[1].lower() != split or parts[2] != "citations" or not path.endswith(".json") or "__MACOSX" in parts:
+                    continue
+                row = json.loads(source.read(path))
+                contexts = row["citation_context"]
+                start, stop = min(c["start"] for c in contexts), max(c["end"] for c in contexts)
+                for key in (" ".join(c["text"] for c in contexts).strip(), row["citing_paragraph"][start:stop].strip()):
+                    annotations[key] = row["label"]
+        _raw[split] = annotations
+    return _raw[split]
 
 
 def corpus():

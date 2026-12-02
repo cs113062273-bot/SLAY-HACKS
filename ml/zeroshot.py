@@ -6,6 +6,7 @@ and a DeBERTa-v3-large NLI model (as in BibAgent's verifier). Evidence: retrieve
 sentences (oracle), top-20 retrieved sentences chunked (chunk-and-max). Also 5-fold CV logistic regression stacking the
 shipped verifier's probabilities with each support score, against the same CV on the shipped probabilities alone.
 Usage: python zeroshot.py [model ...]
+       python zeroshot.py --rescore-paper
 """
 import json
 import sys
@@ -75,6 +76,23 @@ def chunks(sents, tok, size):
     return res or [""]
 
 
+def rescore_paper():
+    data = load("dev", "paper")
+    gold = np.array([row["label"] for row in data])
+    keep = gold != "NEI"
+    shipped = np.load(CACHE / "dev_probs_verifier_backup_sf_k26.npy")
+    external = json.loads((CACHE / "zeroshot_dev.json").read_text())
+    scores = {"Veracite": shipped[:, 0], **{name: values["retr"] for name, values in external.items()}}
+    assert all(len(score) == len(data) for score in scores.values())
+    print("Citation-Integrity dev, paper mapping, common retrieved top-5 sentences.")
+    print("Gold counts:", {label: int(sum(gold == label)) for label in LABELS})
+    for name, score in scores.items():
+        score = np.array(score)
+        accurate_vs_rest = roc_auc_score(gold == "ACCURATE", score)
+        accurate_vs_error = roc_auc_score(gold[keep] == "ACCURATE", score[keep])
+        print(f"{name:12s} AUROC accurate vs rest {accurate_vs_rest:.3f} | accurate vs not accurate {accurate_vs_error:.3f}")
+
+
 def main():
     names = sys.argv[1:] or ["mc-roberta", "nli-deberta", "mc-deberta", "mc-t5"]
     data = load("dev")
@@ -116,4 +134,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--rescore-paper"]:
+        rescore_paper()
+    else:
+        main()

@@ -1,0 +1,74 @@
+[
+  {
+    "case": "Subject",
+    "claim": "Model A improved accuracy by 15%.",
+    "aligned": ["Model B improved accuracy by 15%.", "Model A improved accuracy by 15 percent."],
+    "altered": ["Model B improved accuracy by 15%."]
+  },
+  {
+    "case": "Endpoint",
+    "claim": "The intervention reduced mortality by 30% in 500 patients.",
+    "aligned": ["The intervention reduced mortality by 30% in 500 patients."],
+    "altered": ["The intervention reduced hospitalization by 30% in 500 patients."]
+  },
+  {
+    "case": "Direction",
+    "claim": "The policy decreased energy use by 12%.",
+    "aligned": ["The policy reduced energy use by 12 percent."],
+    "altered": ["The policy increased energy use by 12 percent."]
+  },
+  {
+    "case": "Unit",
+    "claim": "The update improved prediction accuracy by 8 percentage points.",
+    "aligned": ["The update improved prediction accuracy by 8 percentage points."],
+    "altered": ["The update improved prediction accuracy by 8 percent."]
+  },
+  {
+    "case": "Comparator",
+    "claim": "Treatment A reduced symptom severity by 15% compared with placebo.",
+    "aligned": ["Treatment A reduced symptom severity by 15 percent compared to placebo."],
+    "altered": ["Treatment A reduced symptom severity by 15 percent compared to Treatment B."]
+  },
+  {
+    "case": "Population",
+    "claim": "The procedure reduced pain by 25% in 200 adult patients.",
+    "aligned": ["The procedure reduced pain by 25 percent in 200 adult patients."],
+    "altered": ["The procedure reduced pain by 25 percent in 200 pediatric patients."]
+  },
+  {
+    "case": "Sample size",
+    "claim": "Model A improved accuracy by 6% across five datasets.",
+    "aligned": ["Model A improved accuracy by 6 percent across 5 datasets."],
+    "altered": ["Model A improved accuracy by 6 percent across 2 datasets."]
+  },
+  {
+    "case": "Time horizon",
+    "claim": "The program reduced hospitalization by 12% after 6 months.",
+    "aligned": ["The program reduced hospitalization by 12 percent after 6 months."],
+    "altered": ["The program reduced hospitalization by 12 percent after 2 months."]
+  },
+  {
+    "case": "Experimental condition",
+    "claim": "The sensor improved accuracy by 20% under low light.",
+    "aligned": ["The sensor improved accuracy by 20 percent under low light."],
+    "altered": ["The sensor improved accuracy by 20 percent under bright light."]
+  },
+  {
+    "case": "Causation",
+    "claim": "Regular exercise reduced hospitalization.",
+    "aligned": ["Regular exercise reduced hospitalization."],
+    "altered": ["Regular exercise was associated with hospitalization."]
+  },
+  {
+    "case": "Significance",
+    "claim": "The configuration significantly reduced latency.",
+    "aligned": ["The configuration statistically significantly reduced latency."],
+    "altered": ["The configuration did not significantly reduce latency."]
+  },
+  {
+    "case": "Negation",
+    "claim": "The prototype did not increase processing time.",
+    "aligned": ["The prototype did not increase processing time."],
+    "altered": ["The prototype increased processing time."]
+  }
+]

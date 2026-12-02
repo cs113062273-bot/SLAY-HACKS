@@ -34,15 +34,9 @@ Published results from Reizinger et al. (arXiv:2607.18360). The historical Verac
 
 Among the systems in this table, Veracite scores highest without a paid LLM. One paid agent cascade scores higher.
 
-### Claim support: Citation-Integrity test split (Sarol et al., *Bioinformatics* 2024)
+### Claim support on common evidence
 
-| System | Runs where | Micro-F1 | Macro-F1 |
-|---|---|---|---|
-| MultiVerS (Longformer, 435M) | GPU | .59 | .52 |
-| GPT-4, in-context | paid API | .65 | .45 |
-| **Veracite** | **in the browser, 102 MB** | .634 | .486 |
-
-The rows are not on the same labels (our loader counted unsupported ETIQUETTE citations as "unrelated", the paper as "not accurate"), so they do not rank the systems. Veracite is weaker than MultiVerS on macro-F1. It is the only one of the three that runs on the reader's own device. The test split has been scored for two Veracite models (see README).
+With corrected labels and the same top-five retrieved passages, Veracite reached .749 AUROC for Accurate vs. Not accurate on the Citation-Integrity development split. Four open baselines ranged from .641 to .696. Veracite used this split for development. The independent NLI4CT Results comparison found zero verdict changes from contextual alignment. See the [paired results and protocol](../docs/CLAIM_ALIGNMENT.md).
 
 ## Capabilities
 

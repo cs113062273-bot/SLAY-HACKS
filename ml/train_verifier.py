@@ -22,9 +22,9 @@ from ci_data import LABELS, load
 CACHE = Path(__file__).parent / "cache"
 
 
-def build(split, k, gold_aug=0.0, seed=0, k_range=None):
+def build(split, k, gold_aug=0.0, seed=0, k_range=None, mapping=None):
     rng = random.Random(seed)
-    data = load(split)
+    data = load(split, mapping)
     ctx = {c["id"]: c["order"] for c in json.load(open(CACHE / f"contexts_{split}.json"))}
     rows = []
     for x in data:
