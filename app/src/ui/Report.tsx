@@ -658,7 +658,8 @@ function markShared(text: string, claim: string) {
 function describeFrame(frame: ClaimFrame) {
   const { conditions: { comparator, time, count, population, setting }, measure, significance } = frame;
   const quantity = measure && (measure.unit === '%' ? `${+measure.value.toFixed(3)}%` : `${measure.value} ${measure.unit}`);
-  return [frame.negated ? 'Negated ' + frame.relation : frame.relation, quantity, [count, population].filter(Boolean).join(' '), comparator && 'vs. ' + comparator, time, setting, significance].filter(Boolean).join(' · ');
+  const interval = measure?.interval && `${measure.interval.confidence}% CI ${measure.interval.low}–${measure.interval.high}`;
+  return [frame.negated ? 'Negated ' + frame.relation : frame.relation, [quantity, interval].filter(Boolean).join(', '), [count, population].filter(Boolean).join(' '), comparator && 'vs. ' + comparator, time, setting, significance].filter(Boolean).join(' · ');
 }
 
 function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void }) {

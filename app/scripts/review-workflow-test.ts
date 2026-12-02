@@ -65,4 +65,12 @@ assert.deepEqual(comparison[0].observations.map((v) => [v.status, v.differences,
 assert.equal(assessClaim([0.9, 0.08, 0.02], 1, claim, [{ text: 'Model B improved accuracy by 15% across five datasets.' }]).label, 'unclear');
 assert.equal(assessClaim([0.9, 0.08, 0.02], 1, claim, [{ text: 'Model A improved accuracy by 12% across five datasets.' }]).label, 'review');
 assert.equal(assessClaim([0.9, 0.08, 0.02], 1, claim, [{ text: claim }]).label, 'supported');
+const ratio = 'Treatment A reduced mortality (HR 0.75; 95% CI 0.60–0.92) compared with placebo.';
+const sources = [
+  { text: 'Treatment A reduced mortality (hazard ratio 0.75, 95% CI 0.60–0.92) compared with placebo.' },
+  { text: 'Treatment A reduced mortality (OR 0.75, 95% CI 0.60–0.92) compared with placebo.' },
+];
+const [hazard] = compareClaimEffects(ratio, sources);
+assert.deepEqual(hazard.claim.measure, { value: 0.75, unit: 'HR', interval: { confidence: 95, low: 0.6, high: 0.92 } });
+assert.deepEqual(hazard.observations.map((v) => v.status), ['aligned', 'related']);
 console.log('Review workflow fixtures passed');

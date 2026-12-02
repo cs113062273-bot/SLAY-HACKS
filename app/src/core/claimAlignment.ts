@@ -1,6 +1,10 @@
 type Relation = 'increase' | 'decrease' | 'improvement' | 'association' | 'causal';
 type Significance = 'significant' | 'not significant';
-type Measurement = { value: number; unit: string };
+type Measurement = {
+  value: number;
+  unit: string;
+  interval?: { confidence: number; low: number; high: number };
+};
 type Conditions = { population?: string; count?: number; time?: string; comparator?: string; setting?: string };
 
 export interface ClaimFrame {
@@ -28,7 +32,10 @@ export interface AlignmentRow {
 
 const cardinal: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 };
 const scale = /^(?:([0-9]+(?:\.[0-9]+)?)\s*(percentage points?\b|percent\b|%)|([0-9]+(?:\.[0-9]+)?)\/([0-9]+(?:\.[0-9]+)?))(?!\d)/i;
-const endOfMetric = /\s+(?=(?:by|from|to)\s+\d|(?:in|among|across|over|on)\s+(?:\d|one\b|two\b|three\b|four\b|five\b|six\b|seven\b|eight\b|nine\b|ten\b|(?:healthy|hospitalized|adult|pediatric)\b)|\d|compared (?:with|to)\b|versus\b|(?:at|after|during)\s+(?:\d|baseline\b|follow-up\b)|under\b|with p\s*[<=>])/i;
+const ratio = /^\s*\(?(HR|OR|RR|hazard ratio|odds ratio|relative risk|risk ratio)\b\s*(?:=|:|of\b)?\s*(\d+(?:\.\d+)?)/i;
+const ratioUnits: Record<string, string> = { hr: 'HR', 'hazard ratio': 'HR', or: 'OR', 'odds ratio': 'OR', rr: 'RR', 'risk ratio': 'RR', 'relative risk': 'RR' };
+const confidenceInterval = /\b(\d+(?:\.\d+)?)\s*%\s*(?:CI|confidence interval)\b\s*[:=]?\s*[([]?\s*(\d+(?:\.\d+)?)\s*(?:to|[-–—,])\s*(\d+(?:\.\d+)?)/i;
+const endOfMetric = /\s+(?=(?:by|from|to)\s+\d|\(?(?:HR|OR|RR|hazard ratio|odds ratio|relative risk|risk ratio)\s*(?:[:=]|of\b)?\s*\d|(?:in|among|across|over|on)\s+(?:\d|one\b|two\b|three\b|four\b|five\b|six\b|seven\b|eight\b|nine\b|ten\b|(?:healthy|hospitalized|adult|pediatric)\b)|\d|compared (?:with|to)\b|versus\b|(?:at|after|during)\s+(?:\d|baseline\b|follow-up\b)|under\b|with p\s*[<=>])/i;
 
 function normalize(value: string): string {
   return value.normalize('NFKC').toLowerCase().replace(/^(?:the|a|an)\s+/, '')
@@ -41,6 +48,18 @@ function measurement(value: string): Measurement | undefined {
   if (m[1]) return { value: Number(m[1]), unit: /^percentage point/i.test(m[2]) ? 'percentage points' : '%' };
   if (Number(m[4]) === 0) return undefined;
   return { value: 100 * Number(m[3]) / Number(m[4]), unit: '%' };
+}
+
+function statisticalEstimate(text: string): Measurement | undefined {
+  const estimate = text.match(ratio);
+  if (!estimate) return undefined;
+  const [, unit, value] = estimate;
+  const bounds = text.match(confidenceInterval);
+  const interval = bounds && { confidence: Number(bounds[1]), low: Number(bounds[2]), high: Number(bounds[3]) };
+  return {
+    value: Number(value), unit: ratioUnits[unit.toLowerCase()],
+    interval: interval && interval.low <= interval.high ? interval : undefined,
+  };
 }
 
 function conditions(text: string): Conditions {
@@ -60,7 +79,7 @@ function conditions(text: string): Conditions {
 /** Bind a textual effect to its actor and endpoint within one clause. */
 export function bindClaimEffects(text: string): ClaimFrame[] {
   const frames: ClaimFrame[] = [];
-  for (const clause of text.split(/;\s*|[\r\n]+|(?<=[.!?])\s+/)) {
+  for (const clause of text.split(/;(?!\s*(?:\d{2}%\s*)?CI\b)\s*|[\r\n]+|(?<=[.!?])\s+/i)) {
     const m = clause.trim().match(/^(.{2,75}?)\s+(?:(did not|does not|never)\s+)?(?:(significantly|statistically significantly)\s+)?(increas(?:e|ed|es)|decreas(?:e|ed|es)|reduc(?:e|ed|es)|improv(?:e|ed|es)|caus(?:e|ed|es)|(?:was |were |is |are )?associated with|correlated with)\s+(.+)$/i);
     if (!m) continue;
     const [, actor, negation, significant, predicate, tail] = m;
@@ -76,7 +95,7 @@ export function bindClaimEffects(text: string): ClaimFrame[] {
     const relation = /associat|correlat/.test(verb) ? 'association' : /^caus/.test(verb) ? 'causal' : /^improv/.test(verb) ? 'improvement' : /^increas/.test(verb) ? 'increase' : 'decrease';
     frames.push({
       subject, metric, relation, negated: !!negation && !significant,
-      measure: measurement(amount),
+      measure: measurement(amount) ?? statisticalEstimate(rest),
       significance: significant ? negation ? 'not significant' : 'significant' : undefined,
       conditions: conditions(rest),
     });
@@ -118,6 +137,11 @@ export function compareClaimEffects(claim: string, passages: { text: string; pag
       if (c.measure && e.measure) {
         if (c.measure.unit !== e.measure.unit) relax.push('Different scale');
         else if (Math.abs(c.measure.value - e.measure.value) > 1e-7) conflicts.push('Different value');
+        else if (c.measure.interval) {
+          const [a, b] = [c.measure.interval, e.measure.interval];
+          if (!b) relax.push('Confidence interval unspecified in passage');
+          else if (a.confidence !== b.confidence || a.low !== b.low || a.high !== b.high) relax.push('Different confidence interval');
+        }
       } else if (c.measure) relax.push('Value unspecified in passage');
       if (c.negated !== e.negated) {
         if (sameMeasure(c.measure, e.measure) && c.relation === e.relation) conflicts.push('Negation differs');
