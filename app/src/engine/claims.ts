@@ -66,11 +66,11 @@ async function getSource(r: RefResult, http: Http): Promise<Source | null> {
     if (epmc?.pmcid && epmc.isOA) {
       const paras = await europePmcFullText(http, epmc.pmcid).catch(() => null);
       const sents = (paras ?? []).flatMap((p) => splitSentences(p)).filter((s) => s.length > 30 && s.length < 600);
-      if (sents.length > 20) return { kind: 'full text', url: `https://europepmc.org/articles/${epmc.pmcid}`, sentences: sents };
+      if (sents.length > 20) return { kind: 'full text', url: `https://pmc.ncbi.nlm.nih.gov/articles/${epmc.pmcid}/`, sentences: sents };
     }
     if (!abs && epmc?.abstract) {
       abs = epmc.abstract;
-      abstractUrl = epmc.pmcid ? `https://europepmc.org/articles/${epmc.pmcid}` : undefined;
+      abstractUrl = epmc.pmcid ? `https://pmc.ncbi.nlm.nih.gov/articles/${epmc.pmcid}/` : undefined;
     }
   }
   // 3. abstract from the matched record or from another index
