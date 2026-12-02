@@ -85,3 +85,9 @@ python ml/eval_effect_probe.py .runs/evidence-inference-2.0.zip .runs/effect-pro
 ```
 
 Use the [author's v2.0 release archive](https://github.com/jayded/evidence-inference/archive/refs/tags/v2.0.zip). The analysis resamples all assertions from each sampled article together.
+
+### Published inference records
+
+The [2,020-row inference artifact](../data/claim_v2/evidence-inference-test.json) is the JSON written by the original held-out run. Each row records the prompt ID, PMC report ID, gold label, baseline and prose verdicts, original Supported score, opposite Supported score when evaluated, and decision at the frozen `.05` margin. Each included prompt occurs twice in source order, first for the increase hypothesis and then for the decrease hypothesis. This joins back to the author's data using `ml/eval_effect_probe.py` and the selection protocol above. The archived run records support scores for each hypothesis and its verdict.
+
+The run used the repository's **deb_base_sf_k26** DeBERTa-v3-base checkpoint, 4-bit ONNX build, with CPUExecutionProvider and a 512-token budget. The [frozen model and evaluator source](https://github.com/cs113062273-bot/SLAY-HACKS/tree/4fbc6f7e2801e64808ec11c0d80b1adb720262a8) pin the exact tokenizer, weights, label order, selection, and probe code. The paper-level interval uses 3,000 resamples with seed 20261202. Reproduce using that revision and the command above.
