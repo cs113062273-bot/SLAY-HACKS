@@ -1,5 +1,11 @@
 # Production acceptance evidence
 
+## Evidence-first review workspace (December 2, local build)
+
+The 1440 px desktop check opened the recorded arXiv mismatch directly from the homepage and confirmed both publication titles and the identifier link. Marking the issue reviewed advanced the queue. The review export retained all 12 entries in the example. A separate browser fixture confirmed that an uploaded-format BibTeX entry kept its key and notes, with only the explicitly approved year replaced. JSON includes replay status, unfinished references and claim scheduling state.
+
+The local claim workflow still opened the manuscript page and all five source passages and preserved them in JSON. Focused regressions cover the 400-task cap, retraction handling, and comparison of percentages and study counts in retrieved passages. The reported-value view displays aligned statements and their evidence links. Claim-model verdicts and thresholds use the existing verifier.
+
 ## Claim evidence provenance (December 1, local production build)
 
 The browser test replays the bundled Attention index snapshot and serves local copies of both public PDFs. Other external requests receive a local 404. The selected claim starts on manuscript page 2. ONNX inference reads five passages, starting on cited-work pages 8, 1, 7, 1 and 1. The p.7 passage continues on p.8. The report links to all five starting pages, and the JSON export preserves the exact passages and page numbers. An uploaded manuscript opens from a browser-local URL, which is released on reset. The test also checks that an unverified manuscript arXiv ID cannot supply evidence for a different matched record.

@@ -35,7 +35,7 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). Veracite:
 3. **Cross-verifies field by field.** The title, every author, year, venue and identifier must all point to *the same* record. This is what catches a hijacked DOI, swapped co-authors, a preprint cited as a journal paper, a near-miss title or a retracted work.
 4. **Separates "unverifiable" from "fabricated".** Websites, standards, software and old books that no index covers are labelled as such and never counted as fabrications.
 5. **Checks claim support.** The browser retrieves passages from the resolved work and sends whole passages to the local verifier. The report shows the manuscript page, the passages the model read and direct links to the cited PDF pages when available.
-6. **Fixes what it can.** A per-field diff against the published record, a suggested correction, one-click corrected BibTeX, and Markdown / JSON audit reports.
+6. **Supports a complete review.** Compare the manuscript and published record, approve individual bibliography changes and move through flagged references. Export every entry, including retraction notes where applicable, plus the full audit record.
 
 There are two modes: **Quick check** (references only) and **Full audit** (references, then claim support). Results stream in as they arrive.
 
@@ -93,7 +93,7 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 - Papers that cite with superscript numbers (common in AIP physics journals) get reference checks but no claim checks.
 - Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable*, and is reported that way.
 - Sample papers replay index responses recorded on 2026-11-19 so the demo is fast and repeatable. Each sample uses an isolated cache. Uploads use live indexes and may reuse actual prior lookup responses from that browser, never the recorded sample snapshot.
-- The verifier was trained on SciFact (CC BY-NC 2.0), so the model is for non-commercial use.
+- Training uses SciFact as auxiliary data. SciFact lists CC BY 4.0 for its annotations and ODC-By 1.0 for corpus abstracts. [Upstream license](https://github.com/allenai/scifact/blob/master/LICENSE.md)
 
 ## Built with
 typescript, react, vite, pdf.js, onnxruntime-web, transformers.js, webassembly, deberta-v3, e5-small-v2, pytorch, hugging-face, crossref, openalex, semantic-scholar, datacite, europe-pmc, github-pages

@@ -36,7 +36,7 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
    - near-miss titles, incomplete author lists, placeholder text and future dates
    - retracted works (Crossref update notices, OpenAlex)
 4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available.
-5. **Reports and fixes.** The report gives a per-field diff against the published record and a suggested correction built from that record. Exports are an audit report (Markdown), a corrected bibliography (BibTeX) and full results (JSON).
+5. **Review and export.** Compare the manuscript and scholarly record, review issues in priority order, and choose which supported field changes to include in the bibliography. A BibTeX upload keeps its original keys and entries. The export labels retracted entries for manual replacement and the JSON records unfinished checks.
 
 ## Results
 
@@ -205,4 +205,4 @@ The browser and Node evaluations share the same TypeScript core. Historical froz
 
 ## Data and licenses
 
-Benchmarks: Badalova & Mayr reference set (Zenodo), HALLMARK (MIT), Citation-Integrity (ScienceNLP-Lab), SciFact (CC BY-NC 2.0, training only). Metadata comes from Crossref, DataCite, OpenAlex (CC0), Semantic Scholar, Europe PMC and INSPIRE-HEP. Sample papers are fetched from arXiv at run time, not redistributed.
+Datasets include the Badalova & Mayr reference set, HALLMARK, Citation-Integrity and SciFact. The SciFact upstream license lists CC BY 4.0 for claims and evidence annotations and ODC-By 1.0 for corpus abstracts. Metadata comes from Crossref, DataCite, OpenAlex, Semantic Scholar, Europe PMC and INSPIRE-HEP. [SciFact license](https://github.com/allenai/scifact/blob/master/LICENSE.md)

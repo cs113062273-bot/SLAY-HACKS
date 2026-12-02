@@ -1,5 +1,11 @@
 # SLAY HACKS 2026: research notes (gathered 2026-11-18)
 
+## December 2 schedule recheck
+
+The Devpost schedule lists December 25 at 17:00 EST, or December 26 at 06:00 in Taiwan. The rules text still names December 7 and directs entrants to the deadline on the submission page. The earlier date remains the internal readiness target while the official pages differ. [Schedule](https://slayy-hacks.devpost.com/details/dates), [Rules](https://slayy-hacks.devpost.com/rules)
+
+HallucinationNerd decomposes citations into atomic claims and uses an LLM judge on retrieved passages. Veracite's reported-value comparison works locally on the exact passages shown to the reader. It compares explicit metric values, units and scope counts within the displayed evidence. [HallucinationNerd paper](https://doi.org/10.3390/info17111053)
+
 ## December 1 recheck
 
 The public gallery remains unpublished. The listed judge is Dr. Aliza Bano, researcher and educator. The official rules accept a working demonstration or video. The December 7, 5:00 pm EST deadline is December 8, 06:00 in Taiwan. The overview and official rules still display different rubric weights. [Overview](https://slayy-hacks.devpost.com/), [Rules](https://slayy-hacks.devpost.com/rules), [Gallery](https://slayy-hacks.devpost.com/project-gallery)
