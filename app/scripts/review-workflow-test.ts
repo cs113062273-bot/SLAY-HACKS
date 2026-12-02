@@ -4,6 +4,8 @@ import type { RefResult, Verdict, WorkRecord } from '../src/core/types';
 import { parseBibtex } from '../src/core/bibtex';
 import { compareClaimEffects } from '../src/core/claimAlignment';
 import { mainClauseOppositeEffect, oppositeEffect } from '../src/core/claimProbe';
+import type { Http } from '../src/core/http';
+import { europePmcFullText } from '../src/core/sources';
 import { assessClaim } from '../src/engine/claimConfig';
 import { planClaimChecks } from '../src/engine/claims';
 import { docFromBibtex, docFromText } from '../src/engine/inputs';
@@ -87,4 +89,7 @@ assert.equal(mainClauseOppositeEffect('Treatment A significantly increased survi
 assert.equal(mainClauseOppositeEffect('Mortality was lower with treatment A than with placebo.'), 'Mortality was higher with treatment A than with placebo.');
 assert.equal(mainClauseOppositeEffect('Compared with placebo, survival was significantly reduced.'), 'Compared with placebo, survival was significantly increased.');
 assert.equal(mainClauseOppositeEffect('Compared with Lower Dose (LD), Drug A significantly increased survival.'), 'Compared with Lower Dose (LD), Drug A significantly decreased survival.');
+const articleXml = '<article><body><p>During follow-up, response was 36.3&#x000a0;% and the range was 5&#8211;8 weeks <xref>1</xref>.</p></body></article>';
+const sourceHttp = { get: async () => articleXml } as unknown as Http;
+assert.deepEqual(await europePmcFullText(sourceHttp, 'PMC123'), ['During follow-up, response was 36.3 % and the range was 5–8 weeks .']);
 console.log('Review workflow fixtures passed');

@@ -1,5 +1,6 @@
 /** Adapters for free scholarly indexes → normalized WorkRecord. All endpoints are CORS-enabled. */
 import type { Http } from './http';
+import { decodeEntities } from './parse';
 import type { Person, WorkRecord } from './types';
 
 const enc = encodeURIComponent;
@@ -324,10 +325,8 @@ export async function europePmcFullText(http: Http, pmcid: string): Promise<stri
   const xml = await http.get<string>(`https://www.ebi.ac.uk/europepmc/webservices/rest/${enc(pmcid)}/fullTextXML`, { as: 'text' });
   if (!xml) return null;
   const body = xml.match(/<body[\s\S]*?<\/body>/)?.[0] ?? '';
-  const paras = [...body.matchAll(/<p[\s>][\s\S]*?<\/p>/g)].map((m) =>
-    m[0]
-      .replace(/<xref[^>]*>[\s\S]*?<\/xref>/g, '') // citation markers
-      .replace(/<[^>]+>/g, ' ')
+  const paras = [...body.matchAll(/<p[\s>][\s\S]*?<\/p>/g)].map(([paragraph]) =>
+    decodeEntities(paragraph.replace(/<xref[^>]*>[\s\S]*?<\/xref>/g, '').replace(/<[^>]+>/g, ' '))
       .replace(/\s+/g, ' ')
       .trim(),
   );
