@@ -6,6 +6,8 @@ Built for SLAY HACKS 2026.
 
 **Try it:** [cs113062273-bot.github.io/SLAY-HACKS](https://cs113062273-bot.github.io/SLAY-HACKS/). No account, install or API key. Validated on desktop Chrome. Deployed from `main` by GitHub Actions; production acceptance evidence is in `submission/VALIDATION.md`. Local setup is below.
 
+[Desktop homepage](submission/shots/desktop-homepage.png) · [Citation review workspace](submission/shots/desktop-review-workspace.png) · [Effect-direction evidence](submission/shots/desktop-effect-direction.png)
+
 | At a glance | |
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |

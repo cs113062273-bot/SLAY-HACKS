@@ -1,5 +1,11 @@
 # Production acceptance evidence
 
+## Desktop acceptance of the latest claim evidence workspace
+
+On December 2, 2026, fresh Chrome sessions at 1440 × 1000 opened the deployed `c5a6c87` application. The homepage opened the recorded identifier mismatch in the review workspace, which showed the manuscript reference and the resolved publication side by side. The cited arXiv link opened its public record. [Homepage](shots/desktop-homepage.png), [Review workspace](shots/desktop-review-workspace.png), [Open arXiv record](https://arxiv.org/abs/2107.13586)
+
+For the claim screen, the pasted sentence came from Evidence Inference 2.0 validation prompt 3289. The article's bibliographic record and full JATS file were replayed locally while the deployed application performed browser retrieval and inference. On the same five passages, the displayed support scores were 88% as written and 97% for the opposite direction, with an Inconclusive verdict. The evidence rendered with decoded XML characters, and the Open full text link resolved to the readable PubMed Central article. The screenshots record a selected workflow example. [Effect-direction review](shots/desktop-effect-direction.png), [Article in PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC3427491/), [Pages deployment](https://github.com/cs113062273-bot/SLAY-HACKS/actions/runs/46881743445)
+
 ## Evidence-first review workspace (December 2, local build)
 
 The 1440 px desktop check opened the recorded arXiv mismatch directly from the homepage and confirmed both publication titles and the identifier link. Marking the issue reviewed advanced the queue. The review export retained all 12 entries in the example. A separate browser fixture confirmed that an uploaded-format BibTeX entry kept its key and notes, with only the explicitly approved year replaced. JSON includes replay status, unfinished references and claim scheduling state.

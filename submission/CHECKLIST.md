@@ -24,7 +24,7 @@ Source: slayy-hacks.devpost.com (rules and overview, rechecked 2026-11-20).
 |---|---|
 | 2–4 minute demo video | script in `submission/DEMO_SCRIPT.md`; **recording needs your approval** (SKILL.md rule) |
 | Built-with tags | listed in DEVPOST.md |
-| Thumbnail / cover image | `submission/shots/3-wrong-identifier.png` (shows the core idea at a glance) |
+| Thumbnail / cover image | [Current identifier review workspace](shots/desktop-review-workspace.png) |
 
 ## Before pressing Submit
 

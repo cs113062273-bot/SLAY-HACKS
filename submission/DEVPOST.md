@@ -11,10 +11,10 @@ Veracite
 A free citation-integrity audit that runs in your browser. It catches fabricated and misattributed references and checks whether each cited work supports the claim, showing the evidence each time.
 
 ## Try it
-- **Live demo:** https://cs113062273-bot.github.io/SLAY-HACKS/. No account, no install, no API key. Click a sample on the right, or drop in a PDF, Word file, BibTeX file or arXiv ID.
+- **Live demo:** https://cs113062273-bot.github.io/SLAY-HACKS/. No account, no install, no API key. Choose a recorded audit, upload a PDF, Word file or BibTeX file, or enter an arXiv ID.
 - **Source:** https://github.com/cs113062273-bot/SLAY-HACKS
 - Validated on desktop Chrome. The first full audit downloads 136 MB of models once; **Quick check** skips it.
-- For a fast first check, choose **Reference list with planted errors**. Choose **Attention Is All You Need**, then **Check claim support**, to inspect the local AI and its evidence; the first full audit can take several minutes.
+- For a fast first check, choose **Investigate this citation** to open the identifier mismatch. Choose **Attention Is All You Need**, then **Check claim support**, to inspect the local AI and its evidence. The first full audit can take several minutes.
 
 ---
 

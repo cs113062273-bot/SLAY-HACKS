@@ -2,6 +2,12 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 2 fifth review
+
+- Replayed the shipped main-clause guard against the original 2,020 Evidence Inference scores in `180ea87`. Precision is 76.8% for the shipped rule versus 69.5% before probing and 77.9% for the original probe. The current guard preserves 331/335 originally Supported entailments and removes 47/147 false Supported decisions. It skips six contradictions that the original probe downgraded. The threshold, original artifact and model remain fixed.
+- Desktop source `c5a6c87` decodes XML entities before passing text to the verifier and links biomedical evidence to the open PubMed Central article. The current homepage, recorded review workspace and a live-model direction case are documented in `submission/VALIDATION.md`.
+- The blind6 freeze, its runner and the 14 selected PDFs are intact. The 786 source-count bibliography entries are selection truth only. A local `.runs/blind6-bibliography-map.json` indexes preliminary heading pages for the later scope review. The run remains gated on the December 3 08:00 Taiwan free allowance and has no lock or final output.
+
 ## December 2 fourth review
 
 - Published the original 2,020 Evidence Inference rows in `bb3b0e4`. The archive pins the model and evaluator at `4fbc6f7`. Pages completed the evidence-only release. The published 0.05 margin and old evaluator generator are intact.
