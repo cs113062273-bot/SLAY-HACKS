@@ -65,6 +65,8 @@ const VENUE_CANON: [string, RegExp][] = [
   // ApJ Letters shares ApJ's volumes (L-prefixed pages) and Crossref files many of its articles under ApJ
   ['ApJ', /\bapjl?\b|\bastrophysical journal\b(?! supplement)|\bastrophys j\b(?! suppl)/],
   ['JHEP', /\bjhep\b|journal of high energy physics/],
+  ['RevGeophys', /\breviews? of geophysics\b|\brev geophys\b/],
+  ['PublMathIHES', /\bpublications mathematiques de l ?ihes\b|\bpubl math ihes\b|\bhautes etudes sci publ math\b/],
 ];
 
 export function canonVenues(...texts: (string | undefined)[]): Set<string> {
@@ -84,7 +86,7 @@ export function canonVenues(...texts: (string | undefined)[]): Set<string> {
   return out;
 }
 
-const JOURNAL_CANON = new Set(['TPAMI', 'IJCV', 'TNNLS', 'CACM', 'JMLR', 'TMLR', 'TACL', 'JETP', 'ApJ', 'JHEP']);
+const JOURNAL_CANON = new Set(['TPAMI', 'IJCV', 'TNNLS', 'CACM', 'JMLR', 'TMLR', 'TACL', 'JETP', 'ApJ', 'JHEP', 'RevGeophys', 'PublMathIHES']);
 
 const PREPRINT_RE = /arxiv|corr|biorxiv|medrxiv|ssrn|preprint|research square|openreview|techrxiv|chemrxiv|psyarxiv|zenodo/i;
 /** "Submitted to Phys. Rev. Lett.", "under review at …": the venue names a destination, not a publication */
@@ -291,6 +293,31 @@ export interface Alignment {
   overall: number;
 }
 
+function firstLocator(pages?: string): string | undefined {
+  const locator = pages?.match(/^\s*([A-Z]{0,2})(\d+)([A-Z]?)\b/i);
+  return locator ? `${locator[1].toUpperCase()}${Number(locator[2])}${locator[3].toUpperCase()}` : undefined;
+}
+
+function titlelessCoordinateConflict(p: ParsedRef, rec: WorkRecord): boolean {
+  if (!p.titleOmitted || !p.volume || !rec.volume || p.volume === rec.volume) return false;
+  const cited = firstLocator(p.pages);
+  const found = firstLocator(rec.pages);
+  return !!cited && !!found && cited !== found;
+}
+
+function titlelessIdentifierMatch(p: ParsedRef, a: Alignment): boolean {
+  return !!p.titleOmitted && a.authors.cited.length > 0 && a.authors.firstOk && !a.authors.unmatched.length && (!p.year || (a.yearDiff ?? 9) <= 2)
+    && !titlelessCoordinateConflict(p, a.rec);
+}
+
+/** A titleless journal entry can be settled by its publication coordinates and cited authors. */
+function matchesJournalCoordinates(p: ParsedRef, a: Alignment): boolean {
+  if (p.title || !p.venue || !p.volume || !p.pages || a.rec.volume !== p.volume || !a.authors.firstOk || a.authors.unmatched.length || (a.yearDiff ?? 9) > 1) return false;
+  const citedPage = firstLocator(p.pages);
+  return !!citedPage && citedPage === firstLocator(a.rec.pages)
+    && (fold(p.venue ?? '') === fold(a.rec.venue ?? '') || venueGeneralCheck(p, [a.rec]) === 'match');
+}
+
 function citedAuthorsFor(p: ParsedRef, rec: WorkRecord, span?: { start: number; end: number }): { authors: Person[]; etAl: boolean } {
   // When the parse found no authors but we located the title, authors are the text before it.
   if (p.authors.length || !span || span.start <= 0) return { authors: p.authors, etAl: p.etAl };
@@ -309,28 +336,29 @@ function citedAuthorsFor(p: ParsedRef, rec: WorkRecord, span?: { start: number; 
 
 export function align(p: ParsedRef, rec: WorkRecord): Alignment {
   const t1 = p.title ? titleSim(p.title, rec.title) : 0;
-  const ff = fuzzyFind(rec.title, p.clean);
+  const ff = p.titleOmitted ? undefined : fuzzyFind(rec.title, p.clean);
   // a short candidate title should not "match" by being a substring of a long cited title
   // A short candidate title must not "match" by being a substring of a longer cited title,
   // and a proceedings/series title must not match the cited *venue*.
   const recLen = tokens(rec.title).length;
   const lenPenalty = p.title && recLen <= 4 ? Math.min(1, recLen / Math.max(1, tokens(p.title).length) + 0.25) : 1;
-  let ffScore = ff.score * lenPenalty;
+  let ffScore = (ff?.score ?? 0) * lenPenalty;
   // (only when the parse is trustworthy: a 'title' that is really an author list means the split failed)
-  if (ffScore > t1 && p.venue && p.title && authorLikeness(p.title) < 0.5 && fuzzyFind(rec.title, p.venue).score >= ff.score - 0.03) ffScore = 0;
+  if (ff && ffScore > t1 && p.venue && p.title && authorLikeness(p.title) < 0.5 && fuzzyFind(rec.title, p.venue).score >= ff.score - 0.03) ffScore = 0;
   let title = Math.max(t1, ffScore);
   // the DOI's record carries the title in another script (Cyrillic, CJK…), the reference a translation
-  if (title < 0.9 && rec.doi && p.dois.includes(rec.doi) && nonLatin(rec.title) && !nonLatin(p.title ?? p.clean)) title = 0.9;
+  if (!p.titleOmitted && title < 0.9 && rec.doi && p.dois.includes(rec.doi) && nonLatin(rec.title) && !nonLatin(p.title ?? p.clean)) title = 0.9;
   // the cited DOI resolves here and the record's whole title is written in the reference: the title split failed
-  if (title < 0.9 && rec.doi && p.dois.some((d) => d.toLowerCase() === rec.doi) && tokens(rec.title).length >= 2 && ` ${fold(p.clean)} `.includes(` ${fold(rec.title)} `)) title = 0.9;
+  if (!p.titleOmitted && title < 0.9 && rec.doi && p.dois.some((d) => d.toLowerCase() === rec.doi) && tokens(rec.title).length >= 2 && ` ${fold(p.clean)} `.includes(` ${fold(rec.title)} `)) title = 0.9;
   // another instalment of a series ("The fifth PASCAL … challenge" vs "The third …", "SemEval-2016 Task 4" vs 2017) is a different work
   if (p.title && title < 1 && seriesDiffer(p.title, rec.title)) title = Math.min(title, 0.6);
-  const { authors: citedAuthors, etAl } = citedAuthorsFor(p, rec, ff.score > 0.85 ? ff : undefined);
+  const titleSpan = ff && ff.score > 0.85 ? ff : undefined;
+  const { authors: citedAuthors, etAl } = citedAuthorsFor(p, rec, titleSpan);
   const authors = alignAuthors(citedAuthors, etAl, rec);
   let yearDiff: number | null = null;
   if (p.year && rec.years.length) yearDiff = Math.min(...rec.years.map((y) => Math.abs(y - p.year!)));
   const citedV = canonVenues(p.venue, p.raw.replace(p.title ?? '', ''));
-  const recV = canonVenues(rec.venue, ...rec.venueAliases);
+  const recV = rec.source === 'datacite' ? new Set<string>() : canonVenues(rec.venue, ...rec.venueAliases);
   const recIsPreprint = PREPRINT_RE.test([rec.venue, ...rec.venueAliases].join(' ')) || !rec.venue;
   let venueConflict = false;
   let venueNote: string | undefined;
@@ -340,7 +368,7 @@ export function align(p: ParsedRef, rec: WorkRecord): Alignment {
   }
   const yearScore = yearDiff === null ? 0.5 : yearDiff === 0 ? 1 : yearDiff === 1 ? 0.8 : yearDiff === 2 ? 0.4 : 0;
   const overall = title * 0.62 + authors.score * 0.28 + yearScore * 0.1;
-  return { rec, title, titleSpan: ff.score > 0.85 ? ff : undefined, authors, yearDiff, venueConflict, venueNote, overall };
+  return { rec, title, titleSpan, authors, yearDiff, venueConflict, venueNote, overall };
 }
 
 /* ------------------------------ retrieval ------------------------------ */
@@ -362,12 +390,18 @@ async function safe<T>(name: SourceName, fn: () => Promise<T>, failed: Set<Sourc
     failed.add(name);
     return null;
   }
+  let timeout: ReturnType<typeof setTimeout> | undefined;
   try {
-    const timer = new Promise<never>((_, rej) => setTimeout(() => rej(new Error('time budget')), Math.min(left, 2 ** 31 - 1)));
+    if (left === Infinity) return await fn();
+    const timer = new Promise<never>((_, reject) => {
+      timeout = setTimeout(() => reject(new Error('time budget')), Math.min(left, 2 ** 31 - 1));
+    });
     return await Promise.race([fn(), timer]);
   } catch {
     failed.add(name);
     return null;
+  } finally {
+    clearTimeout(timeout);
   }
 }
 
@@ -476,12 +510,13 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
 
   /* tier B: rate-limited indexes, only when tier A did not settle the reference */
   const citedConf = canonVenues(p.venue, p.raw).size > 0;
-  const settled =
+  const resolvedTitleless = !!p.titleOmitted && idRecs.length > 0 && idRecs.every(({ rec }) => rec && titlelessIdentifierMatch(p, align(p, rec)));
+  const settled = resolvedTitleless || aligned.some((a) => matchesJournalCoordinates(p, a)) || (
     !!best &&
     best.title >= 0.92 &&
     best.authors.unmatched.length === 0 &&
     best.authors.firstOk &&
-    (best.yearDiff ?? 0) <= 1;
+    (best.yearDiff ?? 0) <= 1);
   if (!settled && (!nonScholarly || !p.urls.length || !software)) {
     const tierB: Promise<WorkRecord[] | null>[] = [];
     if (use.has('semanticscholar')) tierB.push(safe('semanticscholar', () => s2Match(http, q), failed, queried, until));
@@ -494,9 +529,17 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
   }
 
   /* 2b. second-chance retrieval when nothing matched well */
-  if (!best || best.title < 0.85) {
+  if (!resolvedTitleless && (!best || best.title < 0.85) && !aligned.some((a) => matchesJournalCoordinates(p, a))) {
     const extra: Promise<WorkRecord[] | null>[] = [];
-    if (use.has('semanticscholar')) extra.push(safe('semanticscholar', () => s2Search(http, q, 5), failed, queried, until));
+    if (use.has('semanticscholar')) {
+      // when S2's title-match endpoint already answered for this reference, its keyword search is a second chance: a
+      // throttled search gets 8 s instead of the whole budget (S2's anonymous pool is shared by everyone, and waiting
+      // out its backoff made an unknown reference take ~40 s). A failed search still counts as S2 not responding: the
+      // title-match miss alone is weak evidence (obscure, titleless or garbled references miss it too), so without
+      // OpenAlex the reference stays unchecked and the browser's second pass retries it.
+      const s2Answered = queried.has('semanticscholar') && !failed.has('semanticscholar');
+      extra.push(safe('semanticscholar', () => s2Search(http, q, 5), failed, queried, s2Answered ? Math.min(until, Date.now() + 8000) : until));
+    }
     // the parsed title may be wrong: also search with the whole reference string
     if (use.has('openalex') && q !== p.clean.slice(0, 250)) extra.push(safe('openalex', () => openalexSearch(http, p.clean.replace(/https?:\/\/\S+/g, '').slice(0, 250), 5), failed, queried, until));
     if (use.has('europepmc') && p.title) extra.push(safe('europepmc', () => europePmcSearch(http, p.title!, 5), failed, queried, until));
@@ -523,6 +566,14 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
   }
 
   /* 3. decide */
+  // Without an explicit identifier, an unrelated article cannot establish that a report or thesis is wrong.
+  if ((p.kind === 'report' || p.kind === 'thesis') && !p.dois.length && !p.arxivIds.length) {
+    best = pickBest(aligned.filter((a) => {
+      const kind = a.rec.type ?? '';
+      const indexedKind = /thesis|dissertation/i.test(kind) ? 'thesis' : /report/i.test(kind) ? 'report' : undefined;
+      return indexedKind ? indexedKind === p.kind : !/article|chapter|conference/i.test(kind) && a.authors.firstOk && (a.yearDiff ?? Infinity) <= 1;
+    }), p);
+  }
   let verdict: Verdict;
   let confidence: number;
   const all = aligned.map((a) => a.rec);
@@ -530,6 +581,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
   // identifier consistency
   const idProblems: string[] = [];
   let renamed: WorkRecord | undefined;
+  let titlelessIdentifier: Alignment | undefined;
   const goodDoi = idRecs.some((o) => o.rec && o.id.startsWith('doi:') && align(p, o.rec).title >= 0.8);
   for (const { id, rec } of idRecs) {
     if (!rec) {
@@ -579,11 +631,17 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     const rawJoined = fold(p.raw).replace(/ /g, '');
     const releaseInText = /^10\.(?:5281|6084)\//.test(id.slice(4)) && tokens(rec.title).length >= 3 && tokens(rec.title).every((t) => rawJoined.includes(t));
     const titleInText = (tokens(rec.title).length >= 3 && ` ${fold(p.clean)} `.includes(` ${fold(rec.title)} `) && aOk) || releaseInText;
-    if (!tOk && !(p.title === undefined && aOk) && !titleInText) {
+    if (titlelessCoordinateConflict(p, rec)) {
+      idProblems.push(`${id} points to a different work: cited volume ${p.volume}, pages ${p.pages}. Registered volume ${rec.volume}, pages ${rec.pages}`);
+      checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'Registered volume and first locator both differ' });
+    } else if (!tOk && !(p.title === undefined && aOk) && !titleInText) {
       idProblems.push(`${id} points to a different work: “${rec.title}”`);
       checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'identifier resolves to a different work' });
     } else {
       checks.push({ field: 'identifier', status: 'match', cited: id, found: rec.doi ?? rec.arxivId });
+      if (titlelessIdentifierMatch(p, a)) {
+        titlelessIdentifier ??= a;
+      }
       // a software or data release confirmed through its DOI: that record is the cited work, even though its
       // repository-style title ("owner/repo: tag") does not read like the cited one
       if (releaseInText && !tOk) renamed = rec;
@@ -692,7 +750,13 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       // a book cited by a later edition or reprint, or an old work whose only record is a modern reprint/digitization
       // (an explicit "2nd ed." / "revised edition" says the cited year is that edition's, whatever the record dates)
       const explicitEdition = /\b(?:\d+(?:st|nd|rd|th)|second|third|fourth|fifth|sixth|revised)\s+(?:rev(?:ised)?\.?\s+)?(?:ed\b|edn\b|edition\b)/i.test(p.raw);
-      const edition = !!p.year && ((bookLike && (p.year > recMax || p.year < recMin)) || p.year <= recMin - 10 || explicitEdition);
+      const archivalProceedings = r.type === 'proceedings-article' && !!p.year && recMin - p.year >= 4
+        && a.title >= 0.98 && au.firstOk && !au.unmatched.length && !!p.pages && p.pages === r.pages
+        && r.venueAliases.some((v) => {
+          const meeting = v.match(/\b((?:19|20)\d{2})\b/);
+          return !!meeting && p.year! >= +meeting[1] && p.year! <= +meeting[1] + 4 && fold(p.clean).includes(fold(v));
+        });
+      const edition = !!p.year && ((bookLike && (p.year > recMax || p.year < recMin)) || p.year <= recMin - 10 || explicitEdition || archivalProceedings);
       // cited as published in a journal or proceedings, but the indexes hold only the earlier preprint: the cited
       // (later) year is the publication's, a few years after the preprint
       const preprintLag = (onlyPreprints || firstVersionDated) && !!p.year && p.year > recMax && p.year - recMax <= 5 && !!p.venue && !PREPRINT_RE.test(p.venue) && !notYetPublished(p) && venueTokens(p.venue).some((t) => t.length >= 3);
@@ -718,18 +782,29 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       issues.push(`Venue mismatch: ${a.venueNote}`);
       checks.push({ field: 'venue', status: 'mismatch', cited: p.venue, found: r.venue, note: a.venueNote });
     } else {
-      const vj = venueGeneralCheck(p, aligned.filter((x) => x.title >= 0.85 && x.authors.score >= 0.5).map((x) => x.rec).concat([r]));
-      if (vj === 'mismatch' && laterVersion) {
+      const venueRecords = [r, ...aligned.filter((x) => x.title >= 0.85 && x.authors.score >= 0.5).map((x) => x.rec)];
+      const namedVenue = venueRecords.filter((x) => x.source !== 'datacite')
+        .flatMap((x) => [x.venue, ...x.venueAliases]).find((v) => v && !PREPRINT_RE.test(v));
+      const vj = venueGeneralCheck(p, venueRecords);
+      const printedSeries = r.type === 'book-chapter' && r.doi && p.dois.includes(r.doi) && p.clean.match(/\bpp?\.\s+\d+(?:-\d+)?\.\s+([^,;]+)[,;]/i)?.[1];
+      const indexNamesSeries = !!printedSeries && /\b(?:series|notes|studies)\b/i.test(r.venue ?? '') && venueGeneralCheck({ ...p, raw: printedSeries, venue: printedSeries }, [r]) === 'match';
+      const laterReprint = !!p.year && !!r.doi && a.title >= 0.95 && au.firstOk && venueRecords.some((x) =>
+        x.doi === r.doi && x.type === 'book-chapter' && x.years.length > 0 && Math.min(...x.years) - p.year! >= 10);
+      if (laterReprint && vj === 'mismatch') {
+        checks.push({ field: 'venue', status: 'na', cited: p.venue, found: namedVenue, note: 'The index gives the venue of a later reprint.' });
+      } else if (indexNamesSeries && vj === 'mismatch') {
+        checks.push({ field: 'venue', status: 'na', cited: p.venue, found: r.venue, note: 'The index confirms the cited series. The book title is unavailable in the record.' });
+      } else if (vj === 'mismatch' && laterVersion) {
         minor++;
         checks.push({ field: 'venue', status: 'minor', cited: p.venue, found: r.venue, note: 'the index holds the later journal version of this proceedings paper' });
       } else if (vj === 'mismatch' && RU_JOURNAL_RE.test(p.venue ?? '') && !RU_JOURNAL_RE.test(`${r.venue ?? ''} ${r.venueAliases.join(' ')}`)) {
         minor++;
         checks.push({ field: 'venue', status: 'minor', cited: p.venue, found: r.venue, note: 'Russian-language journal; the index holds the translated or parallel English publication' });
-      } else if (vj === 'mismatch') {
+      } else if (vj === 'mismatch' && namedVenue) {
         major++;
-        issues.push(`Published in “${r.venue || r.venueAliases.find(Boolean) || 'another venue'}”, not “${p.venue}”`);
-        checks.push({ field: 'venue', status: 'mismatch', cited: p.venue, found: r.venue });
-      } else if (p.venue && r.venue) checks.push({ field: 'venue', status: vj === 'match' ? 'match' : 'na', cited: p.venue, found: r.venue });
+        issues.push(`Published in “${namedVenue}”, not “${p.venue}”`);
+        checks.push({ field: 'venue', status: 'mismatch', cited: p.venue, found: namedVenue });
+      } else if (p.venue) checks.push({ field: 'venue', status: vj === 'match' ? 'match' : 'na', cited: p.venue, found: namedVenue || undefined, note: r.source === 'datacite' ? 'This record lists a publisher.' : undefined });
     }
     // volume / pages
     const pv = pagesCheck(p, r);
@@ -786,7 +861,8 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     const partial = aligned.find((a) => a.title >= 0.6 && a.authors.score >= 0.6 && (a.yearDiff ?? 9) <= 1);
     const firstPage = (x?: string) => x?.match(/\d+/)?.[0];
     const nums = new Set(p.raw.replace(/\(\s*(?:1[89]|20)\d\d[a-z]?\s*\)/g, ' ').match(/\b\d{1,5}\b/g) ?? []);
-    const titleless = p.title && p.authors.length ? undefined : aligned.find((a) => (!!p.title ? !!a.rec.authors[0] && ` ${fold(p.raw)} `.includes(` ${fold(a.rec.authors[0].family)} `) : true) && a.authors.firstOk && a.authors.score >= 0.5 && (a.yearDiff ?? 9) <= 1 && !!a.rec.volume && nums.has(a.rec.volume) && !!firstPage(a.rec.pages) && nums.has(firstPage(a.rec.pages)!));
+    const hasCoordinates = !p.title && !!p.volume && !!p.pages;
+    const titleless = hasCoordinates ? aligned.find((a) => matchesJournalCoordinates(p, a)) : p.title && p.authors.length ? undefined : aligned.find((a) => (!!p.title ? !!a.rec.authors[0] && ` ${fold(p.raw)} `.includes(` ${fold(a.rec.authors[0].family)} `) : true) && a.authors.firstOk && a.authors.score >= 0.5 && (a.yearDiff ?? 9) <= 1 && !!a.rec.volume && nums.has(a.rec.volume) && !!firstPage(a.rec.pages) && nums.has(firstPage(a.rec.pages)!));
     if (renamed) {
       // the cited (older) title survives only in an earlier arXiv version; same identifier, same authors
       verdict = 'verified_minor';
@@ -801,11 +877,16 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       verdict = 'not_found';
       confidence = 0.2;
       issues.push(`Linked resource ${p.urls[0]} does not exist`);
+    } else if (titlelessIdentifier && !idProblems.length) {
+      verdict = 'verified_minor';
+      confidence = 0.75;
+      best = titlelessIdentifier;
+      checks.push({ field: 'title', status: 'na', found: best.rec.title, note: 'Matched by identifier and cited authors' });
     } else if (titleless) {
       verdict = 'verified_minor';
       confidence = 0.7;
       best = titleless;
-      checks.push({ field: 'title', status: 'na', found: titleless.rec.title, note: 'no title cited; matched by first author, year, volume and page' });
+      checks.push({ field: 'title', status: 'na', found: titleless.rec.title, note: hasCoordinates ? 'Matched by cited authors, year, journal, volume and locator' : 'No title cited. Matched by first author, year, volume and page' });
     } else if (!p.title) {
       verdict = 'unverifiable';
       confidence = 0.5;
@@ -891,7 +972,8 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
   if (/\band et al\b/i.test(p.raw)) issues.push('“and et al.” pattern (common in machine-generated references)');
 
   /* 4. retraction */
-  const m = best && best.title >= 0.85 && !review ? best.rec : verdict === 'verified' && software ? software : undefined;
+  const matchedTitleless = verdict === 'verified_minor' && !!p.titleOmitted && !p.title;
+  const m = best && (best.title >= 0.85 || matchedTitleless) && !review ? best.rec : verdict === 'verified' && software ? software : undefined;
   if (m && (verdict === 'verified' || verdict === 'verified_minor' || verdict === 'metadata_error')) {
     let retracted = !!m.isRetracted || aligned.some((a) => a.title >= 0.9 && a.rec.isRetracted && a.authors.score >= 0.5);
     // a Crossref record of this DOI already lists the notices that update it (`updated-by`)
@@ -914,7 +996,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     verdict,
     confidence,
     // (a reference without a title is matched by first author, year, volume and page: show that record too)
-    match: best && (best.title >= 0.6 || verdict === 'verified' || (!p.title && verdict === 'verified_minor')) ? best.rec : undefined,
+    match: best && (best.title >= 0.6 || verdict === 'verified' || matchedTitleless || (!p.title && verdict === 'verified_minor')) ? best.rec : undefined,
     checks,
     issues,
     candidates: all.slice(0, 5),
@@ -936,11 +1018,13 @@ function pickBest(aligned: Alignment[], p?: ParsedRef): Alignment | undefined {
   // with the most cited fields.
   const strong = aligned.filter((a) => a.title >= 0.85 && !differentWork(a));
   if (!strong.length) return aligned.find((a) => a.title < 0.85) ?? undefined;
+  const arxivMatches = (r: WorkRecord) => !!r.arxivId && !!p?.arxivIds.some((id) => id.replace(/v\d+$/, '') === r.arxivId!.replace(/v\d+$/, ''));
+  const linkedDois = new Set(aligned.filter((a) => arxivMatches(a.rec)).map((a) => a.rec.doi).filter(Boolean));
   const agree = (a: Alignment) => {
     const y = a.yearDiff === null ? 0.5 : a.yearDiff === 0 ? 1 : a.yearDiff === 1 ? 0.75 : a.yearDiff === 2 ? 0.3 : 0;
     const rich = (a.rec.venueAliases.length > 1 ? 0.05 : 0) + (a.rec.doi || a.rec.arxivId ? 0.05 : 0);
     // the cited DOI or arXiv ID is a cited field too: the record it resolves to agrees with it
-    const viaId = !!p && ((!!a.rec.doi && p.dois.some((d) => d.toLowerCase() === a.rec.doi!.toLowerCase())) || (!!a.rec.arxivId && p.arxivIds.some((x) => x.replace(/v\d+$/, '') === a.rec.arxivId!.replace(/v\d+$/, ''))));
+    const viaId = !!p && (arxivMatches(a.rec) || (!!a.rec.doi && (p.dois.includes(a.rec.doi) || linkedDois.has(a.rec.doi))));
     // a record that lists only a collaboration cannot confirm the people cited: prefer one that names them
     const groupOnly = !!p && a.rec.authors.length > 0 && a.rec.authors.every(isGroupName) && p.authors.some((x) => !isOrgAuthor(x));
     return (viaId ? 0.5 : 0) - (groupOnly ? 0.3 : 0) + a.title * 0.5 + a.authors.score + y * 0.8 - (a.venueConflict ? 0.4 : 0) - a.authors.unmatched.length * 0.1 + rich - (p && isBookReview(p, a.rec) ? 0.8 : 0);
@@ -1151,7 +1235,7 @@ export function venueGeneralCheck(p: ParsedRef, recs: WorkRecord[]): 'match' | '
   if (p.kind === 'report' || p.kind === 'thesis' || /^(?:tech(?:nical|\.)?\s*rep(?:ort|\.)?|(?:ph\.?\s?d\.?|master'?s|doctoral)\s*(?:thesis|dissertation)|thesis|dissertation|manuscript|unpublished|white\s*paper)\b/i.test(p.venue.trim())) return 'unknown';
   // a publisher ("Cambridge University Press", "Springer") is not a venue that can be compared
   if (p.kind === 'book' || /\b(?:press|publish(?:ers?|ing)|springer|elsevier|wiley|routledge|crc|academic|verlag|sage|mit|university of [a-z]+)\b/i.test(p.venue) && !/journal|proceedings|transactions|conference/i.test(p.venue)) return 'unknown';
-  const names = recs.flatMap((r) => [r.venue, ...r.venueAliases].filter((x) => !!x && fold(x) !== fold(r.title))).filter((x): x is string => !!x && !PREPRINT_RE.test(x) && !/^(?:front matter|unknown)$/i.test(x));
+  const names = recs.filter((r) => r.source !== 'datacite').flatMap((r) => [r.venue, ...r.venueAliases].filter((x) => !!x && fold(x) !== fold(r.title))).filter((x): x is string => !!x && !PREPRINT_RE.test(x) && !/^(?:front matter|unknown)$/i.test(x));
   if (!names.length) return 'unknown';
   const rawF = ' ' + fold(p.raw) + ' ';
   if (names.some((n) => venueTokens(n).length >= 2 && rawF.includes(' ' + fold(n) + ' '))) return 'match';

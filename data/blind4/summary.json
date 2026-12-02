@@ -1,0 +1,152 @@
+{
+  "freezeCommit": "515543020c529020c5e3df4ed9d957dbf0a56b50",
+  "startedAt": "2026-12-01T11:19:09.361Z",
+  "finishedAt": "2026-12-01T11:48:18.235Z",
+  "selectedPDFs": 14,
+  "selectionRejectedRecords": 180,
+  "extractionSuccesses": 13,
+  "extractionSuccessRate": 0.9285714285714286,
+  "extractionFailures": [
+    "astro-ph.EP_2611.22571.pdf"
+  ],
+  "references": 469,
+  "mainBibliographyTruthCount": 589,
+  "cappedCountCompleteness": 0.7962648556876061,
+  "excessEntries": 0,
+  "verified": 373,
+  "verifiedCoverage": 0.7953091684434968,
+  "verifiedCountOverTruthCount": 0.633276740237691,
+  "unverifiable": 60,
+  "unchecked": 11,
+  "unverifiableShare": 0.1279317697228145,
+  "uncheckedShare": 0.023454157782515993,
+  "verdictCounts": {
+    "id_mismatch": 5,
+    "verified": 296,
+    "verified_minor": 77,
+    "metadata_error": 16,
+    "unverifiable": 60,
+    "not_found": 4,
+    "unchecked": 11
+  },
+  "flags": 25,
+  "flagReview": {
+    "real": 7,
+    "false": 18,
+    "uncertain": 0,
+    "pending": 0
+  },
+  "flagEvidencePending": 0,
+  "flagPrecision": 0.28,
+  "falseAlarmsOverAllReferences": 0.03837953091684435,
+  "conditionalFalsePositiveRate": null,
+  "fieldSampleReferences": 65,
+  "fieldEvidencePending": 0,
+  "fields": {
+    "segmentation": {
+      "correct": 65,
+      "incorrect": 0,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 1.0
+    },
+    "title": {
+      "correct": 38,
+      "incorrect": 13,
+      "notApplicable": 14,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.7450980392156863
+    },
+    "authors": {
+      "correct": 56,
+      "incorrect": 9,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.8615384615384616
+    },
+    "year": {
+      "correct": 64,
+      "incorrect": 1,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9846153846153847
+    },
+    "venue": {
+      "correct": 36,
+      "incorrect": 26,
+      "notApplicable": 3,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.5806451612903226
+    },
+    "identifiers": {
+      "correct": 22,
+      "incorrect": 5,
+      "notApplicable": 38,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.8148148148148148
+    }
+  },
+  "missSample": {
+    "selected": 39,
+    "pending": 0,
+    "unclassified": 0,
+    "missed": 0
+  },
+  "endToEndSeconds": {
+    "median": 76.28649999999999,
+    "min": 0.711,
+    "max": 328.639
+  },
+  "parseSeconds": 12.359,
+  "verifySeconds": 1736.091,
+  "hostStats": {
+    "api.datacite.org": {
+      "200": 85,
+      "404": 5
+    },
+    "api.crossref.org": {
+      "200": 642,
+      "404": 5,
+      "429": 239,
+      "cache": 18,
+      "error": 1
+    },
+    "api.openalex.org": {
+      "200": 101,
+      "404": 4,
+      "429": 314
+    },
+    "api.semanticscholar.org": {
+      "200": 44,
+      "404": 101,
+      "429": 546,
+      "cache": 9
+    },
+    "www.ebi.ac.uk": {
+      "200": 27,
+      "error": 12,
+      "cache": 3
+    },
+    "inspirehep.net": {
+      "200": 54
+    },
+    "doi.org": {
+      "404": 4
+    }
+  },
+  "manualReviewComplete": true,
+  "numericTargetsMet": false,
+  "overallAcceptance": "failed",
+  "coverageComparators": {
+    "blind1": 0.7968503937007874,
+    "blind2": 0.7784946236559139,
+    "blind3": 0.8112033195020747
+  },
+  "caveats": [
+    "Selection requires a >=10-entry .bbl or JATS; source availability limits generality.",
+    "Node uses the browser core/settings but does not reproduce browser CORS behavior.",
+    "The intended scope is the main bibliography. Count completeness can include entries from the wrong scope.",
+    "Uncertain flags remain in precision denominator; no flags means undefined precision.",
+    "No sampled misses does not establish zero misses overall."
+  ]
+}

@@ -8,6 +8,7 @@
  */
 import { execSync } from 'node:child_process';
 import { existsSync, openSync, closeSync, readFileSync, writeFileSync } from 'node:fs';
+import { sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as pdfjs from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { buildDoc } from '../src/core/doc';
@@ -16,12 +17,12 @@ import { pdfToLines } from '../src/core/pdf';
 import { FLAGGED_VERDICTS, type RefResult } from '../src/core/types';
 import { verifyReference } from '../src/core/verify';
 
-const root = fileURLToPath(new URL('../../data/', import.meta.url));
+const root = process.env.VERACITE_DATA_ROOT ? process.env.VERACITE_DATA_ROOT + sep : fileURLToPath(new URL('../../data/', import.meta.url));
 const B = process.env.BLIND_SET && process.env.BLIND_SET !== '1' ? `blind${process.env.BLIND_SET}` : 'blind';
 const manifest = JSON.parse(readFileSync(`${root}${B}/manifest.json`, 'utf-8'));
 const commit = execSync('git rev-parse HEAD').toString().trim();
 const dirty = execSync('git status --porcelain -- src').toString().trim().length > 0;
-const strict = B === 'blind3' || B === 'blind4'; // pre-registered held-out sets: frozen, run once
+const strict = ['blind3', 'blind4', 'blind5', 'blind6'].includes(B); // pre-registered held-out sets: frozen, run once
 if (strict) {
   if (!manifest.selectionComplete) throw new Error(B + ' selection is incomplete; keep every selected PDF');
   if (dirty || manifest.freezeCommit !== commit) throw new Error(B + ' requires clean source at the manifest freeze commit');

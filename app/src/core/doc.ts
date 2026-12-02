@@ -34,6 +34,8 @@ export interface Citance {
 export interface Doc {
   title?: string;
   sentences: string[];
+  /** Physical PDF page on which each body sentence starts (PDF input only). */
+  sentencePages?: number[];
   references: ParsedRef[];
   rawReferences: string[];
   /** PDF page on which each reference entry starts (PDF input only) */
@@ -61,7 +63,8 @@ export function orderLines(lines: Line[], pageWidths: Map<number, number>): Line
       continue;
     }
     // full-width blocks (title, abstract spanning both columns) split the page into bands
-    const full = L.filter((l) => l.w >= W * 0.55).sort((a, b) => a.y - b.y);
+    const full = L.filter((l) => l.w >= W * 0.55 || (REF_HEAD.test(l.text.trim()) && Math.abs(l.x + l.w / 2 - mid) <= l.size)).sort((a, b) => a.y - b.y);
+    const separators = new Set(full);
     const bands: [number, number][] = [];
     let start = -Infinity;
     for (const f of full) {
@@ -71,7 +74,7 @@ export function orderLines(lines: Line[], pageWidths: Map<number, number>): Line
     bands.push([start, Infinity]);
     const used = new Set<Line>();
     for (const [y0, y1] of bands) {
-      const inBand = L.filter((l) => l.y > y0 && l.y < y1 && l.w < W * 0.55);
+      const inBand = L.filter((l) => l.y >= y0 && l.y < y1 && !separators.has(l));
       const left = inBand.filter((l) => l.x < mid - W * 0.02).sort((a, b) => a.y - b.y);
       const rightC = inBand.filter((l) => l.x >= mid - W * 0.02).sort((a, b) => a.y - b.y);
       const fl = full.find((f) => f.y === y1);
@@ -103,12 +106,20 @@ function dropFurniture(lines: Line[], nPages: number): Line[] {
   if (nPages < 3) return lines.filter((l) => !/^\s*\d{1,3}\s*$/.test(l.text));
   const key = (l: Line) => fold(l.text).replace(/\d+/g, '#');
   const counts = new Map<string, number>();
-  for (const l of lines) counts.set(key(l), (counts.get(key(l)) ?? 0) + 1);
+  const topByPage = new Map<number, number>();
+  for (const l of lines) {
+    const k = key(l);
+    counts.set(k, (counts.get(k) ?? 0) + 1);
+    topByPage.set(l.page, Math.min(l.y, topByPage.get(l.page) ?? Infinity));
+  }
   return lines.filter((l) => {
     if (/^\s*\d{1,3}\s*$/.test(l.text)) return false;
     const k = key(l);
     if (!/[a-z]{3}/.test(k)) return true; // never drop on repetition alone unless it has words ("2006." ≠ page number)
     const c = counts.get(k) ?? 0;
+    const text = l.text.trim();
+    const numberedHeader = (text.startsWith(`${l.page} `) || text.endsWith(` ${l.page}`)) && l.y <= topByPage.get(l.page)! + l.size * 0.5;
+    if (numberedHeader && c >= 2 && text.length < 120) return false;
     return !(c >= Math.max(3, nPages * 0.5) && l.text.length < 120);
   });
 }
@@ -119,13 +130,13 @@ const REF_HEAD = /^(?:[0-9IVX]+\.?|[A-Z]\.)?\s*(references|bibliography|works ci
 const END_HEAD = /^(?:[A-Z]|[0-9]{1,2}|[IVX]+)?(?:\.\d+)*\.?\s*(appendix|appendices|supplementary|supplemental|acknowledg(?:e)?ments?|neurips paper checklist|checklist|author contributions|funding|conflicts? of interest|ethics statement|broader impact|limitations|declaration|data availability|code availability|biograph)/i;
 
 export function findReferenceRange(lines: Line[]): [number, number] | null {
-  let start = -1;
-  for (let i = lines.length - 1; i >= 0; i--) {
-    if (REF_HEAD.test(lines[i].text.trim())) {
-      start = i;
-      break;
-    }
-  }
+  const headings = lines.flatMap((line, i) => REF_HEAD.test(line.text.trim()) ? [i] : []);
+  // The main bibliography precedes any separately numbered supplement. Require an actual list after the heading,
+  // since a table of contents can contain the same word on a line by itself.
+  let start = headings.find((i) => {
+    const end = findReferenceRangeFrom(lines, i + 1);
+    return lines.slice(i + 1, Math.min(end, i + 31)).filter((l) => NAMEY.test(l.text) || AY_START.test(l.text)).length >= 3;
+  }) ?? headings.at(-1) ?? -1;
   let first = start + 1;
   // no heading (REVTeX, AIP and some APS styles omit it): a numbered list anywhere in the paper
   const h = findHeadinglessStart(lines);
@@ -170,6 +181,7 @@ function findReferenceRangeFrom(lines: Line[], from: number): number {
   let end = lines.length;
   for (let i = from; i < lines.length; i++) {
     const t = lines[i].text.trim();
+    if (REF_HEAD.test(t)) return i;
     // captions and ALL-CAPS appendix headings (ICLR style: "A FURTHER DETAILS ON …") end the list
     if (/^(?:Table|Figure|Fig\.|Algorithm)\s+[A-Z]?\d+[:.]/.test(t) || /^(?:[A-Z]|\d{1,2})(?:\.\d+)*\.?\s+[A-Z][A-Z0-9 ,:'’()\-]{6,}$/.test(t)) {
       end = i;
@@ -192,8 +204,8 @@ const LABEL_RES = [/^\s*\[(\d{1,4})\]/, /^\s*(\d{1,3})\.\s/, /^\s*(\d{1,3}) ?(?=
  * the reference list (Frontiers, some MDPI layouts) end the list early. If the numbering continues after the back
  * matter, skip that block and keep collecting.
  */
-// the first line of an author–year entry: "Fröberg, G., …" / "van der Berg, A. B., …" (the year often wraps)
-const AY_START = /^(?:(?:van|von|de|der|den|da|di|du|la|le)\s)*\p{Lu}[\p{L}'’-]+(?:\s\p{Lu}[\p{L}'’-]+)?,\s\p{Lu}\.(?:\s?-?\p{Lu}\.)*,?\s/u;
+// The first line of an author–year entry can omit the comma between surname and initials (MNRAS).
+const AY_START = /^(?:(?:van|von|de|der|den|da|di|du|la|le)\s)*\p{Lu}[\p{L}'’-]+(?:\s\p{Lu}[\p{L}'’-]+)?,?\s\p{Lu}\.(?:\s?-?\p{Lu}\.)*,?\s/u;
 
 function continueAcrossBackMatter(lines: Line[], range: [number, number]): Line[] {
   const out = lines.slice(range[0], range[1]);
@@ -583,6 +595,7 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
   const refPages = locatePages(refLines, rawReferences);
   // body text: join lines, fix hyphenation
   let body = '';
+  const pageStarts: { offset: number; page: number }[] = [];
   const bodySize = median(bodyLines.map((l) => l.size));
   for (const l of bodyLines) {
     if (l.size < bodySize * 0.9) continue; // footnotes, captions in small type (8–9 pt in a 10 pt body)
@@ -592,12 +605,22 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
       if (body && !/[.!?]$/.test(body)) body += '.';
       continue;
     }
-    const t = l.text.trim();
+    const t = t0.replace(/\s+/g, ' ');
     if (!t) continue;
-    if (body.endsWith('-') && /^\p{Ll}/u.test(t)) body = body.slice(0, -1) + t;
-    else body += (body ? ' ' : '') + t;
+    const joined = body.endsWith('-') && /^\p{Ll}/u.test(t);
+    const offset = joined ? body.length - 1 : body.length + Number(body.length > 0);
+    if (pageStarts.at(-1)?.page !== l.page) pageStarts.push({ offset, page: l.page });
+    body = (joined ? body.slice(0, -1) : body ? body + ' ' : '') + t;
   }
-  const sentences = splitSentences(body.replace(/\s+/g, ' '));
+  const sentences = splitSentences(body);
+  let from = 0;
+  let pageIndex = 0;
+  const sentencePages = sentences.map((sentence) => {
+    const start = body.indexOf(sentence, from);
+    from = start + sentence.length;
+    while (pageStarts[pageIndex + 1]?.offset <= start) pageIndex++;
+    return pageStarts[pageIndex].page;
+  });
   const { citances, style } = findCitations(sentences, references);
   // the largest line on page 1, joined with the lines of the same size right below it (titles often wrap)
   const p1 = lines.filter((l) => l.page === 1);
@@ -612,7 +635,7 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
     }
   }
   title = title?.replace(/[\s∗*†‡§¶]+$/u, '');
-  return { title, sentences, references, rawReferences, refPages, citances, style, stats: { pages: nPages, words: body.split(/\s+/).length } };
+  return { title, sentences, sentencePages, references, rawReferences, refPages, citances, style, stats: { pages: nPages, words: body.split(/\s+/).length } };
 }
 
 /** The page each entry starts on: find its opening words in the reference lines, in order. */

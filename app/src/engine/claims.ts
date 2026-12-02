@@ -13,30 +13,44 @@ import { CLAIM_CONFIG } from './claimConfig';
 interface Source {
   kind: 'abstract' | 'full text';
   sentences: string[];
+  url?: string;
+  pages?: number[];
   vecs?: Map<number, number[]>;
 }
 
 const MAX_TASKS = 400;
 
+export function matchedArxivId(r: RefResult): string | undefined {
+  const id = r.match?.arxivId ?? r.match?.doi?.match(/^10\.48550\/arxiv\.(.+)$/i)?.[1];
+  if (!id) return undefined;
+  const base = (value: string) => value.toLowerCase().replace(/v\d+$/, '');
+  if (!r.parsed.arxivIds.some((value) => base(value) === base(id))) return id;
+  // Bibliographic matching uses the unversioned ID. Recover the cited version from the original entry.
+  const literal = base(id).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return r.parsed.raw.match(new RegExp(`\\b${literal}v\\d+\\b`, 'i'))?.[0] ?? id;
+}
+
 async function getSource(r: RefResult, http: Http): Promise<Source | null> {
   const m = r.match;
   if (!m) return null;
-  const arx = m.arxivId ?? r.parsed.arxivIds[0];
+  const arx = matchedArxivId(r);
   // 1. open-access full text from arXiv (CORS-enabled)
   if (arx) {
     // extracted sentences are cached, so a repeat audit neither re-downloads nor re-parses the PDF
-    const key = `fulltext:arxiv:${arx}`;
+    const url = `https://arxiv.org/pdf/${arx}`;
+    const key = `fulltext:arxiv:pages:${arx}`;
     try {
-      const hit = (await cache.get(key)) as string[] | undefined;
-      if (hit?.length) return { kind: 'full text', sentences: hit };
-      const res = await fetch(`https://arxiv.org/pdf/${arx}`);
+      const hit = (await cache.get(key)) as Source | undefined;
+      if (hit) return hit;
+      const res = await fetch(url);
       if (res.ok) {
         const { docFromPdf } = await import('./inputs');
         const d = await docFromPdf(await res.arrayBuffer());
-        const sents = d.sentences.filter((s) => s.length > 30 && s.length < 600);
-        if (sents.length > 20) {
-          await cache.set(key, sents).catch(() => undefined);
-          return { kind: 'full text', sentences: sents };
+        const indices = d.sentences.flatMap((s, i) => s.length > 30 && s.length < 600 ? [i] : []);
+        if (indices.length > 20) {
+          const source: Source = { kind: 'full text', url, sentences: indices.map((i) => d.sentences[i]), pages: indices.map((i) => d.sentencePages![i]) };
+          await cache.set(key, source).catch(() => undefined);
+          return source;
         }
       }
     } catch (e) {
@@ -45,25 +59,37 @@ async function getSource(r: RefResult, http: Http): Promise<Source | null> {
   }
   // 2. open-access full text from Europe PMC (biomedical and life sciences)
   let abs = m.abstract;
+  let abstractUrl = m.url;
   if (m.doi) {
     const epmc = await europePmcByDoi(http, m.doi).catch(() => null);
     if (epmc?.pmcid && epmc.isOA) {
       const paras = await europePmcFullText(http, epmc.pmcid).catch(() => null);
       const sents = (paras ?? []).flatMap((p) => splitSentences(p)).filter((s) => s.length > 30 && s.length < 600);
-      if (sents.length > 20) return { kind: 'full text', sentences: sents };
+      if (sents.length > 20) return { kind: 'full text', url: `https://europepmc.org/articles/${epmc.pmcid}`, sentences: sents };
     }
-    if (!abs && epmc?.abstract) abs = epmc.abstract;
+    if (!abs && epmc?.abstract) {
+      abs = epmc.abstract;
+      abstractUrl = epmc.pmcid ? `https://europepmc.org/articles/${epmc.pmcid}` : undefined;
+    }
   }
   // 3. abstract from the matched record or from another index
-  if (!abs && m.doi) abs = (await openalexDoi(http, m.doi).catch(() => null))?.abstract;
+  if (!abs && m.doi) {
+    const record = await openalexDoi(http, m.doi).catch(() => null);
+    abs = record?.abstract;
+    abstractUrl = record?.url;
+  }
   if (!abs) {
     const id = arx ? `arXiv:${arx}` : m.doi ? `DOI:${m.doi}` : null;
-    if (id) abs = (await s2Paper(http, id).catch(() => null))?.abstract;
+    if (id) {
+      const record = await s2Paper(http, id).catch(() => null);
+      abs = record?.abstract;
+      abstractUrl = record?.url;
+    }
   }
   if (!abs) return null;
   const sents = splitSentences(abs.replace(/^abstract[:.\s]*/i, '').replace(/\s+/g, ' '));
   // the title alone is not evidence; require real abstract sentences
-  return sents.length >= 2 ? { kind: 'abstract', sentences: sents } : null;
+  return sents.length >= 2 ? { kind: 'abstract', url: abstractUrl ?? (m.doi ? `https://doi.org/${m.doi}` : undefined), sentences: sents } : null;
 }
 
 /** Prose sentences only: equations, table rows and figure text extracted from PDFs are not claims. */
@@ -162,7 +188,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
     tasks.forEach((t, i) => t.refIndex === ri && order.push({ i, src: s }));
     await processBatch(order.splice(0));
   }
-  if (my === current()) set({ claimPhase: 'done' });
+  if (my === current()) set({ claimPhase: modelOk ? 'done' : 'unavailable' });
 
   async function processBatch(batch: { i: number; src: Source | null }[]) {
     for (const { i, src } of batch) {
@@ -182,7 +208,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       update(i, { status: 'done', label: 'mention', sourceKind: src.kind, evidence: [], note: 'Names or exemplifies the cited work; there is no claim to check' });
       return;
     }
-    update(i, { status: 'running', sourceKind: src.kind });
+    update(i, { status: 'running', sourceKind: src.kind, sourceUrl: src.url });
     // hybrid retrieval: BM25 prefilter, then dense re-scoring of the candidates, fused by reciprocal rank
     const bmAll = bm25(claim, src.sentences);
     const cand = bmAll.map((s, j) => [s, j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.prefilter).map(([, j]) => j);
@@ -199,20 +225,19 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       }
     }
     const order = cand.map((j, k) => [fused[k], j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.topK);
-    const evidence = order.map(([s, j]) => ({ text: src.sentences[j], score: s, section: src.kind }));
+    const evidence = order.map(([s, j]) => ({ text: src.sentences[j], score: s, page: src.pages?.[j] }));
     if (!modelOk) {
       update(i, { status: 'done', evidence, note: 'Verifier model unavailable; showing retrieved evidence only' });
       return;
     }
     try {
-      const evText = order
-        .map(([, j]) => j)
-        .sort((a, b) => a - b)
-        .map((j) => src.sentences[j])
-        .join(' ');
-      const [p] = await ml.verifyPairs([{ claim, evidence: evText }]);
+      const { probs: p, count } = await ml.verifyPassages(claim, order.map(([, j]) => ({ text: src.sentences[j], position: j })));
+      if (!p) {
+        update(i, { status: 'done', label: 'unclear', evidence, note: 'The claim and its closest passage exceed the verifier’s input limit.' });
+        return;
+      }
       const label = labelFromProbs(p, doc.citances[t.citanceId].refIndices.length);
-      update(i, { status: 'done', evidence, probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, label, unrelated: label === 'review' && p[2] > p[1] });
+      update(i, { status: 'done', evidence: evidence.slice(0, count), probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, label, unrelated: label === 'review' && p[2] > p[1] });
     } catch (e) {
       console.error('Claim verification failed:', e);
       update(i, { status: 'done', evidence, note: `Verifier error: ${(e as Error).message}` });

@@ -1,4 +1,4 @@
-"""Pre-registered selection for blind set 4 (data/blind4/), same rule as set 3 with 12 categories never used before. The rule is fixed here before any paper is picked.
+"""Pre-registered selection for blind sets 4–6 with the category order fixed before picking papers.
 
 Unlike sets 1 and 2, the parser plays NO part in the selection, so extraction failures stay in the set and the
 reference count can be scored against ground truth:
@@ -9,31 +9,44 @@ reference count can be scored against ground truth:
   - PLOS ONE: the two most recently published research articles not picked before; ground truth = number of <ref>
     elements in the article XML.
   - Every candidate passed over is recorded in "skipped" with the reason.
-Writes data/blind4/manifest.json and the PDFs to data/pdfs/blind4/.
-Usage: python -I scripts/pick-blind4.py
+Writes the selected set's manifest under data/ and PDFs under data/pdfs/.
+Usage: python -I scripts/pick-blind4.py with BLIND_SET set to the registered audit number.
 """
 import datetime, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from texrefs import files_of, from_bbl  # noqa: E402  (the .bbl count, shared with blind-truth.py)
 
-CATS = ['cs.MA', 'cs.GT', 'cs.IT', 'cs.GR', 'astro-ph.EP', 'cond-mat.supr-con', 'hep-lat', 'nucl-ex', 'math.DS',
-        'q-bio.CB', 'physics.med-ph', 'physics.app-ph']
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'data'))
-OUT = os.path.join(ROOT, 'pdfs', 'blind4')
+SET = os.environ.get('BLIND_SET', '4')
+if SET not in ('4', '5', '6'):
+    raise RuntimeError('This selector supports blind sets 4–6')
+NAME = 'blind' + SET
+CATS = (['cs.MA', 'cs.GT', 'cs.IT', 'cs.GR', 'astro-ph.EP', 'cond-mat.supr-con', 'hep-lat', 'nucl-ex', 'math.DS',
+         'q-bio.CB', 'physics.med-ph', 'physics.app-ph'] if SET == '4' else
+        ['astro-ph.SR', 'astro-ph.IM', 'cs.DL', 'cs.CE', 'cs.CG', 'math.AG', 'math.GT', 'cond-mat.quant-gas',
+         'cond-mat.dis-nn', 'physics.comp-ph', 'physics.data-an', 'q-fin.CP', 'math.LO', 'math.RT', 'stat.CO',
+         'cs.PL', 'cs.FL', 'physics.ed-ph'])
+if SET == '6':
+    CATS = ['astro-ph.SR', 'astro-ph.IM', 'astro-ph.GA', 'cs.CE', 'cs.CG', 'cs.LG', 'math.AG', 'math.GT',
+            'cond-mat.quant-gas', 'physics.data-an', 'physics.comp-ph', 'q-fin.CP', 'astro-ph.CO', 'math.LO',
+            'math.AP', 'cond-mat.mtrl-sci', 'cs.SY', 'stat.ML', 'cs.NA', 'quant-ph', 'physics.chem-ph', 'math.NA']
+REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+ROOT = os.environ.get('VERACITE_DATA_ROOT', os.path.join(REPO, 'data'))
+OUT = os.path.join(ROOT, 'pdfs', NAME)
 UA = {'User-Agent': 'veracite-benchmark/1.0 (research evaluation script)'}
 os.makedirs(OUT, exist_ok=True)
-os.makedirs(os.path.join(ROOT, 'blind4'), exist_ok=True)
-MANIFEST = os.path.join(ROOT, 'blind4', 'manifest.json')
+os.makedirs(os.path.join(ROOT, NAME), exist_ok=True)
+MANIFEST = os.path.join(ROOT, NAME, 'manifest.json')
 resume = '--resume' in sys.argv
 if os.path.exists(MANIFEST) and not resume:
     raise RuntimeError('Manifest already exists: use --resume only for interrupted, incomplete selection')
-freeze = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
-if subprocess.check_output(['git', 'status', '--porcelain', '--', 'app/src', 'app/scripts/pick-blind4.py', 'app/scripts/blind-test.ts', 'data/blind4/PROTOCOL.md'], cwd=os.path.dirname(ROOT), text=True).strip():
+freeze = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=REPO, text=True).strip()
+if subprocess.check_output(['git', 'status', '--porcelain', '--', 'app/src', 'app/scripts/pick-blind4.py', 'app/scripts/blind-test.ts', f'data/{NAME}/PROTOCOL.md'], cwd=REPO, text=True).strip():
     raise RuntimeError('Commit code and protocol before selection')
 
 seen = set()
-for d in ('blind', 'blind2', 'blind3'):
+previous = ['blind'] + ['blind' + str(i) for i in range(2, int(SET))]
+for d in previous:
     old = json.load(open(os.path.join(ROOT, d, 'manifest.json'), encoding='utf-8'))
     for p in old['picked'] + old.get('skipped', []):
         seen.add(re.sub(r'v\d+$', '', p['id']))
@@ -42,6 +55,8 @@ for _, _, filenames in os.walk(os.path.join(ROOT, 'pdfs')):
         seen.update(re.findall(r'\d{4}\.\d{4,5}', filename))
 for line in open(os.path.join(ROOT, 'parser_dev', 'truth.tsv'), encoding='utf-8').read().splitlines()[1:]:
     seen.add(re.sub(r'v\d+$', '', line.split('\t')[2]))
+if SET != '4':
+    seen.update(('2606.16277', '2607.05505', '2610.39987'))
 
 
 def get(url, tries=3):
@@ -61,15 +76,22 @@ def bbl_truth(src):
     return from_bbl(files_of(src))
 
 
-manifest = {'rule': 'blind set 4: first recent primary-category arXiv paper per category with a >=10-entry .bbl; two newest PLOS ONE research articles; parser not used in selection',
+manifest = {'rule': f'blind set {SET}: first recent primary-category arXiv paper per category with a >=10-entry .bbl; two newest PLOS ONE research articles; parser not used in selection',
             'freezeCommit': freeze, 'queriedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'picked': [], 'skipped': []}
 if resume:
     manifest = json.load(open(MANIFEST, encoding='utf-8'))
     if manifest.get('selectionComplete') or manifest['freezeCommit'] != freeze:
         raise RuntimeError('Cannot reselect a complete manifest or change its freeze commit')
 for cat in CATS:
+    if sum(p['source'] == 'arXiv' for p in manifest['picked']) >= 12: break
     if any(p.get('cat') == cat for p in manifest['picked']): continue
-    html = get(f'https://arxiv.org/list/{cat}/recent?skip=0&show=50').decode('utf-8', 'replace')
+    try:
+        html = get(f'https://arxiv.org/list/{cat}/recent?skip=0&show=50').decode('utf-8', 'replace')
+    except RuntimeError as e:
+        if SET == '4': raise
+        manifest['skipped'].append({'cat': cat, 'id': cat, 'reason': str(e)})
+        json.dump(manifest, open(MANIFEST, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+        continue
     ids = list(dict.fromkeys(re.findall(r'/abs/(\d{4}\.\d{4,5})', html)))
     got = False
     for aid in ids[:30]:
@@ -77,7 +99,12 @@ for cat in CATS:
             manifest['skipped'].append({'cat': cat, 'id': aid, 'reason': 'previously downloaded or selected'})
             continue
         time.sleep(4)
-        abs_html = get(f'https://arxiv.org/abs/{aid}').decode('utf-8', 'replace')
+        try:
+            abs_html = get(f'https://arxiv.org/abs/{aid}').decode('utf-8', 'replace')
+        except (RuntimeError, urllib.error.HTTPError) as e:
+            if SET == '4': raise
+            manifest['skipped'].append({'cat': cat, 'id': aid, 'reason': str(e)})
+            continue
         prim = re.search(r'primary-subject">[^<]*\(([^)]+)\)', abs_html)
         if not prim or prim.group(1) != cat:
             manifest['skipped'].append({'cat': cat, 'id': aid, 'reason': 'not primary category'})
@@ -106,10 +133,13 @@ for cat in CATS:
         got = True
         json.dump(manifest, open(MANIFEST, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
         break
-    if not got: print(f'{cat}: nothing picked', flush=True)
+    if not got:
+        print(f'{cat}: nothing picked', flush=True)
+        if SET != '4': json.dump(manifest, open(MANIFEST, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
 q = urllib.parse.quote('journal:"PLOS ONE" AND article_type:"Research Article"')
-docs = json.loads(get(f'https://api.plos.org/search?q={q}&fq=doc_type:full&sort=publication_date%20desc&rows=10&fl=id,title_display,publication_date'))['response']['docs']
+plos_limit = 30 if SET == '6' else 10
+docs = json.loads(get(f'https://api.plos.org/search?q={q}&fq=doc_type:full&sort=publication_date%20desc&rows={plos_limit}&fl=id,title_display,publication_date'))['response']['docs']
 n = sum(p['source'] == 'PLOS ONE' for p in manifest['picked'])
 seen.update(p['id'] for p in manifest['picked'])
 for d in docs:

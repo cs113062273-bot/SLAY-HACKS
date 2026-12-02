@@ -141,6 +141,48 @@ This is development evidence on spent papers, with errors injected by our own ge
 
 Of the 67 fewer flags, 57 references now verify and 10 became unverifiable; all 10 had been judged false alarms (a company blog, a regulation, a census report, a committee web page, and physics references whose lookups were not recorded in replay). The new flags include two real errors that the earlier code missed: two arXiv IDs in a hep-ph paper that point to other papers (hep-ph/0306007 and hep-ph/0411341, confirmed in INSPIRE and DataCite). These rates were measured on papers the rules were developed against, so they are an upper bound on what the rules can do, not an independent estimate; the independent figure remains the frozen blind set 3 (10.2%) until a new frozen set is run.
 
+## Fourth frozen PDF audit (December 1, 2026)
+
+The one-shot run on `5155430` completed all 14 selected PDFs. Manual review covered all 25 flags, 65 sampled parsed entries and 39 sampled verified entries. The manifest records the pre-run replacement of q-bio.CB with q-bio.MN. [Protocol](../data/blind4/PROTOCOL.md), [Summary](../data/blind4/summary.json), [Review evidence](../data/blind4/reviews.json)
+
+| Metric | Frozen round 4 | Target |
+|---|---:|---:|
+| Capped count completeness | 469/589 (79.6%) | ≥95% |
+| Verified coverage among extracted entries | 373/469 (79.5%) | ≥81.1% |
+| False alarms among extracted entries | 18/469 (3.84%) | ≤2% |
+| Flag precision | 7/25 (28.0%) | |
+| Unverifiable / unchecked | 60 / 11 | |
+| Missed citation errors in sampled verified entries | 0/39 | |
+| Median elapsed time per PDF | 76 s, range 1–329 s | |
+
+The capped count credits 14 supplementary entries extracted from `2611.18953v1`, whose 43-entry main bibliography is on physical pages 11–13. Removing those wrong-scope entries lowers the capped count to 455/589 (77.2%). `2611.22571v1` has 87 visible entries on page 12 and yielded zero. Its MNRAS-style list places authors and journal coordinates on a single line for most entries. The older splitter grouped the list into two overlong fragments and discarded them. [Main bibliography at page 11](https://arxiv.org/pdf/2611.18953v1#page=11), [MNRAS bibliography at page 12](https://arxiv.org/pdf/2611.22571v1#page=12)
+
+The seven correct flags include two duplicate entries with the same incorrect venue. Frequent false alarms include titleless references with valid identifiers, legitimate publication versions and sources indexed under a related work. Coverage and latency reflect live throttling. Crossref, OpenAlex and Semantic Scholar returned 239, 314 and 546 HTTP 429 responses, respectively. The sampled fields of the entries returned were 65/65 for segmentation, 38/51 for title, 56/65 for authors, 64/65 for year, 36/62 for venue and 22/27 for identifiers. The apparent segmentation accuracy includes correctly segmented supplementary entries and excludes unextracted entries.
+
+### Parser repair after the audit
+
+The parser now recognizes the first substantive bibliography in papers with multiple reference headings and detects surname–initial entries in single-line hanging-indent layouts. It retains journal coordinates in titleless entries. A journal record can resolve such an entry through the cited authors, journal, year, volume and article locator. A separate identifier check preserves explicit titles in mixed DOI and arXiv entries.
+
+Reparsing the fourth-round PDFs recovers all 87 MNRAS entries and the 43-entry main bibliography. Capped completeness rises from 469/589 to **585/589 (99.3%)**. The 37-paper development corpus remains at 1833/1839 (99.7%). These are extraction measurements. The post-repair false-alarm rate and verified coverage still need a new live run.
+
+Three additional MNRAS PDFs were selected before the repair and parsed afterwards with the frozen and repaired versions. The source archive counts are distinct citation-key estimates, which can differ slightly from the visible bibliography.
+
+| PDF | Source keys | Frozen entries | Repaired entries |
+|---|---:|---:|---:|
+| [2606.16277v1](https://arxiv.org/abs/2606.16277v1) | 126 | 128 | 128 |
+| [2607.05505v1](https://arxiv.org/abs/2607.05505v1) | 101 | 78 | 101 |
+| [2610.39987v1](https://arxiv.org/abs/2610.39987v1) | 90 | 78 | 90 |
+
+The updated app passed its TypeScript build and the browser claim evidence workflow. Recorded-response development replays retained F1 .971 on Zenodo and .986 on HALLMARK dev (310 entries). Recorded responses covered all requested lookups for 93/104 and 105/310 entries, respectively. Other entries encountered at least one unrecorded request. These diagnostics do not establish live coverage.
+
+## Fifth PDF audit (December 2, 2026)
+
+The frozen run ended after 10 of its 14 papers. The completed prefix produced 503 extracted entries against 499 main-bibliography entries, with 388 verified (77.1%). Manual adjudication covered all 65 flags, 50 sampled parsed entries and 30 sampled verified entries. There were 59 confirmed false alarms (11.7% of extracted entries), three real errors and three uncertain flags. [Protocol](../data/blind5/PROTOCOL.md), [Partial results and review](../data/blind5/interrupted-review.json)
+
+The working version fixes titleless AAS entries, centered two-column bibliography boundaries, full-name and truncated author lists, and venue comparisons using publisher evidence. Offline replay of the recorded fifth-audit candidates verified 49 of the 59 known false alarms. Four body fragments were removed and six entries remained unverifiable. All three known real errors stayed flagged. The same replay produced no new flags relative to the frozen code with those recorded candidates. The replay uses seen PDFs and the saved candidate lists. It does not estimate independent performance.
+
+HALLMARK development remained at 0.986 F1, with zero flags on the 100 valid entries. The extraction development corpus remained at 1833/1839 capped entries across 37 PDFs. The sixth audit uses a new frozen candidate and a new 14-paper selection. [Sixth protocol](../data/blind6/PROTOCOL.md)
+
 ## Earlier rounds
 
 ### Blind test: 14 new papers from 14 fields, code frozen

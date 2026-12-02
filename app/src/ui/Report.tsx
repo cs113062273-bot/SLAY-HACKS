@@ -21,6 +21,13 @@ export function Report() {
   const [sel, setSel] = useState<Sel>(null);
   const [toast, setToast] = useState<string | null>(null);
 
+  function selectTab(next: 'refs' | 'claims') {
+    if (next === tab) return;
+    setTab(next);
+    setQ('');
+    setSel(null);
+  }
+
   const say = (m: string) => {
     setToast(m);
     setTimeout(() => setToast(null), 1800);
@@ -51,14 +58,16 @@ export function Report() {
     return rows.sort((a, b) => rank(a.c) - rank(b.c) || a.i - b.i);
   }, [claims, q, doc, claimPhase]);
 
-  // select the first problem automatically once results arrive
+  // Select a row in the active docket when the user opens it or its results first arrive.
   useEffect(() => {
-    if (sel || !results.some(Boolean)) return;
-    const first = results.findIndex((r) => r && isProblem(r.verdict));
-    if (first >= 0) setSel({ kind: 'ref', i: first });
-    // a clean paper: open the first reference so the evidence view is never empty
-    else if (results.length && results.every(Boolean)) setSel({ kind: 'ref', i: 0 });
-  }, [results, sel]);
+    if (sel) return;
+    if (tab === 'claims') {
+      if (claimRows[0]) setSel({ kind: 'claim', i: claimRows[0].i });
+      return;
+    }
+    const first = refRows.find(({ r }) => r && isProblem(r.verdict)) ?? (phase === 'done' ? refRows[0] : undefined);
+    if (first) setSel({ kind: 'ref', i: first.i });
+  }, [tab, phase, refRows, claimRows, sel]);
 
   // keyboard navigation
   const listRef = useRef<HTMLDivElement>(null);
@@ -112,17 +121,17 @@ export function Report() {
           New audit
         </button>
       </header>
-      <Ledger filter={filter} setFilter={(f) => { setFilter(f); setTab('refs'); }} openClaims={() => setTab('claims')} />
+      <Ledger filter={filter} setFilter={(f) => { setFilter(f); selectTab('refs'); setSel(null); }} openClaims={() => selectTab('claims')} />
       <div className="work">
         <div className="docket">
           <div className="tabs" role="tablist">
-            <button role="tab" aria-selected={tab === 'refs'} className={tab === 'refs' ? 'on' : ''} onClick={() => setTab('refs')}>
+            <button role="tab" aria-selected={tab === 'refs'} className={tab === 'refs' ? 'on' : ''} onClick={() => selectTab('refs')}>
               References<span className="count num">{done < doc.references.length ? `${done}/${doc.references.length}` : doc.references.length}</span>
             </button>
-            <button role="tab" aria-selected={tab === 'claims'} className={tab === 'claims' ? 'on' : ''} onClick={() => setTab('claims')}>
+            <button role="tab" aria-selected={tab === 'claims'} className={tab === 'claims' ? 'on' : ''} onClick={() => selectTab('claims')}>
               Claims<span className="count num">{claims.length || ''}</span>
             </button>
-            <input id="list-search" className="search" placeholder="Filter…" value={q} onChange={(e) => setQ(e.target.value)} />
+            <input id="list-search" className="search" aria-label={tab === 'refs' ? 'Filter references' : 'Filter claims'} placeholder="Filter…" value={q} onChange={(e) => setQ(e.target.value)} />
           </div>
           <div className="list" ref={listRef}>
             {tab === 'refs' &&
@@ -144,7 +153,11 @@ export function Report() {
             {tab === 'claims' && <ClaimList rows={claimRows} sel={sel} setSel={setSel} />}
           </div>
         </div>
-        <div className="detail">{sel?.kind === 'ref' ? <RefDetail i={sel.i} onToast={say} openClaim={(ci) => { setTab('claims'); setSel({ kind: 'claim', i: ci }); }} /> : sel?.kind === 'claim' ? <ClaimDetail i={sel.i} openRef={(ri) => { setTab('refs'); setSel({ kind: 'ref', i: ri }); }} /> : <p className="empty">Select a reference to see the evidence.</p>}</div>
+        <div className="detail">
+          {sel?.kind === 'ref' && <RefDetail i={sel.i} onToast={say} openClaim={(i) => { selectTab('claims'); setSel({ kind: 'claim', i }); }} />}
+          {sel?.kind === 'claim' && <ClaimDetail i={sel.i} openRef={(i) => { selectTab('refs'); setFilter(null); setSel({ kind: 'ref', i }); }} />}
+          {!sel && <p className="empty">{tab === 'refs' ? 'Select a reference to see the evidence.' : 'Claim evidence will appear here.'}</p>}
+        </div>
       </div>
       {toast && <div className="toast" role="status">{toast}</div>}
     </div>
@@ -343,6 +356,12 @@ function StatusIcon({ s }: { s: FieldCheck['status'] }) {
   return <span aria-label="not compared">–</span>;
 }
 
+function ManuscriptPage({ page }: { page: number | undefined }) {
+  const url = useSession((s) => s.manuscriptUrl);
+  if (!page || !url) return null;
+  return <a className="document-page" href={`${url}#page=${page}`} target="_blank" rel="noreferrer">PDF page {page} ↗</a>;
+}
+
 function RefDetail({ i, onToast, openClaim }: { i: number; onToast: (m: string) => void; openClaim: (ci: number) => void }) {
   const doc = useSession((s) => s.doc)!;
   const r = useSession((s) => s.results[i]);
@@ -382,7 +401,7 @@ function RefDetail({ i, onToast, openClaim }: { i: number; onToast: (m: string) 
         <span className="ref-no">[{shortLabel(p.label, i)}]</span>
         <span className={`chip v-${r.verdict}`}>{v.label}</span>
         <span className="eyebrow" style={{ marginLeft: 4 }}>{kindLabel(p.kind)}</span>
-        {doc.refPages?.[i] ? <span className="eyebrow" title="Where this entry starts in the PDF">PDF p. {doc.refPages[i]}</span> : null}
+        <ManuscriptPage page={doc.refPages?.[i]} />
         <span className="conf num">confidence the reference is accurate: {Math.round(r.confidence * 100)}%</span>
       </div>
       <p className="citetext">{p.raw}</p>
@@ -578,23 +597,28 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
   const c = useSession((s) => s.claims[i]);
   const r = useSession((s) => s.results[c.refIndex]);
   const ci = doc.citances[c.citanceId];
+  const manuscriptPage = doc.sentencePages?.[ci.sentenceIndex];
+  const sourceUrl = c.sourceUrl && /^https?:\/\//i.test(c.sourceUrl) ? c.sourceUrl : undefined;
   const lab = c.label ?? (c.status === 'no_source' ? 'none' : null);
   return (
     <>
       <div className="dhead">
         <span className="ref-no">claim → [{shortLabel(doc.references[c.refIndex].label, c.refIndex)}]</span>
-        {lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : <span className="skeleton" />}
+        {lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : c.status === 'done' ? <span className="chip s-none">Evidence only</span> : <span className="skeleton" />}
         <span className="conf">
           <Gauge probs={c.probs} />
         </span>
       </div>
+      <div className="section-h claim-manuscript">
+        <h3>Manuscript claim</h3>
+        <ManuscriptPage page={manuscriptPage} />
+      </div>
       <p className="citetext">{highlight(ci.sentence, ci.marker)}</p>
-      {lab && (
+      {(lab || c.note) && (
         <div className={`callout ${lab === 'supported' ? 'ok' : lab === 'review' ? 'warn' : 'muted'}`}>
-          {SUPPORT[lab].help}
+          {c.note ?? (lab && SUPPORT[lab].help)}
           {c.unrelated && ' The retrieved passages barely touch the topic of this sentence, which can mean the wrong work is cited.'}
           {c.sourceKind === 'abstract' && lab !== 'supported' && ' Only the abstract was available, so the full paper may still contain support.'}
-          {c.note && ` ${c.note}`}
         </div>
       )}
       <div className="section-h">
@@ -611,15 +635,15 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
       </div>
       {c.evidence.length > 0 && (
         <>
-          <div className="section-h">
-            <h3>Most relevant passages</h3>
-            <small>from the {c.sourceKind}, ranked by relevance</small>
+          <div className="section-h passage-heading">
+            <h3>{c.probs ? 'Passages read by the verifier' : 'Retrieved passages'}</h3>
+            {sourceUrl ? <a href={sourceUrl} target="_blank" rel="noreferrer">Open {c.sourceKind} ↗</a> : <small>{c.sourceKind}</small>}
           </div>
           <ol className="ev">
             {c.evidence.map((e, k) => (
               <li key={k} className={k === 0 ? 'top' : ''}>
-                <i>{k + 1}</i>
                 <span className="cite">{markShared(e.text, ci.claim)}</span>
+                {e.page && sourceUrl && <a href={`${sourceUrl}#page=${e.page}`} target="_blank" rel="noreferrer">Page {e.page} ↗</a>}
               </li>
             ))}
           </ol>

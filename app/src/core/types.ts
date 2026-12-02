@@ -19,6 +19,8 @@ export interface ParsedRef {
   authorsText?: string;
   etAl: boolean;
   title?: string;
+  /** The citation format provides an identifier or journal coordinates in place of a title. */
+  titleOmitted?: true;
   venue?: string;
   volume?: string;
   issue?: string;

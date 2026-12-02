@@ -7,6 +7,7 @@
  * Runs on WebGPU when available and falls back to WASM automatically if WebGPU fails at any point.
  */
 import { AutoModelForSequenceClassification, AutoTokenizer, env, pipeline } from '@huggingface/transformers';
+import type { RankedPassage } from './mlClient';
 import { MODELS } from './models';
 
 env.useBrowserCache = true;
@@ -93,6 +94,17 @@ async function verify(pairs: { claim: string; evidence: string }[]): Promise<num
   return res;
 }
 
+async function verifyPassages(claim: string, ranked: RankedPassage[]) {
+  // Keep the highest-ranked whole passages, in source order. The report can then show every passage the verifier read.
+  for (let count = ranked.length; count > 0; count--) {
+    const evidence = ranked.slice(0, count).sort((a, b) => a.position - b.position).map((p) => p.text).join(' ');
+    if (tok.encode(claim, { text_pair: evidence }).length > MODELS.verifier.maxLen) continue;
+    const [probs] = await verify([{ claim, evidence }]);
+    return { probs, count };
+  }
+  return { count: 0 };
+}
+
 // one operation at a time: concurrent GPU runs can fail buffer mapping
 let chain: Promise<unknown> = Promise.resolve();
 function serial<T>(fn: () => Promise<T>): Promise<T> {
@@ -122,6 +134,8 @@ self.onmessage = (ev: MessageEvent) => {
         post({ type: 'result', id: m.id, data: await withFallback(() => embed(m.texts, !!m.query)) });
       } else if (m.type === 'verify') {
         post({ type: 'result', id: m.id, data: await withFallback(() => verify(m.pairs)) });
+      } else if (m.type === 'verifyPassages') {
+        post({ type: 'result', id: m.id, data: await withFallback(() => verifyPassages(m.claim, m.passages)) });
       }
     } catch (e) {
       post({ type: 'error', id: m.id, error: (e as Error).message });
