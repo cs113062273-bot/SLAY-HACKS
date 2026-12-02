@@ -1,0 +1,532 @@
+{
+ "rule": "blind set 5: first recent primary-category arXiv paper per category with a >=10-entry .bbl; two newest PLOS ONE research articles; parser not used in selection",
+ "freezeCommit": "1b2674d9665b1863fd0944650f1c9c0d8f968563",
+ "queriedAt": "2026-12-01T12:06:57.005841+00:00",
+ "picked": [
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.SR",
+   "id": "2611.41878v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.41878v1",
+   "title": "Dynamical Confirmation of the Astrometric Microlensing Mass of the White Dwarf Stein 2051 B",
+   "file": "astro-ph.SR_2611.41878.pdf",
+   "truthRefs": 102,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.IM",
+   "id": "2611.40687v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.40687v1",
+   "title": "Apollo 17 radio measurements test lunar subsurface models for Dark Ages 21-cm experiments",
+   "file": "astro-ph.IM_2611.40687.pdf",
+   "truthRefs": 38,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CE",
+   "id": "2611.41158v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.41158v1",
+   "title": "Understanding traffic flow evolution in mixed autonomy traffic through trajectory-informed, traffic-state-conditioned behavioral parameterization",
+   "file": "cs.CE_2611.41158.pdf",
+   "truthRefs": 86,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CG",
+   "id": "2611.41704v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.41704v1",
+   "title": "What can you draw with one coin? $\\exists\\mathbb{R}$-completeness of Penny-Arrangements",
+   "file": "cs.CG_2611.41704.pdf",
+   "truthRefs": 21,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.AG",
+   "id": "2611.41585v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.41585v1",
+   "title": "Computational Tools for Families of Elliptic Surfaces: N\\&#39;eron-Severi and Mirror Symmetry",
+   "file": "math.AG_2611.41585.pdf",
+   "truthRefs": 30,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.GT",
+   "id": "2611.41471v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.41471v1",
+   "title": "Modular knots obey the Chebotarev law for compact Lie groups",
+   "file": "math.GT_2611.41471.pdf",
+   "truthRefs": 14,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.40167v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.40167v1",
+   "title": "Scalable simulation of strongly interacting trapped ultracold bosons with an exact pair-correlated ansatz",
+   "file": "cond-mat.quant-gas_2611.40167.pdf",
+   "truthRefs": 87,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cond-mat.dis-nn",
+   "id": "2611.38226v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.38226v1",
+   "title": "Interplay between superconductivity and magnetization in strongly coupled disordered SF junctions",
+   "file": "cond-mat.dis-nn_2611.38226.pdf",
+   "truthRefs": 33,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.comp-ph",
+   "id": "2611.41624v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.41624v1",
+   "title": "Drag, lift and torque correlations for monodispersed suspensions of oblate particles in linear shear flow at low Reynolds numbers",
+   "file": "physics.comp-ph_2611.41624.pdf",
+   "truthRefs": 66,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.data-an",
+   "id": "2611.37987v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.37987v1",
+   "title": "Declarative Parameter Management for Automated Beamline Data Analysis: The Spice Concept",
+   "file": "physics.data-an_2611.37987.pdf",
+   "truthRefs": 22,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "q-fin.CP",
+   "id": "2611.32790v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.32790v1",
+   "title": "Delta-Vega Hedging with Deep Reinforcement Learning: From Simulation to Reality",
+   "file": "q-fin.CP_2611.32790.pdf",
+   "truthRefs": 45,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.LO",
+   "id": "2611.37205v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.37205v1",
+   "title": "HOD-supercompactness and the optimality of Woodin&#39;s HOD dichotomy",
+   "file": "math.LO_2611.37205.pdf",
+   "truthRefs": 48,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0361387",
+   "title": "Characterization of a rapid adenine-induced mouse model of chronic kidney disease reveals broad renoprotective effects of Dapagliflozin",
+   "published": "2026-11-30T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0361387.pdf",
+   "truthRefs": 66
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0363654",
+   "title": "Detection of gram-negative bacteria in milk using rapid ELISA testing",
+   "published": "2026-11-30T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0363654.pdf",
+   "truthRefs": 45
+  }
+ ],
+ "skipped": [
+  {
+   "cat": "astro-ph.IM",
+   "id": "2611.41895",
+   "title": "A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2611.41737",
+   "title": "McFACTS: Monte carlo For AGN Channel Testing and Simulation",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2611.41313",
+   "title": "Developments of the EVN to optimize SKA-VLBI and ngVLA synergies",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2606.20366",
+   "title": "Advancing Astrophysics with the SKA II",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2611.41231",
+   "title": "Analytical model of the LSPE-Strip polarimeters",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2611.40690",
+   "title": "Learning physical event representations by incorporating neural fields into autoencoders",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.41782",
+   "title": "SciKGDash: The Human-in-the-Loop Curation Dashboard for the Open Research Knowledge Graph",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.40199",
+   "title": "An ICLR Acceptance Says Less Than It Used To",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.39517",
+   "title": "Does an LLM Need the Citation Sentence? A Field-Ablation Study of Zero- and Few-Shot Citation Intent Classification",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.38953",
+   "title": "Measuring Citations to Predatory Journals at Scale: Lessons from arXiv&#39;s 2025 BibTeX Files",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.38915",
+   "title": "Certification under Cheap Generation: What Journals Certify When GenAI Makes Papers Cheap",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.41401",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.40002",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.39125",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.38957",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.37754",
+   "title": "Testing stemmata against the evidence: Exact optimisation, evidence maps and B\\&#39;edier&#39;s question",
+   "reason": ".bbl has 0 entries"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.37656",
+   "title": "Beyond Silence, Redefining Libraries into Community Hubs: A Comparative Study on Gen Y and Gen Z",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.34300",
+   "title": "Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.34137",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.34131",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.32355",
+   "title": "PublicnEUro: A FAIR and TRUSTworthy infrastructure for controlled access to human neuroimaging data",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.30923",
+   "title": "CHICO: Bridging Sparse Metadata and Multimodal Evidence in Cultural Heritage Collections",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.30189",
+   "title": "Recent Reversal in Single-Authored Papers",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.28338",
+   "title": "MagTrace: Tracing magnetic order through the evolving scientific literature",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.30410",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.DL",
+   "id": "2611.28028",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2611.41257",
+   "title": "Price Discovery around Stock Market Reopenings: Evidence from 24/7 Equity Perpetuals",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2611.41899",
+   "title": "A six-functor formalism for potent D-modules",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2611.41725",
+   "title": "Geometric obstructions to lim Cohen-Macaulay sequences",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2611.41644",
+   "title": "Counting multiplicities in projective varieties over a finite field",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2611.41633",
+   "title": "The Kodaira dimension of modular varieties of tube type",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2611.41615",
+   "title": "Surfaces with canonical hyperplane sections and their moduli spaces",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2611.41693",
+   "title": "The weak secondary property",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.41511",
+   "title": "Solitons and vortices in non-equilibrium photon condensates",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.41088",
+   "title": "Relativistic Corrections to the Thermodynamic Properties of a Bose-Einstein Gas",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.40839",
+   "title": "Experimental Observation of Topological and Non-Topological Bions",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.40666",
+   "title": "Manipulation of Spin-Exchange Interaction Between Ultracold Alkaline-Earth Atoms via Shaking Lattice",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2611.41646",
+   "title": "Local learnable coarsening of unstructured grids",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.35557",
+   "title": "Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.35157",
+   "title": "Multifractal Flexibly Detrended Fluctuation Analysis as Feature Engineering for Attention-Augmented LSTM Commodity Price Forecasting",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.37390",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.37177",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.36234",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41676",
+   "title": "Inverting $\\omega$-model reflection",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41311",
+   "title": "An equational axiomatisation of metrically complete lattice-ordered groups",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41274",
+   "title": "The Reverse Mathematics of Mixed Nash Equilibria in Continuous Games",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41187",
+   "title": "Zariski geometry in topological fields",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41183",
+   "title": "On U-ranks of superstable expansions of finitely generated Abelian groups",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41133",
+   "title": "Superstable graphs of every U-rank",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41073",
+   "title": "Hamid Lessan&#39;s Models of Arithmetic",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.41031",
+   "title": "Automorphism groups of models of set theory",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.40822",
+   "title": "The perfect set property for ordinal-definable sets in single-real extensions",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.39962",
+   "title": "On the theory of separation degrees",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.39493",
+   "title": "Computational Complexity and Bounded Arithmetic over First-Order Structures",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.39319",
+   "title": "The logic of floor division",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.39150",
+   "title": "Base dependence and lowness for Kolmogorov-Loveland randomness",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.38919",
+   "title": "First-order Intuitionistic Multiplicative Linear Logic with Hyperdoctrines and Hilbert&#39;s Epsilon",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.38720",
+   "title": "Cartesian Products in Boolean Set Theory: NEXPTIME-Completeness of Satisfiability",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.38265",
+   "title": "Incompatibility and the existential theory of the $K$-degrees",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.38090",
+   "title": "A topological characterization of universally Baire sets in ZF",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.40502",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.39500",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.38896",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.38698",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.37388",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.37913",
+   "title": "Aboutness without categoricity. On pseudo-minimal and pseudo-intrinsic fixed points",
+   "reason": ".bbl has 3 entries"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2611.37334",
+   "title": "Global $\\Sigma$-separation and fixed-level $\\Pi$-uniformization in forcing extensions of $L$",
+   "reason": "no .bbl"
+  }
+ ],
+ "selectionComplete": true
+}

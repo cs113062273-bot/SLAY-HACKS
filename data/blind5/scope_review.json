@@ -1,0 +1,42 @@
+{
+  "astro-ph.SR_2611.41878.pdf": {
+    "mainEntries": 102,
+    "note": "Physical pp. 10?12. Entries from Addari to Zurlo. Four extracted pieces at original indices 20?23 are above the heading in the right column of p. 10. The p. 11 running header belongs to no entry."
+  },
+  "astro-ph.IM_2611.40687.pdf": {
+    "mainEntries": 38,
+    "note": "Physical pp. 5?6. Numbered [1]?[38], ending before End Matter."
+  },
+  "cs.CE_2611.41158.pdf": {
+    "mainEntries": 86,
+    "note": "Physical pp. 32?34. Chen et al. to Zhou et al. under References."
+  },
+  "cs.CG_2611.41704.pdf": {
+    "mainEntries": 21,
+    "note": "Physical pp. 14–15. References numbered 1–21. The p. 15 running header was attached to reference 11."
+  },
+  "math.AG_2611.41585.pdf": {
+    "mainEntries": 30,
+    "note": "Physical pp. 29?30. [ABE22] through [Tho14]. The department postal address below the list leaked into the final entry."
+  },
+  "math.GT_2611.41471.pdf": {
+    "mainEntries": 14,
+    "note": "Physical pp. 26?27. [AS87] to [Uek26]."
+  },
+  "cond-mat.quant-gas_2611.40167.pdf": {
+    "mainEntries": 87,
+    "note": "Physical pp. 7?9. Numbered [1]?[87]. Supplement starts on physical p. 10."
+  },
+  "cond-mat.dis-nn_2611.38226.pdf": {
+    "mainEntries": 33,
+    "note": "Physical pp. 11–12. Numbered [1]–[33], after the appendices."
+  },
+  "physics.comp-ph_2611.41624.pdf": {
+    "mainEntries": 66,
+    "note": "Physical pp. 16–17. Numbered [1]–[66]."
+  },
+  "physics.data-an_2611.37987.pdf": {
+    "mainEntries": 22,
+    "note": "Physical p. 8. Numbered [1]–[22], ending before Acknowledgments."
+  }
+}

@@ -1,0 +1,194 @@
+## cs.MA_2611.23913.pdf [23] verified
+CITED: [25] M. Rostami, S. Talebi, and S. S. Kia, “Scalar federated learning for linear quadratic regulator,” arXiv preprint arXiv:2604.05088, 2026.
+MATCH: Scalar Federated Learning for Linear Quadratic Regulator | Rostami, Talebi, Kia | 2026 | arXiv | 10.48550/arxiv.2604.05088
+JUDGEMENT: correct — PDF p.16 [25], same author list, title and 2026 arXiv ID. https://arxiv.org/abs/2604.05088
+
+## cs.MA_2611.23913.pdf [21] verified
+CITED: [23] M. Rostami and S. S. Kia, “FedScalar: A Communication efficient Federated Learning,” Oct. 2024. arXiv:2410.02260 [cs].
+MATCH: FedScalar: A Communication efficient Federated Learning | Rostami, Kia | 2024 | arXiv.org | 10.48550/arxiv.2410.02260
+JUDGEMENT: correct — PDF p.16 [23] agrees with the original arXiv v1 title, authors and date. https://arxiv.org/abs/2410.02260v1
+
+## cs.MA_2611.23913.pdf [16] verified
+CITED: [16] K. Yang, T. Jiang, Y. Shi, and Z. Ding, “Federated learning via overthe-air computation,” IEEE Transactions on Wireless Communications, vol. 19, no. 3, pp. 2022-2035, 2020.
+MATCH: Federated Learning via Over-the-Air Computation | Yang, Jiang, Shi, Ding | 2020 | IEEE Transactions on Wireless Communications | 10.1109/twc.2019.2961673
+JUDGEMENT: correct — PDF p.16, Yang et al., IEEE TWC 19(3), 2022–2035, 2020. https://doi.org/10.1109/twc.2019.2961673
+
+## cs.GT_2611.25757.pdf [3] verified
+CITED: [3] U. Bhaskar, L. Fleischer, D. Hoy, and C. Huang. On the uniqueness of equilibrium in atomic splittable routing games. Math. Oper. Res., 40(3):634-654, 2015.
+MATCH: On the Uniqueness of Equilibrium in Atomic Splittable Routing Games | Bhaskar, Fleischer, Hoy, Huang | 2015 | Mathematics of Operations Research | 10.1287/moor.2014.0688
+JUDGEMENT: correct — PDF p.39, Bhaskar et al., Math. Oper. Res. 40(3), 634–654, 2015. https://doi.org/10.1287/moor.2014.0688
+
+## cs.GT_2611.25757.pdf [4] verified
+CITED: [4] U. Bhaskar and P. R. Lolakapuri. Equilibrium computation in atomic splittable routing games. In 26th Annual European Symposium on Algorithms, ESA 2018, August 20-22, 2018, Helsinki, Finland, pages 58:1-58:14, 2018.
+MATCH: Equilibrium Computation in Atomic Splittable Routing Games | Bhaskar, Lolakapuri | 2018 | DROPS (Schloss Dagstuhl – Leibniz Center for Informatics) | 10.4230/lipics.esa.2018.58
+JUDGEMENT: correct — PDF p.39, Bhaskar and Lolakapuri, ESA 2018, article 58. https://doi.org/10.4230/LIPIcs.ESA.2018.58
+
+## cs.GT_2611.25757.pdf [29] verified
+CITED: [29] O. Richman and N. Shimkin. Topological uniqueness of the Nash equilibrium for selfish routing with atomic users. Math. Oper. Res., 32(1):215-232, 2007.
+MATCH: Topological Uniqueness of the Nash Equilibrium for Selfish Routing with Atomic Users | Richman, Shimkin | 2007 | Mathematics of Operations Research | 10.1287/moor.1060.0229
+JUDGEMENT: correct — PDF p.40, Richman and Shimkin, Math. Oper. Res. 32(1), 215–232, 2007. https://doi.org/10.1287/moor.1060.0229
+
+## cs.IT_2611.25968.pdf [6] verified
+CITED: [6] C. Zhang, P. Du, M. Ding, Y. Jing, and Y. Huang, “Joint port selection based channel acquisition for FDD cell-free massive MIMO,” IEEE Trans. Commun., vol. 72, no. 6, pp. 3572-3586, Jun. 2024.
+MATCH: Joint Port Selection Based Channel Acquisition for FDD Cell-Free Massive MIMO | Zhang, Du, Ding, Jing, Huang | 2024 | IEEE Transactions on Communications | 10.1109/tcomm.2024.3356792
+JUDGEMENT: correct — PDF p.5, Zhang et al., IEEE Trans. Commun. 72(6), 3572–3586, 2024. https://doi.org/10.1109/tcomm.2024.3356792
+
+## cs.IT_2611.25968.pdf [8] verified
+CITED: [8] H. Q. Ngo, L.-N. Tran, T. Q. Duong, M. Matthaiou, and E. G. Larsson, “On the total energy efficiency of cell-free massive MIMO,” IEEE Trans. Green Commun. Netw., vol. 2, no. 1, pp. 25-39, Mar. 2018.
+MATCH: On the Total Energy Efficiency of Cell-Free Massive MIMO | Ngo, Tran, Duong, Matthaiou, Larsson | 2018 | IEEE Transactions on Green Communications and Networking | 10.1109/tgcn.2017.2770215
+JUDGEMENT: correct — PDF p.5, Ngo et al., IEEE Trans. Green Commun. Netw. 2(1), 25–39, 2018. https://doi.org/10.1109/tgcn.2017.2770215
+
+## cs.IT_2611.25968.pdf [2] verified
+CITED: [2] T. Han and D. Zhao, “Downlink channel estimation in FDD cell-free massive MIMO,” Phys. Commun., vol. 52, Jun. 2022, art. no. 101614.
+MATCH: Downlink channel estimation in FDD cell-free massive MIMO | Han, Zhao | 2022 | Physical Communication | 10.1016/j.phycom.2022.101614
+JUDGEMENT: correct — PDF p.5, Han and Zhao, Phys. Commun. 52, article 101614, 2022. https://doi.org/10.1016/j.phycom.2022.101614
+
+## cs.GR_2611.20948.pdf [21] verified
+CITED: [21] Behnaz Kavoosighafi, Rafał K Mantiuk, Saghi Hajisharif, Ehsan Miandji, and Jonas Unger. Perceived quality of BRDF models. Computer Graphics Forum (Proc. of EGSR), 2025.
+MATCH: Perceived quality of BRDF models | Kavoosighafi, Mantiuk, Hajisharif, Miandji, Unger | 2025 | Computer Graphics Forum | 10.1111/cgf.70162
+JUDGEMENT: correct — PDF p.9, Kavoosighafi et al., Computer Graphics Forum (EGSR), 2025. https://doi.org/10.1111/cgf.70162
+
+## cs.GR_2611.20948.pdf [36] verified
+CITED: [36] Szymon M. Rusinkiewicz. A new change of variables for efficient BRDF representation. In Eurographics Workshop on Rendering, 1998.
+MATCH: A New Change of Variables for Efficient BRDF Representation | Rusinkiewicz | 1998/2011 | Eurographics | 10.1007/978-3-7091-6453-2_2
+JUDGEMENT: correct — PDF p.10, Rusinkiewicz, Eurographics Workshop on Rendering, 1998. https://doi.org/10.1007/978-3-7091-6453-2_2
+
+## cs.GR_2611.20948.pdf [7] verified
+CITED: [7] Yishun Dou, Zhong Zheng, Qiaoqiao Jin, Bingbing Ni, Yugang Chen, and Junxiang Ke. Real-time neural BRDF with spherically distributed primitives. In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 4337-4346, 2024.
+MATCH: Real-Time Neural BRDF with Spherically Distributed Primitives | Dou, Zheng, Jin, Ni, Chen, Ke | 2024 | 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) | 10.1109/cvpr52733.2024.00415
+JUDGEMENT: correct — PDF p.9, Dou et al., CVPR 2024. https://doi.org/10.1109/cvpr52733.2024.00415
+
+## cond-mat.supr-con_2611.22493.pdf [8] verified_minor
+CITED: [8] R. Richardson and N. Sherman, Nuclear Physics 52, 221 (1964).
+MATCH: Exact eigenstates of the pairing-force Hamiltonian | Richardson, Sherman | 1964 | Nuclear Physics | 10.1016/0029-5582(64)90687-x
+JUDGEMENT: correct — PDF p.6 gives Richardson and Sherman, Nuclear Physics 52, p.221, 1964, which identifies the article. https://doi.org/10.1016/0029-5582(64)90687-X
+
+## cond-mat.supr-con_2611.22493.pdf [2] verified_minor
+CITED: [2] B. F. Bayman, Nuclear Physics 15, 33 (1960).
+MATCH: A derivation of the pairing-correlation method | Bayman | 1960 | Nuclear Physics | 10.1016/0029-5582(60)90279-0
+JUDGEMENT: correct — PDF p.6 gives B. F. Bayman, Nuclear Physics 15, p.33, 1960. https://doi.org/10.1016/0029-5582(60)90279-0
+
+## cond-mat.supr-con_2611.22493.pdf [11] verified_minor
+CITED: [11] G. S. Agarwal, Phys. Rev. A 24, 2889 (1981).
+MATCH: Relation between atomic coherent-state representation, state multipoles, and generalized phase-space distributions | Agarwal | 1981 | Physical Review A | 10.1103/physreva.24.2889
+JUDGEMENT: correct — PDF p.6 gives G. S. Agarwal, Phys. Rev. A 24, p.2889, 1981. https://doi.org/10.1103/PhysRevA.24.2889
+
+## hep-lat_2611.21860.pdf [50] verified_minor
+CITED: [50] J. Wang and Y.-Z. You, Symmetry 14, 1475 (2022), arXiv:2204.14271.
+MATCH: Symmetric Mass Generation | Wang, You | 2022 | Symmetry | 10.3390/sym14071475
+JUDGEMENT: correct — PDF p.14 gives Wang and You, Symmetry 14, article 1475 (2022), arXiv:2204.14271. https://doi.org/10.3390/sym14071475
+
+## hep-lat_2611.21860.pdf [48] verified_minor
+CITED: [48] S. Catterall, JHEP 01, 121 (2016), arXiv:1510.04153.
+MATCH: Fermion mass without symmetry breaking | Catterall | 2015/2016 | JHEP | 10.1007/jhep01(2016)121
+JUDGEMENT: correct — PDF p.14 gives Catterall, JHEP 01, article 121 (2016), arXiv:1510.04153. https://arxiv.org/abs/1510.04153
+
+## hep-lat_2611.21860.pdf [3] verified_minor
+CITED: [3] T. Banks, Y. Dothan, and D. Horn, Phys. Lett. B 117, 413 (1982).
+MATCH: Geometric fermions | Banks, Dothan, Horn | 1982 | Physics Letters B | 10.1016/0370-2693(82)90571-8
+JUDGEMENT: correct — PDF p.13 gives Banks, Dothan and Horn, Phys. Lett. B 117, p.413 (1982). https://doi.org/10.1016/0370-2693(82)90571-8
+
+## nucl-ex_2611.20189.pdf [3] verified
+CITED: [3] Aoki, Y., Endrodi, G., Fodor, Z., Katz, S.D., Szabo, K.K.: The Order of the quantum chromodynamics transition predicted by the standard model of particle physics. Nature 443, 675-678 (2006) https://doi.org/ 10.1038/nature05120 arXiv:hep-lat/0611014
+MATCH: The Order of the quantum chromodynamics transition predicted by the standard model of particle physics | Aoki, Endrodi, Fodor, Katz, Szabo | 2006 | Nature | 10.1038/nature05120
+JUDGEMENT: correct — PDF p.9 gives Aoki et al., Nature 443, 675–678, 2006. Publisher confirms the printed DOI without the line break. https://doi.org/10.1038/nature05120
+
+## nucl-ex_2611.20189.pdf [16] verified
+CITED: [16] Bzdak, A., Koch, V., Skokov, V.: Baryon number conservation and the cumulants of the net proton distribution. Phys. Rev. C 87(1), 014901 (2013) https://doi.org/10. 1103/PhysRevC.87.014901 arXiv:1203.4529 [hep-ph]
+MATCH: Baryon number conservation and the cumulants of the net proton distribution | Bzdak, Koch, Skokov | 2012/2013 | Phys. Rev. C | 10.1103/physrevc.87.014901
+JUDGEMENT: correct — PDF p.10 gives Bzdak, Koch and Skokov, Phys. Rev. C 87(1), 014901 (2013). https://doi.org/10.1103/PhysRevC.87.014901
+
+## nucl-ex_2611.20189.pdf [26] verified
+CITED: [26] Luo, X., Xu, J., Mohanty, B., Xu, N.: Volume fluctuation and auto-correlation effects in the moment analysis of net-proton multiplicity distributions in heavy-ion collisions. J. Phys. G 40, 105104 (2013) https: //doi.org/10.1088/0954-3899/40/10/105104 arXiv:1302.2332 [nucl-ex]
+MATCH: Volume fluctuation and auto-correlation effects in the moment analysis of net-proton multiplicity distributions in heavy-ion collisions | Luo, Xu, Mohanty, Xu | 2013 | Journal of Physics G: Nuclear and Particle Physics | 10.1088/0954-3899/40/10/105104
+JUDGEMENT: correct — PDF p.10 gives Luo et al., J. Phys. G 40, article 105104 (2013). https://doi.org/10.1088/0954-3899/40/10/105104
+
+## math.DS_2611.26566.pdf [5] verified
+CITED: [CFL16] Jifeng Chu, Zhaosheng Feng, and Ming Li. Periodic shadowing of vector fields. Discrete & Continuous Dynamical Systems, 36(7):3623-3638, 2016.
+MATCH: Periodic shadowing of vector fields | Chu, Feng, Li | 2016 | Discrete and Continuous Dynamical Systems | 10.3934/dcds.2016.36.3623
+JUDGEMENT: correct — PDF p.12 gives Chu, Li and Feng, DCDS 36, 3623–3643 (2016). https://doi.org/10.3934/dcds.2016.36.3623
+
+## math.DS_2611.26566.pdf [11] verified_minor
+CITED: [Lee09] Keonhee Lee. Continuous inverse shadowing and hyperbolicity. Bulletin of the Australian Mathematical Society, 79(2):315-323, 2009.
+MATCH: Continuous inverse shadowing and hyperbolicity | Lee | 2003/2009 | Bulletin of the Australian Mathematical Society | 10.1017/s0004972700033487
+JUDGEMENT: correct — PDF p.12 gives Lee, Bull. Aust. Math. Soc. 79(2), 315–323 (2009). https://doi.org/10.1017/S0004972700033487
+
+## math.DS_2611.26566.pdf [8] verified
+CITED: [GM20] C. Good and J. Meddaugh. Shifts of finite type as fundamental objects in the theory of shadowing. Invent. math., 220:715-736, 2020.
+MATCH: Shifts of finite type as fundamental objects in the theory of shadowing | Good, Meddaugh | 2019/2020 | Inventiones mathematicae | 10.1007/s00222-019-00936-8
+JUDGEMENT: correct — PDF p.12 gives Good and Meddaugh, Invent. math. 220, 715–736, 2020 issue. https://doi.org/10.1007/s00222-019-00936-8
+
+## q-bio.MN_2611.18062.pdf [1] verified_minor
+CITED: [1] U. Alon, Nat. Rev. Genet. 8, 450 (2007).
+MATCH: Network motifs: theory and experimental approaches | Alon | 2007 | Nature Reviews Genetics | 10.1038/nrg2102
+JUDGEMENT: correct — PDF p.5 gives Alon, Nat. Rev. Genet. 8, p.450, 2007. https://doi.org/10.1038/nrg2102
+
+## q-bio.MN_2611.18062.pdf [16] verified_minor
+CITED: [16] N. Kumar, K. Zarringhalam, and R. V. Kulkarni, Biophys. J. 114, 2530 (2018).
+MATCH: Stochastic Modeling of Gene Regulation by Noncoding Small RNAs in the Strong Interaction Limit | Kumar, Zarringhalam, Kulkarni | 2018 | Biophysical Journal | 10.1016/j.bpj.2018.04.044
+JUDGEMENT: correct — PDF p.5 gives Kumar, Zarringhalam and Kulkarni, Biophys. J. 114, p.2530 (2018). https://doi.org/10.1016/j.bpj.2018.04.044
+
+## q-bio.MN_2611.18062.pdf [37] verified_minor
+CITED: [38] G. Lahav, N. Rosenfeld, A. Sigal, N. Geva-Zatorsky, A. J. Levine, M. B. Elowitz, and U. Alon, Nat. Genet. 36, 147 (2004).
+MATCH: Dynamics of the p53-Mdm2 feedback loop in individual cells | Lahav, Rosenfeld, Sigal, Geva-Zatorsky, Levine, Elowitz, Alon | 2004 | Nature Genetics | 10.1038/ng1293
+JUDGEMENT: correct — PDF p.6 [38] gives Lahav et al., Nat. Genet. 36, p.147 (2004). https://doi.org/10.1038/ng1293
+
+## physics.med-ph_2611.18301.pdf [46] verified
+CITED: 46. Zbontar J, Knoll F, Sriram A, et al. fastMRI: An open dataset and benchmarks for accelerated MRI. arXiv preprint arXiv:1811.08839. 2018.
+MATCH: fastMRI: An Open Dataset and Benchmarks for Accelerated MRI | Zbontar, Knoll, Sriram, Murrell, Huang, Muckley, Defazio, Stern, Johnson, Bruno, Parente, Geras, Katsnelson, Chandarana, Zhang, Drozdzal, Romero, Rabbat, Vincent, Yakubova, Pinkerton, Wang, Owens, Zitnick, Recht, Sodickson, Lui | 2018 | arXiv | 10.48550/arxiv.1811.08839
+JUDGEMENT: correct — PDF p.14 gives Zbontar et al., fastMRI, arXiv:1811.08839 (2018). https://arxiv.org/abs/1811.08839
+
+## physics.med-ph_2611.18301.pdf [30] verified
+CITED: 30. Dawood P, Breuer F, Gram M, et al. Image space formalism of convolutional neural networks for k-space interpolation. Magnetic Resonance in Medicine. 2025. doi: https://doi.org/10.1002/mrm.70002
+MATCH: Image space formalism of convolutional neural networks for k‐space interpolation | Dawood, Breuer, Gram, Homolya, Jakob, Zaiss, Blaimer | 2025 | Magnetic Resonance in Medicine | 10.1002/mrm.70002
+JUDGEMENT: correct — PDF p.14 links Dawood et al. to the matching article and DOI. https://doi.org/10.1002/mrm.70002
+
+## physics.med-ph_2611.18301.pdf [53] verified
+CITED: 53. Lian Y, Jiang Y, Guo H. Adaptive regularization weight selection for compressed sensing MRI reconstruction. Magnetic Resonance Imaging. 2025:110579.
+MATCH: Adaptive regularization weight selection for compressed sensing MRI reconstruction | Lian, Jiang, Guo | 2026 | Magnetic Resonance Imaging | 10.1016/j.mri.2025.110579
+JUDGEMENT: correct — PDF p.14 cites Lian, Jiang and Guo, Magn. Reson. Imaging, article 110579 (2025). https://doi.org/10.1016/j.mri.2025.110579
+
+## physics.app-ph_2611.18953.pdf [12] verified
+CITED: [12] J. Luo, S. Xi, and P. Liu, “Frequency-Selective Absorptive Limiter Using Intensity High-Pass Devices,” in 2026 International Conference on Microwave and Millimeter Wave Technology (ICMMT), May 2026, pp. 1-3, DOI: 10.1109/ICMMT69626.2026.11678514. [Online]. Available: https://ieeexplore.ieee.org/document/11678514
+MATCH: Frequency-Selective Absorptive Limiter Using Intensity High-Pass Devices | Luo, Xi, Liu | 2026 | 2026 International Conference on Microwave and Millimeter Wave Technology (ICMMT) | 10.1109/icmmt69626.2026.11678514
+JUDGEMENT: correct within sampled supplement — PDF p.25 [12], Luo, Xi and Liu, ICMMT 2026, pp.1–3. https://doi.org/10.1109/ICMMT69626.2026.11678514
+
+## physics.app-ph_2611.18953.pdf [13] verified
+CITED: [13] W. Yang, M. Abu Khater, E. J. Naglich et al., “Frequency-Selective Limiters Using Triple-Mode Filters,” IEEE Access, vol. 8, pp. 114 854-114 863, 2020, DOI: 10.1109/ACCESS.2020.3003948. [Online]. Available: https://ieeexplore.ieee.org/document/9121994/
+MATCH: Frequency-Selective Limiters Using Triple-Mode Filters | Yang, Abu Khater, Naglich, Psychogiou, Peroulis | 2020 | IEEE Access | 10.1109/access.2020.3003948
+JUDGEMENT: correct within sampled supplement — PDF p.25 [13], Yang et al., IEEE Access 8, 114854–114863 (2020). https://doi.org/10.1109/ACCESS.2020.3003948
+
+## physics.app-ph_2611.18953.pdf [2] verified
+CITED: [2] C. Devitt, S. Tiwari, B. Zivasatienraj et al., “Spin-wave band-pass filters for 6G communication,” Nature, vol. 650, no. 8102, pp. 599-605, Feb. 2026, DOI: 10.1038/s41586-025-10057-3. [Online]. Available: https://www.nature.com/articles/s41586-025-10057-3
+MATCH: Spin-wave band-pass filters for 6G communication | Devitt, Tiwari, Zivasatienraj, Bhave | 2026 | Nature | 10.1038/s41586-025-10057-3
+JUDGEMENT: correct within sampled supplement — PDF p.24 [2], Devitt et al., Nature 650, 599–605 (2026). https://doi.org/10.1038/s41586-025-10057-3
+
+## plos_10_1371_journal_pone_0363369.pdf [20] verified
+CITED: 20. Needham L, Evans M, Cosker DP, Wade L, McGuigan PM, Bilzon JL, et al. The accuracy of several pose estimation methods for 3D joint centre localisation. Sci Rep. 2021;11(1):20673. https://doi.org/10.1038/s41598-021-00212-x PMID: 34667207
+MATCH: The accuracy of several pose estimation methods for 3D joint centre localisation | Needham, Evans, Cosker, Wade, McGuigan, Bilzon, Colyer | 2021 | Scientific Reports | 10.1038/s41598-021-00212-x
+JUDGEMENT: correct — PDF p.18 gives Needham et al., Sci Rep 11, article 20673 (2021) and the same DOI. https://doi.org/10.1038/s41598-021-00212-x
+
+## plos_10_1371_journal_pone_0363369.pdf [5] verified
+CITED: 5. Whittle MW. Clinical gait analysis: A review. Hum Mov Sci. 1996;15(3):369-87. https://doi.org/10.1016/0167-9457(96)00006-1
+MATCH: Clinical gait analysis: A review | Whittle | 1996 | Human Movement Science | 10.1016/0167-9457(96)00006-1
+JUDGEMENT: correct — PDF p.18 gives Whittle, Hum Mov Sci 15(3), 369–387 (1996), with the publisher DOI. https://doi.org/10.1016/0167-9457(96)00006-1
+
+## plos_10_1371_journal_pone_0363369.pdf [17] verified
+CITED: 17. Schoenwether B, Ripic Z, Nienhuis M, Signorile JF, Best TM, Eltoukhy M. Reliability of artificial intelligence-driven markerless motion capture in gait analyses of healthy adults. PLoS One. 2025;20(1):e0316119. https://doi.org/10.1371/journal.pone.0316119 PMID: 39841651
+MATCH: Reliability of artificial intelligence-driven markerless motion capture in gait analyses of healthy adults | Schoenwether, Ripic, Nienhuis, Signorile, Best, Eltoukhy | 2025 | PLOS ONE | 10.1371/journal.pone.0316119
+JUDGEMENT: correct — PDF p.18 gives Schoenwether et al., PLOS ONE 20(1), e0316119 (2025). https://doi.org/10.1371/journal.pone.0316119
+
+## plos_10_1371_journal_pone_0359139.pdf [25] verified
+CITED: 25. Nantale PA, Namatovu JF, Besigye I, Mbalinda SN, Katabira E. Knowledge and factors associated with low level of awareness of cardiovascular disease risk factors among adult diabetics attending Tororo General Hospital: a cross-sectional study. PAMJ Clin Med. 2025;19:10. https://doi. org/10.11604/pamj-cm.2025.19.10.44468 PMID: 42836129
+MATCH: Knowledge and factors associated with low level of awareness of cardiovascular disease risk factors among adult diabetics attending Tororo General Hospital: a cross-sectional study | Nantale, Namatovu, Besigye, Mbalinda, Katabira | 2025 | PAMJ Clinical Medicine | 10.11604/pamj-cm.2025.19.10.44468
+JUDGEMENT: correct — PDF p.20 cites Nantale et al., PAMJ Clin Med 19, article 10 (2025). https://doi.org/10.11604/pamj-cm.2025.19.10.44468
+
+## plos_10_1371_journal_pone_0359139.pdf [53] verified_minor
+CITED: 53. Holmager TLF, Meyrowitsch DW, Bahendeka S, Nielsen J. Food intake and cardiometabolic risk factors in rural Uganda. Arch Public Health. 2021;79(1):24. https://doi.org/10.1186/s13690-021-00547-x PMID: 33632319
+MATCH: Food intake and cardiometabolic risk factors in rural Uganda | Holmager, Meyrowitsch, Bahendeka, Nielsen | 2021 | Archives of Public Health | 10.1186/s13690-021-00547-x
+JUDGEMENT: correct — PDF p.21 cites Holmager et al., Arch Public Health 79, article 24 (2021). https://doi.org/10.1186/s13690-021-00547-x
+
+## plos_10_1371_journal_pone_0359139.pdf [55] verified
+CITED: 55. Tseng T-S, Lin W-T, Gonzalez GV, Kao Y-H, Chen L-S, Lin H-Y. Sugar intake from sweetened beverages and diabetes: A narrative review. World J Diabetes. 2021;12(9):1530-8. https://doi.org/10.4239/wjd.v12.i9.1530 PMID: 34630905 21 / 22
+MATCH: Sugar intake from sweetened beverages and diabetes: A narrative review | Tseng, Lin, Gonzalez, Kao, Chen, Lin | 2021 | World Journal of Diabetes | 10.4239/wjd.v12.i9.1530
+JUDGEMENT: correct — PDF p.21 cites Tseng et al., World J Diabetes 12(9), 1530–1538 (2021). https://doi.org/10.4239/wjd.v12.i9.1530

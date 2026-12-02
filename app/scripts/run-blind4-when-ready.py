@@ -1,4 +1,4 @@
-"""One local background continuation: wait for the free OpenAlex reset, then run the frozen audit once.
+"""Wait for the free OpenAlex reset, then run the selected frozen audit once (BLIND_SET=4, 5 or 6).
 
 Run inside the detached freeze worktree after selection. Does not schedule a system task or buy quota.
 Progress/headers go to stdout; the machine must stay awake. Existing results/lock are never overwritten.
@@ -14,7 +14,10 @@ import urllib.error
 import urllib.request
 
 APP = Path(__file__).resolve().parents[1]
-DATA = APP.parent / 'data' / 'blind4'
+SET = os.environ.get('BLIND_SET', '4')
+if SET not in ('4', '5', '6'):
+    raise RuntimeError('This runner supports blind sets 4–6')
+DATA = Path(os.environ.get('VERACITE_DATA_ROOT', str(APP.parent / 'data'))) / f'blind{SET}'
 
 
 def log(message):
@@ -46,7 +49,9 @@ while time.time() < deadline:
     log(json.dumps({'openalexStatus': status, 'headers': headers}))
     with (DATA / 'allowance.jsonl').open('a', encoding='utf-8') as output:
         output.write(json.dumps({'at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'status': status, 'headers': headers}) + '\n')
-    if status == 200 and float(headers.get('x-ratelimit-remaining-usd', '0')) > 0:
+    remaining = float(headers.get('x-ratelimit-remaining-usd', '0'))
+    prepaid = float(headers.get('x-ratelimit-prepaid-remaining-usd', '0'))
+    if status == 200 and prepaid == 0 and (remaining > 0 if SET == '4' else remaining >= .09):
         ready = True
         break
     delay = min(12 * 3600, max(60, int(headers.get('x-ratelimit-reset', '600')) + 10)) if status == 429 else 600
@@ -58,8 +63,8 @@ while time.time() < deadline:
 
 if not ready:
     raise RuntimeError('No free allowance within 20 hours; no audit was started')
-env = {**os.environ, 'BLIND_SET': '4'}
-log('Starting one frozen blind4 run, empty cache, no API keys')
+env = {**os.environ, 'BLIND_SET': SET}
+log(f'Starting one frozen blind{SET} run, empty cache, no API keys')
 result = subprocess.run([shutil.which('node'), str(APP / 'node_modules/tsx/dist/cli.mjs'), 'scripts/blind-test.ts'], cwd=APP, env=env)
 log(f'Audit exited {result.returncode}; manual flag, miss and field reviews still required')
 raise SystemExit(result.returncode)

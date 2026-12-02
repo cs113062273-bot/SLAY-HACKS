@@ -1,0 +1,606 @@
+{
+ "rule": "blind set 6: first recent primary-category arXiv paper per category with a >=10-entry .bbl; two newest PLOS ONE research articles; parser not used in selection",
+ "freezeCommit": "0fd0b96311239884720a8535326b715526a6ed91",
+ "queriedAt": "2026-12-02T08:44:40.150182+00:00",
+ "picked": [
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.SR",
+   "id": "2612.02226v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.02226v1",
+   "title": "Long secondary period of red supergiant Antares explained by a close interacting companion",
+   "file": "astro-ph.SR_2612.02226.pdf",
+   "truthRefs": 45,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.IM",
+   "id": "2612.00650v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.00650v1",
+   "title": "Thousandfold Faster Searches via Screened Multiplicative Matched Filtering",
+   "file": "astro-ph.IM_2612.00650.pdf",
+   "truthRefs": 81,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.GA",
+   "id": "2612.02341v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.02341v1",
+   "title": "The merger mass ratio shapes the local radial velocity distributions of accreted stars and dark matter",
+   "file": "astro-ph.GA_2612.02341.pdf",
+   "truthRefs": 64,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CE",
+   "id": "2612.00459v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.00459v1",
+   "title": "Random forest-guided trust-region Bayesian optimisation for constrained structural design in mixed-variable, conditional design spaces",
+   "file": "cs.CE_2612.00459.pdf",
+   "truthRefs": 63,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CG",
+   "id": "2612.02301v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.02301v1",
+   "title": "Approximating the Geometric Graph Distance: A Metric Relaxation, an Approximation Scheme, and Hardness",
+   "file": "cs.CG_2612.02301.pdf",
+   "truthRefs": 45,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.LG",
+   "id": "2612.02448v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.02448v1",
+   "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+   "file": "cs.LG_2612.02448.pdf",
+   "truthRefs": 48,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.AG",
+   "id": "2612.02343v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.02343v1",
+   "title": "The asymptotic slopes of $\\bar{M}_g$ and $\\bar{A}_g$",
+   "file": "math.AG_2612.02343.pdf",
+   "truthRefs": 23,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.GT",
+   "id": "2612.00396v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.00396v1",
+   "title": "Convex co-compact hyperbolic manifolds are determined by the induced metric on the boundary of their convex core",
+   "file": "math.GT_2612.00396.pdf",
+   "truthRefs": 53,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.39385v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.39385v1",
+   "title": "Exploring anomalous Floquet-Anderson insulators with ultracold atoms in optical lattices",
+   "file": "cond-mat.quant-gas_2611.39385.pdf",
+   "truthRefs": 93,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.data-an",
+   "id": "2611.34998v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.34998v1",
+   "title": "fdvar: Automated parallel-in-time 4DVar data assimilation for any PDE using Firedrake",
+   "file": "physics.data-an_2611.34998.pdf",
+   "truthRefs": 50,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.comp-ph",
+   "id": "2611.41464v1",
+   "pdfUrl": "https://arxiv.org/pdf/2611.41464v1",
+   "title": "AI-Q: Quadrature by Learned Reconstruction for the Material Point Method",
+   "file": "physics.comp-ph_2611.41464.pdf",
+   "truthRefs": 44,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.CO",
+   "id": "2612.02202v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.02202v1",
+   "title": "A self-consistent interacting dark sector model",
+   "file": "astro-ph.CO_2612.02202.pdf",
+   "truthRefs": 30,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0360927",
+   "title": "Risk and protective factors of substance use among Malaysian males aged 15–40: A socio-psychiatric epidemiological study",
+   "published": "2026-12-01T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0360927.pdf",
+   "truthRefs": 115
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0363362",
+   "title": "Curcumin attenuates inflammation and apoptosis in sepsis-induced liver injury: Insights into PI3K/Akt signaling from network pharmacology and experimental validation",
+   "published": "2026-12-01T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0363362.pdf",
+   "truthRefs": 32
+  }
+ ],
+ "skipped": [
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.02390",
+   "title": "The Solar Neighborhood LVII: The RKSTAR Catalog of the Nearest 4466 K Dwarf Systems and 1076 of Their Wide Companions",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.02305",
+   "title": "TauFOS: Faint Object Spectrograph for the 2-Meter Alfred Jensch Telescope in Tautenburg, Germany",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.02121",
+   "title": "Phase sensing with the modified Mach-Zehnder Nuller",
+   "reason": ".bbl has 8 entries"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.01553",
+   "title": "Dark Sands, Clear Skies: A Satellite-Based Search for Optical Observatory Sites across the Arabian Gulf States",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.01348",
+   "title": "gwmock: A composable Python ecosystem for gravitational-wave mock data challenges",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.00826",
+   "title": "A lead-glass MURA coded aperture: fabrication quality evaluation and imaging performance analysis",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.00734",
+   "title": "Modeling JWST NIRCam Imaging Completeness for SKYSURF-IR",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.01758",
+   "title": "Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.01749",
+   "title": "A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.01331",
+   "title": "Probabilistic Identification of Full-Scale Post-Tensioned Concrete Beams from Laboratory and Outdoor Load Tests",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.01126",
+   "title": "Benchmarking LLM Trading Agents on Multimodal Financial Data",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.02420",
+   "title": "Invariance of log pluricanonical jump loci in families of compact K\\&#34;ahler manifolds",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.02411",
+   "title": "$p$-adic Hodge theory of de Rham local systems, II: semistable reduction theorem and monodromy",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.02361",
+   "title": "On flexibility and Makar-Limanov invariant of fiber product",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.02401",
+   "title": "Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.02288",
+   "title": "Face-Constraint Independence, a Hall Criterion, and the Combinatorial Immersion C_{g-1} -&gt; C_g for Hyperelliptic Surfaces of Arbitrary Genus",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2611.18684",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2611.29848",
+   "title": "Circle-Pattern Linear Systems for the Twenty Trivalent Delaunay Types of a Genus-Two Surface: Rank, Feasibility and Polytope Dimension",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.02280",
+   "title": "Blanchfield pairings from the Burau representation and the topological slice genus of positive 3-braid knots",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.02272",
+   "title": "The geometry and topology of 3-periodic tangles: construction, enumeration and analysis",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.02249",
+   "title": "$y$-ified Khovanov homology, Koszul duality, and knot concordance",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.02181",
+   "title": "Raccoon diagrams for knots and links",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.01997",
+   "title": "On the kernels of mapping class group representations of dimension at most $g (g-1)$",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.01615",
+   "title": "S-Equivalent Seifert Forms with No Common Knot",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.01366",
+   "title": "On the existence of Lefschetz open book decompositions of 4-manifolds",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.01236",
+   "title": "Extending Diffeomorphisms of Projective Hypersurfaces",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.00914",
+   "title": "The inner group order annihilates torsion in the rack homology of a finite connected quandle",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.00596",
+   "title": "Three-manifold groups, perfect kernels and Whitehead&#39;s asphericity question",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.00582",
+   "title": "Burnside identities in involutory quandles and group cores",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.00580",
+   "title": "Diffeomorphisms between Horikawa surfaces on the Noether line",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.02049",
+   "title": "Frustration-induced liquefaction in dipolar lattice gases",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.01370",
+   "title": "Scatterings of ultracold atoms in mixed dimensions",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.02278",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.02109",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.01486",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.01260",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.41511",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.41088",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.40839",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.40666",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.40167",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2611.39924",
+   "title": "Escape of ultracold atoms from unconventional quasienergy bands",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.02009",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.01539",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.00650",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.37987",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.41547",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.41350",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.41247",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.40690",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.40228",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.40166",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.40084",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.38198",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2611.38127",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.01754",
+   "title": "Self-consistent calculation of exciton binding energy and radiative decay time in CdSe/ZnTe type-II core/shell quantum dots",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.00668",
+   "title": "Reconstruction versus Neighborhood Preservation in Learning Collective Variables from Imbalanced Atomistic Ensembles",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.00642",
+   "title": "Agentic Orchestration of Hybrid Physics-Machine Learning Solvers for Periodic Wake Flows",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.02124",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.02037",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.02030",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.01844",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.01661",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.01441",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.01303",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.01243",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.00576",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.00567",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.00512",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.00444",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2611.41646",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2611.41624",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2611.41544",
+   "title": "Performance-portable spectral difference simulation of multi-species reacting flows on CPUs and GPUs",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.35557",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.35157",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.37390",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.37177",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.36234",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.32790",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2611.31626",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.02418",
+   "title": "The Kelpie groupfinder: Algorithm and application to GAMA",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.02407",
+   "title": "An emulator-based halo model for galaxy assembly bias",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.02330",
+   "title": "21 cm Signatures of Mass-varying Dark Matter",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.02256",
+   "title": "Galactic sources of millimeter emission: opportunities for wide-field surveys",
+   "reason": "no .bbl"
+  }
+ ],
+ "selectionComplete": true
+}

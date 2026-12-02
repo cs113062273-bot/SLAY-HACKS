@@ -1,0 +1,2484 @@
+[
+  {
+    "file": "astro-ph.SR_2611.41878.pdf",
+    "parsed": {
+      "raw": "Shakht, N. A., & Romanenko, L. G. 2013, Odessa Astronomical Publications, 26, 109",
+      "clean": "Shakht, N. A., & Romanenko, L. G. 2013, Odessa Astronomical Publications, 26, 109",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Shakht",
+          "given": "N. A."
+        },
+        {
+          "family": "Romanenko",
+          "given": "L. G"
+        }
+      ],
+      "authorsText": "Shakht, N. A., & Romanenko, L. G",
+      "etAl": false,
+      "title": "Odessa Astronomical Publications",
+      "venue": "26",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 90,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2611.41878.pdf",
+    "parsed": {
+      "raw": "Zechmeister, M., Reiners, A., Amado, P. J., et al. 2018, A&A, 609, A12, doi: 10.1051/0004-6361/201731483",
+      "clean": "Zechmeister, M., Reiners, A., Amado, P. J., et al. 2018, A&A, 609, A12,",
+      "dois": [
+        "10.1051/0004-6361/201731483"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2018,
+      "years": [
+        2018
+      ],
+      "authors": [
+        {
+          "family": "Zechmeister",
+          "given": "M."
+        },
+        {
+          "family": "Reiners",
+          "given": "A."
+        },
+        {
+          "family": "Amado",
+          "given": "P. J"
+        }
+      ],
+      "authorsText": "Zechmeister, M., Reiners, A., Amado, P. J., et al",
+      "etAl": true,
+      "venue": "609, A12",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 104,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2611.41878.pdf",
+    "parsed": {
+      "raw": "Stefansson, G., Cañas, C., Wisniewski, J., et al. 2020, AJ, 159, 100, doi: 10.3847/1538-3881/ab5f15",
+      "clean": "Stefansson, G., Cañas, C., Wisniewski, J., et al. 2020, AJ, 159, 100,",
+      "dois": [
+        "10.3847/1538-3881/ab5f15"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Stefansson",
+          "given": "G."
+        },
+        {
+          "family": "Cañas",
+          "given": "C."
+        },
+        {
+          "family": "Wisniewski",
+          "given": "J"
+        }
+      ],
+      "authorsText": "Stefansson, G., Cañas, C., Wisniewski, J., et al",
+      "etAl": true,
+      "venue": "159",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 92,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2611.41878.pdf",
+    "parsed": {
+      "raw": "Ramsey, L. W., Adams, M. T., Barnes, T. G., et al. 1998, in Society of Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 3352, Advanced Technology Optical/IR Telescopes VI, ed. L. M. Stepp, 34-42, doi: 10.1117/12.319287",
+      "clean": "Ramsey, L. W., Adams, M. T., Barnes, T. G., et al. 1998, in Society of Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 3352, Advanced Technology Optical/IR Telescopes VI, ed. L. M. Stepp, 34-42,",
+      "dois": [
+        "10.1117/12.319287"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1998,
+      "years": [
+        1998
+      ],
+      "authors": [
+        {
+          "family": "Ramsey",
+          "given": "L. W."
+        },
+        {
+          "family": "Adams",
+          "given": "M. T."
+        },
+        {
+          "family": "Barnes",
+          "given": "T. G"
+        }
+      ],
+      "authorsText": "Ramsey, L. W., Adams, M. T., Barnes, T. G., et al",
+      "etAl": true,
+      "title": "Society of Photo-Optical Instrumentation Engineers (SPIE) Conference Series",
+      "venue": "Vol. 3352, Advanced Technology Optical/IR Telescopes VI, ed. L. M. Stepp",
+      "pages": "34-42",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 84,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2611.41878.pdf",
+    "parsed": {
+      "raw": "Zurlo, A., Gratton, R., Mesa, D., et al. 2018, MNRAS, 480, 236, doi: 10.1093/mnras/sty1805",
+      "clean": "Zurlo, A., Gratton, R., Mesa, D., et al. 2018, MNRAS, 480, 236,",
+      "dois": [
+        "10.1093/mnras/sty1805"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2018,
+      "years": [
+        2018
+      ],
+      "authors": [
+        {
+          "family": "Zurlo",
+          "given": "A."
+        },
+        {
+          "family": "Gratton",
+          "given": "R."
+        },
+        {
+          "family": "Mesa",
+          "given": "D"
+        }
+      ],
+      "authorsText": "Zurlo, A., Gratton, R., Mesa, D., et al",
+      "etAl": true,
+      "title": "MNRAS",
+      "venue": "480",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 106,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2611.40687.pdf",
+    "parsed": {
+      "raw": "[15] G. Simmons, Surface electrical properties experiment, Technical Report CSR-TR-74-1 (Center for Space Research, Massachusetts Institute of Technology, 1974) NASA-CR-141724.",
+      "clean": "G. Simmons, Surface electrical properties experiment, Technical Report CSR-TR-74-1 (Center for Space Research, Massachusetts Institute of Technology, 1974) NASA-CR-141724.",
+      "label": "15",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1974,
+      "years": [
+        1974
+      ],
+      "authors": [
+        {
+          "family": "Simmons",
+          "given": "G."
+        }
+      ],
+      "authorsText": "G. Simmons",
+      "etAl": false,
+      "title": "Surface electrical properties experiment",
+      "venue": "Technical Report CSR-TR-74-1 (Center for Space Research, Massachusetts Institute of Technology",
+      "kind": "report",
+      "placeholders": []
+    },
+    "n": 15,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2611.40687.pdf",
+    "parsed": {
+      "raw": "[33] T. B. A. Senior and J. L. Volakis, Approximate Boundary Conditions in Electromagnetics (IEE, London, 1995).",
+      "clean": "T. B. A. Senior and J. L. Volakis, Approximate Boundary Conditions in Electromagnetics (IEE, London, 1995).",
+      "label": "33",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1995,
+      "years": [
+        1995
+      ],
+      "authors": [
+        {
+          "family": "Senior",
+          "given": "T. B. A."
+        },
+        {
+          "family": "Volakis",
+          "given": "J. L."
+        }
+      ],
+      "authorsText": "T. B. A. Senior and J. L. Volakis",
+      "etAl": false,
+      "title": "Approximate Boundary Conditions in Electromagnetics (IEE",
+      "venue": "London",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 33,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2611.40687.pdf",
+    "parsed": {
+      "raw": "[26] C. J. Geyer, Practical Markov chain Monte Carlo, Stat. Sci. 7, 473 (1992).",
+      "clean": "C. J. Geyer, Practical Markov chain Monte Carlo, Stat. Sci. 7, 473 (1992).",
+      "label": "26",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1992,
+      "years": [
+        1992
+      ],
+      "authors": [
+        {
+          "family": "Geyer",
+          "given": "C. J."
+        }
+      ],
+      "authorsText": "C. J. Geyer",
+      "etAl": false,
+      "title": "Practical Markov chain Monte Carlo",
+      "venue": "Stat. Sci. 7",
+      "volume": "473",
+      "issue": "1992",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 26,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2611.40687.pdf",
+    "parsed": {
+      "raw": "[35] Z. Zhang, C. Ding, Y. Su, S. Shen, W. Lu, F. Soldovieri, Z. Xiao, X. Zeng, W. Du, Y. Liu, C. Jiang, G. Gennarelli, I. Catapano, S. Dai, J. Feng, Y. Wang, J. Liu, and C. Li, Subsoil structure at the Chang’E-6 landing site revealed by in-situ Lunar Regolith Penetrating Radar, Commun. Earth Environ. 6, 640 (2025).",
+      "clean": "Z. Zhang, C. Ding, Y. Su, S. Shen, W. Lu, F. Soldovieri, Z. Xiao, X. Zeng, W. Du, Y. Liu, C. Jiang, G. Gennarelli, I. Catapano, S. Dai, J. Feng, Y. Wang, J. Liu, and C. Li, Subsoil structure at the Chang’E-6 landing site revealed by in-situ Lunar Regolith Penetrating Radar, Commun. Earth Environ. 6, 640 (2025).",
+      "label": "35",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2025,
+      "years": [
+        2025
+      ],
+      "authors": [
+        {
+          "family": "Zhang",
+          "given": "Z."
+        },
+        {
+          "family": "Ding",
+          "given": "C."
+        },
+        {
+          "family": "Su",
+          "given": "Y."
+        },
+        {
+          "family": "Shen",
+          "given": "S."
+        },
+        {
+          "family": "Lu",
+          "given": "W."
+        },
+        {
+          "family": "Soldovieri",
+          "given": "F."
+        },
+        {
+          "family": "Xiao",
+          "given": "Z."
+        },
+        {
+          "family": "Zeng",
+          "given": "X."
+        },
+        {
+          "family": "Du",
+          "given": "W."
+        },
+        {
+          "family": "Liu",
+          "given": "Y."
+        },
+        {
+          "family": "Jiang",
+          "given": "C."
+        },
+        {
+          "family": "Gennarelli",
+          "given": "G."
+        },
+        {
+          "family": "Catapano",
+          "given": "I."
+        },
+        {
+          "family": "Dai",
+          "given": "S."
+        },
+        {
+          "family": "Feng",
+          "given": "J."
+        },
+        {
+          "family": "Wang",
+          "given": "Y."
+        },
+        {
+          "family": "Liu",
+          "given": "J."
+        },
+        {
+          "family": "Li",
+          "given": "C."
+        }
+      ],
+      "authorsText": "Z. Zhang, C. Ding, Y. Su, S. Shen, W. Lu, F. Soldovieri, Z. Xiao, X. Zeng, W. Du, Y. Liu, C. Jiang, G. Gennarelli, I. Catapano, S. Dai, J. Feng, Y. Wang, J. Liu, and C. Li",
+      "etAl": false,
+      "title": "Subsoil structure at the Chang’E-6 landing site revealed by in-situ Lunar Regolith Penetrating Radar",
+      "venue": "Commun. Earth Environ. 6",
+      "volume": "640",
+      "issue": "2025",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 35,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2611.40687.pdf",
+    "parsed": {
+      "raw": "[29] L. Névot and P. Croce, Caractérisation des surfaces par réflexion rasante de rayons X. Applicationà l’´etude du polissage de quelques verres silicates, Rev. Phys. Appl. 15, 761 (1980).",
+      "clean": "L. Névot and P. Croce, Caractérisation des surfaces par réflexion rasante de rayons X. Applicationà l’´etude du polissage de quelques verres silicates, Rev. Phys. Appl. 15, 761 (1980).",
+      "label": "29",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1980,
+      "years": [
+        1980
+      ],
+      "authors": [
+        {
+          "family": "Névot",
+          "given": "L."
+        },
+        {
+          "family": "Croce",
+          "given": "P."
+        }
+      ],
+      "authorsText": "L. Névot and P. Croce",
+      "etAl": false,
+      "title": "Caractérisation des surfaces par réflexion rasante de rayons X. Applicationà l’´etude du polissage de quelques verres silicates",
+      "venue": "Rev. Phys. Appl. 15",
+      "volume": "761",
+      "issue": "1980",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 29,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2611.41158.pdf",
+    "parsed": {
+      "raw": "Li, T., Chen, D., Zhou, H., Laval, J., Xie, Y., 2021. Car-following behavior characteristics of adaptive cruise control vehicles based on empirical experiments. Transportation Research Part B: Methodological 147, 67-91.",
+      "clean": "Li, T., Chen, D., Zhou, H., Laval, J., Xie, Y., 2021. Car-following behavior characteristics of adaptive cruise control vehicles based on empirical experiments. Transportation Research Part B: Methodological 147, 67-91.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2021,
+      "years": [
+        2021
+      ],
+      "authors": [
+        {
+          "family": "Li",
+          "given": "T."
+        },
+        {
+          "family": "Chen",
+          "given": "D."
+        },
+        {
+          "family": "Zhou",
+          "given": "H."
+        },
+        {
+          "family": "Laval",
+          "given": "J."
+        },
+        {
+          "family": "Xie",
+          "given": "Y."
+        }
+      ],
+      "authorsText": "Li, T., Chen, D., Zhou, H., Laval, J., Xie, Y., 2021.",
+      "etAl": false,
+      "title": "Car-following behavior characteristics of adaptive cruise control vehicles based on empirical experiments",
+      "venue": "Transportation Research Part B: Methodological 147",
+      "pages": "67-91",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 26,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2611.41158.pdf",
+    "parsed": {
+      "raw": "Stern, R.E., Cui, S., Delle Monache, M.L., Bhadani, R., Bunting, M., Churchill, M., Hamilton, N., Haulcy, R., Pohlmann, H., Wu, F., et al., 2018. Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments. Transportation Research Part C: Emerging Technologies 89, 205-221.",
+      "clean": "Stern, R.E., Cui, S., Delle Monache, M.L., Bhadani, R., Bunting, M., Churchill, M., Hamilton, N., Haulcy, R., Pohlmann, H., Wu, F., et al., 2018. Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments. Transportation Research Part C: Emerging Technologies 89, 205-221.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2018,
+      "years": [
+        2018
+      ],
+      "authors": [
+        {
+          "family": "Stern",
+          "given": "R.E."
+        },
+        {
+          "family": "Cui",
+          "given": "S."
+        },
+        {
+          "family": "Delle Monache",
+          "given": "M.L."
+        },
+        {
+          "family": "Bhadani",
+          "given": "R."
+        },
+        {
+          "family": "Bunting",
+          "given": "M."
+        },
+        {
+          "family": "Churchill",
+          "given": "M."
+        },
+        {
+          "family": "Hamilton",
+          "given": "N."
+        },
+        {
+          "family": "Haulcy",
+          "given": "R."
+        },
+        {
+          "family": "Pohlmann",
+          "given": "H."
+        },
+        {
+          "family": "Wu",
+          "given": "F."
+        }
+      ],
+      "authorsText": "Stern, R.E., Cui, S., Delle Monache, M.L., Bhadani, R., Bunting, M., Churchill, M., Hamilton, N., Haulcy, R., Pohlmann, H., Wu, F., et al., 2018.",
+      "etAl": true,
+      "title": "Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments",
+      "venue": "Transportation Research Part C: Emerging Technologies 89",
+      "pages": "205-221",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 58,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2611.41158.pdf",
+    "parsed": {
+      "raw": "Zheng, S.T., Jiang, R., Zhang, H., Tian, J., Yan, R., Jia, B., Gao, Z., 2025. Oscillation growth in mixed traffic of human-driven and automated vehicles in both experimental study and simulation. Transportation Science 59, 1176-1196.",
+      "clean": "Zheng, S.T., Jiang, R., Zhang, H., Tian, J., Yan, R., Jia, B., Gao, Z., 2025. Oscillation growth in mixed traffic of human-driven and automated vehicles in both experimental study and simulation. Transportation Science 59, 1176-1196.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2025,
+      "years": [
+        2025
+      ],
+      "authors": [
+        {
+          "family": "Zheng",
+          "given": "S.T."
+        },
+        {
+          "family": "Jiang",
+          "given": "R."
+        },
+        {
+          "family": "Zhang",
+          "given": "H."
+        },
+        {
+          "family": "Tian",
+          "given": "J."
+        },
+        {
+          "family": "Yan",
+          "given": "R."
+        },
+        {
+          "family": "Jia",
+          "given": "B."
+        },
+        {
+          "family": "Gao",
+          "given": "Z."
+        }
+      ],
+      "authorsText": "Zheng, S.T., Jiang, R., Zhang, H., Tian, J., Yan, R., Jia, B., Gao, Z., 2025.",
+      "etAl": false,
+      "title": "Oscillation growth in mixed traffic of human-driven and automated vehicles in both experimental study and simulation",
+      "venue": "Transportation Science 59",
+      "pages": "1176-1196",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 80,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2611.41158.pdf",
+    "parsed": {
+      "raw": "Hu, X., Zheng, Z., Chen, D., Sun, J., 2023. Autonomous vehicle’s impact on traffic: Empirical evidence from Waymo open dataset and implications from modelling. IEEE Transactions on Intelligent Transportation Systems 24, 6711-6724.",
+      "clean": "Hu, X., Zheng, Z., Chen, D., Sun, J., 2023. Autonomous vehicle’s impact on traffic: Empirical evidence from Waymo open dataset and implications from modelling. IEEE Transactions on Intelligent Transportation Systems 24, 6711-6724.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2023,
+      "years": [
+        2023
+      ],
+      "authors": [
+        {
+          "family": "Hu",
+          "given": "X."
+        },
+        {
+          "family": "Zheng",
+          "given": "Z."
+        },
+        {
+          "family": "Chen",
+          "given": "D."
+        },
+        {
+          "family": "Sun",
+          "given": "J."
+        }
+      ],
+      "authorsText": "Hu, X., Zheng, Z., Chen, D., Sun, J., 2023.",
+      "etAl": false,
+      "title": "Autonomous vehicle’s impact on traffic: Empirical evidence from Waymo open dataset and implications from modelling",
+      "venue": "IEEE Transactions on Intelligent Transportation Systems 24",
+      "pages": "6711-6724",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 13,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2611.41158.pdf",
+    "parsed": {
+      "raw": "Zhou, J., Wan, J., Zhu, F., 2022. Transfer learning based long short-term memory car-following model for adaptive cruise control. IEEE Transactions on Intelligent Transportation Systems 23, 21345-21359.",
+      "clean": "Zhou, J., Wan, J., Zhu, F., 2022. Transfer learning based long short-term memory car-following model for adaptive cruise control. IEEE Transactions on Intelligent Transportation Systems 23, 21345-21359.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2022,
+      "years": [
+        2022
+      ],
+      "authors": [
+        {
+          "family": "Zhou",
+          "given": "J."
+        },
+        {
+          "family": "Wan",
+          "given": "J."
+        },
+        {
+          "family": "Zhu",
+          "given": "F."
+        }
+      ],
+      "authorsText": "Zhou, J., Wan, J., Zhu, F., 2022.",
+      "etAl": false,
+      "title": "Transfer learning based long short-term memory car-following model for adaptive cruise control",
+      "venue": "IEEE Transactions on Intelligent Transportation Systems 23",
+      "pages": "21345-21359",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 84,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2611.41704.pdf",
+    "parsed": {
+      "raw": "2. Abrahamsen, M., Kleist, L., Miltzow, T.: Training Neural Networks is ERcomplete. In: Ranzato, M., Beygelzimer, A., Dauphin, Y.N., Liang, P., Vaughan, J.W. (eds.) Advances in Neural Information Processing Systems 34: Annual Conference on Neural Information Processing Systems 2021, NeurIPS 2021, December 6-14, 2021, virtual. pp. 18293-18306 (2021), https://proceedings.neurips.cc/ paper/2021/hash/9813b270ed0288e7c0388f0fd4ec68f5-Abstract.html",
+      "clean": "Abrahamsen, M., Kleist, L., Miltzow, T.: Training Neural Networks is ERcomplete. In: Ranzato, M., Beygelzimer, A., Dauphin, Y.N., Liang, P., Vaughan, J.W. (eds.) Advances in Neural Information Processing Systems 34: Annual Conference on Neural Information Processing Systems 2021, NeurIPS 2021, December 6-14, 2021, virtual. pp. 18293-18306 (2021), paper/2021/hash/9813b270ed0288e7c0388f0fd4ec68f5-Abstract.html",
+      "label": "2",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://proceedings.neurips.cc/"
+      ],
+      "year": 2021,
+      "years": [
+        2021,
+        2021,
+        2021,
+        2021
+      ],
+      "authors": [
+        {
+          "family": "Abrahamsen"
+        },
+        {
+          "family": "Kleist"
+        },
+        {
+          "family": "Miltzow"
+        },
+        {
+          "family": "Ranzato",
+          "given": "T.: Training Neural Networks is ERcomplete. In:"
+        },
+        {
+          "family": "Beygelzimer"
+        },
+        {
+          "family": "Dauphin"
+        },
+        {
+          "family": "Liang"
+        },
+        {
+          "family": "Vaughan"
+        }
+      ],
+      "authorsText": "Abrahamsen, M., Kleist, L., Miltzow, T.: Training Neural Networks is ERcomplete. In: Ranzato, M., Beygelzimer, A., Dauphin, Y.N., Liang, P., Vaughan, J.W. (eds.) Advances in Neural Information Processing Systems 34: Annual Conference on Neural Information Processing Systems 2021, NeurIPS 2021, December 6-14, 2021, virtual. pp. 18293-18306",
+      "etAl": false,
+      "title": "paper/2021/hash/9813b270ed0288e7c0388f0fd4ec68f5-Abstract.html",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 2,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2611.41704.pdf",
+    "parsed": {
+      "raw": "11. Felsner, S., Scheucher, M.: Arrangements of Pseudocircles: On Circularizability. Discrete Comput. Geom. 64(3), 776-813 (2020). https://doi.org/10.1007/ s00454-019-00077-y What can you draw with one coin? 15",
+      "clean": "Felsner, S., Scheucher, M.: Arrangements of Pseudocircles: On Circularizability. Discrete Comput. Geom. 64(3), 776-813 (2020). s00454-019-00077-y What can you draw with one coin? 15",
+      "label": "11",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1007/"
+      ],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Felsner",
+          "given": "S."
+        },
+        {
+          "family": "Scheucher"
+        }
+      ],
+      "authorsText": "Felsner, S., Scheucher, M.: Arrangements of Pseudocircles: On Circularizability. Discrete Comput. Geom. 64(3), 776-813",
+      "etAl": false,
+      "title": "s00454-019-00077-y What can you draw with one coin?",
+      "venue": "15",
+      "kind": "web",
+      "placeholders": []
+    },
+    "n": 11,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2611.41704.pdf",
+    "parsed": {
+      "raw": "19. Mnëv, N.E.: The universality theorems on the classification problem of configuration varieties and convex polytopes varieties. In: Topology and Geometry - Rohlin Seminar, Lecture Notes in Math., vol. 1346, pp. 527-543. Springer, Berlin (1988). https://doi.org/10.1007/BFb0082792",
+      "clean": "Mnëv, N.E.: The universality theorems on the classification problem of configuration varieties and convex polytopes varieties. In: Topology and Geometry - Rohlin Seminar, Lecture Notes in Math., vol. 1346, pp. 527-543. Springer, Berlin (1988).",
+      "label": "19",
+      "dois": [
+        "10.1007/bfb0082792"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1007/BFb0082792"
+      ],
+      "year": 1988,
+      "years": [
+        1988
+      ],
+      "authors": [
+        {
+          "family": "Mnëv",
+          "given": "N.E"
+        }
+      ],
+      "authorsText": "Mnëv, N.E.",
+      "etAl": false,
+      "title": "The universality theorems on the classification problem of configuration varieties and convex polytopes varieties",
+      "venue": "Topology and Geometry - Rohlin Seminar, Lecture Notes in Math",
+      "pages": "527-543",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 19,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2611.41704.pdf",
+    "parsed": {
+      "raw": "3. Abrahamsen, M., Miltzow, T., Seiferth, N.: Framework for ∃R-Completeness of Two-Dimensional Packing Problems. TheoretiCS 3, Art. 11, 78 (2024). https: //doi.org/10.46298/theoretics.24.11",
+      "clean": "Abrahamsen, M., Miltzow, T., Seiferth, N.: Framework for ∃R-Completeness of Two-Dimensional Packing Problems. TheoretiCS 3, Art. 11, 78 (2024).",
+      "label": "3",
+      "dois": [
+        "10.46298/theoretics.24.11"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.46298/theoretics.24.11"
+      ],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Abrahamsen",
+          "given": "M."
+        },
+        {
+          "family": "Miltzow",
+          "given": "T."
+        },
+        {
+          "family": "Seiferth",
+          "given": "N"
+        }
+      ],
+      "authorsText": "Abrahamsen, M., Miltzow, T., Seiferth, N.",
+      "etAl": false,
+      "title": "Framework for ∃R-Completeness of Two-Dimensional Packing Problems",
+      "venue": "TheoretiCS 3, Art. 11",
+      "volume": "78",
+      "issue": "2024",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 3,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2611.41704.pdf",
+    "parsed": {
+      "raw": "5. Björner, A., Vergnas, M.L., Sturmfels, B., White, N., Ziegler, G.M.: Oriented Matroids, Encyclopedia of Mathematics and its Applications, vol. 46. Cambridge University Press, Cambridge, 2 edn. (1999). https://doi.org/10.1017/ CBO9780511586507",
+      "clean": "Björner, A., Vergnas, M.L., Sturmfels, B., White, N., Ziegler, G.M.: Oriented Matroids, Encyclopedia of Mathematics and its Applications, vol. 46. Cambridge University Press, Cambridge, 2 edn. (1999).",
+      "label": "5",
+      "dois": [
+        "10.1017/cbo9780511586507"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1017/CBO9780511586507"
+      ],
+      "year": 1999,
+      "years": [
+        1999
+      ],
+      "authors": [
+        {
+          "family": "Björner",
+          "given": "A."
+        },
+        {
+          "family": "Vergnas",
+          "given": "M.L."
+        },
+        {
+          "family": "Sturmfels",
+          "given": "B."
+        },
+        {
+          "family": "White",
+          "given": "N."
+        },
+        {
+          "family": "Ziegler",
+          "given": "G.M"
+        }
+      ],
+      "authorsText": "Björner, A., Vergnas, M.L., Sturmfels, B., White, N., Ziegler, G.M.",
+      "etAl": false,
+      "title": "Oriented Matroids, Encyclopedia of Mathematics and its Applications, vol. 46",
+      "venue": "Cambridge University Press, Cambridge",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 5,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2611.41585.pdf",
+    "parsed": {
+      "raw": "[ASW+26] M. Abouzaid, N. Srivastava, R. Ward, L. Williams, et al., First proof third batch, Preprint, October 2026, hexagonmath.org/2610.00244.",
+      "clean": "[ASW+26] M. Abouzaid, N. Srivastava, R. Ward, L. Williams, et al., First proof third batch, Preprint, October 2026, hexagonmath.org/2610.00244.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "[ASW+26] M. Abouzaid, N. Srivastava, R. Ward, L. Williams, et al., First proof third batch, Preprint, October 2026, hexagonmath.org/2610.00244",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 3,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2611.41585.pdf",
+    "parsed": {
+      "raw": "[Dol96] I. V. Dolgachev, Mirror symmetry for lattice polarised K3 surfaces, J. Math. Sci. 81 (1996), no. 3, 2599-2630.",
+      "clean": "I. V. Dolgachev, Mirror symmetry for lattice polarised K3 surfaces, J. Math. Sci. 81 (1996), no. 3, 2599-2630.",
+      "label": "Dol96",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1996,
+      "years": [
+        1996
+      ],
+      "authors": [
+        {
+          "family": "Dolgachev",
+          "given": "I. V."
+        }
+      ],
+      "authorsText": "I. V. Dolgachev",
+      "etAl": false,
+      "title": "Mirror symmetry for lattice polarised K3 surfaces",
+      "venue": "J. Math. Sci",
+      "volume": "81",
+      "issue": "1996",
+      "pages": "2599-2630",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 10,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2611.41585.pdf",
+    "parsed": {
+      "raw": "[Tho14] A. Thompson, Degenerations of K3 surfaces of degree two, Trans. Amer. Math. Soc. 366 (2014), no. 1, 219-243. Department of Mathematical and Statistical Sciences, University of Alberta, Uni-",
+      "clean": "A. Thompson, Degenerations of K3 surfaces of degree two, Trans. Amer. Math. Soc. 366 (2014), no. 1, 219-243. Department of Mathematical and Statistical Sciences, University of Alberta, Uni-",
+      "label": "Tho14",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2014,
+      "years": [
+        2014
+      ],
+      "authors": [
+        {
+          "family": "Thompson",
+          "given": "A."
+        }
+      ],
+      "authorsText": "A. Thompson",
+      "etAl": false,
+      "title": "Degenerations of K3 surfaces of degree two",
+      "venue": "Trans. Amer. Math. Soc",
+      "volume": "366",
+      "issue": "2014",
+      "pages": "219-243",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 30,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2611.41585.pdf",
+    "parsed": {
+      "raw": "[SS10] M. Schütt and T. Shioda, Elliptic surfaces, Algebraic geometry in East Asia - Seoul 2008 (J. Keum, S. Kondō, K. Konno, and K. Oguiso, eds.), Adv. Stud. Pure Math., vol. 60, Math. Soc. Japan, Tokyo, 2010, pp. 51-160.",
+      "clean": "M. Schütt and T. Shioda, Elliptic surfaces, Algebraic geometry in East Asia - Seoul 2008 (J. Keum, S. Kondō, K. Konno, and K. Oguiso, eds.), Adv. Stud. Pure Math., vol. 60, Math. Soc. Japan, Tokyo, 2010, pp. 51-160.",
+      "label": "SS10",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2010,
+      "years": [
+        2008,
+        2010
+      ],
+      "authors": [
+        {
+          "family": "Schütt",
+          "given": "M."
+        },
+        {
+          "family": "Shioda",
+          "given": "T."
+        }
+      ],
+      "authorsText": "M. Schütt and T. Shioda",
+      "etAl": false,
+      "title": "Elliptic surfaces",
+      "venue": "Algebraic geometry in East Asia - Seoul",
+      "pages": "51-160",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 29,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2611.41585.pdf",
+    "parsed": {
+      "raw": "[Nik80] V. V. Nikulin, Integral symmetric bilinear forms and some of their applications, Math. USSR Izv. 14 (1980), no. 1, 103-167.",
+      "clean": "V. V. Nikulin, Integral symmetric bilinear forms and some of their applications, Math. USSR Izv. 14 (1980), no. 1, 103-167.",
+      "label": "Nik80",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1980,
+      "years": [
+        1980
+      ],
+      "authors": [
+        {
+          "family": "Nikulin",
+          "given": "V. V."
+        }
+      ],
+      "authorsText": "V. V. Nikulin",
+      "etAl": false,
+      "title": "Integral symmetric bilinear forms and some of their applications",
+      "venue": "Math. USSR Izv",
+      "volume": "14",
+      "issue": "1980",
+      "pages": "103-167",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 23,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2611.41471.pdf",
+    "parsed": {
+      "raw": "[FLW02] Michael H. Freedman, Michael J. Larsen, and Zhenghan Wang, The two-eigenvalue problem and density of Jones representation of braid groups, Comm. Math. Phys. 228 (2002), no. 1, 177-199. MR 1911253",
+      "clean": "Michael H. Freedman, Michael J. Larsen, and Zhenghan Wang, The two-eigenvalue problem and density of Jones representation of braid groups, Comm. Math. Phys. 228 (2002), no. 1, 177-199. MR 1911253",
+      "label": "FLW02",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2002,
+      "years": [
+        2002
+      ],
+      "authors": [
+        {
+          "family": "Freedman",
+          "given": "Michael H."
+        },
+        {
+          "family": "Michael",
+          "given": "J"
+        }
+      ],
+      "authorsText": "Michael H. Freedman, Michael J",
+      "etAl": false,
+      "title": "Larsen, and Zhenghan Wang, The two-eigenvalue problem and density of Jones representation of braid groups, Comm",
+      "venue": "Math. Phys",
+      "volume": "228",
+      "issue": "2002",
+      "pages": "177-199",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 4,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2611.41471.pdf",
+    "parsed": {
+      "raw": "[KS90] Atsushi Katsuda and Toshikazu Sunada, Closed orbits in homology classes, Inst. Hautes Études Sci. Publ. Math. (1990), no. 71, 5-32. MR 1079641",
+      "clean": "Atsushi Katsuda and Toshikazu Sunada, Closed orbits in homology classes, Inst. Hautes Études Sci. Publ. Math. (1990), no. 71, 5-32. MR 1079641",
+      "label": "KS90",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1990,
+      "years": [
+        1990
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "Atsushi Katsuda and Toshikazu Sunada, Closed orbits in homology classes, Inst",
+      "venue": "Hautes Études Sci. Publ. Math",
+      "pages": "5-32",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 8,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2611.41471.pdf",
+    "parsed": {
+      "raw": "[PP90] William Parry and Mark Pollicott, Zeta functions and the periodic orbit structure of hyperbolic dynamics, Astérisque (1990), no. 187-188, 268. MR 1085356",
+      "clean": "William Parry and Mark Pollicott, Zeta functions and the periodic orbit structure of hyperbolic dynamics, Astérisque (1990), no. 187-188, 268. MR 1085356",
+      "label": "PP90",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1990,
+      "years": [
+        1990
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "William Parry and Mark Pollicott, Zeta functions and the periodic orbit structure of hyperbolic dynamics, Astérisque (1990), no. 187-188, 268",
+      "venue": "MR 1085356",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 11,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2611.41471.pdf",
+    "parsed": {
+      "raw": "[GUW26] Nadav Gropper, Jun Ueki, and Yi Wang, Chebotarev links are stably Chebotarev, preprint, 2026.",
+      "clean": "Nadav Gropper, Jun Ueki, and Yi Wang, Chebotarev links are stably Chebotarev, preprint, 2026.",
+      "label": "GUW26",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "Nadav Gropper, Jun Ueki, and Yi Wang, Chebotarev links are stably Chebotarev, preprint",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 6,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2611.41471.pdf",
+    "parsed": {
+      "raw": "[Liv72] Alexander N. Livšic, Cohomology of dynamical systems, Izv. Akad. Nauk SSSR Ser. Mat. 36 (1972), 1296-1320. MR 334287",
+      "clean": "Alexander N. Livšic, Cohomology of dynamical systems, Izv. Akad. Nauk SSSR Ser. Mat. 36 (1972), 1296-1320. MR 334287",
+      "label": "Liv72",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1972,
+      "years": [
+        1972
+      ],
+      "authors": [
+        {
+          "family": "Alexander",
+          "given": "N"
+        }
+      ],
+      "authorsText": "Alexander N",
+      "etAl": false,
+      "title": "Livšic, Cohomology of dynamical systems, Izv",
+      "venue": "Akad. Nauk SSSR Ser. Mat",
+      "volume": "36",
+      "issue": "1972",
+      "pages": "1296-1320",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 9,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.40167.pdf",
+    "parsed": {
+      "raw": "[35] E. P. Gross, Structure of a quantized vortex in boson systems, Nuovo Cimento 20, 454 (1961).",
+      "clean": "E. P. Gross, Structure of a quantized vortex in boson systems, Nuovo Cimento 20, 454 (1961).",
+      "label": "35",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1961,
+      "years": [
+        1961
+      ],
+      "authors": [
+        {
+          "family": "Gross",
+          "given": "E. P."
+        }
+      ],
+      "authorsText": "E. P. Gross",
+      "etAl": false,
+      "title": "Structure of a quantized vortex in boson systems",
+      "venue": "Nuovo Cimento 20",
+      "volume": "454",
+      "issue": "1961",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 35,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.40167.pdf",
+    "parsed": {
+      "raw": "[8] F. Serwane, G. Zürn, T. Lompe, T. B. Ottenstein, A. N. Wenz, and S. Jochim, Deterministic preparation of a tunable few-fermion system, Science 332, 336 (2011).",
+      "clean": "F. Serwane, G. Zürn, T. Lompe, T. B. Ottenstein, A. N. Wenz, and S. Jochim, Deterministic preparation of a tunable few-fermion system, Science 332, 336 (2011).",
+      "label": "8",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2011,
+      "years": [
+        2011
+      ],
+      "authors": [
+        {
+          "family": "Serwane",
+          "given": "F."
+        },
+        {
+          "family": "Zürn",
+          "given": "G."
+        },
+        {
+          "family": "Lompe",
+          "given": "T."
+        },
+        {
+          "family": "Ottenstein",
+          "given": "T. B."
+        },
+        {
+          "family": "Wenz",
+          "given": "A. N."
+        },
+        {
+          "family": "Jochim",
+          "given": "S."
+        }
+      ],
+      "authorsText": "F. Serwane, G. Zürn, T. Lompe, T. B. Ottenstein, A. N. Wenz, and S. Jochim",
+      "etAl": false,
+      "title": "Deterministic preparation of a tunable few-fermion system",
+      "venue": "Science 332",
+      "volume": "336",
+      "issue": "2011",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 8,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.40167.pdf",
+    "parsed": {
+      "raw": "[45] K. Sakkos, J. Casulleras, and J. Boronat, High order Chin actions in path integral Monte Carlo, J. Chem. Phys. 130, 204109 (2009).",
+      "clean": "K. Sakkos, J. Casulleras, and J. Boronat, High order Chin actions in path integral Monte Carlo, J. Chem. Phys. 130, 204109 (2009).",
+      "label": "45",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2009,
+      "years": [
+        2009
+      ],
+      "authors": [
+        {
+          "family": "Sakkos",
+          "given": "K."
+        },
+        {
+          "family": "Casulleras",
+          "given": "J."
+        },
+        {
+          "family": "Boronat",
+          "given": "J."
+        }
+      ],
+      "authorsText": "K. Sakkos, J. Casulleras, and J. Boronat",
+      "etAl": false,
+      "title": "High order Chin actions in path integral Monte Carlo",
+      "venue": "J. Chem. Phys. 130",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 45,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.40167.pdf",
+    "parsed": {
+      "raw": "[63] K. Huang, Statistical Mechanics, 2nd ed. (John Wiley & Sons, 1987).",
+      "clean": "K. Huang, Statistical Mechanics, 2nd ed. (John Wiley & Sons, 1987).",
+      "label": "63",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1987,
+      "years": [
+        1987
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "K. Huang, Statistical Mechanics, 2nd ed. (John Wiley & Sons, 1987)",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 63,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.40167.pdf",
+    "parsed": {
+      "raw": "[58] G. Pescia, J. Nys, J. Kim, A. Lovato, and G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024).",
+      "clean": "G. Pescia, J. Nys, J. Kim, A. Lovato, and G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024).",
+      "label": "58",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Pescia",
+          "given": "G."
+        },
+        {
+          "family": "Nys",
+          "given": "J."
+        },
+        {
+          "family": "Kim",
+          "given": "J."
+        },
+        {
+          "family": "Lovato",
+          "given": "A."
+        },
+        {
+          "family": "Carleo",
+          "given": "G."
+        }
+      ],
+      "authorsText": "G. Pescia, J. Nys, J. Kim, A. Lovato, and G. Carleo",
+      "etAl": false,
+      "title": "Message-passing neural quantum states for the homogeneous electron gas",
+      "venue": "Phys. Rev. B 110",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 58,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.dis-nn_2611.38226.pdf",
+    "parsed": {
+      "raw": "[26] W. Belzig, F. K. Wilhelm, C. Bruder, G. Schön, and A. D. Zaikin, Quasiclassical Green’s function approach to mesoscopic superconductivity, Superlattices Microstruct. 25, 1251 (1999).",
+      "clean": "W. Belzig, F. K. Wilhelm, C. Bruder, G. Schön, and A. D. Zaikin, Quasiclassical Green’s function approach to mesoscopic superconductivity, Superlattices Microstruct. 25, 1251 (1999).",
+      "label": "26",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1999,
+      "years": [
+        1999
+      ],
+      "authors": [
+        {
+          "family": "Belzig",
+          "given": "W."
+        },
+        {
+          "family": "Wilhelm",
+          "given": "F. K."
+        },
+        {
+          "family": "Bruder",
+          "given": "C."
+        },
+        {
+          "family": "Schön",
+          "given": "G."
+        },
+        {
+          "family": "Zaikin",
+          "given": "A. D."
+        }
+      ],
+      "authorsText": "W. Belzig, F. K. Wilhelm, C. Bruder, G. Schön, and A. D. Zaikin",
+      "etAl": false,
+      "title": "Quasiclassical Green’s function approach to mesoscopic superconductivity",
+      "venue": "Superlattices Microstruct. 25",
+      "volume": "1251",
+      "issue": "1999",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 26,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.dis-nn_2611.38226.pdf",
+    "parsed": {
+      "raw": "[15] P. W. Anderson and H. Suhl, Spin Alignment in the Superconducting State, Phys. Rev. 116, 898 (1959).",
+      "clean": "P. W. Anderson and H. Suhl, Spin Alignment in the Superconducting State, Phys. Rev. 116, 898 (1959).",
+      "label": "15",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1959,
+      "years": [
+        1959
+      ],
+      "authors": [
+        {
+          "family": "Anderson",
+          "given": "P. W."
+        },
+        {
+          "family": "Suhl",
+          "given": "H."
+        }
+      ],
+      "authorsText": "P. W. Anderson and H. Suhl",
+      "etAl": false,
+      "title": "Spin Alignment in the Superconducting State",
+      "venue": "Phys. Rev. 116",
+      "volume": "898",
+      "issue": "1959",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 15,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.dis-nn_2611.38226.pdf",
+    "parsed": {
+      "raw": "[2] P. G. de Gennes, Boundary Effects in Superconductors, Rev. Mod. Phys. 36, 225 (1964).",
+      "clean": "P. G. de Gennes, Boundary Effects in Superconductors, Rev. Mod. Phys. 36, 225 (1964).",
+      "label": "2",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1964,
+      "years": [
+        1964
+      ],
+      "authors": [
+        {
+          "family": "de Gennes",
+          "given": "P. G."
+        },
+        {
+          "family": "Superconductors",
+          "given": "Boundary Effects in"
+        },
+        {
+          "family": "Mod",
+          "given": "Rev."
+        }
+      ],
+      "authorsText": "P. G. de Gennes, Boundary Effects in Superconductors, Rev. Mod.",
+      "etAl": false,
+      "venue": "Phys. 36",
+      "volume": "225",
+      "issue": "1964",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 2,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.dis-nn_2611.38226.pdf",
+    "parsed": {
+      "raw": "[28] A. Altland, B. D. Simons, and D. Taras-Semchuk, Field theory of mesoscopic fluctuations in superconductor/normal-metal systems, JETP Lett. 67, 22 (1998).",
+      "clean": "A. Altland, B. D. Simons, and D. Taras-Semchuk, Field theory of mesoscopic fluctuations in superconductor/normal-metal systems, JETP Lett. 67, 22 (1998).",
+      "label": "28",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1998,
+      "years": [
+        1998
+      ],
+      "authors": [
+        {
+          "family": "Altland",
+          "given": "A."
+        },
+        {
+          "family": "Simons",
+          "given": "B. D."
+        },
+        {
+          "family": "Taras-Semchuk",
+          "given": "D."
+        }
+      ],
+      "authorsText": "A. Altland, B. D. Simons, and D. Taras-Semchuk",
+      "etAl": false,
+      "title": "Field theory of mesoscopic fluctuations in superconductor/normal-metal systems",
+      "venue": "JETP Lett. 67",
+      "volume": "22",
+      "issue": "1998",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 28,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.dis-nn_2611.38226.pdf",
+    "parsed": {
+      "raw": "[9] V. V. Ryazanov, V. A. Oboznov, A. Y. Rusanov, A. V. Veretennikov, A. A. Golubov, and J. Aarts, Coupling of Two Superconductors through a Ferromagnet: Evidence for a π Junction, Phys. Rev. Lett. 86, 2427 (2001).",
+      "clean": "V. V. Ryazanov, V. A. Oboznov, A. Y. Rusanov, A. V. Veretennikov, A. A. Golubov, and J. Aarts, Coupling of Two Superconductors through a Ferromagnet: Evidence for a π Junction, Phys. Rev. Lett. 86, 2427 (2001).",
+      "label": "9",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2001,
+      "years": [
+        2001
+      ],
+      "authors": [
+        {
+          "family": "Ryazanov",
+          "given": "V. V."
+        },
+        {
+          "family": "Oboznov",
+          "given": "V. A."
+        },
+        {
+          "family": "Rusanov",
+          "given": "A. Y."
+        },
+        {
+          "family": "Veretennikov",
+          "given": "A. V."
+        },
+        {
+          "family": "Golubov",
+          "given": "A. A."
+        },
+        {
+          "family": "Aarts",
+          "given": "J."
+        }
+      ],
+      "authorsText": "V. V. Ryazanov, V. A. Oboznov, A. Y. Rusanov, A. V. Veretennikov, A. A. Golubov, and J. Aarts",
+      "etAl": false,
+      "title": "Coupling of Two Superconductors through a Ferromagnet: Evidence for a π Junction",
+      "venue": "Phys. Rev. Lett. 86",
+      "volume": "2427",
+      "issue": "2001",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 9,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41624.pdf",
+    "parsed": {
+      "raw": "[47] Z. Cao, D. K. Tafti, M. Shahnam, Modeling drag force in ellipsoidal particle suspensions with preferential orientation, Powder Technology 378 (2021) 274-287.",
+      "clean": "Z. Cao, D. K. Tafti, M. Shahnam, Modeling drag force in ellipsoidal particle suspensions with preferential orientation, Powder Technology 378 (2021) 274-287.",
+      "label": "47",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2021,
+      "years": [
+        2021
+      ],
+      "authors": [
+        {
+          "family": "Cao",
+          "given": "Z."
+        },
+        {
+          "family": "Tafti",
+          "given": "D. K."
+        },
+        {
+          "family": "Shahnam",
+          "given": "M."
+        }
+      ],
+      "authorsText": "Z. Cao, D. K. Tafti, M. Shahnam",
+      "etAl": false,
+      "title": "Modeling drag force in ellipsoidal particle suspensions with preferential orientation",
+      "venue": "Powder Technology",
+      "volume": "378",
+      "issue": "2021",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 47,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41624.pdf",
+    "parsed": {
+      "raw": "[32] S. K. P. Sanjeevi, J. T. Padding, On the orientational dependence of drag experienced by spheroids, Journal of Fluid Mechanics 820 (2017) R1.",
+      "clean": "S. K. P. Sanjeevi, J. T. Padding, On the orientational dependence of drag experienced by spheroids, Journal of Fluid Mechanics 820 (2017) R1.",
+      "label": "32",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2017,
+      "years": [
+        2017
+      ],
+      "authors": [
+        {
+          "family": "Sanjeevi",
+          "given": "S. K. P."
+        },
+        {
+          "family": "Padding",
+          "given": "J. T."
+        }
+      ],
+      "authorsText": "S. K. P. Sanjeevi, J. T. Padding",
+      "etAl": false,
+      "title": "On the orientational dependence of drag experienced by spheroids",
+      "venue": "Journal of Fluid Mechanics",
+      "volume": "820",
+      "issue": "2017",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 32,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41624.pdf",
+    "parsed": {
+      "raw": "[48] S. K. P. Sanjeevi, J. T. Padding, Hydrodynamic forces on monodisperse assemblies of axisymmetric elongated particles: Orientation and voidage effects, AIChE Journal 66 (2020) e16951.",
+      "clean": "S. K. P. Sanjeevi, J. T. Padding, Hydrodynamic forces on monodisperse assemblies of axisymmetric elongated particles: Orientation and voidage effects, AIChE Journal 66 (2020) e16951.",
+      "label": "48",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Sanjeevi",
+          "given": "S. K. P."
+        },
+        {
+          "family": "Padding",
+          "given": "J. T."
+        }
+      ],
+      "authorsText": "S. K. P. Sanjeevi, J. T. Padding",
+      "etAl": false,
+      "title": "Hydrodynamic forces on monodisperse assemblies of axisymmetric elongated particles: Orientation and voidage effects",
+      "venue": "AIChE Journal",
+      "volume": "66",
+      "issue": "2020",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 48,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41624.pdf",
+    "parsed": {
+      "raw": "[29] R. Ouchene, M. Khalij, B. Arcen, A. Tanière, A new set of correlations of drag, lift and torque coefficients for non-spherical particles and large Reynolds numbers, Powder Technology 303 (2016) 33-43.",
+      "clean": "R. Ouchene, M. Khalij, B. Arcen, A. Tanière, A new set of correlations of drag, lift and torque coefficients for non-spherical particles and large Reynolds numbers, Powder Technology 303 (2016) 33-43.",
+      "label": "29",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2016,
+      "years": [
+        2016
+      ],
+      "authors": [
+        {
+          "family": "Ouchene",
+          "given": "R."
+        },
+        {
+          "family": "Khalij",
+          "given": "M."
+        },
+        {
+          "family": "Arcen",
+          "given": "B."
+        },
+        {
+          "family": "Tanière",
+          "given": "A."
+        }
+      ],
+      "authorsText": "R. Ouchene, M. Khalij, B. Arcen, A. Tanière",
+      "etAl": false,
+      "title": "A new set of correlations of drag, lift and torque coefficients for non-spherical particles and large Reynolds numbers",
+      "venue": "Powder Technology",
+      "volume": "303",
+      "issue": "2016",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 29,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41624.pdf",
+    "parsed": {
+      "raw": "[40] E. De Souza, R. Ouchene, L. Thomas, Hydrodynamic forces on an oblate spheroid in contact with a smooth surface in a linear shear flow, Physics of Fluids 36 (2024) 113369.",
+      "clean": "E. De Souza, R. Ouchene, L. Thomas, Hydrodynamic forces on an oblate spheroid in contact with a smooth surface in a linear shear flow, Physics of Fluids 36 (2024) 113369.",
+      "label": "40",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "De Souza",
+          "given": "E."
+        },
+        {
+          "family": "Ouchene",
+          "given": "R."
+        }
+      ],
+      "authorsText": "E. De Souza, R. Ouchene, L",
+      "etAl": false,
+      "title": "Thomas, Hydrodynamic forces on an oblate spheroid in contact with a smooth surface in a linear shear flow, Physics of Fluids 36 (2024) 113369",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 40,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.37987.pdf",
+    "parsed": {
+      "raw": "[10] silx: a Python library for data analysis and visualization, Documentation website (2026), accessed: 2026-02-08.",
+      "clean": "silx: a Python library for data analysis and visualization, Documentation website (2026), accessed: 2026-02-08.",
+      "label": "10",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "analysis",
+          "given": "silx: a Python library for data"
+        },
+        {
+          "family": "visualization"
+        },
+        {
+          "family": "website",
+          "given": "Documentation"
+        }
+      ],
+      "authorsText": "silx: a Python library for data analysis and visualization, Documentation website",
+      "etAl": false,
+      "title": "accessed: 2026-02-08",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 10,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.37987.pdf",
+    "parsed": {
+      "raw": "[11] M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, N. Blomberg, J.-W. Boiten, L. B. Da Silva Santos, P. E. Bourne, et al., The FAIR guiding principles for scientific data management and stewardship, Scientific Data 3, 160018 (2016).",
+      "clean": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, N. Blomberg, J.-W. Boiten, L. B. Da Silva Santos, P. E. Bourne, et al., The FAIR guiding principles for scientific data management and stewardship, Scientific Data 3, 160018 (2016).",
+      "label": "11",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2016,
+      "years": [
+        2016
+      ],
+      "authors": [
+        {
+          "family": "Wilkinson",
+          "given": "M. D."
+        },
+        {
+          "family": "Dumontier",
+          "given": "M."
+        },
+        {
+          "family": "Aalbersberg",
+          "given": "I. J."
+        },
+        {
+          "family": "Appleton",
+          "given": "G."
+        },
+        {
+          "family": "Axton",
+          "given": "M."
+        },
+        {
+          "family": "Baak",
+          "given": "A."
+        },
+        {
+          "family": "Blomberg",
+          "given": "N."
+        },
+        {
+          "family": "Boiten",
+          "given": "J.-W."
+        }
+      ],
+      "authorsText": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, N. Blomberg, J.-W. Boiten",
+      "etAl": false,
+      "title": "L. B. Da Silva Santos, P. E. Bourne, et al., The FAIR guiding principles for scientific data management and stewardship",
+      "venue": "Scientific Data 3",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 11,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.37987.pdf",
+    "parsed": {
+      "raw": "[18] KMC-3 XPP / Nx5d Developers, Nx5d git repository (2026), accessed: 2026-02-07.",
+      "clean": "KMC-3 XPP / Nx5d Developers, Nx5d git repository (2026), accessed: 2026-02-07.",
+      "label": "18",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Developers",
+          "given": "KMC-3 XPP / Nx5d"
+        },
+        {
+          "family": "repository",
+          "given": "Nx5d git"
+        }
+      ],
+      "authorsText": "KMC-3 XPP / Nx5d Developers, Nx5d git repository",
+      "etAl": false,
+      "title": "accessed: 2026-02-07",
+      "kind": "report",
+      "placeholders": []
+    },
+    "n": 18,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.37987.pdf",
+    "parsed": {
+      "raw": "[22] Project jupyter, Project website (2026), accessed: 2026-09-28.",
+      "clean": "Project jupyter, Project website (2026), accessed: 2026-09-28.",
+      "label": "22",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "jupyter",
+          "given": "Project"
+        },
+        {
+          "family": "website",
+          "given": "Project"
+        }
+      ],
+      "authorsText": "Project jupyter, Project website",
+      "etAl": false,
+      "title": "accessed: 2026-09-28",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 22,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.37987.pdf",
+    "parsed": {
+      "raw": "[1] M. Basham, J. Filik, M. T. Wharmby, P. C. Y. Chang, B. El Kassaby, M. Gerring, J. Aishima, K. Levik, B. C. A. Pulford, I. Sikharulidze, D. Sneddon, M. Webber, S. S. Dhesi, F. Maccherozzi, O. Svensson, S. Brockhauser, G. Náray, and A. W. Ashton, Data Analysis WorkbeNch (DAWN), Journal of Synchrotron Radiation 22, 853 (2015).",
+      "clean": "M. Basham, J. Filik, M. T. Wharmby, P. C. Y. Chang, B. El Kassaby, M. Gerring, J. Aishima, K. Levik, B. C. A. Pulford, I. Sikharulidze, D. Sneddon, M. Webber, S. S. Dhesi, F. Maccherozzi, O. Svensson, S. Brockhauser, G. Náray, and A. W. Ashton, Data Analysis WorkbeNch (DAWN), Journal of Synchrotron Radiation 22, 853 (2015).",
+      "label": "1",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2015,
+      "years": [
+        2015
+      ],
+      "authors": [
+        {
+          "family": "Basham",
+          "given": "M."
+        },
+        {
+          "family": "Filik",
+          "given": "J."
+        },
+        {
+          "family": "Wharmby",
+          "given": "M. T."
+        },
+        {
+          "family": "Chang",
+          "given": "P. C. Y."
+        },
+        {
+          "family": "Kassaby",
+          "given": "B. El"
+        },
+        {
+          "family": "Gerring",
+          "given": "M."
+        },
+        {
+          "family": "Aishima",
+          "given": "J."
+        },
+        {
+          "family": "Levik",
+          "given": "K."
+        },
+        {
+          "family": "Pulford",
+          "given": "B. C. A."
+        },
+        {
+          "family": "Sikharulidze",
+          "given": "I."
+        },
+        {
+          "family": "Sneddon",
+          "given": "D."
+        },
+        {
+          "family": "Webber",
+          "given": "M."
+        },
+        {
+          "family": "Dhesi",
+          "given": "S. S."
+        },
+        {
+          "family": "Maccherozzi",
+          "given": "F."
+        },
+        {
+          "family": "Svensson",
+          "given": "O."
+        },
+        {
+          "family": "Brockhauser",
+          "given": "S."
+        },
+        {
+          "family": "Náray",
+          "given": "G."
+        }
+      ],
+      "authorsText": "M. Basham, J. Filik, M. T. Wharmby, P. C. Y. Chang, B. El Kassaby, M. Gerring, J. Aishima, K. Levik, B. C. A. Pulford, I. Sikharulidze, D. Sneddon, M. Webber, S. S. Dhesi, F. Maccherozzi, O. Svensson, S. Brockhauser, G. Náray, and A. W",
+      "etAl": false,
+      "title": "Ashton, Data Analysis WorkbeNch (DAWN), Journal of Synchrotron Radiation 22, 853 (2015)",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 1,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  }
+]

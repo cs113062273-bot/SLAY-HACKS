@@ -2,6 +2,7 @@
 
 Run after blind3 has finished. Fill results.json flags' judgement/review, miss_sample.txt JUDGEMENT ("correct" / "missed error"),
 and field_sample.json correct fields (true / false / "na") against primary evidence, then rerun.
+For blind5 and blind6, scope_review.json maps every PDF filename to {mainEntries, note}.
 """
 import json
 from pathlib import Path
@@ -59,11 +60,29 @@ miss_pending = sum(not v for v in miss_judgements)
 # Explicit labels avoid treating "no error" as a detected error.
 missed = sum(v.lower().startswith(('missed error', 'miss:')) for v in miss_judgements)
 miss_unclassified = sum(bool(v) and not v.lower().startswith(('correct', 'no error', 'missed error', 'miss:')) for v in miss_judgements)
-review_complete = not (judged['pending'] or flag_evidence_pending or field_evidence_pending or miss_pending or miss_unclassified or any(v['pending'] for v in fields.values()))
 verified = counts.get('verified', 0) + counts.get('verified_minor', 0)
-completeness = sum(min(p['refs'], p['truthRefs']) for p in papers) / truth if truth else None
+raw_completeness = sum(min(p['refs'], p['truthRefs']) for p in papers) / truth if truth else None
+completeness = raw_completeness
+scope_pending = 0
+wrong_scope = 0
+if ROOT.name in ('blind5', 'blind6'):
+    scope_path = ROOT / 'scope_review.json'
+    scopes = json.loads(scope_path.read_text(encoding='utf-8')) if scope_path.exists() else {}
+    main_entries = 0
+    for p in papers:
+        review = scopes.get(p['file'], {})
+        main = review.get('mainEntries')
+        if type(main) is not int or not 0 <= main <= p['refs'] or not review.get('note'):
+            scope_pending += 1
+            continue
+        wrong_scope += p['refs'] - main
+        main_entries += min(main, p['truthRefs'])
+    completeness = main_entries / truth if truth and scope_pending == 0 else None
+review_complete = not (judged['pending'] or flag_evidence_pending or field_evidence_pending or miss_pending or miss_unclassified or scope_pending or any(v['pending'] for v in fields.values()))
 false_share = judged['false'] / refs if refs and not judged['pending'] else None
 times = [(p['parseMs'] + p['verifyMs']) / 1000 for p in papers]
+coverage_target = 782 / 964 if ROOT.name in ('blind4', 'blind5', 'blind6') else None
+coverage = verified / refs if refs else None
 summary = {
     'freezeCommit': run['commit'], 'startedAt': run['startedAt'], 'finishedAt': run['finishedAt'],
     'selectedPDFs': len(manifest['picked']), 'selectionRejectedRecords': len(manifest['skipped']),
@@ -72,7 +91,7 @@ summary = {
     'extractionFailures': [p['file'] for p in papers if not p['refs']],
     'references': refs, 'mainBibliographyTruthCount': truth, 'cappedCountCompleteness': completeness,
     'excessEntries': sum(max(0, p['refs'] - p['truthRefs']) for p in papers),
-    'verified': verified, 'verifiedCoverage': verified / refs if refs else None,
+    'verified': verified, 'verifiedCoverage': coverage,
     'verifiedCountOverTruthCount': verified / truth if truth else None,
     'unverifiable': counts.get('unverifiable', 0), 'unchecked': counts.get('unchecked', 0),
     'unverifiableShare': counts.get('unverifiable', 0) / refs if refs else None,
@@ -88,14 +107,21 @@ summary = {
     'parseSeconds': sum(p['parseMs'] for p in papers) / 1000,
     'verifySeconds': sum(p['verifyMs'] for p in papers) / 1000, 'hostStats': run['hostStats'],
     'manualReviewComplete': review_complete,
-    'numericTargetsMet': (false_share <= .02 and completeness >= .95) if review_complete and false_share is not None else None,
+    'numericTargetsMet': (false_share <= .02 and completeness >= .95 and (coverage_target is None or coverage >= coverage_target)) if review_complete and false_share is not None else None,
     'overallAcceptance': 'pending independent review of coverage and abstention; numeric targets alone are insufficient',
     'coverageComparators': {'blind1': 506 / 635, 'blind2': 362 / 465},
     'caveats': ['Selection requires a >=10-entry .bbl or JATS; source availability limits generality.',
                 'Node uses the browser core/settings but does not reproduce browser CORS behavior.',
-                'Main bibliography only; count completeness does not prove field accuracy.',
+                'The intended scope is the main bibliography. Count completeness can include entries from the wrong scope.',
                 'Uncertain flags remain in precision denominator; no flags means undefined precision.',
                 'No sampled misses does not establish zero misses overall.'],
 }
+if coverage_target is not None:
+    summary['coverageComparators']['blind3'] = coverage_target
+    summary['overallAcceptance'] = 'passed' if summary['numericTargetsMet'] else 'failed' if review_complete else 'manual review pending'
+if ROOT.name in ('blind5', 'blind6'):
+    summary['rawCappedCountCompleteness'] = raw_completeness
+    summary['scopeEvidencePending'] = scope_pending
+    summary['wrongScopeEntries'] = wrong_scope if scope_pending == 0 else None
 (ROOT / 'summary.json').write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 print(json.dumps(summary, indent=2, ensure_ascii=False))

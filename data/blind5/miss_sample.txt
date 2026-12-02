@@ -1,0 +1,149 @@
+## astro-ph.SR_2611.41878.pdf [88] verified_minor
+CITED: Saumon, D., Blouin, S., & Tremblay, P.-E. 2022, PhR, 988, 1, doi: 10.1016/j.physrep.2022.09.001
+MATCH: Current challenges in the physics of white dwarf stars | Saumon, Blouin, Tremblay | 2022 | Physics Reports | 10.1016/j.physrep.2022.09.001
+JUDGEMENT: 
+
+## astro-ph.SR_2611.41878.pdf [78] verified_minor
+CITED: Mason, B. D., Wycoff, G. L., Hartkopf, W. I., Douglass, G. G., & Worley, C. E. 2001, AJ, 122, 3466, doi: 10.1086/323920
+MATCH: The 2001 US Naval Observatory Double Star CD-ROM. I. The Washington Double Star Catalog | Mason, Wycoff, Hartkopf, Douglass, Worley | 2001 | The Astronomical Journal | 10.1086/323920
+JUDGEMENT: 
+
+## astro-ph.SR_2611.41878.pdf [55] verified_minor
+CITED: Guinan, E. F., Engle, S. G., & Durbin, A. 2016, ApJ, 821, 81, doi: 10.3847/0004-637X/821/2/81
+MATCH: LIVING WITH A RED DWARF: ROTATION AND X-RAY AND ULTRAVIOLET PROPERTIES OF THE HALO POPULATION KAPTEYN’S STAR* | Guinan, Engle, Durbin | 2016 | The Astrophysical Journal | 10.3847/0004-637x/821/2/81
+JUDGEMENT: 
+
+## astro-ph.IM_2611.40687.pdf [4] verified_minor
+CITED: [4] S. Jester and H. Falcke, Science with a lunar lowfrequency array: From the dark ages of the Universe to nearby exoplanets, New Astron. Rev. 53, 1 (2009), arXiv:0902.0493.
+MATCH: Science with a lunar low-frequency array: from the dark ages of the Universe to nearby exoplanets | Jester, Falcke | 2009 | New Astron. Rev. | 10.1016/j.newar.2009.02.001
+JUDGEMENT: 
+
+## astro-ph.IM_2611.40687.pdf [5] verified_minor
+CITED: [5] L. V. E. Koopmans, R. Barkana, M. Bentum, G. Bernardi, A.-J. Boonstra, et al., Peering into the dark (ages) with low-frequency space interferometers: Using the 21-cm signal of neutral hydrogen from the infant universe to probe fundamental (astro)physics, Exp. Astron. 51, 1641 (2021).
+MATCH: Peering into the dark (ages) with low-frequency space interferometers: Using the 21-cm signal of neutral hydrogen from the infant universe to probe fundamental (Astro)physics | Koopmans, Barkana, Bentum, Bernardi, Boonstra, Bowman, Burns, Chen, Datta, Falcke, Fialkov, Gehlot, Gurvits, Jelić, Klein-Wolt, Lazio, Meerburg, Mellema, Mertens, Mesinger, Offringa, Pritchard, Semelin, Subrahmanyan, Silk, Trott, Vedantham, Verde, Zaroubi, Zarka | 2021 | Experimental Astronomy | 10.1007/s10686-021-09743-7
+JUDGEMENT: 
+
+## astro-ph.IM_2611.40687.pdf [35] verified_minor
+CITED: [35] Z. Zhang, C. Ding, Y. Su, S. Shen, W. Lu, F. Soldovieri, Z. Xiao, X. Zeng, W. Du, Y. Liu, C. Jiang, G. Gennarelli, I. Catapano, S. Dai, J. Feng, Y. Wang, J. Liu, and C. Li, Subsoil structure at the Chang’E-6 landing site revealed by in-situ Lunar Regolith Penetrating Radar, Commun. Earth Environ. 6, 640 (2025).
+MATCH: Subsoil structure at the Chang’E-6 landing site revealed by in-situ Lunar Regolith Penetrating Radar | Zhang, Ding, Su, Shen, Lu, Soldovieri, Xiao, Zeng, Du, Liu, Jiang, Gennarelli, Catapano, Dai, Feng, Wang, Liu, Li | 2025 | Communications Earth &amp; Environment | 10.1038/s43247-025-02631-4
+JUDGEMENT: 
+
+## cs.CE_2611.41158.pdf [51] verified
+CITED: Reddy, N., Hoogendoorn, S.P., Farah, H., 2026. Calibration of car-following models of human driven vehicles interacting with automated vehicles in mixed traffic: a driving simulator experiment. Transportmetrica A: Transport Science , 1-28.
+MATCH: Calibration of car-following models of human driven vehicles interacting with automated vehicles in mixed traffic: a driving simulator experiment | Reddy, Hoogendoorn, Farah | 2026 | Transportmetrica A: Transport Science | 10.1080/23249935.2026.2629425
+JUDGEMENT: 
+
+## cs.CE_2611.41158.pdf [73] verified
+CITED: Yu, H., Yeo, H., 2025. Dynamic characteristics of commercial adaptive cruise control across driving situations: Response time, string stability, and asymmetric behavior. Transportation Research Part C: Emerging Technologies 170, 104931.
+MATCH: Dynamic characteristics of commercial Adaptive Cruise Control across driving situations: Response time, string stability, and asymmetric behavior | Yu, Yeo | 2025 | Transportation Research Part C: Emerging Technologies | 10.1016/j.trc.2024.104931
+JUDGEMENT: 
+
+## cs.CE_2611.41158.pdf [16] verified
+CITED: Jiang, Y., Cong, H., Chen, H., Yao, Z., 2025. Safety evaluation for mixed traffic flow of CAVs with different automation and connection levels. Expert Systems with Applications 261, 125561.
+MATCH: Safety evaluation for mixed traffic flow of CAVs with different automation and connection levels | Jiang, Cong, Chen, Yao | 2025 | Expert Systems with Applications | 10.1016/j.eswa.2024.125561
+JUDGEMENT: 
+
+## cs.CG_2611.41704.pdf [8] verified
+CITED: 8. Cardinal, J., Felsner, S., Miltzow, T., Tompkins, C., Vogtenhuber, B.: Intersection Graphs of Rays and Grounded Segments. J. Graph Algorithms Appl. 22(2), 273- 295 (2018). https://doi.org/10.7155/jgaa.00470
+MATCH: Intersection Graphs of Rays and Grounded Segments | Cardinal, Felsner, Miltzow, Tompkins, Vogtenhuber | 2018 | Journal of Graph Algorithms and Applications | 10.7155/jgaa.00470
+JUDGEMENT: 
+
+## cs.CG_2611.41704.pdf [13] verified
+CITED: 13. Kang, R.J., Müller, T.: Arrangements of Pseudocircles and Circles. Discrete Comput. Geom. 51(4), 896-925 (2014). https://doi.org/10.1007/ s00454-014-9583-8
+MATCH: Arrangements of Pseudocircles and Circles | Kang, Müller | 2014 | Discrete &amp; Computational Geometry | 10.1007/s00454-014-9583-8
+JUDGEMENT: 
+
+## cs.CG_2611.41704.pdf [3] verified
+CITED: 3. Abrahamsen, M., Miltzow, T., Seiferth, N.: Framework for ∃R-Completeness of Two-Dimensional Packing Problems. TheoretiCS 3, Art. 11, 78 (2024). https: //doi.org/10.46298/theoretics.24.11
+MATCH: Framework for R-Completeness of Two-Dimensional Packing Problems | Abrahamsen, Miltzow, Seiferth | 2024 | TheoretiCS | 10.46298/theoretics.24.11
+JUDGEMENT: 
+
+## math.AG_2611.41585.pdf [13] verified
+CITED: [GL26] A. Guillemot and P. Lairez, Computing braids from approximate data, Preprint, January 2026, arXiv:2601.23073.
+MATCH: Computing braids from approximate data | Guillemot, Lairez | 2026 | arXiv | 10.48550/arxiv.2601.23073
+JUDGEMENT: 
+
+## math.AG_2611.41585.pdf [5] verified_minor
+CITED: [CDLW09] A. Clingher, C. F. Doran, J. Lewis, and U. Whitcher, Normal forms, K3 surface moduli and modular parametrizations, Groups and Symmetries, CRM Proc. Lecture Notes, vol. 47, Amer. Math. Soc., Providence, RI, 2009, pp. 81-98.
+MATCH: Normal forms, K3 surface moduli, and modular parametrizations | Clingher, Doran, Lewis, Whitcher | 2009 | CRM Proceedings and Lecture Notes | 10.1090/crmp/047/06
+JUDGEMENT: 
+
+## math.AG_2611.41585.pdf [20] verified
+CITED: [LPPV23] P. Lairez, E. Pichon-Pharabod, and P. Vanhove, Effective homology and periods of complex projective hypersurfaces, Preprint, June 2023, arXiv:2306.05263.
+MATCH: Effective homology and periods of complex projective hypersurfaces | Lairez, Pichon-Pharabod, Vanhove | 2023 | arXiv | 10.48550/arxiv.2306.05263
+JUDGEMENT: 
+
+## math.GT_2611.41471.pdf [13] verified
+CITED: [Sha18] Richard Sharp, Equidistribution of holonomy in homology classes for Anosov flows, Math. Z. 289 (2018), no. 3-4, 1311-1323. MR 3830251
+MATCH: Equidistribution of holonomy in homology classes for Anosov flows | Sharp | 2017/2018 | Mathematische Zeitschrift | 10.1007/s00209-017-2000-2
+JUDGEMENT: 
+
+## math.GT_2611.41471.pdf [12] verified_minor
+CITED: [RS94] Michael Rubinstein and Peter Sarnak, Chebyshev’s bias, Experiment. Math. 3 (1994), no. 3, 173-197. MR 1329368
+MATCH: Chebyshev's Bias | Rubinstein, Sarnak | 1994 | Experimental Mathematics | 10.1080/10586458.1994.10504289
+JUDGEMENT: 
+
+## math.GT_2611.41471.pdf [1] verified_minor
+CITED: [AS87] Toshiaki Adachi and Toshikazu Sunada, Twisted Perron-Frobenius theorem and Lfunctions, J. Funct. Anal. 71 (1987), no. 1, 1-46. MR 879699
+MATCH: Twisted Perron-Frobenius theorem and L-functions | Adachi, Sunada | 1987 | Journal of Functional Analysis | 10.1016/0022-1236(87)90014-0
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2611.40167.pdf [8] verified_minor
+CITED: [8] F. Serwane, G. Zürn, T. Lompe, T. B. Ottenstein, A. N. Wenz, and S. Jochim, Deterministic preparation of a tunable few-fermion system, Science 332, 336 (2011).
+MATCH: Deterministic Preparation of a Tunable Few-Fermion System | Serwane, Zürn, Lompe, Ottenstein, Wenz, Jochim | 2011 | Science | 10.1126/science.1201351
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2611.40167.pdf [46] verified_minor
+CITED: [46] S. Giorgini, J. Boronat, and J. Casulleras, Ground state of a homogeneous Bose gas: A diffusion Monte Carlo calculation, Phys. Rev. A 60, 5129 (1999).
+MATCH: Ground state of a homogeneous Bose gas: A diffusion Monte Carlo calculation | Giorgini, Boronat, Casulleras | 1999 | Physical Review A | 10.1103/physreva.60.5129
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2611.40167.pdf [75] verified
+CITED: [75] E. H. Lieb and R. Seiringer, Proof of Bose-Einstein condensation for dilute trapped gases, Phys. Rev. Lett. 88, 170409 (2002).
+MATCH: Proof of Bose-Einstein Condensation for Dilute Trapped Gases | Lieb, Seiringer | 2002 | Physical Review Letters | 10.1103/physrevlett.88.170409
+JUDGEMENT: 
+
+## cond-mat.dis-nn_2611.38226.pdf [9] verified_minor
+CITED: [9] V. V. Ryazanov, V. A. Oboznov, A. Y. Rusanov, A. V. Veretennikov, A. A. Golubov, and J. Aarts, Coupling of Two Superconductors through a Ferromagnet: Evidence for a π Junction, Phys. Rev. Lett. 86, 2427 (2001).
+MATCH: Coupling of Two Superconductors through a Ferromagnet: Evidence for a π Junction | Ryazanov, Oboznov, Rusanov, Veretennikov, Golubov, Aarts | 2001 | Physical Review Letters | 10.1103/physrevlett.86.2427
+JUDGEMENT: 
+
+## cond-mat.dis-nn_2611.38226.pdf [31] verified_minor
+CITED: [31] M. D. Kuz’min, K. P. Skokov, L. V. B. Diop, I. A. Radulov, and O. Gutfleisch, Exchange stiffness of ferromagnets, Eur. Phys. J. Plus 135, 301 (2020).
+MATCH: Exchange stiffness of ferromagnets | Kuz’min, Skokov, Diop, Radulov, Gutfleisch | 2020 | The European Physical Journal Plus | 10.1140/epjp/s13360-020-00294-y
+JUDGEMENT: 
+
+## cond-mat.dis-nn_2611.38226.pdf [22] verified
+CITED: [22] F. Aikebaier, P. Virtanen, and T. Heikkilä, Superconductivity near a magnetic domain wall, Phys. Rev. B 99, 104504 (2019).
+MATCH: Superconductivity near a magnetic domain wall | Aikebaier, Virtanen, Heikkilä | 2019 | Physical Review B | 10.1103/physrevb.99.104504
+JUDGEMENT: 
+
+## physics.comp-ph_2611.41624.pdf [1] verified
+CITED: [1] H. P. Zhu, Z. Y. Zhou, R. Y. Yang, A. B. Yu, Discrete particle simulation of particulate systems: Theoretical developments, Chemical Engineering Science 62 (2007) 3378-3396.
+MATCH: Discrete particle simulation of particulate systems: Theoretical developments | Zhu, Zhou, Yang, Yu | 2007 | Chemical Engineering Science | 10.1016/j.ces.2006.12.089
+JUDGEMENT: 
+
+## physics.comp-ph_2611.41624.pdf [20] verified
+CITED: [20] G. Subramanian, D. L. Koch, Inertial effects on fibre motion in simple shear flow, Journal of Fluid Mechanics 535 (2005) 383-414.
+MATCH: Inertial effects on fibre motion in simple shear flow | SUBRAMANIAN, KOCH | 2005 | Journal of Fluid Mechanics | 10.1017/s0022112005004829
+JUDGEMENT: 
+
+## physics.comp-ph_2611.41624.pdf [59] verified
+CITED: [59] R. Maggio-Aprile, M. Rambosson, C. Coreixas, J. Latt, LEDDS: Portable LBM-DEM simulations on GPUs, Computer Physics Communications 327 (2026) 110294.
+MATCH: LEDDS: Portable LBM-DEM simulations on GPUs | Maggio-Aprile, Rambosson, Coreixas, Latt | 2026 | Computer Physics Communications | 10.1016/j.cpc.2026.110294
+JUDGEMENT: 
+
+## physics.data-an_2611.37987.pdf [12] verified_minor
+CITED: [12] M. Könnecke, F. A. Akeroyd, H. J. Bernstein, A. S. Brewster, S. I. Campbell, B. Clausen, S. Cottrell, J. U. Hoffmann, P. R. Jemian, D. Männicke, R. Osborn, P. F. Peterson, T. Richter, J. Suzuki, B. Watts, E. Wintersberger, and J. Wuttke, The NeXus data format, Journal of Applied Crystallography 48, 301 (2015).
+MATCH: The NeXus data format | Könnecke, Akeroyd, Bernstein, Brewster, Campbell, Clausen, Cottrell, Hoffmann, Jemian, Männicke, Osborn, Peterson, Richter, Suzuki, Watts, Wintersberger, Wuttke | 2015 | Journal of Applied Crystallography | 10.1107/s1600576714027575
+JUDGEMENT: 
+
+## physics.data-an_2611.37987.pdf [6] verified_minor
+CITED: [6] G. Benecke, W. Wagermaier, C. Li, M. Schwartzkopf, G. Flucke, R. Hoerth, I. Zizak, M. Burghammer, E. Metwalli, P. Müller-Buschbaum, M. Trebbin, S. Förster, O. Paris, S. V. Roth, and P. Fratzl, A customizable software for fast reduction and analysis of large x-ray scattering data sets: applications of the new DPDAK package to small-angle x-ray scattering and grazing-incidence small-angle x-ray scattering, Journal of Applied Crystallography 47, 1797 (2014).
+MATCH: A customizable software for fast reduction and analysis of large X-ray scattering data sets: applications of the new DPDAK package to small-angle X-ray scattering and grazing-incidence small-angle X-ray scattering | Benecke, Wagermaier, Li, Schwartzkopf, Flucke, Hoerth, Zizak, Burghammer, Metwalli, Müller-Buschbaum, Trebbin, Förster, Paris, Roth, Fratzl | 2014 | Journal of Applied Crystallography | 10.1107/s1600576714019773
+JUDGEMENT: 
+
+## physics.data-an_2611.37987.pdf [14] verified_minor
+CITED: [14] D. Schick, R. Shayduk, A. Bojahr, M. Herzog, C. v. Korff Schmising, P. Gaal, and M. Bargheer, Ultrafast reciprocalspace mapping with a convergent beam, Journal of Applied Crystallography 46, 1372 (2013).
+MATCH: Ultrafast reciprocal-space mapping with a convergent beam | Schick, Shayduk, Bojahr, Herzog, von Korff Schmising, Gaal, Bargheer | 2013 | Journal of Applied Crystallography | 10.1107/s0021889813020013
+JUDGEMENT: 

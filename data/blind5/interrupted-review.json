@@ -1,0 +1,649 @@
+{
+  "summary": {
+    "status": "interrupted",
+    "note": "Sequential frozen run ended without a final record. Only the completed prefix is summarized. The cause was unavailable. This is a partial result, and the four remaining PDFs have no metrics.",
+    "freezeCommit": "1b2674d9665b1863fd0944650f1c9c0d8f968563",
+    "completedPapers": 10,
+    "plannedPapers": 14,
+    "remainingPapers": [
+      "q-fin.CP_2611.32790.pdf",
+      "math.LO_2611.37205.pdf",
+      "plos_10_1371_journal_pone_0361387.pdf",
+      "plos_10_1371_journal_pone_0363654.pdf"
+    ],
+    "extractedRefs": 503,
+    "expectedMainRefs": 499,
+    "scopeAdjustedMainEntries": 499,
+    "verdicts": {
+      "verified_minor": 152,
+      "id_mismatch": 40,
+      "unverifiable": 27,
+      "not_found": 7,
+      "unchecked": 23,
+      "metadata_error": 18,
+      "verified": 236
+    },
+    "verifiedCoverage": 0.7713717693836978,
+    "flags": {
+      "false alarm": 59,
+      "real error": 3,
+      "uncertain": 3
+    },
+    "confirmedFalseAlarmRate": 0.1172962226640159,
+    "flagPrecisionWithUncertainInDenominator": 0.046153846153846156,
+    "fieldSamples": 50,
+    "verifiedSamples": 30
+  },
+  "scope": {
+    "astro-ph.SR_2611.41878.pdf": {
+      "mainEntries": 102,
+      "note": "Physical pp. 10?12. Entries from Addari to Zurlo. Four extracted pieces at original indices 20?23 are above the heading in the right column of p. 10. The p. 11 running header belongs to no entry."
+    },
+    "astro-ph.IM_2611.40687.pdf": {
+      "mainEntries": 38,
+      "note": "Physical pp. 5?6. Numbered [1]?[38], ending before End Matter."
+    },
+    "cs.CE_2611.41158.pdf": {
+      "mainEntries": 86,
+      "note": "Physical pp. 32?34. Chen et al. to Zhou et al. under References."
+    },
+    "cs.CG_2611.41704.pdf": {
+      "mainEntries": 21,
+      "note": "Physical pp. 14–15. References numbered 1–21. The p. 15 running header was attached to reference 11."
+    },
+    "math.AG_2611.41585.pdf": {
+      "mainEntries": 30,
+      "note": "Physical pp. 29?30. [ABE22] through [Tho14]. The department postal address below the list leaked into the final entry."
+    },
+    "math.GT_2611.41471.pdf": {
+      "mainEntries": 14,
+      "note": "Physical pp. 26?27. [AS87] to [Uek26]."
+    },
+    "cond-mat.quant-gas_2611.40167.pdf": {
+      "mainEntries": 87,
+      "note": "Physical pp. 7?9. Numbered [1]?[87]. Supplement starts on physical p. 10."
+    },
+    "cond-mat.dis-nn_2611.38226.pdf": {
+      "mainEntries": 33,
+      "note": "Physical pp. 11–12. Numbered [1]–[33], after the appendices."
+    },
+    "physics.comp-ph_2611.41624.pdf": {
+      "mainEntries": 66,
+      "note": "Physical pp. 16–17. Numbered [1]–[66]."
+    },
+    "physics.data-an_2611.37987.pdf": {
+      "mainEntries": 22,
+      "note": "Physical p. 8. Numbered [1]–[22], ending before Acknowledgments."
+    }
+  },
+  "review": {
+    "flags": {
+      "astro-ph.SR_2611.41878.pdf#2": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1007/s00159-010-0033-1"
+      ],
+      "astro-ph.SR_2611.41878.pdf#4": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.3847/1538-4365/adfa99"
+      ],
+      "astro-ph.SR_2611.41878.pdf#11": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1038/s41586-024-07102-y"
+      ],
+      "astro-ph.SR_2611.41878.pdf#13": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1038/nature01997"
+      ],
+      "astro-ph.SR_2611.41878.pdf#24": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.3847/1538-4365/aaec06"
+      ],
+      "astro-ph.SR_2611.41878.pdf#25": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.3847/1538-4365/abf93c"
+      ],
+      "astro-ph.SR_2611.41878.pdf#29": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1111/j.1365-2966.2012.21948.x"
+      ],
+      "astro-ph.SR_2611.41878.pdf#30": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1093/mnras/stac3733"
+      ],
+      "astro-ph.SR_2611.41878.pdf#37": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.3847/0067-0049/222/1/8"
+      ],
+      "astro-ph.SR_2611.41878.pdf#39": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1098/rsta.1920.0009"
+      ],
+      "astro-ph.SR_2611.41878.pdf#40": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1002/andp.19113401005"
+      ],
+      "astro-ph.SR_2611.41878.pdf#41": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1126/science.84.2188.506"
+      ],
+      "astro-ph.SR_2611.41878.pdf#42": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. The running header after the DOI is PDF furniture. https://doi.org/10.1093/mnras/stab323"
+      ],
+      "astro-ph.SR_2611.41878.pdf#43": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1093/mnras/sts677"
+      ],
+      "astro-ph.SR_2611.41878.pdf#46": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1086/319535"
+      ],
+      "astro-ph.SR_2611.41878.pdf#47": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.21105/joss.00024"
+      ],
+      "astro-ph.SR_2611.41878.pdf#48": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1086/670067"
+      ],
+      "astro-ph.SR_2611.41878.pdf#58": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1038/s41586-020-2649-2"
+      ],
+      "astro-ph.SR_2611.41878.pdf#61": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1109/mcse.2007.55"
+      ],
+      "astro-ph.SR_2611.41878.pdf#64": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1093/mnras/staa427"
+      ],
+      "astro-ph.SR_2611.41878.pdf#67": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1007/s001590100015"
+      ],
+      "astro-ph.SR_2611.41878.pdf#70": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1126/science.1251999"
+      ],
+      "astro-ph.SR_2611.41878.pdf#76": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1038/s41550-020-1132-1"
+      ],
+      "astro-ph.SR_2611.41878.pdf#79": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1093/mnras/stac3532"
+      ],
+      "astro-ph.SR_2611.41878.pdf#87": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1126/science.aal2879"
+      ],
+      "astro-ph.SR_2611.41878.pdf#93": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1126/science.abo0233"
+      ],
+      "astro-ph.SR_2611.41878.pdf#97": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1051/aas:1998218"
+      ],
+      "astro-ph.SR_2611.41878.pdf#98": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1093/mnras/stv2422"
+      ],
+      "astro-ph.SR_2611.41878.pdf#100": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1086/184864"
+      ],
+      "astro-ph.SR_2611.41878.pdf#102": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.3847/1538-4357/ab2649"
+      ],
+      "astro-ph.SR_2611.41878.pdf#105": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1093/mnras/stad1849"
+      ],
+      "astro-ph.SR_2611.41878.pdf#106": [
+        "false alarm",
+        "The printed titleless reference agrees with the DOI registration in cited authors, year, venue, volume and first locator. https://doi.org/10.1093/mnras/sty1805"
+      ],
+      "astro-ph.SR_2611.41878.pdf#20": [
+        "false alarm",
+        "Physical page 10, right column above the centered References heading. This is manuscript software-credit prose. https://arxiv.org/pdf/2611.41878v1#page=10"
+      ],
+      "astro-ph.SR_2611.41878.pdf#21": [
+        "false alarm",
+        "Physical page 10, right column above the centered References heading. This is manuscript software-credit prose. https://arxiv.org/pdf/2611.41878v1#page=10"
+      ],
+      "astro-ph.SR_2611.41878.pdf#22": [
+        "false alarm",
+        "Physical page 10, right column above the centered References heading. This is manuscript software-credit prose. https://arxiv.org/pdf/2611.41878v1#page=10"
+      ],
+      "astro-ph.SR_2611.41878.pdf#23": [
+        "false alarm",
+        "Physical page 10, right column above the centered References heading. This is manuscript software-credit prose. https://arxiv.org/pdf/2611.41878v1#page=10"
+      ],
+      "astro-ph.SR_2611.41878.pdf#26": [
+        "false alarm",
+        "The arXiv record agrees with the titleless citation?s author, year and identifier. https://arxiv.org/abs/2601.14459"
+      ],
+      "astro-ph.SR_2611.41878.pdf#38": [
+        "false alarm",
+        "The workshop proceedings confirm author, volume, first page and 2017. The 2016 arXiv DOI identifies the same work. https://aspbooks.org/publications/509/003.pdf https://arxiv.org/abs/1610.00986"
+      ],
+      "astro-ph.SR_2611.41878.pdf#62": [
+        "false alarm",
+        "The journal coordinates and authors match. The publisher lists the issue year as 2023. https://academic.oup.com/mnras/issue/518/4"
+      ],
+      "astro-ph.SR_2611.41878.pdf#66": [
+        "false alarm",
+        "Knapp?s publisher PDF starts at page 229 in volume 16, issue 3, 2020. https://www.jdso.org/volume16/number3/Knapp_229_288.pdf"
+      ],
+      "astro-ph.SR_2611.41878.pdf#84": [
+        "false alarm",
+        "SPIE confirms volume, pages and authors. The citing PDF omits the chapter title. https://doi.org/10.1117/12.319287"
+      ],
+      "astro-ph.SR_2611.41878.pdf#90": [
+        "false alarm",
+        "Publisher PDF confirms the printed authors, year, journal, volume and first page. https://oap.onu.edu.ua/article/download/82287/77885/173235"
+      ],
+      "astro-ph.IM_2611.40687.pdf#2": [
+        "false alarm",
+        "The printed title is the longer title found on the arXiv PDF. Journal identity and coordinates agree. https://arxiv.org/pdf/1109.6012#page=1 https://doi.org/10.1088/0034-4885/75/8/086901"
+      ],
+      "astro-ph.IM_2611.40687.pdf#6": [
+        "false alarm",
+        "The citation explicitly says et al. and the first three authors match the arXiv record. https://arxiv.org/abs/1911.08649"
+      ],
+      "astro-ph.IM_2611.40687.pdf#15": [
+        "false alarm",
+        "NASA confirms the two report identifiers, institution, author and year. The index had selected a different work with a similar title. https://ntrs.nasa.gov/citations/19750013120"
+      ],
+      "astro-ph.IM_2611.40687.pdf#30": [
+        "false alarm",
+        "Authors, title, journal identity, volume, first page and year agree. The citing PDF gives the journal?s historical name. https://doi.org/10.1029/rg012i003p00291"
+      ],
+      "cs.CE_2611.41158.pdf#29": [
+        "real error",
+        "Citing PDF p. 32 says 2002. Publisher registers the same author, title, volume and pages in 1991. https://doi.org/10.1109/18.61115"
+      ],
+      "cs.CG_2611.41704.pdf#4": [
+        "false alarm",
+        "The cited names after In are explicitly editors, and the cited five authors match NeurIPS. https://proceedings.neurips.cc/paper_files/paper/2023/hash/71c31ebf577ffdad5f4a74156daad518-Abstract-Conference.html"
+      ],
+      "cs.CG_2611.41704.pdf#5": [
+        "false alarm",
+        "The printed book title ends at the comma. The following phrase is the series name, reported separately, and the DOI agrees. https://doi.org/10.1017/cbo9780511586507"
+      ],
+      "cs.CG_2611.41704.pdf#17": [
+        "false alarm",
+        "The cited symposium is the proceedings venue. DataCite gives the publisher in the corresponding slot. The title, authors, volume, article and DOI agree. https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GD.2026.8"
+      ],
+      "cs.CG_2611.41704.pdf#20": [
+        "false alarm",
+        "Building Bridges III is the book title. Bolyai Society Mathematical Studies is its series. The publisher matches the cited DOI and page range. https://link.springer.com/chapter/10.1007/978-3-032-10503-5_5"
+      ],
+      "math.AG_2611.41585.pdf#16": [
+        "false alarm",
+        "Thesis deposited in the university repository in 2025 and linked by the author. The app compared it to an unrelated journal article. https://repository.lboro.ac.uk/articles/thesis/Tyurin_degenerations_of_K3_surfaces/30147262 https://www.jamesjonesmaths.com/research"
+      ],
+      "math.GT_2611.41471.pdf#8": [
+        "false alarm",
+        "The historical journal abbreviation names the same IH?S publication. The primary DOI agrees in author, title, issue and starting and ending pages. https://doi.org/10.1007/bf02699875"
+      ],
+      "math.GT_2611.41471.pdf#9": [
+        "false alarm",
+        "The printed citation names the Russian original. MathNet records it alongside the English translation with the same author and title. https://www.mathnet.ru/eng/im/v36/i6/p1296"
+      ],
+      "math.GT_2611.41471.pdf#6": [
+        "uncertain",
+        "The cited work is described as a 2026 preprint without an identifier. The nearest result is a differently titled article by Ueki only. https://arxiv.org/pdf/2611.41471v1#page=26 https://doi.org/10.1112/blms.12400"
+      ],
+      "astro-ph.SR_2611.41878.pdf#35": [
+        "false alarm",
+        "Publisher-format PDF confirms issue year 2024, volume 527, starting p. 3602. https://wrap.warwick.ac.uk/id/eprint/187011/1/stad3275.pdf#page=1"
+      ],
+      "astro-ph.SR_2611.41878.pdf#60": [
+        "false alarm",
+        "Publisher-format PDF confirms issue year 2024, volume 527, starting p. 9061. https://eprints.whiterose.ac.uk/id/eprint/207698/1/stad3729.pdf#page=1"
+      ],
+      "astro-ph.SR_2611.41878.pdf#68": [
+        "false alarm",
+        "The DOI confirms Koester and Chanmugam, Reports on Progress in Physics 53, 837 (1990). https://doi.org/10.1088/0034-4885/53/7/001"
+      ],
+      "astro-ph.SR_2611.41878.pdf#89": [
+        "false alarm",
+        "The institution confirms the authors, SPIE 9908 and article 99087H (2016). https://researchers.mq.edu.au/en/publications/design-of-neid-an-extreme-precision-doppler-spectrograph-for-wiyn/"
+      ],
+      "astro-ph.SR_2611.41878.pdf#44": [
+        "uncertain",
+        "The cited DOI registration could not be checked. The nearest result has different authors and lacks the article coordinates. https://doi.org/10.1002/asna.200510434"
+      ],
+      "astro-ph.IM_2611.40687.pdf#13": [
+        "uncertain",
+        "The authors’ final report confirms the conference paper and author list, but gives pp. 258–270. The citing PDF gives 258–271 and the proceedings edition could not be checked. https://www.lpi.usra.edu/lunar/ALSEP/pdf/ALSEP%20%2383%20-%20Final%20Rep_SEP_031574.pdf#page=170"
+      ],
+      "cond-mat.dis-nn_2611.38226.pdf#14": [
+        "real error",
+        "The citing PDF names N. O. Chanet as the third author. APS names Norman O. Birge in the corresponding article with the same title, volume, locator and year. https://doi.org/10.1103/physrevlett.116.077001"
+      ],
+      "physics.comp-ph_2611.41624.pdf#4": [
+        "false alarm",
+        "The Wellcome Collection holds a copy of the Stokes publication dated 1851. The candidate dates to a later reprint of the same work. https://works.www.wellcomecollection.org/works/hcy5wuu4"
+      ],
+      "math.AG_2611.41585.pdf#29": [
+        "false alarm",
+        "The author’s institution confirms the 2010 print year, volume 60 and pp. 51–160. https://www.iag.uni-hannover.de/en/forschung/publikationen/publikation-detail/publications/elliptic-surfaces"
+      ],
+      "physics.data-an_2611.37987.pdf#8": [
+        "real error",
+        "The citing PDF omits Karkoulis and Picca from the seven-author byline without an abbreviation. Title, journal, volume, page and year agree. https://doi.org/10.1107/s1600576715004306"
+      ]
+    },
+    "fields": {
+      "astro-ph.SR_2611.41878.pdf": {
+        "90": [
+          12,
+          "StAvY-",
+          "Shakht and Romanenko (2013), Odessa Astronomical Publications 26, 109"
+        ],
+        "104": [
+          12,
+          "S-AvYI",
+          "Zechmeister, Reiners, Amado et al. (2018), A&A 609, A12, DOI 10.1051/0004-6361/201731483"
+        ],
+        "92": [
+          12,
+          "S-AvYI",
+          "Stefansson, Ca?as, Wisniewski et al. (2020), AJ 159, 100, DOI 10.3847/1538-3881/ab5f15"
+        ],
+        "84": [
+          12,
+          "StAvYI",
+          "Ramsey, Adams, Barnes et al. (1998), SPIE Proceedings 3352, Advanced Technology Optical/IR Telescopes VI, 34?42, DOI 10.1117/12.319287"
+        ],
+        "106": [
+          12,
+          "StAvYI",
+          "Zurlo, Gratton, Mesa et al. (2018), MNRAS 480, 236, DOI 10.1093/mnras/sty1805"
+        ]
+      },
+      "astro-ph.IM_2611.40687.pdf": {
+        "15": [
+          5,
+          "SYAVYi",
+          "Simmons (1974), Surface electrical properties experiment, MIT Center for Space Research, CSR-TR-74-1 and NASA-CR-141724"
+        ],
+        "33": [
+          6,
+          "StAvY-",
+          "Senior and Volakis (1995), Approximate Boundary Conditions in Electromagnetics, IEE, London"
+        ],
+        "26": [
+          6,
+          "SYAvY-",
+          "Geyer (1992), Practical Markov chain Monte Carlo, Statistical Science 7, 473"
+        ],
+        "35": [
+          6,
+          "SYAvY-",
+          "Zhang and 17 coauthors (2025), Subsoil structure at the Chang?E-6 landing site revealed by in-situ Lunar Regolith Penetrating Radar, Communications Earth & Environment 6, 640"
+        ],
+        "29": [
+          6,
+          "SYAvY-",
+          "N?vot and Croce (1980), Caract?risation des surfaces par r?flexion rasante de rayons X. Application ? l??tude du polissage de quelques verres silicates, Rev. Phys. Appl. 15, 761"
+        ]
+      },
+      "cs.CE_2611.41158.pdf": {
+        "26": [
+          32,
+          "SYAvY-",
+          "Li, Chen, Zhou, Laval and Xie (2021), Car-following behavior characteristics of adaptive cruise control vehicles based on empirical experiments, Transportation Research Part B: Methodological 147, 67?91"
+        ],
+        "58": [
+          33,
+          "SYAvY-",
+          "Stern, Cui, Delle Monache, Bhadani, Bunting, Churchill, Hamilton, Haulcy, Pohlmann and Wu et al. (2018), Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments, Transportation Research Part C: Emerging Technologies 89"
+        ],
+        "80": [
+          34,
+          "SYAvY-",
+          "Zheng, Jiang, Zhang, Tian, Yan, Jia and Gao (2025), Oscillation growth in mixed traffic of human-driven and automated vehicles in both experimental study and simulation, Transportation Science 59, 1176?1196"
+        ],
+        "13": [
+          32,
+          "SYAvY-",
+          "Hu, Zheng, Chen and Sun (2023), Autonomous vehicle?s impact on traffic: Empirical evidence from Waymo open dataset and implications for modeling, IEEE Transactions on Intelligent Transportation Systems 24, 6711?6724"
+        ],
+        "84": [
+          34,
+          "SYAvY-",
+          "Zhou, Wan and Zhu (2022), Transfer learning based long short-term memory car-following model for adaptive cruise control, IEEE Transactions on Intelligent Transportation Systems 23, 21345?21359"
+        ]
+      },
+      "cond-mat.dis-nn_2611.38226.pdf": {
+        "26": [
+          11,
+          "SYAvY-",
+          "Belzig, Wilhelm, Bruder, Schön and Zaikin (1999), Quasiclassical Green’s function approach to mesoscopic superconductivity, Superlattices Microstruct. 25"
+        ],
+        "15": [
+          11,
+          "SYAvY-",
+          "Anderson and Suhl (1959), Spin Alignment in the Superconducting State, Phys. Rev. 116, 898"
+        ],
+        "2": [
+          11,
+          "StavY-",
+          "de Gennes (1964), Boundary Effects in Superconductors, Rev. Mod. Phys. 36, 225"
+        ],
+        "28": [
+          12,
+          "SYAvY-",
+          "Altland, Simons and Taras-Semchuk (1998), Field theory of mesoscopic fluctuations in superconductor/normal-metal systems, JETP Lett. 67, 22"
+        ],
+        "9": [
+          11,
+          "SYAvY-",
+          "Ryazanov, Oboznov, Rusanov, Veretennikov, Golubov and Aarts (2001), Coupling of Two Superconductors through a Ferromagnet: Evidence for a π Junction, Phys. Rev. Lett. 86, 2427"
+        ]
+      },
+      "cs.CG_2611.41704.pdf": {
+        "2": [
+          14,
+          "StavYi",
+          "Abrahamsen, Kleist and Miltzow (2021), Training Neural Networks is ER-complete, NeurIPS 34, full proceedings URL"
+        ],
+        "11": [
+          14,
+          "stAvYi",
+          "Felsner and Scheucher (2020), Arrangements of Pseudocircles: On Circularizability, Discrete Comput. Geom. 64(3), DOI 10.1007/s00454-019-00077-y"
+        ],
+        "19": [
+          15,
+          "SYAVYI",
+          "Mnëv (1988), The universality theorems on the classification problem of configuration varieties and convex polytopes varieties, Topology and Geometry — Rohlin Seminar, Lecture Notes in Math. 1346, DOI 10.1007/bfb0082792"
+        ],
+        "3": [
+          14,
+          "SYAvYI",
+          "Abrahamsen, Miltzow and Seiferth (2024), Framework for ∃R-Completeness of Two-Dimensional Packing Problems, TheoretiCS 3, article 11, DOI 10.46298/theoretics.24.11"
+        ],
+        "5": [
+          14,
+          "StAVYI",
+          "Björner, Vergnas, Sturmfels, White and Ziegler (1999), Oriented Matroids, Cambridge University Press, DOI 10.1017/cbo9780511586507"
+        ]
+      },
+      "math.AG_2611.41585.pdf": {
+        "3": [
+          29,
+          "StavYi",
+          "Abouzaid, Srivastava, Ward and Williams et al. (2026), First proof third batch, preprint, hexagonmath.org/2610.00244"
+        ],
+        "10": [
+          29,
+          "SYAVY-",
+          "Dolgachev (1996), Mirror symmetry for lattice polarised K3 surfaces, J. Math. Sci. 81(3)"
+        ],
+        "30": [
+          30,
+          "sYAVY-",
+          "Thompson (2014), Degenerations of K3 surfaces of degree two, Trans. Amer. Math. Soc. 366(1)",
+          "The department address after the bibliography was attached."
+        ],
+        "29": [
+          30,
+          "SYAvY-",
+          "Schütt and Shioda (2010), Elliptic surfaces, Algebraic geometry in East Asia – Seoul 2008, Adv. Stud. Pure Math. 60",
+          "Venue lost the event year and series."
+        ],
+        "23": [
+          29,
+          "SYAVY-",
+          "Nikulin (1980), Integral symmetric bilinear forms and some of their applications, Math. USSR Izv. 14(1)"
+        ]
+      },
+      "math.GT_2611.41471.pdf": {
+        "4": [
+          26,
+          "StavYi",
+          "Freedman, Larsen and Wang (2002), The two-eigenvalue problem and density of Jones representation of braid groups, Comm. Math. Phys. 228, MR 1911253"
+        ],
+        "8": [
+          26,
+          "StavYi",
+          "Katsuda and Sunada (1990), Closed orbits in homology classes, Inst. Hautes Études Sci. Publ. Math., no. 71, MR 1079641"
+        ],
+        "11": [
+          26,
+          "StavYi",
+          "Parry and Pollicott (1990), Zeta functions and the periodic orbit structure of hyperbolic dynamics, Astérisque 187–188, MR 1085356"
+        ],
+        "6": [
+          26,
+          "Sta-Y-",
+          "Gropper, Ueki and Wang (2026), Chebotarev links are stably Chebotarev, preprint"
+        ],
+        "9": [
+          26,
+          "StavYi",
+          "Livšic (1972), Cohomology of dynamical systems, Izv. Akad. Nauk SSSR Ser. Mat. 36, MR 334287"
+        ]
+      },
+      "cond-mat.quant-gas_2611.40167.pdf": {
+        "35": [
+          8,
+          "SYAvY-",
+          "Gross (1961), Structure of a quantized vortex in boson systems, Nuovo Cimento 20"
+        ],
+        "8": [
+          7,
+          "SYAvY-",
+          "Serwane, Zürn, Lompe, Ottenstein, Wenz and Jochim (2011), Deterministic preparation of a tunable few-fermion system, Science 332"
+        ],
+        "45": [
+          8,
+          "SYAvY-",
+          "Sakkos, Casulleras and Boronat (2009), High order Chin actions in path integral Monte Carlo, J. Chem. Phys. 130"
+        ],
+        "63": [
+          9,
+          "StavY-",
+          "Huang (1987), Statistical Mechanics, 2nd ed., John Wiley & Sons"
+        ],
+        "58": [
+          9,
+          "SYAvY-",
+          "Pescia, Nys, Kim, Lovato and Carleo (2024), Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110"
+        ]
+      },
+      "physics.comp-ph_2611.41624.pdf": {
+        "47": [
+          17,
+          "SYAVY-",
+          "Cao, Tafti and Shahnam (2021), Modeling drag force in ellipsoidal particle suspensions with preferential orientation, Powder Technology 378"
+        ],
+        "32": [
+          17,
+          "SYAVY-",
+          "Sanjeevi and Padding (2017), On the orientational dependence of drag experienced by spheroids, Journal of Fluid Mechanics 820, R1"
+        ],
+        "48": [
+          17,
+          "SYAVY-",
+          "Sanjeevi and Padding (2020), Hydrodynamic forces on monodisperse assemblies of axisymmetric elongated particles: Orientation and voidage effects, AIChE Journal 66"
+        ],
+        "29": [
+          17,
+          "SYAVY-",
+          "Ouchene, Khalij, Arcen and Tanière (2016), A new set of correlations of drag, lift and torque coefficients for non-spherical particles and large Reynolds numbers, Powder Technology"
+        ],
+        "40": [
+          17,
+          "StavY-",
+          "De Souza, Ouchene and Thomas (2024), Hydrodynamic forces on an oblate spheroid in contact with a smooth surface in a linear shear flow, Physics of Fluids 36"
+        ]
+      },
+      "physics.data-an_2611.37987.pdf": {
+        "10": [
+          8,
+          "StavY-",
+          "silx: a Python library for data analysis and visualization (2026), Documentation website, accessed 2026-02-08"
+        ],
+        "11": [
+          8,
+          "StavY-",
+          "Wilkinson, Dumontier, Aalbersberg, Appleton, Axton, Baak, Blomberg, Boiten, Da Silva Santos and Bourne et al. (2016), The FAIR guiding principles for scientific data management and stewardship, Scientific Data 3"
+        ],
+        "18": [
+          8,
+          "Sta-Y-",
+          "KMC-3 XPP / Nx5d Developers (2026), Nx5d git repository, accessed 2026-02-07"
+        ],
+        "22": [
+          8,
+          "Sta-Y-",
+          "Project jupyter (2026), Project website, accessed 2026-09-28"
+        ],
+        "1": [
+          8,
+          "StavY-",
+          "Basham and 17 coauthors ending in Ashton (2015), Data Analysis WorkbeNch (DAWN), Journal of Synchrotron Radiation 22"
+        ]
+      }
+    },
+    "misses": {
+      "astro-ph.SR_2611.41878.pdf#88": "Correct. Printed authors, available work title and publication details agree with the record. https://doi.org/10.1016/j.physrep.2022.09.001",
+      "astro-ph.SR_2611.41878.pdf#78": "Correct. Printed authors, available work title and publication details agree with the record. https://doi.org/10.1086/323920",
+      "astro-ph.SR_2611.41878.pdf#55": "Correct. Printed authors, available work title and publication details agree with the record. https://doi.org/10.3847/0004-637X/821/2/81",
+      "astro-ph.IM_2611.40687.pdf#4": "Correct. Printed authors, available work title and publication details agree with the record. https://arxiv.org/abs/0902.0493",
+      "astro-ph.IM_2611.40687.pdf#5": "Correct. Printed authors, available work title and publication details agree with the record. https://doi.org/10.1007/s10686-021-09743-7",
+      "astro-ph.IM_2611.40687.pdf#35": "Correct. Printed authors, available work title and publication details agree with the record. https://doi.org/10.1038/s43247-025-02631-4",
+      "cs.CE_2611.41158.pdf#51": "Correct. Printed authors, available work title and publication details agree with the record. https://doi.org/10.1080/23249935.2026.2629425",
+      "cs.CE_2611.41158.pdf#73": "Correct. Printed authors, available work title and publication details agree with the record. The citation uses the final issue year. https://doi.org/10.1016/j.trc.2024.104931",
+      "cs.CE_2611.41158.pdf#16": "Correct. Printed authors, available work title and publication details agree with the record. The citation uses the final issue year. https://doi.org/10.1016/j.eswa.2024.125561",
+      "cs.CG_2611.41704.pdf#8": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.7155/jgaa.00470",
+      "cs.CG_2611.41704.pdf#13": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1007/s00454-014-9583-8",
+      "cs.CG_2611.41704.pdf#3": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.46298/theoretics.24.11",
+      "math.AG_2611.41585.pdf#13": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.48550/arxiv.2601.23073",
+      "math.AG_2611.41585.pdf#5": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1090/crmp/047/06",
+      "math.AG_2611.41585.pdf#20": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.48550/arxiv.2306.05263",
+      "math.GT_2611.41471.pdf#13": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1007/s00209-017-2000-2",
+      "math.GT_2611.41471.pdf#12": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1080/10586458.1994.10504289",
+      "math.GT_2611.41471.pdf#1": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1016/0022-1236(87)90014-0",
+      "cond-mat.quant-gas_2611.40167.pdf#8": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1126/science.1201351",
+      "cond-mat.quant-gas_2611.40167.pdf#46": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1103/physreva.60.5129",
+      "cond-mat.quant-gas_2611.40167.pdf#75": "Correct. The citing PDF matches the title, authors and publication details in the record. https://doi.org/10.1103/physrevlett.88.170409",
+      "cond-mat.dis-nn_2611.38226.pdf#9": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1103/physrevlett.86.2427",
+      "cond-mat.dis-nn_2611.38226.pdf#31": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1140/epjp/s13360-020-00294-y",
+      "cond-mat.dis-nn_2611.38226.pdf#22": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1103/physrevb.99.104504",
+      "physics.comp-ph_2611.41624.pdf#1": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1016/j.ces.2006.12.089",
+      "physics.comp-ph_2611.41624.pdf#20": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1017/s0022112005004829",
+      "physics.comp-ph_2611.41624.pdf#59": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1016/j.cpc.2026.110294",
+      "physics.data-an_2611.37987.pdf#12": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1107/s1600576714027575",
+      "physics.data-an_2611.37987.pdf#6": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1107/s1600576714019773",
+      "physics.data-an_2611.37987.pdf#14": "Correct. Printed authors, title and publication details agree with the publisher registration. https://doi.org/10.1107/s0021889813020013"
+    }
+  }
+}

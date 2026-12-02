@@ -1,0 +1,1123 @@
+{
+  "about": "Manual fourth-audit judgments. Physical PDF pages are from independent PyMuPDF text extraction and inspection of the version-pinned citing document. Field grades compare the parsed entry with the printed text. Bibliographic coordinates in a parsed venue or missing meaningful title characters count as field errors.",
+  "flags": {
+    "cs.MA_2611.23913.pdf#1": {
+      "judgement": "false alarm",
+      "review": "PDF p.15 cites the title and all four authors of arXiv v1. The same identifier was retitled in v2, with a different author list. https://arxiv.org/abs/2011.01815v1"
+    },
+    "cs.MA_2611.23913.pdf#5": {
+      "judgement": "real error",
+      "review": "PDF p.15 prints K. Kandasamy. The AISTATS proceedings list Koulik Khamaru as the fourth author. The title and page interval identify the same paper. https://proceedings.mlr.press/v89/malik19a.html"
+    },
+    "cs.GR_2611.20948.pdf#3": {
+      "judgement": "false alarm",
+      "review": "PDF p.9 names Brent Burley alone. Disney lists Brent Burley as the author of the course note. https://www.disneyanimation.com/publications/physically-based-shading-at-disney/"
+    },
+    "cs.GR_2611.20948.pdf#45": {
+      "judgement": "false alarm",
+      "review": "PDF p.10 gives all four authors and the Eurographics Symposium on Rendering publication year. The proceedings record confirms the work. https://doi.org/10.2312/EGWR/EGSR07/195-206"
+    },
+    "cs.GR_2611.20948.pdf#54": {
+      "judgement": "false alarm",
+      "review": "PDF p.10 names Zaheer and the five co-authors of the 2017 NeurIPS paper. The proceedings list the same paper and authors. https://proceedings.neurips.cc/paper_files/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html"
+    },
+    "hep-lat_2611.21860.pdf#1": {
+      "judgement": "false alarm",
+      "review": "PDF p.13 cites Kähler, Rendiconti 21, p.425, 1962, and separately names the CIME lectures. The Leipzig bibliography lists the original Der innere Differentialkalkül at these coordinates. https://research.uni-leipzig.de/agintern/CPL/PDF/Kaehler_Erich.pdf"
+    },
+    "hep-lat_2611.21860.pdf#15": {
+      "judgement": "false alarm",
+      "review": "PDF p.13 gives Bazavov et al., Rev. Mod. Phys. 82, 1349 (2010), with the correct arXiv identifier. There is no item title in the PDF entry. https://arxiv.org/abs/0903.3598"
+    },
+    "hep-lat_2611.21860.pdf#18": {
+      "judgement": "false alarm",
+      "review": "PDF p.13 cites a chapter by Witten and Yonekura in the Memorial Volume for Shoucheng Zhang, pp.283–352. The institutional publication record links the chapter and arXiv has the same authors. https://collaborate.princeton.edu/en/publications/anomaly-inflow-and-the-%CE%B7-invariant/ https://arxiv.org/abs/1909.08775"
+    },
+    "hep-lat_2611.21860.pdf#19": {
+      "judgement": "false alarm",
+      "review": "PDF p.13 supplies only Nguyen and Singh and arXiv:2405.11348. The arXiv front page gives the same two authors and identifier. https://arxiv.org/abs/2405.11348"
+    },
+    "math.DS_2611.26566.pdf#1": {
+      "judgement": "false alarm",
+      "review": "PDF p.12 gives Anosov’s 1969 AMS English edition and identifies the 1967 original as a separate date. The catalog and journal archive give the same work and original. https://openlibrary.org/books/OL4877434M/Geodesic_flows_on_closed_Riemann_manifolds_with_negative_curvature https://www.mathnet.ru/php/archive.phtml?jrnid=tm&option_lang=eng&paperid=2795&wshow=paper"
+    },
+    "math.DS_2611.26566.pdf#12": {
+      "judgement": "false alarm",
+      "review": "PDF p.12 names Sergei Yu. Pilyugin. Yu. is part of his given initials, and the publisher lists Pilyugin among the three authors. https://doi.org/10.1134/s1560354710020255"
+    },
+    "math.DS_2611.26566.pdf#13": {
+      "judgement": "false alarm",
+      "review": "PDF p.12 names S. Yu. Pilyugin, the sole author in the journal. The parser read Yu. as a surname. https://doi.org/10.3934/dcds.2002.8.29"
+    },
+    "math.DS_2611.26566.pdf#14": {
+      "judgement": "real error",
+      "review": "PDF p.12 assigns 2014 to the published Nonlinearity article (29(7), 1942–1972). That issue was published in 2016. https://doi.org/10.1088/0951-7715/29/7/1942"
+    },
+    "q-bio.MN_2611.18062.pdf#19": {
+      "judgement": "false alarm",
+      "review": "PDF p.5 supplies six authors and arXiv:2607.14404 without a title. The arXiv page lists all six authors in the same order, the identifier and the cited 2026 year. https://arxiv.org/abs/2607.14404"
+    },
+    "physics.med-ph_2611.18301.pdf#19": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 cites the 2007 ISMRM abstract by Nana, Zhao and Hu, no.747. The society’s archived abstract matches title, authors and number. The selected journal record is a later related article. https://cds.ismrm.org/protected/07MProceedings/PDFfiles/00747.pdf"
+    },
+    "physics.med-ph_2611.18301.pdf#38": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 cites the exact title and three authors of the NeurIPS 2017 paper. The selected ICIP work is a different paper by overlapping authors. https://papers.neurips.cc/paper_files/paper/2017/hash/3a835d3215755c435ef4fe9965a3f2a0-Abstract.html"
+    },
+    "physics.med-ph_2611.18301.pdf#50": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 gives ‘Rochefort dL’, a name-particle and initial order variant of Ludovic de Rochefort. Wiley confirms the four authors and e70079. https://doi.org/10.1002/nbm.70079"
+    },
+    "physics.med-ph_2611.18301.pdf#57": {
+      "judgement": "false alarm",
+      "review": "PDF p.15 matches Shin et al., Magn. Reson. Med. 72(4), 959–970. The difference is an end-of-line hyphen in ‘imag-ing’. https://doi.org/10.1002/mrm.24997"
+    },
+    "physics.med-ph_2611.18301.pdf#64": {
+      "judgement": "real error",
+      "review": "PDF p.15 lists Yaman alone without an abbreviation marker. The ICLR 2022 paper lists Burhaneddin Yaman, Seyed Amir Hossein Hosseini and Mehmet Akçakaya. https://openreview.net/pdf/72bc6e074441b3be4d8499c16c02fbae92fad23f.pdf"
+    },
+    "physics.med-ph_2611.18301.pdf#69": {
+      "judgement": "false alarm",
+      "review": "PDF p.15 uses the IEEE paper’s 2018 first-publication year with its eventual 2020 issue coordinates. This is an online-first date variant. https://ieeexplore.ieee.org/document/8495012/"
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#5": {
+      "judgement": "false alarm",
+      "review": "PDF p.19 cites a WHO African Region fact sheet credited to the same authors. The selected journal article concerns Nigeria and is a different work. https://files.aho.afro.who.int/afahobckpcontainer/production/files/iAHO_Diabetes_Regional_Factsheet.pdf"
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#8": {
+      "judgement": "real error",
+      "review": "PDF p.19 prints ‘Hosp (Lond). 2023;27:28’. The six named authors and title identify the Texila International Journal of Public Health article, vol.11 no.2. Duplicate of reference [21]. https://www.texilajournal.com/thumbs/article/Public_Health_Vol11_Issue2_Article_27.pdf"
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#21": {
+      "judgement": "real error",
+      "review": "PDF p.20 prints ‘Hosp. 2023;27:28’. The matching title and authors occur in Texila International Journal of Public Health, vol.11 no.2. Duplicate of reference [8]. https://www.texilajournal.com/thumbs/article/Public_Health_Vol11_Issue2_Article_27.pdf"
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#41": {
+      "judgement": "real error",
+      "review": "PDF p.21 cites six authors followed by the title, with no et al. The publisher lists eight authors. https://www.nature.com/articles/s41598-022-18658-y"
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#69": {
+      "judgement": "real error",
+      "review": "PDF p.22 cites six authors followed by the title, with no et al. The journal’s author list contains eight. https://doi.org/10.2147/OAS.S384235"
+    }
+  },
+  "fields": {
+    "cs.MA_2611.23913.pdf#22": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "[24] Rostami and Kia, Scalar communication via random direction refreshing for distributed optimization, arXiv:2610.05666 (2026)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.MA_2611.23913.pdf#26": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "[28] J. A. Tropp, User-friendly tail bounds for sums of random matrices, Foundations of Computational Mathematics (2012)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.MA_2611.23913.pdf#21": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "[23] Rostami and Kia, FedScalar: A Communication efficient Federated Learning, Oct. 2024, arXiv:2410.02260."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": "na",
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.MA_2611.23913.pdf#19": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "[21] Rostami and Kia, Projected forward gradient-guided Frank–Wolfe algorithm via variance reduction, IEEE Control Systems Letters (2024)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "An end-of-line hard hyphen in Frank–Wolfe was removed."
+    },
+    "cs.MA_2611.23913.pdf#25": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "[27] Rostami and Kia, Federated learning using variance reduced stochastic gradient for probabilistically activated agents, 2023."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": "na",
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GT_2611.25757.pdf#13": {
+      "pdfPage": 39,
+      "expected": {
+        "entry": "Harks and Timmermans, Computing equilibria in atomic splittable polymatroid congestion games with convex costs, 2018, arXiv:1808.04712."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.GT_2611.25757.pdf#28": {
+      "pdfPage": 40,
+      "expected": {
+        "entry": "Orda, Rom and Shimkin, Competitive routing in multi-user communication networks, IEEE/ACM Trans. Networking (1993)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GT_2611.25757.pdf#22": {
+      "pdfPage": 40,
+      "expected": {
+        "entry": "Korilis, Lazar and Orda, Capacity allocation under noncooperative routing, IEEE Trans. on Aut. Contr. (1997)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GT_2611.25757.pdf#30": {
+      "pdfPage": 40,
+      "expected": {
+        "entry": "J. B. Rosen, Existence and uniqueness of equilibrium points for concave N-person games, Econometrica (1965)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GT_2611.25757.pdf#25": {
+      "pdfPage": 40,
+      "expected": {
+        "entry": "K. Murota, Multiple exchange property for M♮-concave functions and valuated matroids, Math. Oper. Res. (2018)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "The title dropped the natural sign and hyphen in M♮-concave."
+    },
+    "cs.IT_2611.25968.pdf#3": {
+      "pdfPage": 5,
+      "expected": {
+        "entry": "Abdallah and Mansour, Efficient angle-domain processing for FDD-based cell-free massive MIMO systems, IEEE Trans. Commun. (2020)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.IT_2611.25968.pdf#7": {
+      "pdfPage": 5,
+      "expected": {
+        "entry": "Interdonato, Ngo, Frenger and Larsson, Downlink training in cell-free massive MIMO: A blessing in disguise, IEEE Trans. Wireless Commun. (2019)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.IT_2611.25968.pdf#10": {
+      "pdfPage": 5,
+      "expected": {
+        "entry": "Grant and Boyd, CVX: Matlab software for disciplined convex programming, version 2.2, http://cvxr.com/cvx (2020)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": "na",
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.IT_2611.25968.pdf#2": {
+      "pdfPage": 5,
+      "expected": {
+        "entry": "Han and Zhao, Downlink channel estimation in FDD cell-free massive MIMO, Phys. Commun. (2022)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.IT_2611.25968.pdf#9": {
+      "pdfPage": 5,
+      "expected": {
+        "entry": "Luo, Ma, So, Ye and Zhang, Semidefinite relaxation of quadratic optimization problems, IEEE Signal Process. Mag. (2010)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GR_2611.20948.pdf#6": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "Diolatzis, Novák, Rousselle, Granskog, Aittala et al., Mesogan: Generative neural reflectance shells, Computer Graphics Forum (2023)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GR_2611.20948.pdf#31": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "François Pitié and Anil Kokaram, The linear Monge–Kantorovitch linear colour mapping for example-based colour transfer, European Conference on Visual Media Production (2007), continues p.10."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "The title lost the compound-name hyphen at a line break."
+    },
+    "cs.GR_2611.20948.pdf#54": {
+      "pdfPage": 10,
+      "expected": {
+        "entry": "Zaheer, Kottur, Ravanbakhsh, Poczos, Salakhutdinov and Smola, Deep Sets, Advances in Neural Information Processing Systems (2017)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GR_2611.20948.pdf#5": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "Dana, van Ginneken, Nayar and Koenderink, Reflectance and texture of real-world surfaces, ACM Transactions on Graphics (1999)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.GR_2611.20948.pdf#12": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "Guo, Smith, Hašan, Sunkavalli and Zhao, Materialgan: Reflectance capture using a generative svbrdf model, ACM Transactions on Graphics (2020)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cond-mat.supr-con_2611.22493.pdf#2": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "B. F. Bayman, Nuclear Physics, vol. 15, p.33 (1960)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 15 appears in the venue string."
+    },
+    "cond-mat.supr-con_2611.22493.pdf#6": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "Dukelsky, Pittel and Esebbag, Physical Review C, vol. 93, article 034313 (2016)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 93 appears in the venue string."
+    },
+    "cond-mat.supr-con_2611.22493.pdf#17": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "Braun and von Delft, Physical Review Letters, vol. 81, p.4712 (1998)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 81 appears in the venue string."
+    },
+    "cond-mat.supr-con_2611.22493.pdf#16": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "Yi, Qiao, Yue and C. P. Sun, Third quantization for order parameters (ii): Local field quantization in superconducting quantum circuits, arXiv:2604.24092 (2026)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "The last author’s surname was put into the title with the trailing year."
+    },
+    "cond-mat.supr-con_2611.22493.pdf#13": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "Yao and Li, New Journal of Physics, vol. 22, article 123011 (2020)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 22 appears in the venue string."
+    },
+    "hep-lat_2611.21860.pdf#14": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "Sharatchandra, Thun and Weisz, Nucl. Phys. B, vol. 192, p.205 (1981)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 192 appears in the venue string."
+    },
+    "hep-lat_2611.21860.pdf#27": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "Fidkowski and Kitaev, Phys. Rev. B, vol. 83, article 075103 (2011), arXiv:1008.4138."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Volume 83 appears in the venue string."
+    },
+    "hep-lat_2611.21860.pdf#36": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "García-Etxebarria and Montero, JHEP 08, article 003 (2019), arXiv:1808.00009."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Issue 08 appears in the venue string."
+    },
+    "hep-lat_2611.21860.pdf#21": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "Guo and You, arXiv e-prints (2023), arXiv:2306.17420."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "hep-lat_2611.21860.pdf#30": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "Yao and Ryu, Phys. Rev. B, vol. 88, article 064507 (2013), arXiv:1202.5805."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Volume 88 appears in the venue string."
+    },
+    "nucl-ex_2611.20189.pdf#12": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "A. Bzdak, S. Esumi, V. Koch, J. Liao, M. Stephanov and N. Xu, Mapping the Phases of Quantum Chromodynamics with Beam Energy Scan, Phys. Rept. 853, 1–87 (2020), 10.1016/j.physrep.2020.01.005, arXiv:1906.00936."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "Split DOI fragment became the title and added a truncated URL. Xu lost his written initial and the venue was read as arXiv."
+    },
+    "nucl-ex_2611.20189.pdf#3": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "Y. Aoki, G. Endrodi, Z. Fodor, S. D. Katz and K. K. Szabo, The Order of the quantum chromodynamics transition predicted by the standard model of particle physics, Nature 443, 675–678 (2006), 10.1038/nature05120, arXiv:hep-lat/0611014."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "DOI and arXiv ID fused. The title, venue and last author’s initials are absent."
+    },
+    "nucl-ex_2611.20189.pdf#16": {
+      "pdfPage": 10,
+      "expected": {
+        "entry": "A. Bzdak, V. Koch and V. Skokov, Baryon number conservation and the cumulants of the net proton distribution, Phys. Rev. C 87(1), 014901 (2013), 10.1103/PhysRevC.87.014901, arXiv:1203.4529."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "Spaced DOI divided at 10.; DOI remainder became the title, surname-first authors were truncated or extended into the title, and the venue became arXiv."
+    },
+    "nucl-ex_2611.20189.pdf#22": {
+      "pdfPage": 10,
+      "expected": {
+        "entry": "M. Bleicher et al., Relativistic hadron hadron collisions in the ultrarelativistic quantum molecular dynamics model, J. Phys. G 25, 1859–1896 (1999), 10.1088/0954-3899/25/9/308, arXiv:hep-ph/9909407."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "Title and venue absent; the arXiv identifier was split and omitted."
+    },
+    "nucl-ex_2611.20189.pdf#20": {
+      "pdfPage": 10,
+      "expected": {
+        "entry": "B. E. Aboona et al., Precision Measurement of Net-Proton-Number Fluctuations in Au+Au Collisions at RHIC, Phys. Rev. Lett. 135(14), 142301 (2025), 10.1103/9l69-2d7p, arXiv:2504.00817."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "DOI fragment became the title and the venue was read as arXiv."
+    },
+    "math.DS_2611.26566.pdf#11": {
+      "pdfPage": 12,
+      "expected": {
+        "entry": "Keonhee Lee, Continuous inverse shadowing and hyperbolicity, Bulletin of the Australian Mathematical Society (2009)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.DS_2611.26566.pdf#6": {
+      "pdfPage": 12,
+      "expected": {
+        "entry": "A. Fakhari and F. H. Ghane, On shadowing: Ordinary and ergodic, Journal of Mathematical Analysis and Applications (2010)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.DS_2611.26566.pdf#1": {
+      "pdfPage": 12,
+      "expected": {
+        "entry": "Dmitri V. Anosov, Geodesic flows on closed Riemannian manifolds with negative curvature, volume 90 of Proc. Steklov Inst. Math., AMS, 1969 translation of the 1967 original."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": false,
+        "identifiers": "na"
+      },
+      "note": "Parser reads 1967 (translation note) as the publication year."
+    },
+    "math.DS_2611.26566.pdf#12": {
+      "pdfPage": 12,
+      "expected": {
+        "entry": "Alexey V. Osipov, Sergei Yu. Pilyugin and Sergey B. Tikhomirov, Periodic shadowing and ω-stability, Regular and Chaotic Dynamics (2010)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Author split stopped at Yu. The remaining authors became the title and the title became part of the venue field."
+    },
+    "math.DS_2611.26566.pdf#4": {
+      "pdfPage": 12,
+      "expected": {
+        "entry": "W. R. Brian, Ramsey shadowing and minimal points, Proceedings of the American Mathematical Society (2016)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "q-bio.MN_2611.18062.pdf#29": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[30] Friedman, Cai and Xie, Phys. Rev. Lett. 97, article 168302 (2006)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 97 appears in the venue string."
+    },
+    "q-bio.MN_2611.18062.pdf#20": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[20] Aquino, Abranches and Nunes, Phys. Rev. E 85, article 061913 (2012)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 85 appears in the venue string."
+    },
+    "q-bio.MN_2611.18062.pdf#30": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[31] Mackey, Tyran-Kaminska and Yvinec, SIAM J. Appl. Math. 73, p.1830 (2013)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 73 appears in the venue string."
+    },
+    "q-bio.MN_2611.18062.pdf#17": {
+      "pdfPage": 5,
+      "expected": {
+        "entry": "[17] Fan and Hilfinger, Biophys. J. 122, p.905 (2023)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 122 appears in the venue string."
+    },
+    "q-bio.MN_2611.18062.pdf#25": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[26] Shahrezaei and Swain, Proc. Natl. Acad. Sci. USA 105, p.17256 (2008)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume 105 appears in the venue string."
+    },
+    "physics.med-ph_2611.18301.pdf#32": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Brunton, Budišić, Kaiser and Kutz, Modern Koopman Theory for Dynamical Systems. SIAM Review (2022), DOI 10.1137/21M1401243."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "physics.med-ph_2611.18301.pdf#34": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "LeCun, Bengio and Hinton, Deep learning, Nature (2015)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Title absorbed into the last author, Nature became the title, and the year replaced the venue."
+    },
+    "physics.med-ph_2611.18301.pdf#60": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Zhu, Liu, Cauley, B. R. Rosen and M. S. Rosen, Image reconstruction by domain-transform manifold learning, Nature (2018)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Title absorbed into the last author, Nature became the title, and the year replaced the venue."
+    },
+    "physics.med-ph_2611.18301.pdf#73": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Hammernik, Klatzer, Kobler et al., Learning a variational network for reconstruction of accelerated MRI data, Mag Res Med (2018)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "physics.med-ph_2611.18301.pdf#3": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "Pruessmann, Weiger, Scheidegger and Boesiger, SENSE: sensitivity encoding for fast MRI, Mag Res Med (1999)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "physics.app-ph_2611.18953.pdf#11": {
+      "pdfPage": 25,
+      "expected": {
+        "entry": "Supplement [11], Gao, Fordham, Cui et al., A Compact Circuit Model for Frequency-Selective Limiters With Strong Field Nonuniformity, IEEE T-MTT (2023), DOI 10.1109/TMTT.2023.3285449, IEEE document 10164802."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "physics.app-ph_2611.18953.pdf#12": {
+      "pdfPage": 25,
+      "expected": {
+        "entry": "Supplement [12], Luo, Xi and Liu, Frequency-Selective Absorptive Limiter Using Intensity High-Pass Devices, ICMMT (2026, May), DOI 10.1109/ICMMT69626.2026.11678514, IEEE document 11678514."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "The venue field includes the May publication date and the leading ‘in’."
+    },
+    "physics.app-ph_2611.18953.pdf#1": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "Supplement [1], Devitt, Jain, Zhang et al., Miniaturized spin-wave channel select filters, Accepted, 2026. No venue is printed."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Accepted is a publication status."
+    },
+    "physics.app-ph_2611.18953.pdf#3": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "Supplement [3], Fetisov, Patton and Synogach, Nonlinear ferromagnetic resonance and foldover in yttrium iron garnet thin films-inadequacy of the classical model, IEEE Trans. Magnetics (1999), DOI 10.1109/20.809144, IEEE document 809144."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "physics.app-ph_2611.18953.pdf#5": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "Supplement [5], Hussein, Ibrahim, Rinaldi et al., Reflective Parametric Frequency-Selective Limiters With Sub-dB Loss and uWatts Power Thresholds, IEEE T-MTT (2021), DOI 10.1109/TMTT.2021.3072587, IEEE document 9411745."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363369.pdf#22": {
+      "pdfPage": 18,
+      "expected": {
+        "entry": "Talarico, Haynes, Douglas and Collazo, Spatiotemporal and kinematic changes in gait while carrying an energy harvesting assault pack system, J Biomech (2018), DOI 10.1016/j.jbiomech.2018.04.035, PMID 29752054."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363369.pdf#19": {
+      "pdfPage": 18,
+      "expected": {
+        "entry": "Wang, Su, Lu, Jung, Qing, Xie et al., Markerless gait analysis through a single camera and computer vision, J Biomech (2024), DOI 10.1016/j.jbiomech.2024.112027, PMID 38430608."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363369.pdf#4": {
+      "pdfPage": 18,
+      "expected": {
+        "entry": "Hulleck, Menoth Mohan, Abdallah, El Rich and Khalaf, Present and future of gait assessment in clinical practice: Towards the application of novel trends and technologies, Front Med Technol (2022), DOI 10.3389/fmedt.2022.901331, PMID 36590154."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363369.pdf#25": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "Clark, Bower, Mentiplay, Paterson and Pua, Concurrent validity of the Microsoft Kinect for assessment of spatiotemporal gait variables, J Biomech (2013), DOI 10.1016/j.jbiomech.2013.08.011, PMID 24016679."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363369.pdf#2": {
+      "pdfPage": 18,
+      "expected": {
+        "entry": "Wren, Tucker, Rethlefsen, Gorton GE 3rd and Õunpuu, Clinical efficacy of instrumented gait analysis: Systematic review 2020 update, Gait Posture (2020), DOI 10.1016/j.gaitpost.2020.05.031, PMID 32563727."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": false,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Generational suffix 3rd was omitted."
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#30": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "RCore Team, The R Project for Statistical Computing (2024), https://www.r-project.org/. No venue is printed."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Access date text entered the venue field."
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#51": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "Kiguli, Alvesson, Mayega, Kasujja, Muyingo, Kirunda et al., Dietary patterns and practices in rural eastern Uganda: Implications for prevention and management of type 2 diabetes, Appetite (2019), DOI 10.1016/j.appet.2019.104409, PMID 31445996."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#49": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "Thalia OP, Community health education and awareness programs for diabetes management in rural Uganda: Evaluating impact and enhancing health literacy, 2024. No venue is printed."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Parser assigned 2024 as the venue."
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#29": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "Centers for Disease Control and Prevention, Epi Info, Centers for Disease Control and Prevention, Atlanta, GA (2021)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": false,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "The agency name was split into two people."
+    },
+    "plos_10_1371_journal_pone_0359139.pdf#32": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "RStudio Team, RStudio: Integrated Development for R, RStudio Inc., Boston, MA (2024), https://posit.co/."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Publisher and city entered the title. The venue field includes year and access date text."
+    }
+  },
+  "misses": {
+    "cs.MA_2611.23913.pdf#23": "correct — PDF p.16 [25], same author list, title and 2026 arXiv ID. https://arxiv.org/abs/2604.05088",
+    "cs.MA_2611.23913.pdf#21": "correct — PDF p.16 [23] agrees with the original arXiv v1 title, authors and date. https://arxiv.org/abs/2410.02260v1",
+    "cs.MA_2611.23913.pdf#16": "correct — PDF p.16, Yang et al., IEEE TWC 19(3), 2022–2035, 2020. https://doi.org/10.1109/twc.2019.2961673",
+    "cs.GT_2611.25757.pdf#3": "correct — PDF p.39, Bhaskar et al., Math. Oper. Res. 40(3), 634–654, 2015. https://doi.org/10.1287/moor.2014.0688",
+    "cs.GT_2611.25757.pdf#4": "correct — PDF p.39, Bhaskar and Lolakapuri, ESA 2018, article 58. https://doi.org/10.4230/LIPIcs.ESA.2018.58",
+    "cs.GT_2611.25757.pdf#29": "correct — PDF p.40, Richman and Shimkin, Math. Oper. Res. 32(1), 215–232, 2007. https://doi.org/10.1287/moor.1060.0229",
+    "cs.IT_2611.25968.pdf#6": "correct — PDF p.5, Zhang et al., IEEE Trans. Commun. 72(6), 3572–3586, 2024. https://doi.org/10.1109/tcomm.2024.3356792",
+    "cs.IT_2611.25968.pdf#8": "correct — PDF p.5, Ngo et al., IEEE Trans. Green Commun. Netw. 2(1), 25–39, 2018. https://doi.org/10.1109/tgcn.2017.2770215",
+    "cs.IT_2611.25968.pdf#2": "correct — PDF p.5, Han and Zhao, Phys. Commun. 52, article 101614, 2022. https://doi.org/10.1016/j.phycom.2022.101614",
+    "cs.GR_2611.20948.pdf#21": "correct — PDF p.9, Kavoosighafi et al., Computer Graphics Forum (EGSR), 2025. https://doi.org/10.1111/cgf.70162",
+    "cs.GR_2611.20948.pdf#36": "correct — PDF p.10, Rusinkiewicz, Eurographics Workshop on Rendering, 1998. https://doi.org/10.1007/978-3-7091-6453-2_2",
+    "cs.GR_2611.20948.pdf#7": "correct — PDF p.9, Dou et al., CVPR 2024. https://doi.org/10.1109/cvpr52733.2024.00415",
+    "cond-mat.supr-con_2611.22493.pdf#8": "correct — PDF p.6 gives Richardson and Sherman, Nuclear Physics 52, p.221, 1964, which identifies the article. https://doi.org/10.1016/0029-5582(64)90687-X",
+    "cond-mat.supr-con_2611.22493.pdf#2": "correct — PDF p.6 gives B. F. Bayman, Nuclear Physics 15, p.33, 1960. https://doi.org/10.1016/0029-5582(60)90279-0",
+    "cond-mat.supr-con_2611.22493.pdf#11": "correct — PDF p.6 gives G. S. Agarwal, Phys. Rev. A 24, p.2889, 1981. https://doi.org/10.1103/PhysRevA.24.2889",
+    "hep-lat_2611.21860.pdf#50": "correct — PDF p.14 gives Wang and You, Symmetry 14, article 1475 (2022), arXiv:2204.14271. https://doi.org/10.3390/sym14071475",
+    "hep-lat_2611.21860.pdf#48": "correct — PDF p.14 gives Catterall, JHEP 01, article 121 (2016), arXiv:1510.04153. https://arxiv.org/abs/1510.04153",
+    "hep-lat_2611.21860.pdf#3": "correct — PDF p.13 gives Banks, Dothan and Horn, Phys. Lett. B 117, p.413 (1982). https://doi.org/10.1016/0370-2693(82)90571-8",
+    "nucl-ex_2611.20189.pdf#3": "correct — PDF p.9 gives Aoki et al., Nature 443, 675–678, 2006. Publisher confirms the printed DOI without the line break. https://doi.org/10.1038/nature05120",
+    "nucl-ex_2611.20189.pdf#16": "correct — PDF p.10 gives Bzdak, Koch and Skokov, Phys. Rev. C 87(1), 014901 (2013). https://doi.org/10.1103/PhysRevC.87.014901",
+    "nucl-ex_2611.20189.pdf#26": "correct — PDF p.10 gives Luo et al., J. Phys. G 40, article 105104 (2013). https://doi.org/10.1088/0954-3899/40/10/105104",
+    "math.DS_2611.26566.pdf#5": "correct — PDF p.12 gives Chu, Li and Feng, DCDS 36, 3623–3643 (2016). https://doi.org/10.3934/dcds.2016.36.3623",
+    "math.DS_2611.26566.pdf#11": "correct — PDF p.12 gives Lee, Bull. Aust. Math. Soc. 79(2), 315–323 (2009). https://doi.org/10.1017/S0004972700033487",
+    "math.DS_2611.26566.pdf#8": "correct — PDF p.12 gives Good and Meddaugh, Invent. math. 220, 715–736, 2020 issue. https://doi.org/10.1007/s00222-019-00936-8",
+    "q-bio.MN_2611.18062.pdf#1": "correct — PDF p.5 gives Alon, Nat. Rev. Genet. 8, p.450, 2007. https://doi.org/10.1038/nrg2102",
+    "q-bio.MN_2611.18062.pdf#16": "correct — PDF p.5 gives Kumar, Zarringhalam and Kulkarni, Biophys. J. 114, p.2530 (2018). https://doi.org/10.1016/j.bpj.2018.04.044",
+    "q-bio.MN_2611.18062.pdf#37": "correct — PDF p.6 [38] gives Lahav et al., Nat. Genet. 36, p.147 (2004). https://doi.org/10.1038/ng1293",
+    "physics.med-ph_2611.18301.pdf#46": "correct — PDF p.14 gives Zbontar et al., fastMRI, arXiv:1811.08839 (2018). https://arxiv.org/abs/1811.08839",
+    "physics.med-ph_2611.18301.pdf#30": "correct — PDF p.14 links Dawood et al. to the matching article and DOI. https://doi.org/10.1002/mrm.70002",
+    "physics.med-ph_2611.18301.pdf#53": "correct — PDF p.14 cites Lian, Jiang and Guo, Magn. Reson. Imaging, article 110579 (2025). https://doi.org/10.1016/j.mri.2025.110579",
+    "physics.app-ph_2611.18953.pdf#12": "correct within sampled supplement — PDF p.25 [12], Luo, Xi and Liu, ICMMT 2026, pp.1–3. https://doi.org/10.1109/ICMMT69626.2026.11678514",
+    "physics.app-ph_2611.18953.pdf#13": "correct within sampled supplement — PDF p.25 [13], Yang et al., IEEE Access 8, 114854–114863 (2020). https://doi.org/10.1109/ACCESS.2020.3003948",
+    "physics.app-ph_2611.18953.pdf#2": "correct within sampled supplement — PDF p.24 [2], Devitt et al., Nature 650, 599–605 (2026). https://doi.org/10.1038/s41586-025-10057-3",
+    "plos_10_1371_journal_pone_0363369.pdf#20": "correct — PDF p.18 gives Needham et al., Sci Rep 11, article 20673 (2021) and the same DOI. https://doi.org/10.1038/s41598-021-00212-x",
+    "plos_10_1371_journal_pone_0363369.pdf#5": "correct — PDF p.18 gives Whittle, Hum Mov Sci 15(3), 369–387 (1996), with the publisher DOI. https://doi.org/10.1016/0167-9457(96)00006-1",
+    "plos_10_1371_journal_pone_0363369.pdf#17": "correct — PDF p.18 gives Schoenwether et al., PLOS ONE 20(1), e0316119 (2025). https://doi.org/10.1371/journal.pone.0316119",
+    "plos_10_1371_journal_pone_0359139.pdf#25": "correct — PDF p.20 cites Nantale et al., PAMJ Clin Med 19, article 10 (2025). https://doi.org/10.11604/pamj-cm.2025.19.10.44468",
+    "plos_10_1371_journal_pone_0359139.pdf#53": "correct — PDF p.21 cites Holmager et al., Arch Public Health 79, article 24 (2021). https://doi.org/10.1186/s13690-021-00547-x",
+    "plos_10_1371_journal_pone_0359139.pdf#55": "correct — PDF p.21 cites Tseng et al., World J Diabetes 12(9), 1530–1538 (2021). https://doi.org/10.4239/wjd.v12.i9.1530"
+  }
+}
