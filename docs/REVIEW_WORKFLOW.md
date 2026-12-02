@@ -20,10 +20,10 @@ The scripted desktop pilot used the original ResNet arXiv PDF. Veracite parsed t
 
 | Scripted route | Records inspected | Correct edits | Unintended edits | Entries retained | Actions | Elapsed |
 |---|---:|---:|---:|---:|---:|---:|
-| Unassisted | 50 | 1 | 0 | 50 | 52 | 826 ms |
-| Veracite | 2 flagged | 1 | 0 | 50 | 8 | 899 ms |
+| Unassisted | 50 | 1 | 0 | 50 | 52 | 1,331 ms |
+| Veracite | 2 flagged | 1 | 0 | 50 | 8 | 1,701 ms |
 
-Reference 50 has an extra word in the title, confirmed against the publication. Reference 48 is a false alarm for this task. The 2010 conference article exists, and the software authors explicitly prescribe the 2008 citation that the manuscript uses. Both exports preserve 2008. The assisted path includes 777 ms to parse and audit the PDF. The timing measures browser execution in one replay. [Zeiler and Fergus publication](https://doi.org/10.1007/978-3-319-10590-1_53), [VLFeat recommended citation](https://www.vlfeat.org/)
+Reference 50 has an extra word in the title, confirmed against the publication. Reference 48 is a false alarm for this task. The 2010 conference article exists, and the software authors explicitly prescribe the 2008 citation that the manuscript uses. Both exports preserve 2008. The assisted path includes 1,514 ms to parse and audit the PDF. The unassisted script edited and saved the BibTeX in a browser text editor. Timing measures one scripted replay while the claim benchmark was running on the same host. [Zeiler and Fergus publication](https://doi.org/10.1007/978-3-319-10590-1_53), [VLFeat recommended citation](https://www.vlfeat.org/)
 
 ```console
 cd app

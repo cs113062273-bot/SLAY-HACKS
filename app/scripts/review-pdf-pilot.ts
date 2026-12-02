@@ -48,7 +48,7 @@ async function desktop() {
 async function bibliography(page: Page) {
   await page.click('.menu .btn');
   await page.click('button::-p-text(Review bibliography)');
-  return parseBibtex(await page.evaluate(() => (window as any).__download));
+  return await page.evaluate(() => (window as any).__download) as string;
 }
 
 function edits(before: ReturnType<typeof parseBibtex>, after: ReturnType<typeof parseBibtex>) {
@@ -105,7 +105,10 @@ try {
       return create.call(URL, blob);
     };
   });
-  const before = await bibliography(assisted);
+  const original = await bibliography(assisted);
+  const before = parseBibtex(original);
+  assert.equal(before[47].fields.year, '2008');
+  assert.match(before[49].fields.title, /convolutional neural networks/i);
   const review = performance.now();
   const opened: number[] = [];
   let assistedActions = 3; // file picker plus the two export clicks
@@ -126,26 +129,36 @@ try {
       assistedActions++;
     }
   }
-  const after = await bibliography(assisted);
+  const after = parseBibtex(await bibliography(assisted));
   const assistedMs = auditMs + Math.round(performance.now() - review);
 
   const manual = await desktop();
-  await manual.setContent(`<main>${results.map((_, i) => `<button id="record-${i + 1}">Publication for reference ${i + 1}</button>`).join('')}</main><output></output><button id="save">Save review</button>`);
+  await manual.setContent(`<main>${results.map((_, i) => `<button id="record-${i + 1}">Publication for reference ${i + 1}</button>`).join('')}</main><output></output><textarea id="editor" aria-label="BibTeX editor" rows="8" cols="90"></textarea><button id="save">Save review</button>`);
   const sources = results.map((r) => ({ title: r.match?.title, years: r.match?.years }));
-  await manual.evaluate((records) => {
+  await manual.evaluate((records, initial) => {
     document.querySelectorAll('main button').forEach((node, index) => {
       node.addEventListener('click', () => document.querySelector('output')!.textContent = JSON.stringify(records[index]));
     });
-  }, sources);
-  const manuallyEdited = structuredClone(before);
+    const editor = document.querySelector('textarea')!;
+    editor.value = initial;
+    document.querySelector('#save')!.addEventListener('click', () => {
+      (window as any).__download = new Blob([editor.value]).text();
+    });
+  }, sources, original);
   const manualStart = performance.now();
+  let correction: string | undefined;
   for (let i = 0; i < results.length; i++) {
     await manual.click(`#record-${i + 1}`);
     const record = await manual.$eval('output', (el) => JSON.parse(el.textContent!)) as (typeof sources)[number];
-    if (i === 49 && record.title === expectedTitle) manuallyEdited[i].fields.title = record.title;
+    if (i === 49 && record.title === expectedTitle) correction = record.title;
   }
+  assert.ok(correction);
+  await manual.focus('#editor');
+  await manual.$eval('#editor', (el, span) => (el as HTMLTextAreaElement).setSelectionRange(span[0], span[1]), before[49].fieldSpans.title);
+  await manual.keyboard.sendCharacter('{' + correction + '}');
   await manual.click('#save');
   const manualMs = Math.round(performance.now() - manualStart);
+  const manuallyEdited = parseBibtex(await manual.evaluate(() => (window as any).__download));
   const wanted = [{ ref: 50, field: 'title', value: expectedTitle }];
   const observations = {
     auditMs, replayMisses: misses.size, flags: candidates.map((r) => ({ ref: r.index + 1, verdict: r.verdict, issues: r.issues })), entries: before.length,
