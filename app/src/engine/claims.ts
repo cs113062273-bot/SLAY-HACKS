@@ -7,8 +7,8 @@ import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
 import type { RefResult } from '../core/types';
-import { cache, type ClaimCheck, type Getter, type Setter, type SupportLabel } from './session';
-import { CLAIM_CONFIG } from './claimConfig';
+import { cache, type ClaimCheck, type Getter, type Setter } from './session';
+import { assessClaim, CLAIM_CONFIG, hasClaimSource } from './claimConfig';
 
 interface Source {
   kind: 'abstract' | 'full text';
@@ -107,25 +107,17 @@ function cosine(a: number[], b: number[]): number {
   return s;
 }
 
-/** Calibrated triage: show a verdict only where the model is reliable on held-out data; otherwise "unclear". */
-export function labelFromProbs(p: number[], nRefs = 1): SupportLabel {
-  const [acc, nacc, nei] = p;
-  const t = CLAIM_CONFIG.thresholds;
-  if (acc >= t.supported && acc >= nacc && acc >= nei) return 'supported';
-  // a sentence citing several works makes a joint claim; fault one work only if its text is clearly unrelated
-  if (nRefs >= 3) return nei >= t.unrelatedMulti ? 'review' : 'unclear';
-  if (nacc + nei >= t.review) return 'review';
-  return 'unclear';
-}
+type SelectedClaim = Pick<ClaimCheck, 'citanceId' | 'refIndex'>;
 
-export function planClaimChecks(citances: NonNullable<ReturnType<Getter>['doc']>['citances'], results: (RefResult | null)[]) {
+export function planClaimChecks(citances: NonNullable<ReturnType<Getter>['doc']>['citances'], results: (RefResult | null)[], selected?: SelectedClaim) {
   const ranked: { task: ClaimCheck; priority: number }[] = [];
   for (const c of citances) {
-    if (!isProse(c.claim)) continue;
+    if (selected ? c.id !== selected.citanceId || c.kind !== 'claim' : !isProse(c.claim)) continue;
     const quantitative = /\b\d+(?:\.\d+)?\s*(?:%|times\b|fold\b|points?\b)|\b(?:increas|decreas|reduc|improv|outperform)\w*/i.test(c.claim);
     for (const ri of c.refIndices) {
+      if (selected && ri !== selected.refIndex) continue;
       const r = results[ri];
-      if (!r || !r.match || !['verified', 'verified_minor', 'metadata_error'].includes(r.verdict)) continue;
+      if (!r || !hasClaimSource(r)) continue;
       ranked.push({
         task: { citanceId: c.id, refIndex: ri, status: 'queued', evidence: [] },
         priority: Number(quantitative) + 2 * Number(r.verdict === 'metadata_error'),
@@ -135,21 +127,24 @@ export function planClaimChecks(citances: NonNullable<ReturnType<Getter>['doc']>
   return { eligible: ranked.length, tasks: ranked.sort((a, b) => b.priority - a.priority).slice(0, MAX_TASKS).map(({ task }) => task) };
 }
 
-export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http) {
+export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http, selected?: SelectedClaim) {
   const st = get();
   const doc = st.doc!;
   const results = st.results;
-  const { eligible, tasks } = planClaimChecks(doc.citances, results);
+  const { eligible, tasks: planned } = planClaimChecks(doc.citances, results, selected);
+  const existing = st.claims.slice();
+  const tasks = planned.filter((t) => !existing.some((c) => c.citanceId === t.citanceId && c.refIndex === t.refIndex));
   if (!tasks.length) {
-    set({ claimPhase: 'done', claims: [], eligibleClaims: eligible });
+    set({ claimPhase: 'done', eligibleClaims: selected ? st.eligibleClaims : eligible });
     return;
   }
-  set({ claims: tasks, eligibleClaims: eligible, claimPhase: 'loading-model' });
+  set({ claims: [...existing, ...tasks], eligibleClaims: selected ? st.eligibleClaims : eligible, claimPhase: 'loading-model' });
   const update = (i: number, patch: Partial<ClaimCheck>) =>
     my === current() &&
     set((s) => {
       const claims = s.claims.slice();
-      claims[i] = { ...claims[i], ...patch };
+      const j = i + existing.length;
+      claims[j] = { ...claims[j], ...patch };
       return { claims };
     });
 
@@ -244,8 +239,11 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
         update(i, { status: 'done', label: 'unclear', evidence, note: 'The claim and its closest passage exceed the verifier’s input limit.' });
         return;
       }
-      const label = labelFromProbs(p, doc.citances[t.citanceId].refIndices.length);
-      update(i, { status: 'done', evidence: evidence.slice(0, count), probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, label, unrelated: label === 'review' && p[2] > p[1] });
+      const used = evidence.slice(0, count);
+      const citedWorks = doc.citances[t.citanceId].refIndices.length;
+      const { modelLabel, bound, label } = assessClaim(p, citedWorks, claim, used);
+      update(i, { status: 'done', evidence: used, probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, modelLabel, label,
+        note: bound ? 'The retrieved passages need review at the study or measurement level.' : undefined, unrelated: !bound && label === 'review' && p[2] > p[1] });
     } catch (e) {
       console.error('Claim verification failed:', e);
       update(i, { status: 'done', evidence, note: `Verifier error: ${(e as Error).message}` });

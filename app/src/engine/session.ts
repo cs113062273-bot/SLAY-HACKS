@@ -20,6 +20,7 @@ export interface ClaimCheck {
   refIndex: number;
   status: 'queued' | 'running' | 'done' | 'no_source' | 'skipped';
   label?: SupportLabel;
+  modelLabel?: SupportLabel;
   probs?: Record<string, number>;
   evidence: Evidence[];
   sourceKind?: 'abstract' | 'full text';
@@ -57,6 +58,7 @@ export interface State {
   results: (RefResult | null)[];
   claims: ClaimCheck[];
   eligibleClaims?: number;
+  claimSelection?: 'single' | 'batch';
   reviewed: Record<number, boolean>;
   approvedFields: Record<number, Record<string, string>>;
   claimPhase: 'idle' | 'loading-model' | 'running' | 'done' | 'unavailable';
@@ -70,7 +72,7 @@ export interface State {
 }
 
 const initial: State = {
-  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, eligibleClaims: undefined,
+  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, eligibleClaims: undefined, claimSelection: undefined,
   claimPhase: 'idle', modelProgress: 0, sourceStatus: {},
   inputName: undefined, focusReference: undefined, manuscriptUrl: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
 };
@@ -287,18 +289,20 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
 }
 
 /** Claim-support stage: runs after a full audit, or on request after a quick check. */
-export async function runClaimAudit() {
+export async function runClaimAudit(selected?: Pick<ClaimCheck, 'citanceId' | 'refIndex'>) {
   const ctx = claimCtx;
   const s = getState();
-  if (!ctx || ctx.my !== runId || !s.doc || s.phase !== 'done' || s.claimPhase !== 'idle') return;
-  set({ mode: 'full', claimPhase: 'loading-model' }); // also guards against a second click
+  if (!ctx || ctx.my !== runId || !s.doc || s.phase !== 'done' || s.claimPhase === 'running' || s.claimPhase === 'loading-model') return;
+  if (!selected && s.claimSelection === 'batch') return;
+  if (selected && s.claims.some((c) => c.citanceId === selected.citanceId && c.refIndex === selected.refIndex)) return;
+  set({ mode: selected ? s.mode : 'full', claimSelection: selected ? s.claimSelection ?? 'single' : 'batch', claimPhase: 'loading-model' });
   const mod = await ctx.mod;
   if (ctx.my !== runId) return;
   if (!mod) {
     set({ claimPhase: 'unavailable' });
     return;
   }
-  await mod.runClaimChecks(ctx.my, () => runId, getState, set, ctx.http);
+  await mod.runClaimChecks(ctx.my, () => runId, getState, set, ctx.http, selected);
 }
 
 /** Re-run references that could not be checked (index outage or rate limit). */

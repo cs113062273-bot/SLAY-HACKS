@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { FieldCheck, RefResult, Verdict } from '../core/types';
 import { titleSim } from '../core/text';
-import { compareQuantities } from '../core/quantities';
+import { compareClaimEffects, type ClaimFrame } from '../core/claimAlignment';
+import { hasClaimSource } from '../engine/claimConfig';
 import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verify';
 import { approveBibliographyField, getState, markReferenceReviewed, reset, retryUnchecked, runClaimAudit, useSession, type ClaimCheck } from '../engine/session';
 import { Brand } from './Brand';
@@ -193,6 +194,7 @@ export function Report() {
 /* ------------------------------ ledger ------------------------------ */
 
 function Ledger({ filter, setFilter, openClaims }: { filter: Verdict | 'problems' | null; setFilter: (f: Verdict | 'problems' | null) => void; openClaims: () => void }) {
+  const claimSelection = useSession((s) => s.claimSelection);
   const doc = useSession((s) => s.doc)!;
   const results = useSession((s) => s.results);
   const phase = useSession((s) => s.phase);
@@ -283,6 +285,9 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Verdict | 'problems
             </button>
             <small>Runs on this device. Downloads a 136 MB verifier the first time, cached afterwards.</small>
           </div>
+        )}
+        {claimSelection === 'single' && (claimPhase === 'done' || claimPhase === 'unavailable') && (
+          <button className="btn" disabled={phase !== 'done'} onClick={() => runClaimAudit()}>Check remaining claims</button>
         )}
         {claimPhase === 'loading-model' && (
           <>
@@ -392,6 +397,8 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
   const doc = useSession((s) => s.doc)!;
   const r = useSession((s) => s.results[i]);
   const claims = useSession((s) => s.claims);
+  const phase = useSession((s) => s.phase);
+  const claimPhase = useSession((s) => s.claimPhase);
   const reviewed = useSession((s) => s.reviewed[i]);
   const approved = useSession((s) => s.approvedFields[i]);
   const p = doc.references[i];
@@ -434,6 +441,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
         <span className="eyebrow" style={{ marginLeft: 4 }}>{kindLabel(p.kind)}</span>
         <ManuscriptPage page={doc.refPages?.[i]} />
       </div>
+      {conflict && <h2 className="identifier-conflict-title">This identifier points to a different work.</h2>}
       <div className="citation-comparison">
         <section>
           <h3>In the manuscript</h3>
@@ -445,7 +453,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
           {citedIdentifier && <a href={citedIdentifier} target="_blank" rel="noreferrer">Open cited identifier ↗</a>}
         </section>
       </div>
-      <div className={`callout ${tone}`}>
+      {(!conflict || r.issues.length > 1) && <div className={`callout ${tone}`}>
         {r.issues.length ? (
           <ul>
             {r.issues.map((x) => (
@@ -455,7 +463,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
         ) : (
           v.help
         )}
-      </div>
+      </div>}
 
       {r.checks.length > 0 && (
         <table className="diff">
@@ -556,7 +564,10 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
           </div>
           {citing.map((c) => {
             const cc = myClaims.find((x) => doc.citances[x.c.citanceId].id === c.id);
-            return <ClaimCard key={c.id} claim={c.sentence} marker={c.marker} check={cc?.c} onOpen={cc ? () => openClaim(cc.ci) : undefined} />;
+            const canCheck = c.kind === 'claim' && hasClaimSource(r);
+            const canStart = phase === 'done' && claimPhase !== 'loading-model' && claimPhase !== 'running';
+            return <ClaimCard key={c.id} claim={c.sentence} marker={c.marker} check={cc?.c} onOpen={cc ? () => openClaim(cc.ci) : undefined}
+              onCheck={!cc && canCheck ? () => runClaimAudit({ citanceId: c.id, refIndex: i }) : undefined} checking={!canStart} />;
           })}
         </>
       )}
@@ -612,7 +623,7 @@ function Gauge({ probs }: { probs?: Record<string, number> }) {
   );
 }
 
-function ClaimCard({ claim, marker, check, onOpen }: { claim: string; marker: string; check?: ClaimCheck; onOpen?: () => void }) {
+function ClaimCard({ claim, marker, check, onOpen, onCheck, checking }: { claim: string; marker: string; check?: ClaimCheck; onOpen?: () => void; onCheck?: () => void; checking?: boolean }) {
   const lab = check?.label ?? (check?.status === 'no_source' ? 'none' : null);
   return (
     <div className="claim">
@@ -621,6 +632,7 @@ function ClaimCard({ claim, marker, check, onOpen }: { claim: string; marker: st
         {check?.sourceKind && <span>against the {check.sourceKind}</span>}
         <span className="gauge-wrap" style={{ marginLeft: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
           <Gauge probs={check?.probs} />
+          {onCheck && <button className="btn ghost" disabled={checking} onClick={onCheck}>Check this claim</button>}
           {onOpen && (
             <button className="btn ghost" style={{ height: 24, padding: '0 6px' }} onClick={onOpen}>
               Evidence →
@@ -643,6 +655,12 @@ function markShared(text: string, claim: string) {
   return parts.map((p, j) => (j % 2 === 1 && claimWords.has(stem(p)) && !SHARE_STOP.has(p.toLowerCase()) ? <u key={j} className="shared">{p}</u> : p));
 }
 
+function describeFrame(frame: ClaimFrame) {
+  const { conditions: { comparator, time, count, population, setting }, measure, significance } = frame;
+  const quantity = measure && (measure.unit === '%' ? `${+measure.value.toFixed(3)}%` : `${measure.value} ${measure.unit}`);
+  return [frame.negated ? 'Negated ' + frame.relation : frame.relation, quantity, [count, population].filter(Boolean).join(' '), comparator && 'vs. ' + comparator, time, setting, significance].filter(Boolean).join(' · ');
+}
+
 function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void }) {
   const doc = useSession((s) => s.doc)!;
   const c = useSession((s) => s.claims[i]);
@@ -651,7 +669,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
   const manuscriptPage = doc.sentencePages?.[ci.sentenceIndex];
   const sourceUrl = c.sourceUrl && /^https?:\/\//i.test(c.sourceUrl) ? c.sourceUrl : undefined;
   const lab = c.label ?? (c.status === 'no_source' ? 'none' : null);
-  const quantities = c.status === 'done' && c.evidence.length ? compareQuantities(ci.claim, c.evidence) : [];
+  const alignment = c.status === 'done' && c.evidence.length ? compareClaimEffects(ci.claim, c.evidence) : [];
   return (
     <>
       <div className="dhead">
@@ -666,19 +684,22 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
         <ManuscriptPage page={manuscriptPage} />
       </div>
       <p className="citetext">{highlight(ci.sentence, ci.marker)}</p>
-      {quantities.length > 0 && (
-        <section className="claim-quantities" aria-label="Reported values">
-          <div className="section-h"><h3>Reported values</h3><small>Compare study conditions in the cited passages</small></div>
+      {alignment.length > 0 && (
+        <section className="claim-quantities" aria-label="Effect alignment">
+          <div className="section-h"><h3>Effect alignment</h3></div>
           <table className="diff">
-            <thead><tr><th>Metric or scope</th><th>In the claim</th><th>In the displayed passages</th></tr></thead>
-            <tbody>{quantities.map((q, j) => (
+            <thead><tr><th>In the claim</th><th>In the displayed passages</th></tr></thead>
+            <tbody>{alignment.map(({ claim, observations }, j) => (
               <tr key={j}>
-                <td>{q.label}</td><td>{q.claimValue}</td>
-                <td>{q.observations.length ? q.observations.map((value, k) => (
-                  <a key={k} href={`#passage-${i}-${value.passage}`} className={value.differs ? 'quantity-difference' : undefined}>
-                    {value.value} <small>{value.page ? 'p. ' + value.page : 'passage ' + value.passage}</small>
-                  </a>
-                )) : 'No matching value in these passages'}</td>
+                <td><strong>{claim.subject} · {claim.metric}</strong><br />{describeFrame(claim)}</td>
+                <td>{observations.length ? observations.map(({ frame, status, differences, passage, page }, k) => (
+                  <div key={k}>
+                    <strong>{frame.subject} · {frame.metric}</strong><br />{describeFrame(frame)}
+                    <a href={`#passage-${i}-${passage}`} className={status === 'aligned' ? undefined : 'quantity-difference'}>
+                      {differences.join(' · ') || 'Aligned'} <small>{page ? 'p. ' + page : 'passage ' + passage}</small>
+                    </a>
+                  </div>
+                )) : 'No comparable effect in these passages'}</td>
               </tr>
             ))}</tbody>
           </table>

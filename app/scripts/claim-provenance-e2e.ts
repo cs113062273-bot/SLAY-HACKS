@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import puppeteer from 'puppeteer-core';
+import { parseBibtex } from '../src/core/bibtex';
 import { parseReference } from '../src/core/parse';
 import { matchedArxivId } from '../src/engine/claims';
 import type { RefResult } from '../src/core/types';
@@ -46,7 +47,12 @@ try {
   }
   await page.goto(`${base}#sample-attention`);
   if (shots) await page.reload();
-  await (await page.waitForSelector('button:not([disabled])::-p-text(Check claim support)', { timeout: 60_000 }))!.click();
+  await page.waitForFunction(() => (window as any).__veracite?.().phase === 'done', { timeout: 60_000 });
+  await page.type('#list-search', 'end-to-end memory networks');
+  await (await page.waitForSelector('.list .row'))!.click();
+  const card = await page.waitForSelector('.claim ::-p-text(End-to-end memory networks are based)');
+  const run = await card!.evaluateHandle((el) => el.closest('.claim')!.querySelector('button') as HTMLButtonElement);
+  await run.asElement()!.click();
   const state = await page.waitForFunction((url) => {
     const s = (window as any).__veracite?.();
     const claim = s?.claims.find((c: any) => c.sourceUrl === url && c.probs && /end-to-end memory networks/i.test(s.doc.citances[c.citanceId].claim));
@@ -55,6 +61,7 @@ try {
     return { ...claim, sentence: citance.claim, manuscriptPage: s.doc.sentencePages[citance.sentenceIndex] };
   }, { timeout: 180_000 }, pinned);
   const result = await state.jsonValue();
+  assert.equal(await page.evaluate(() => (window as any).__veracite().claims.length), 1);
   assert.equal(result.label, 'supported');
   assert.ok(result.manuscriptPage > 0 && result.evidence.length > 0);
   assert.ok(result.evidence.every((e: { page: number }) => e.page >= 1 && e.page <= 11));
@@ -86,6 +93,13 @@ try {
   assert.equal(exported.sourceUrl, pinned);
   assert.deepEqual(exported.evidencePages, result.evidence.map((e: { page: number }) => e.page));
   assert.deepEqual(exported.evidence, result.evidence.map((e: { text: string }) => e.text));
+  assert.equal(exported.modelLabel, result.label);
+  await page.click('.menu .btn');
+  await page.click('button::-p-text(Review bibliography)');
+  const bibliography = parseBibtex(await page.evaluate(() => (window as any).__auditDownload));
+  assert.equal(bibliography.length, 40);
+  const cited = bibliography.find((entry) => /end-to-end memory networks/i.test(entry.fields.title ?? ''));
+  assert.ok(cited?.fields.author && cited.fields.year === '2015' && cited.fields.note);
   await page.click('button::-p-text(New audit)');
   await page.click('.mode button::-p-text(Quick check)');
   await (await page.waitForSelector<HTMLInputElement>('#file-input'))!.uploadFile(manuscript);

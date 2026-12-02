@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import type { Citance } from '../src/core/doc';
 import type { RefResult, Verdict, WorkRecord } from '../src/core/types';
 import { parseBibtex } from '../src/core/bibtex';
-import { compareQuantities } from '../src/core/quantities';
+import { compareClaimEffects } from '../src/core/claimAlignment';
+import { assessClaim } from '../src/engine/claimConfig';
 import { planClaimChecks } from '../src/engine/claims';
 import { docFromBibtex, docFromText } from '../src/engine/inputs';
 import { getState } from '../src/engine/session';
@@ -35,7 +36,7 @@ assert.equal(report.references[1].key, 'pendingKey');
 const plain = docFromText('[1] J. Doe. A historical report. Journal of Studies (2003).\n\n[2] K. Doe. A second report. Press (2004).');
 const plainExport = parseBibtex(correctedBibtex({ ...state, doc: plain, results: [] }));
 assert.equal(plainExport.length, plain.references.length);
-assert.ok(plainExport.every((r) => r.fields.note));
+assert.ok(plainExport.every((r) => r.fields.note && r.fields.author && r.fields.title && r.fields.year));
 
 const citance: Citance = {
   id: 0, sentenceIndex: 0, refIndices: [0], kind: 'claim', marker: '[1]',
@@ -49,13 +50,19 @@ assert.equal(plan.eligible, 425);
 assert.equal(plan.tasks.length, 400);
 assert.equal(plan.tasks[0].citanceId, 424);
 assert.equal(planClaimChecks(many, [result(0, 'retracted')]).tasks.length, 0);
-const values = compareQuantities('Model X improved accuracy by 15% across five datasets.', [
-  { text: 'Model X improved accuracy by 12 percent across four datasets.', page: 7 },
-  { text: 'The method improved accuracy by 15 percentage points.', page: 9 },
-  { text: 'Model X improved recall by 15%.', page: 10 },
+assert.deepEqual(planClaimChecks(many, [result(0, 'verified')], { refIndex: 0, citanceId: 421 }).tasks.map((t) => t.citanceId), [421]);
+const claim = 'Model A improved accuracy by 15% across five datasets.';
+const comparison = compareClaimEffects(claim, [
+  { text: 'Model A improved accuracy by 12 percent across five datasets.', page: 7 },
+  { text: 'Model B improved accuracy by 15% across five datasets.', page: 9 },
+  { text: 'Model A improved recall by 15% across five datasets.', page: 10 },
 ]);
-assert.deepEqual(values.map((v) => [v.label, v.claimValue, v.observations]), [
-  ['accuracy', '15%', [{ value: '12%', differs: true, passage: 1, page: 7 }]],
-  ['dataset count', 'five datasets', [{ value: 'four datasets', differs: true, passage: 1, page: 7 }]],
+assert.deepEqual(comparison[0].observations.map((v) => [v.status, v.differences, v.page]), [
+  ['conflict', ['Different value'], 7],
+  ['related', ['Different subject'], 9],
+  ['related', ['Different endpoint'], 10],
 ]);
+assert.equal(assessClaim([0.9, 0.08, 0.02], 1, claim, [{ text: 'Model B improved accuracy by 15% across five datasets.' }]).label, 'unclear');
+assert.equal(assessClaim([0.9, 0.08, 0.02], 1, claim, [{ text: 'Model A improved accuracy by 12% across five datasets.' }]).label, 'review');
+assert.equal(assessClaim([0.9, 0.08, 0.02], 1, claim, [{ text: claim }]).label, 'supported');
 console.log('Review workflow fixtures passed');

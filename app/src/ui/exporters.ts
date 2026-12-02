@@ -1,5 +1,5 @@
 import type { Doc } from '../core/doc';
-import { compareQuantities } from '../core/quantities';
+import { compareClaimEffects } from '../core/claimAlignment';
 import type { FieldCheck, RefResult } from '../core/types';
 import type { ClaimCheck, State } from '../engine/session';
 import { SUPPORT, VERDICT, isProblem } from './labels';
@@ -79,7 +79,8 @@ export function jsonReport(s: State): string {
           claim: ci.claim, reference: c.refIndex + 1, status: c.status, label: c.label, probs: c.probs,
           manuscriptPage: s.doc!.sentencePages?.[ci.sentenceIndex], source: c.sourceKind, sourceUrl: c.sourceUrl,
           evidence: c.evidence.map((e) => e.text), evidencePages: c.evidence.map((e) => e.page ?? null),
-          quantities: c.status === 'done' && c.evidence.length ? compareQuantities(ci.claim, c.evidence) : undefined,
+          alignment: c.status === 'done' && c.evidence.length ? compareClaimEffects(ci.claim, c.evidence) : undefined,
+          modelLabel: c.modelLabel,
         };
       }),
     },
@@ -92,7 +93,11 @@ export function bibliographyCorrection(doc: Doc, r: RefResult, check: FieldCheck
   if (r.verdict !== 'metadata_error' || !r.match || check.status !== 'mismatch' || !check.found) return undefined;
   const keys = { title: 'title', authors: 'author', year: 'year', venue: 'journal', identifier: 'doi', pages: 'pages' };
   const fields = doc.bibtex?.entries[r.index];
-  const key = check.field === 'venue' && fields?.fieldSpans.booktitle ? 'booktitle' : keys[check.field];
+  const key = check.field === 'venue'
+    ? doc.bibtex
+      ? ['journal', 'booktitle', 'publisher', 'school', 'institution', 'howpublished'].find((name) => fields?.fieldSpans[name]) ?? 'journal'
+      : citedBibtex(doc.references[r.index]).container
+    : keys[check.field];
   if (doc.bibtex && !fields?.fieldSpans[key]) return undefined;
   // The source must resolve the field being applied. Identifier conflicts need a separate check of work identity.
   const record = r.match;
@@ -117,6 +122,20 @@ function bibValue(value: string) {
   return '{' + value.replace(/[\\{}%#&_~^$]/g, (c) => (
     c === '\\' ? '\\textbackslash{}' : c === '~' ? '\\textasciitilde{}' : c === '^' ? '\\textasciicircum{}' : '\\' + c
   )).replace(/[\r\n]+/g, ' ') + '}';
+}
+
+function citedBibtex(p: Doc['references'][number]) {
+  const inProceedings = p.kind === 'article' && /\b(?:proceedings|conference|symposium|workshop)\b/i.test(p.venue ?? '');
+  const type = inProceedings ? 'inproceedings' : p.kind === 'article' ? 'article' : p.kind === 'book' ? 'book' : p.kind === 'thesis' ? 'phdthesis' : p.kind === 'report' ? 'techreport' : 'misc';
+  const container = inProceedings ? 'booktitle' : type === 'article' ? 'journal' : type === 'book' ? 'publisher' : type === 'phdthesis' ? 'school' : type === 'techreport' ? 'institution' : 'howpublished';
+  const authors = p.authors.map((a) => a.given ? a.family + ', ' + a.given : a.family);
+  if (p.etAl && authors.length) authors.push('others');
+  const fields: Record<string, string | undefined> = {
+    title: p.title, author: authors.join(' and '), year: p.year?.toString(), [container]: p.venue,
+    volume: p.volume, number: p.issue, pages: p.pages?.replace(/[-–]+/, '--'),
+    doi: p.dois[0], url: p.urls[0], eprint: p.arxivIds[0], archivePrefix: p.arxivIds.length ? 'arXiv' : undefined,
+  };
+  return { type, fields, container };
 }
 
 export function correctedBibtex(s: State): string {
@@ -146,10 +165,11 @@ export function correctedBibtex(s: State): string {
     let key = basename;
     for (let j = 2; used.has(key); j++) key = basename + '-' + j;
     used.add(key);
+    const { type, fields: cited } = citedBibtex(p);
     const changes = approvedValues(s, i);
     const verdict = s.results[i]?.verdict;
-    const fields = { ...changes, note: doc.rawReferences[i] ?? p.raw };
+    const fields = { ...cited, ...changes, note: doc.rawReferences[i] ?? p.raw };
     const label = verdict === 'retracted' ? 'RETRACTED. Retained for manual replacement.' : verdict ? VERDICT[verdict].label : 'Awaiting verification';
-    return `% ${label}\n@misc{${key},\n${Object.entries(fields).map(([name, value]) => `  ${name} = ${bibValue(value)}`).join(',\n')}\n}`;
+    return `% ${label}\n@${type}{${key},\n${Object.entries(fields).flatMap(([name, value]) => value ? [`  ${name} = ${bibValue(value)}`] : []).join(',\n')}\n}`;
   }).join('\n\n') + '\n';
 }

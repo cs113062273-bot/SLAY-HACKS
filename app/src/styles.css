@@ -805,6 +805,7 @@ a:hover {
   color: var(--ink-2);
 }
 .queue-view select { margin-left: auto; color: var(--ink); background: var(--sheet); padding: 4px 6px; border: 1px solid var(--rule-2); border-radius: var(--r-sm); }
+.identifier-conflict-title { margin: 10px 0 0; font: 600 var(--t-xl) var(--f-ui); letter-spacing: -0.02em; }
 .citation-comparison {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -822,7 +823,8 @@ a:hover {
 .review-actions { margin: 16px 0; }
 .other-records summary { cursor: pointer; font-weight: 600; font-size: var(--t-sm); margin-block: 18px 9px; }
 .other-records summary:hover { color: var(--accent); }
-.claim-quantities .diff a { display: inline-block; margin-right: 12px; text-underline-offset: 3px; }
+.claim-quantities .diff a { display: block; width: fit-content; text-underline-offset: 3px; }
+.claim-quantities .diff td > div + div { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--rule); }
 .claim-quantities .quantity-difference { color: var(--bad); }
 .claim-quantities small { color: var(--ink-2); }
 .ev li:target { background: var(--accent-wash); }
