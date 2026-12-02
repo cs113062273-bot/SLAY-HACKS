@@ -81,6 +81,7 @@ export function jsonReport(s: State): string {
           evidence: c.evidence.map((e) => e.text), evidencePages: c.evidence.map((e) => e.page ?? null),
           alignment: c.status === 'done' && c.evidence.length ? compareClaimEffects(ci.claim, c.evidence) : undefined,
           modelLabel: c.modelLabel,
+          effectProbe: c.effectProbe,
         };
       }),
     },

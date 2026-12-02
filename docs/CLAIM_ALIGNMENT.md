@@ -67,3 +67,21 @@ Evidence Inference 2.0 provides intervention, comparator and outcome prompts fro
 Evaluate unchanged NLI, the existing prose comparison, and the direction probe using exactly the same passages and thresholds otherwise. Select one margin on validation from −.15, −.10, −.05, 0, .05 and .10. Prefer the largest reduction in Supported contradictions subject to retaining at least 95% of the existing Supported entailments and increasing Supported precision. Record separately any assertion whose direction cannot be probed. Freeze the margin before the official test. These are prompted assertions evaluated on expert-selected passages from real papers. Full-document retrieval and independently written manuscript claims have different demands. [Evidence Inference 2.0 paper](https://aclanthology.org/2020.bionlp-1.13/)
 
 The validation split produced 2,008 assertions from 1,004 prompts and 308 articles. Baseline Supported precision was 70.5% (337 entailments and 141 contradictions). At the selected margin of .05, precision was 75.5% (323 entailments and 105 contradictions), retaining 95.8% of the baseline Supported entailments. A zero margin retained 320/337, just below the 95% floor. The official test uses .05 alone. Enable the probe only if the test also improves precision and retains at least 95% of its baseline Supported entailments.
+
+### Held-out result
+
+| Method | Supported entailments | Supported contradictions | Supported precision | Supported coverage |
+|---|---:|---:|---:|---:|
+| Whole-claim NLI | 335 | 147 | 69.5% | 23.9% |
+| NLI with explicit effect comparison | 335 | 147 | 69.5% | 23.9% |
+| NLI with effect comparison and direction probe | 331 | 94 | 77.9% | 21.0% |
+
+The test contains 2,020 assertions from 1,010 prompts and 318 papers. All fit the model input. The new method moved 53 contradictions and four entailments from Supported to Inconclusive. Supported precision rose by 8.4 percentage points (95% paired article-bootstrap interval +6.2 to +10.5). Retention of previously Supported entailments was 98.8% (95% interval 97.6% to 99.7%). The model assessed an alternative for 482 assertions. Baseline Needs review counts were retained.
+
+The product checks an opposite direction only for eligible single-source claims that the baseline still supports. It uses the exact same complete passages for the alternate and records that hypothesis in the report and JSON if it changes the verdict. A desktop browser smoke test passed with a validation example and two displayed passages. The model and downloads are unchanged. The measured gain concerns effect directions in article evidence supplied by the benchmark.
+
+```console
+python ml/eval_effect_probe.py .runs/evidence-inference-2.0.zip .runs/effect-probe-heldout.json --split test --margin 0.05
+```
+
+Use the [author's v2.0 release archive](https://github.com/jayded/evidence-inference/archive/refs/tags/v2.0.zip). The analysis resamples all assertions from each sampled article together.

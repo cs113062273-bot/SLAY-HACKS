@@ -106,7 +106,7 @@ The in-browser verifier (DeBERTa-v3-base, 4-bit, 102 MB) compares a citing sente
 - **Needs review** when P(not accurate or unrelated) ≥ 0.98.
 - **Inconclusive** otherwise, with the evidence passages still shown. Citations that only name a method or give an example are labelled **Mention**.
 
-For a single-source claim, effect alignment can move Supported to Needs review when a comparable passage conflicts, or to Inconclusive when the source reports a different subject, endpoint or condition. The report links each comparison to its passage. The rules cover specific English effect clauses. See the [paired claim evaluation](docs/CLAIM_ALIGNMENT.md) for the independent clinical registry result, controlled prose cases and same-evidence external baselines. Training and test-set history are recorded in the [claim verifier protocol](data/claim_v2/PROTOCOL.md).
+For a single-source claim, effect alignment can move Supported to Needs review when a comparable passage conflicts, or to Inconclusive when the source reports a different subject, endpoint or condition. The verifier also compares the original and opposite effect direction against the same passages for eligible claims. On 2,020 prompted assertions with evidence from 318 trial papers, Supported precision rose from 69.5% to 77.9%, and 331 of 335 baseline Supported entailments were retained. See the [paired claim evaluation](docs/CLAIM_ALIGNMENT.md) for the evidence conditions, clinical registry result and external baselines. Training and test-set history are recorded in the [claim verifier protocol](data/claim_v2/PROTOCOL.md).
 
 ## Responsible use
 

@@ -2,6 +2,12 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 2 third review
+
+- The opposite-direction check runs locally on the same complete passages as the original claim. After choosing its 0.05 margin on the 2,008-row Evidence Inference validation split, the frozen test on 2,020 prompted assertions from 318 papers improved Supported precision from 69.5% to 77.9% and retained 331/335 Supported entailments. The previous NLI4CT registry result still describes `356bee0`. Preserve this distinction in competition material.
+- The ResNet scripted desktop review inspected two flags and made the publisher-confirmed title correction with no collateral edits. Both routes preserved the 50 entries and the valid VLFeat 2008 software citation. Measured action counts were 8 versus 52. The earlier two-real-errors description was corrected.
+- The public `356bee0` Pages workflow completed. Blind6 is still watching the free-quota gate in PID 31476. No lock or results existed at the most recent check. The reset header points to 08:00 Taiwan on December 3. Wait for the original frozen run and annotate the results before publishing this round.
+
 ## December 2 continuation
 
 - After the second source review, restored structured PDF and text bibliography exports and added selection of one claim from its reference. The desktop browser test selected one claim against the original Attention and Memory Networks PDFs, checked all five cited PDF links, and exported 40 bibliography records. Tested the homepage and identifier conflict at desktop size.

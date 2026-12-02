@@ -21,6 +21,7 @@ export interface ClaimCheck {
   status: 'queued' | 'running' | 'done' | 'no_source' | 'skipped';
   label?: SupportLabel;
   modelLabel?: SupportLabel;
+  effectProbe?: { opposite: string; support: number };
   probs?: Record<string, number>;
   evidence: Evidence[];
   sourceKind?: 'abstract' | 'full text';

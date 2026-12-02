@@ -8,6 +8,8 @@ from pathlib import Path
 import sys
 from zipfile import ZipFile
 
+import numpy as np
+
 from eval_atomic import app, metrics, predictor
 
 
@@ -77,9 +79,31 @@ def evaluate(archive, split, output, margins):
         "prompts": len({r["id"] for r in rows}), "fit_failures": sum(r["original"] is None for r in rows),
         "probes": sum(r["probe"] for r in rows), "compared": sum(r["alternate"] is not None for r in rows),
         "results": results,
+        "paired_intervals": {str(margin): paired_intervals(rows, str(margin)) for margin in margins},
     }
     output.write_text(json.dumps({"summary": summary, "rows": rows}, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
+
+
+def paired_intervals(rows, verdict_key, draws=3000):
+    """Resample whole reports since each contributes several prompts and both directions."""
+    reports = defaultdict(lambda: np.zeros(4, dtype=int))
+    for row in rows:
+        label_index = int(row["gold"] == "Contradiction")
+        if row["prose"] == "supported":
+            reports[row["report"]][label_index] += 1
+        if row[verdict_key] == "supported":
+            reports[row["report"]][2 + label_index] += 1
+    counts = np.array(list(reports.values()))
+    rng = np.random.default_rng(20261202)
+    sampled = counts[rng.integers(len(counts), size=(draws, len(counts)))].sum(axis=1)
+    baseline_tp, baseline_fp, result_tp, result_fp = sampled.T
+    delta = result_tp / (result_tp + result_fp) - baseline_tp / (baseline_tp + baseline_fp)
+    retention = result_tp / baseline_tp
+    return {
+        "precision_delta": np.quantile(delta, [0.025, 0.975]).tolist(),
+        "entailment_retention": np.quantile(retention, [0.025, 0.975]).tolist(),
+    }
 
 
 if __name__ == "__main__":

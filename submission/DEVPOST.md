@@ -55,6 +55,7 @@ There are two modes: **Quick check** (references only) and **Full audit** (refer
 | 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | Hallucinator F1 .644 (28 of 71 flagged) |
 | HALLMARK v1.2 test, 825 citations, historical held-out run | **F1 .959**, no LLM | Claude Sonnet 4.6 alone .916; paid agent cascade .986 |
 | Claim review workflow, local browser test | 5 of 5 passages linked to their starting PDF pages, with the same evidence in the JSON export | *Attention Is All You Need*, citation [34], in the recorded index snapshot |
+| Claim effect direction, 2,020 held-out assertions | Supported precision 77.9%, with 331 of 335 baseline Supported entailments retained | 69.5% from the same model and same expert-selected passages without the direction probe. Claims were constructed from human-annotated study prompts. |
 | Manuscript review with 50 references | Both scripted routes made the same publisher-confirmed correction and preserved all 50 entries. Veracite took 8 actions, the record-by-record route took 52 | Original ResNet manuscript with recorded lookups and a checked software citation |
 | Fourth frozen PDF audit, 14 papers | 469/589 capped extraction, 373/469 verified, 7 correct flags and 18 false alarms (3.84%) | Prospective run, manual review of every flag |
 | Blind test 2: 14 more papers from 12 further fields, after the fixes | 465 references: 77.8% verified, 7 real errors, 54 false alarms (11.6% of references), 2 uncertain flags; 0/41 sampled misses | n/a |

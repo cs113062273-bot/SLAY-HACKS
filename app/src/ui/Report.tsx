@@ -713,6 +713,12 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
           {c.sourceKind === 'abstract' && lab !== 'supported' && ' Only the abstract was available, so the full paper may still contain support.'}
         </div>
       )}
+      {c.effectProbe && (
+        <details className="effect-probe other-records">
+          <summary>Opposite effect tested</summary>
+          <p className="cite">{c.effectProbe.opposite}</p>
+        </details>
+      )}
       <div className="section-h">
         <h3>Cited work</h3>
         {r && <span className={`chip v-${r.verdict}`}>{VERDICT[r.verdict].label}</span>}
