@@ -108,6 +108,8 @@ The in-browser verifier (DeBERTa-v3-base, 4-bit, 102 MB) compares a citing sente
 
 For a single-source claim, effect alignment can move Supported to Needs review when a comparable passage conflicts, or to Inconclusive when the source reports a different subject, endpoint or condition. The verifier also compares the original and opposite effect direction against the same passages for eligible claims. On 2,020 prompted assertions with evidence from 318 trial papers, Supported precision rose from 69.5% to 77.9%, and 331 of 335 baseline Supported entailments were retained. See the [paired claim evaluation](docs/CLAIM_ALIGNMENT.md) for the evidence conditions, clinical registry result and external baselines. Training and test-set history are recorded in the [claim verifier protocol](data/claim_v2/PROTOCOL.md).
 
+On 250 natural journal citations with abstract evidence, the main-predicate gate accepted one candidate and the probe changed zero decisions. This measures the probe's applicability to an independent collection of original citing text. [Natural citation evaluation](docs/NATURAL_CITATIONS.md)
+
 ## Responsible use
 
 - **Private by design.** Documents never leave the device. Only reference strings are sent to public scholarly indexes. Models run in the browser.

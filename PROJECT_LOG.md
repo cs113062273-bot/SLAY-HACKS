@@ -2,6 +2,12 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 2 fourth review
+
+- Published the original 2,020 Evidence Inference rows in `bb3b0e4`. The archive pins the model and evaluator at `4fbc6f7`. Pages completed the evidence-only release. The published 0.05 margin and old evaluator generator are intact.
+- The desktop candidate limits probe edits to main predicates and shows both model scores directly below the manuscript claim. In the Zhang and Abernethy workbook (250 natural citations), the old generator proposed five edits and the main-clause gate accepted one. The accepted statement did not have a Supported baseline. The probe changed zero decisions. The marker-retaining diagnostic and the corrected protocol are documented in `docs/NATURAL_CITATIONS.md`.
+- Blind6 remains gated on free OpenAlex quota. PID 31476 is still active without a run lock or results. The stored reset time is December 3 at 08:00 Taipei.
+
 ## December 2 third review
 
 - The opposite-direction check runs locally on the same complete passages as the original claim. After choosing its 0.05 margin on the 2,008-row Evidence Inference validation split, the frozen test on 2,020 prompted assertions from 318 papers improved Supported precision from 69.5% to 77.9% and retained 331/335 Supported entailments. The previous NLI4CT registry result still describes `356bee0`. Preserve this distinction in competition material.

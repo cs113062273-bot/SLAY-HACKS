@@ -12,10 +12,15 @@ from eval_atomic import ROOT, app, predictor
 from eval_effect_probe import paired_intervals
 
 GOLD = {"Fully substantiate": "supported", "Partially substantiate": "partial", "Unsubstantiate": "unsupported"}
+WORKBOOK_MARKER = re.compile(r"\[citations?\s+[^\]]+\]", re.IGNORECASE)
 
 
 def normalized_key(text):
-    return " ".join(re.findall(r"\w+", normalize_claim(text).casefold()))
+    return " ".join(re.findall(r"\w+", clean_claim(text).casefold()))
+
+
+def clean_claim(text):
+    return normalize_claim(WORKBOOK_MARKER.sub(" ", text))
 
 
 def seen_claims():
@@ -40,7 +45,7 @@ def source_rows(path):
         yield {
             "row": i, "report": source["Citing Article DOI"] or f"row-{i}",
             "reference": source["Reference Article DOI"], "source": source["Source"],
-            "gold": GOLD[source["Label"]], "claim": normalize_claim(source["Statement with Citation"]),
+            "gold": GOLD[source["Label"]], "claim": clean_claim(source["Statement with Citation"]),
             "passages": [abstract] if re.search(r"\w{3}", abstract) and abstract.casefold() not in {"not available", "no abstract"} else [],
         }
     workbook.close()

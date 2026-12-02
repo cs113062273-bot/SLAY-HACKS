@@ -128,7 +128,7 @@ export function Report() {
             {replayed ? `Sample, index responses replayed from a ${replayed} snapshot · ` : ''}
             {heading !== inputName && inputName && !inputName.toLowerCase().includes(heading.toLowerCase().slice(0, 20)) ? `${inputName} · ` : ''}
             {doc.stats.pages ? `${doc.stats.pages} pages · ` : ''}
-            {doc.references.length} references · {doc.citances.length} citing sentences
+            {doc.references.length} {doc.references.length === 1 ? 'reference' : 'references'} · {doc.citances.length} {doc.citances.length === 1 ? 'citing sentence' : 'citing sentences'}
             {doc.style !== 'unknown' ? ` · ${doc.style} citations` : ''}
           </small>
         </div>
@@ -670,7 +670,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
   const manuscriptPage = doc.sentencePages?.[ci.sentenceIndex];
   const sourceUrl = c.sourceUrl && /^https?:\/\//i.test(c.sourceUrl) ? c.sourceUrl : undefined;
   const lab = c.label ?? (c.status === 'no_source' ? 'none' : null);
-  const alignment = c.status === 'done' && c.evidence.length ? compareClaimEffects(ci.claim, c.evidence) : [];
+  const alignment = c.status === 'done' ? compareClaimEffects(ci.claim, c.evidence).filter(({ observations }) => observations.length) : [];
   return (
     <>
       <div className="dhead">
@@ -685,6 +685,19 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
         <ManuscriptPage page={manuscriptPage} />
       </div>
       <p className="citetext">{highlight(ci.sentence, ci.marker)}</p>
+      {c.effectProbe && c.probs && (
+        <section className="effect-probe" aria-label="Effect direction">
+          <div className="section-h">
+            <h3>Effect direction</h3>
+            <small>Support scores on the same passages</small>
+          </div>
+          <dl className="probe-scores">
+            <div><dt>As written</dt><dd>{Math.round(c.probs.ACCURATE * 100)}%</dd></div>
+            <div><dt>Opposite direction</dt><dd>{Math.round(c.effectProbe.support * 100)}%</dd></div>
+          </dl>
+          <p className="cite">{c.effectProbe.opposite}</p>
+        </section>
+      )}
       {alignment.length > 0 && (
         <section className="claim-quantities" aria-label="Effect alignment">
           <div className="section-h"><h3>Effect alignment</h3></div>
@@ -693,14 +706,14 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
             <tbody>{alignment.map(({ claim, observations }, j) => (
               <tr key={j}>
                 <td><strong>{claim.subject} · {claim.metric}</strong><br />{describeFrame(claim)}</td>
-                <td>{observations.length ? observations.map(({ frame, status, differences, passage, page }, k) => (
+                <td>{observations.map(({ frame, status, differences, passage, page }, k) => (
                   <div key={k}>
                     <strong>{frame.subject} · {frame.metric}</strong><br />{describeFrame(frame)}
                     <a href={`#passage-${i}-${passage}`} className={status === 'aligned' ? undefined : 'quantity-difference'}>
                       {differences.join(' · ') || 'Aligned'} <small>{page ? 'p. ' + page : 'passage ' + passage}</small>
                     </a>
                   </div>
-                )) : 'No comparable effect in these passages'}</td>
+                ))}</td>
               </tr>
             ))}</tbody>
           </table>
@@ -712,12 +725,6 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
           {c.unrelated && ' The retrieved passages barely touch the topic of this sentence, which can mean the wrong work is cited.'}
           {c.sourceKind === 'abstract' && lab !== 'supported' && ' Only the abstract was available, so the full paper may still contain support.'}
         </div>
-      )}
-      {c.effectProbe && (
-        <details className="effect-probe other-records">
-          <summary>Opposite effect tested</summary>
-          <p className="cite">{c.effectProbe.opposite}</p>
-        </details>
       )}
       <div className="section-h">
         <h3>Cited work</h3>

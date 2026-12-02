@@ -16,7 +16,7 @@ npx tsx scripts/review-task-e2e.ts ../.runs/review-workspace-shots
 
 ## ResNet manuscript with 50 references
 
-The scripted desktop pilot used the original ResNet arXiv PDF. Veracite parsed the PDF, replayed previously recorded index responses, and presented its review queue. The unassisted script inspected all 50 corresponding records and edited the same pre-review bibliography. Both scripts used the same answer rubric and checked every exported field. Four distinct lookups had no recorded response. The unassisted arm was given the reference list and candidate records, so its time excludes extracting the bibliography and finding the publications. [Original manuscript](https://arxiv.org/abs/1512.03385)
+The scripted desktop pilot used the original ResNet arXiv PDF. Veracite parsed the PDF, replayed previously recorded index responses, and presented its review queue. The unassisted script inspected all 50 corresponding records and edited the same pre-review bibliography. Both scripts were given the expected correction at reference 50 and checked every exported field. Four distinct lookups had no recorded response. The unassisted arm was given the reference list and candidate records, so its time excludes extracting the bibliography and finding the publications. [Original manuscript](https://arxiv.org/abs/1512.03385)
 
 | Scripted route | Records inspected | Correct edits | Unintended edits | Entries retained | Actions | Elapsed |
 |---|---:|---:|---:|---:|---:|---:|
