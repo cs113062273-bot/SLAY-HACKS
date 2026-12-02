@@ -9,7 +9,8 @@ import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
 import type { RefResult } from '../core/types';
 import { cache, type ClaimCheck, type Getter, type Setter } from './session';
-import { assessClaim, CLAIM_CONFIG, hasClaimSource } from './claimConfig';
+import { assessClaim, CLAIM_CONFIG } from './claimConfig';
+import { planClaimChecks, type SelectedClaim } from './claimPlan';
 
 interface Source {
   kind: 'abstract' | 'full text';
@@ -18,8 +19,6 @@ interface Source {
   pages?: number[];
   vecs?: Map<number, number[]>;
 }
-
-const MAX_TASKS = 400;
 
 export function matchedArxivId(r: RefResult): string | undefined {
   const id = r.match?.arxivId ?? r.match?.doi?.match(/^10\.48550\/arxiv\.(.+)$/i)?.[1];
@@ -93,48 +92,18 @@ async function getSource(r: RefResult, http: Http): Promise<Source | null> {
   return sents.length >= 2 ? { kind: 'abstract', url: abstractUrl ?? (m.doi ? `https://doi.org/${m.doi}` : undefined), sentences: sents } : null;
 }
 
-/** Prose sentences only: equations, table rows and figure text extracted from PDFs are not claims. */
-export function isProse(s: string): boolean {
-  const letters = (s.match(/\p{L}/gu) ?? []).length;
-  const nonSpace = s.replace(/\s/g, '').length || 1;
-  const math = (s.match(/[=|∑∏∫√≤≥≈∈∀∃⊂⊆⊠θλμσπ^_{}]/gu) ?? []).length;
-  const words = s.split(/\s+/).filter((w) => /^\p{L}{2,}[.,;:]?$/u.test(w)).length;
-  return letters / nonSpace > 0.78 && math <= 2 && words >= 5 && !/\b(?:Figure|Fig\.|Table|Algorithm)\s*\d+\s*[:.]/i.test(s);
-}
-
 function cosine(a: number[], b: number[]): number {
   let s = 0;
   for (let i = 0; i < a.length; i++) s += a[i] * b[i];
   return s;
 }
 
-type SelectedClaim = Pick<ClaimCheck, 'citanceId' | 'refIndex'>;
-
-export function planClaimChecks(citances: NonNullable<ReturnType<Getter>['doc']>['citances'], results: (RefResult | null)[], selected?: SelectedClaim) {
-  const ranked: { task: ClaimCheck; priority: number }[] = [];
-  for (const c of citances) {
-    if (selected ? c.id !== selected.citanceId || c.kind !== 'claim' : !isProse(c.claim)) continue;
-    const quantitative = /\b\d+(?:\.\d+)?\s*(?:%|times\b|fold\b|points?\b)|\b(?:increas|decreas|reduc|improv|outperform)\w*/i.test(c.claim);
-    for (const ri of c.refIndices) {
-      if (selected && ri !== selected.refIndex) continue;
-      const r = results[ri];
-      if (!r || !hasClaimSource(r)) continue;
-      ranked.push({
-        task: { citanceId: c.id, refIndex: ri, status: 'queued', evidence: [] },
-        priority: Number(quantitative) + 2 * Number(r.verdict === 'metadata_error'),
-      });
-    }
-  }
-  return { eligible: ranked.length, tasks: ranked.sort((a, b) => b.priority - a.priority).slice(0, MAX_TASKS).map(({ task }) => task) };
-}
-
 export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http, selected?: SelectedClaim) {
   const st = get();
   const doc = st.doc!;
   const results = st.results;
-  const { eligible, tasks: planned } = planClaimChecks(doc.citances, results, selected);
   const existing = st.claims.slice();
-  const tasks = planned.filter((t) => !existing.some((c) => c.citanceId === t.citanceId && c.refIndex === t.refIndex));
+  const { eligible, tasks } = planClaimChecks(doc.citances, results, selected, existing);
   if (!tasks.length) {
     set({ claimPhase: 'done', eligibleClaims: selected ? st.eligibleClaims : eligible });
     return;

@@ -7,7 +7,7 @@ import { mainClauseOppositeEffect, oppositeEffect } from '../src/core/claimProbe
 import type { Http } from '../src/core/http';
 import { europePmcFullText } from '../src/core/sources';
 import { assessClaim } from '../src/engine/claimConfig';
-import { planClaimChecks } from '../src/engine/claims';
+import { planClaimChecks } from '../src/engine/claimPlan';
 import { docFromBibtex, docFromText } from '../src/engine/inputs';
 import { getState } from '../src/engine/session';
 import { correctedBibtex, jsonReport } from '../src/ui/exporters';
@@ -54,6 +54,9 @@ assert.equal(plan.tasks.length, 400);
 assert.equal(plan.tasks[0].citanceId, 424);
 assert.equal(planClaimChecks(many, [result(0, 'retracted')]).tasks.length, 0);
 assert.deepEqual(planClaimChecks(many, [result(0, 'verified')], { refIndex: 0, citanceId: 421 }).tasks.map((t) => t.citanceId), [421]);
+const checked = [{ refIndex: 0, citanceId: citance.id }];
+assert.equal(planClaimChecks([citance], [result(0, 'verified')], undefined, checked).tasks.length, 0);
+assert.deepEqual(planClaimChecks(many.slice(0, 2), [result(0, 'verified')], undefined, checked).tasks.map((t) => t.citanceId), [1]);
 const claim = 'Model A improved accuracy by 15% across five datasets.';
 const comparison = compareClaimEffects(claim, [
   { text: 'Model A improved accuracy by 12 percent across five datasets.', page: 7 },

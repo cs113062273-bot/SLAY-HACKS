@@ -3,6 +3,7 @@ import type { FieldCheck, RefResult, Verdict } from '../core/types';
 import { titleSim } from '../core/text';
 import { compareClaimEffects, type ClaimFrame } from '../core/claimAlignment';
 import { hasClaimSource } from '../engine/claimConfig';
+import { planClaimChecks } from '../engine/claimPlan';
 import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verify';
 import { approveBibliographyField, getState, markReferenceReviewed, reset, retryUnchecked, runClaimAudit, useSession, type ClaimCheck } from '../engine/session';
 import { Brand } from './Brand';
@@ -203,15 +204,18 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Verdict | 'problems
   const modelProgress = useSession((s) => s.modelProgress);
   const mode = useSession((s) => s.mode);
   const throttled = useSession((s) => (s.sourceStatus.semanticscholar?.limited ?? 0) >= 6);
+  const hasRemainingClaims = useMemo(() =>
+    claimSelection === 'single' && (claimPhase === 'done' || claimPhase === 'unavailable')
+    && planClaimChecks(doc.citances, results, undefined, claims).tasks.length > 0,
+  [claimSelection, claimPhase, doc.citances, results, claims]);
   const rs = results.filter((r): r is RefResult => !!r);
   const counts = new Map<Verdict, number>();
   for (const r of rs) counts.set(r.verdict, (counts.get(r.verdict) ?? 0) + 1);
-  const checkable = rs.filter((r) => r.verdict !== 'unverifiable' && r.verdict !== 'unchecked').length;
   const unchecked = counts.get('unchecked') ?? 0;
   const good = (counts.get('verified') ?? 0) + (counts.get('verified_minor') ?? 0);
   const problems = rs.filter((r) => isProblem(r.verdict)).length;
   const total = doc.references.length;
-  const pct = checkable ? Math.round((good / checkable) * 100) : 0;
+  const pct = total ? Math.round((good / total) * 100) : 0;
 
   const cDone = claims.filter((c) => c.status === 'done' && c.label);
   const sc = new Map<string, number>();
@@ -223,11 +227,11 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Verdict | 'problems
   return (
     <div className="ledger">
       <section>
-        <div className="eyebrow">Reference integrity</div>
+        <div className="eyebrow">References verified</div>
         <div className="score">
           <span className="val">{rs.length ? `${pct}%` : '–'}</span>
           <span className="of num">
-            {good}/{checkable} verified
+            {good} of {total}
           </span>
         </div>
         {phase !== 'checking' && problems > 0 ? (
@@ -286,7 +290,7 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Verdict | 'problems
             <small>Runs on this device. Downloads a 136 MB verifier the first time, cached afterwards.</small>
           </div>
         )}
-        {claimSelection === 'single' && (claimPhase === 'done' || claimPhase === 'unavailable') && (
+        {hasRemainingClaims && (
           <button className="btn" disabled={phase !== 'done'} onClick={() => runClaimAudit()}>Check remaining claims</button>
         )}
         {claimPhase === 'loading-model' && (
@@ -614,8 +618,9 @@ function highlight(sentence: string, marker: string) {
 
 function Gauge({ probs }: { probs?: Record<string, number> }) {
   if (!probs) return null;
+  const description = `Original model scores · Supported ${Math.round(probs.ACCURATE * 100)}% · Not substantiated ${Math.round(probs.NOT_ACCURATE * 100)}% · Unrelated ${Math.round(probs.NEI * 100)}%`;
   return (
-    <span className="gauge" title={`model scores: supported ${Math.round(probs.ACCURATE * 100)}% · not substantiated ${Math.round(probs.NOT_ACCURATE * 100)}% · unrelated ${Math.round(probs.NEI * 100)}%`}>
+    <span className="gauge" role="img" aria-label={description} title={description}>
       <i style={{ width: `${probs.ACCURATE * 100}%`, background: 'var(--ok)' }} />
       <i style={{ width: `${probs.NOT_ACCURATE * 100}%`, background: 'var(--warn)' }} />
       <i style={{ width: `${probs.NEI * 100}%`, background: 'var(--bad)' }} />
@@ -676,9 +681,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
       <div className="dhead">
         <span className="ref-no">claim → [{shortLabel(doc.references[c.refIndex].label, c.refIndex)}]</span>
         {lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : c.status === 'done' ? <span className="chip s-none">Evidence only</span> : <span className="skeleton" />}
-        <span className="conf">
-          <Gauge probs={c.probs} />
-        </span>
+        {c.probs && <span className="conf">Original model scores <Gauge probs={c.probs} /></span>}
       </div>
       <div className="section-h claim-manuscript">
         <h3>Manuscript claim</h3>

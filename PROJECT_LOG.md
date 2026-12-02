@@ -2,6 +2,11 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 2 sixth review
+
+- Finished the three desktop refinements. The score bar names the original model scores, the reference percentage uses all bibliography entries, and the remaining-claims action checks the same existing batch planner as the scheduler. The desktop case retains the 88% and 97% scores, the Inconclusive verdict and the same five evidence passages.
+- Claim Verification is frozen. Blind6 remains active at its original freeze and awaits the December 3 08:00 Taiwan allowance reset. Keep the registered protocol and separately report against the review's goals of 14 completed PDFs, at least 98% extraction recall and 90% verified coverage, at most 2% false alarms and at least 80% alert precision. The registered count completeness and identity-level extraction recall should be named distinctly in the report.
+
 ## December 2 fifth review
 
 - Replayed the shipped main-clause guard against the original 2,020 Evidence Inference scores in `180ea87`. Precision is 76.8% for the shipped rule versus 69.5% before probing and 77.9% for the original probe. The current guard preserves 331/335 originally Supported entailments and removes 47/147 false Supported decisions. It skips six contradictions that the original probe downgraded. The threshold, original artifact and model remain fixed.

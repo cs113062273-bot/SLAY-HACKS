@@ -965,8 +965,11 @@ a:hover {
   font-size: var(--t-sm);
 }
 .dhead .conf {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin-left: auto;
-  color: var(--ink-3);
+  color: var(--ink-2);
   font-size: var(--t-xs);
 }
 .citetext {
