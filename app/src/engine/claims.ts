@@ -3,7 +3,7 @@
  * (abstract, or full text when it is open access) and classify support with the in-browser verifier.
  */
 import { bm25, rrf } from '../core/bm25';
-import { ambiguousEffect, oppositeEffect } from '../core/claimProbe';
+import { ambiguousEffect, mainClauseOppositeEffect } from '../core/claimProbe';
 import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
@@ -244,7 +244,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       const used = evidence.slice(0, count);
       const citedWorks = doc.citances[t.citanceId].refIndices.length;
       const { modelLabel, bound, label } = assessClaim(p, citedWorks, claim, used);
-      const opposite = citedWorks === 1 && label === 'supported' ? oppositeEffect(claim) : undefined;
+      const opposite = citedWorks === 1 && label === 'supported' ? mainClauseOppositeEffect(claim) : undefined;
       let effectProbe: ClaimCheck['effectProbe'];
       if (opposite && my === current()) {
         const check = await ml.verifyPassages(opposite, ranked.slice(0, count)).catch(() => undefined);

@@ -3,6 +3,7 @@ import type { Citance } from '../src/core/doc';
 import type { RefResult, Verdict, WorkRecord } from '../src/core/types';
 import { parseBibtex } from '../src/core/bibtex';
 import { compareClaimEffects } from '../src/core/claimAlignment';
+import { mainClauseOppositeEffect, oppositeEffect } from '../src/core/claimProbe';
 import { assessClaim } from '../src/engine/claimConfig';
 import { planClaimChecks } from '../src/engine/claims';
 import { docFromBibtex, docFromText } from '../src/engine/inputs';
@@ -73,4 +74,17 @@ const sources = [
 const [hazard] = compareClaimEffects(ratio, sources);
 assert.deepEqual(hazard.claim.measure, { value: 0.75, unit: 'HR', interval: { confidence: 95, low: 0.6, high: 0.92 } });
 assert.deepEqual(hazard.observations.map((v) => v.status), ['aligned', 'related']);
+const baselineRisk = 'Patients with lower baseline risk had a 20% mortality rate.';
+assert.match(oppositeEffect(baselineRisk) ?? '', /higher baseline risk/);
+for (const modifier of [baselineRisk,
+  'The patients who significantly increased exercise had a 20% mortality rate.',
+  'The effect was significant because treatment increased enrollment by 20%.',
+  'The authors found significantly increased mortality in the control group.',
+  'The intervention resulted in increased survival by 20%.',
+  'There was an increase of 20% in mortality.',
+]) assert.equal(mainClauseOppositeEffect(modifier), undefined, modifier);
+assert.equal(mainClauseOppositeEffect('Treatment A significantly increased survival.'), 'Treatment A significantly decreased survival.');
+assert.equal(mainClauseOppositeEffect('Mortality was lower with treatment A than with placebo.'), 'Mortality was higher with treatment A than with placebo.');
+assert.equal(mainClauseOppositeEffect('Compared with placebo, survival was significantly reduced.'), 'Compared with placebo, survival was significantly increased.');
+assert.equal(mainClauseOppositeEffect('Compared with Lower Dose (LD), Drug A significantly increased survival.'), 'Compared with Lower Dose (LD), Drug A significantly decreased survival.');
 console.log('Review workflow fixtures passed');
