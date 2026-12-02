@@ -3,6 +3,13 @@ import { cleanRefString, decodeEntities, parseAuthors, extractArxiv } from './pa
 import type { ParsedRef, RefKind } from './types';
 
 export type BibFields = Record<string, string | undefined>;
+export interface BibEntry {
+  type: string;
+  key: string;
+  fields: BibFields;
+  start: number;
+  fieldSpans: Record<string, [number, number]>;
+}
 
 function unbrace(s?: string): string | undefined {
   if (!s) return s;
@@ -71,51 +78,68 @@ export function parsedFromBib(fields: BibFields, type = 'article'): ParsedRef {
   };
 }
 
-/** Parse a .bib file into structured entries. */
-export function parseBibtex(src: string): { type: string; key: string; fields: BibFields }[] {
-  const out: { type: string; key: string; fields: BibFields }[] = [];
-  const re = /@(\w+)\s*\{\s*([^,\s]*)\s*,/g;
+/** Find the end of a braced or quoted value, including escaped characters and inner groups. */
+function valueEnd(src: string, start: number): number {
+  const opening = src[start];
+  let braces = 0;
+  for (let i = start + 1; i < src.length; i++) {
+    const char = src[i];
+    if (char === '\\') i++;
+    else if (char === '{') braces++;
+    else if (char === '}' && braces > 0) braces--;
+    else if (braces === 0 && char === (opening === '{' ? '}' : '"')) return i + 1;
+  }
+  return src.length;
+}
+
+/** Parse the fields used for verification and retain original value locations for exports. */
+export function parseBibtex(src: string): BibEntry[] {
+  const out: BibEntry[] = [];
+  const re = /%[^\r\n]*|@(\w+)\s*([({])/g;
   let m: RegExpExecArray | null;
   while ((m = re.exec(src))) {
+    if (!m[1]) continue;
     const type = m[1].toLowerCase();
-    if (type === 'comment' || type === 'string' || type === 'preamble') continue;
-    // find matching closing brace of the entry
-    let depth = 1;
-    let i = re.lastIndex;
-    for (; i < src.length && depth > 0; i++) {
-      if (src[i] === '{') depth++;
-      else if (src[i] === '}') depth--;
+    const closing = m[2] === '{' ? '}' : ')';
+    const start = re.lastIndex;
+    let end = start;
+    while (end < src.length && src[end] !== closing) {
+      if (src[end] === '{' || src[end] === '"') end = valueEnd(src, end);
+      else if (src[end] === '%') {
+        const newline = src.indexOf('\n', end);
+        end = newline < 0 ? src.length : newline + 1;
+      } else end++;
     }
-    const body = src.slice(re.lastIndex, i - 1);
-    re.lastIndex = i;
+    re.lastIndex = end + 1;
+    if (type === 'comment' || type === 'string' || type === 'preamble') continue;
+    const body = src.slice(start, end);
+    const key = body.match(/^\s*([^,\s]+)\s*,/);
+    if (!key) continue;
     const fields: BibFields = {};
-    const fr = /(\w[\w-]*)\s*=\s*/g;
+    const fieldSpans: BibEntry['fieldSpans'] = {};
+    const fr = /,\s*(?:%[^\n]*\n\s*)*(\w[\w-]*)\s*=\s*/g;
+    fr.lastIndex = key[0].length - 1;
     let fm: RegExpExecArray | null;
     while ((fm = fr.exec(body))) {
-      let j = fr.lastIndex;
-      let val = '';
-      if (body[j] === '{') {
-        let d = 0;
-        const s = j;
-        for (; j < body.length; j++) {
-          if (body[j] === '{') d++;
-          else if (body[j] === '}' && --d === 0) break;
-        }
-        val = body.slice(s + 1, j);
-        j++;
-      } else if (body[j] === '"') {
-        const e = body.indexOf('"', j + 1);
-        val = body.slice(j + 1, e);
-        j = e + 1;
-      } else {
-        const mm = body.slice(j).match(/^[^,\n}]+/);
-        val = mm ? mm[0].trim() : '';
-        j += mm ? mm[0].length : 0;
+      const from = fr.lastIndex;
+      const name = fm[1].toLowerCase();
+      const opening = body[from];
+      const wrapped = opening === '{' || opening === '"';
+      const to = wrapped ? valueEnd(body, from) : from + (body.slice(from).match(/^[^\s,#]+/)?.[0].length ?? 0);
+      const repeated = Object.hasOwn(fields, name);
+      fields[name] = wrapped ? body.slice(from + 1, to - 1) : body.slice(from, to);
+      const concatenated = /^\s*#/.test(body.slice(to));
+      // Replace only simple values. Expressions and repeated declarations remain as written.
+      if (to > from && !concatenated && !repeated) fieldSpans[name] = [start + from, start + to];
+      else delete fieldSpans[name];
+      fr.lastIndex = to;
+      if (concatenated) {
+        let i = to;
+        while (i < body.length && body[i] !== ',') i = body[i] === '"' || body[i] === '{' ? valueEnd(body, i) : i + 1;
+        fr.lastIndex = i;
       }
-      fields[fm[1].toLowerCase()] = val;
-      fr.lastIndex = j;
     }
-    out.push({ type, key: m[2], fields });
+    out.push({ type, key: key[1], fields, start: m.index, fieldSpans });
   }
   return out;
 }

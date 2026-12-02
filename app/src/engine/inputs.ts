@@ -84,11 +84,11 @@ export function docFromBibtex(src: string): Doc {
   // structured fields are verified directly (no lossy re-parsing of a formatted string)
   const entries = parseBibtex(src);
   const references = entries.length ? entries.map((e) => ({ ...parsedFromBib(e.fields, e.type), label: e.key })) : bibtexToReferences(src).map(parseReference);
-  return { sentences: [], references, rawReferences: references.map((r) => r.raw), citances: [], style: 'unknown', stats: { pages: 0, words: 0 } };
+  return { sentences: [], references, rawReferences: references.map((r) => r.raw), bibtex: { source: src, entries }, citances: [], style: 'unknown', stats: { pages: 0, words: 0 } };
 }
 
 export function docFromText(text: string): Doc {
-  if (/@\w+\s*\{[^,]+,/.test(text) && /\btitle\s*=/.test(text)) return docFromBibtex(text);
+  if (/^\s*@\w+\s*[({]/m.test(text)) return docFromBibtex(text);
   const d = buildDocFromText(text);
   if (!d.citances.length && d.sentences.length) Object.assign(d, findCitations(d.sentences, d.references));
   return d;

@@ -46,6 +46,7 @@ try {
   }
   await page.goto(`${base}#sample-attention`);
   if (shots) await page.reload();
+  await (await page.waitForSelector('button:not([disabled])::-p-text(Check claim support)', { timeout: 60_000 }))!.click();
   const state = await page.waitForFunction((url) => {
     const s = (window as any).__veracite?.();
     const claim = s?.claims.find((c: any) => c.sourceUrl === url && c.probs && /end-to-end memory networks/i.test(s.doc.citances[c.citanceId].claim));
@@ -86,7 +87,7 @@ try {
   assert.deepEqual(exported.evidencePages, result.evidence.map((e: { page: number }) => e.page));
   assert.deepEqual(exported.evidence, result.evidence.map((e: { text: string }) => e.text));
   await page.click('button::-p-text(New audit)');
-  await page.click('.mode button:nth-child(2)');
+  await page.click('.mode button::-p-text(Quick check)');
   await (await page.waitForSelector<HTMLInputElement>('#file-input'))!.uploadFile(manuscript);
   const local = await page.waitForFunction(() => {
     const url = (window as any).__veracite()?.manuscriptUrl;

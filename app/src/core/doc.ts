@@ -5,6 +5,7 @@
 import { cleanRefString, parseReference } from './parse';
 import { fold, foldName } from './text';
 import type { ParsedRef } from './types';
+import type { BibEntry } from './bibtex';
 
 export interface Line {
   text: string;
@@ -38,6 +39,7 @@ export interface Doc {
   sentencePages?: number[];
   references: ParsedRef[];
   rawReferences: string[];
+  bibtex?: { source: string; entries: BibEntry[] };
   /** PDF page on which each reference entry starts (PDF input only) */
   refPages?: number[];
   citances: Citance[];

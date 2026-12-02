@@ -1,5 +1,6 @@
-import type { RefResult } from '../core/types';
-import { toBibtex } from '../core/verify';
+import type { Doc } from '../core/doc';
+import { compareQuantities } from '../core/quantities';
+import type { FieldCheck, RefResult } from '../core/types';
 import type { ClaimCheck, State } from '../engine/session';
 import { SUPPORT, VERDICT, isProblem } from './labels';
 
@@ -56,13 +57,29 @@ export function jsonReport(s: State): string {
       tool: 'Veracite',
       date: new Date().toISOString(),
       input: s.inputName,
-      references: s.results.map((r) => r && { index: r.index + 1, reference: r.parsed.raw, verdict: r.verdict, confidence: r.confidence, issues: r.issues, checks: r.checks, match: r.match && { title: r.match.title, doi: r.match.doi, arxiv: r.match.arxivId, url: r.match.url, source: r.match.source } }),
+      audit: {
+        indexResponses: s.replayed ? 'replay' : 'live', snapshot: s.replayed, mode: s.mode,
+        referencePhase: s.phase, claimPhase: s.claimPhase,
+        eligibleClaimChecks: s.eligibleClaims, scheduledClaimChecks: s.claims.length,
+        incompleteClaimChecks: s.claims.filter((c) => c.status === 'queued' || c.status === 'running').length,
+        sources: s.sourceStatus, startedAt: s.startedAt, referenceFinishedAt: s.finishedAt,
+      },
+      references: (s.doc?.references ?? []).map((p, i) => {
+        const r = s.results[i];
+        return {
+          index: i + 1, key: p.label, reference: s.doc!.rawReferences[i], manuscriptPage: s.doc!.refPages?.[i],
+          verdict: r?.verdict ?? 'pending', confidence: r?.confidence, issues: r?.issues, checks: r?.checks,
+          reviewed: !!s.reviewed[i], approvedFields: approvedValues(s, i),
+          match: r?.match && { title: r.match.title, doi: r.match.doi, arxiv: r.match.arxivId, url: r.match.url, source: r.match.source },
+        };
+      }),
       claims: s.claims.map((c: ClaimCheck) => {
         const ci = s.doc!.citances[c.citanceId];
         return {
           claim: ci.claim, reference: c.refIndex + 1, status: c.status, label: c.label, probs: c.probs,
           manuscriptPage: s.doc!.sentencePages?.[ci.sentenceIndex], source: c.sourceKind, sourceUrl: c.sourceUrl,
           evidence: c.evidence.map((e) => e.text), evidencePages: c.evidence.map((e) => e.page ?? null),
+          quantities: c.status === 'done' && c.evidence.length ? compareQuantities(ci.claim, c.evidence) : undefined,
         };
       }),
     },
@@ -71,9 +88,68 @@ export function jsonReport(s: State): string {
   );
 }
 
+export function bibliographyCorrection(doc: Doc, r: RefResult, check: FieldCheck) {
+  if (r.verdict !== 'metadata_error' || !r.match || check.status !== 'mismatch' || !check.found) return undefined;
+  const keys = { title: 'title', authors: 'author', year: 'year', venue: 'journal', identifier: 'doi', pages: 'pages' };
+  const fields = doc.bibtex?.entries[r.index];
+  const key = check.field === 'venue' && fields?.fieldSpans.booktitle ? 'booktitle' : keys[check.field];
+  if (doc.bibtex && !fields?.fieldSpans[key]) return undefined;
+  // The source must resolve the field being applied. Identifier conflicts need a separate check of work identity.
+  const record = r.match;
+  const value = check.field === 'title' && check.found === record.title ? record.title
+    : check.field === 'year' && record.years.length === 1 ? String(record.years[0])
+    : check.field === 'authors' && !record.authorsTruncated && record.authors.length
+      ? record.authors.map((a) => a.given ? a.family + ', ' + a.given : a.family).join(' and ')
+      : check.field === 'venue' && check.found === record.venue ? check.found : undefined;
+  return value ? { key, value } : undefined;
+}
+
+function approvedValues(s: State, i: number): Record<string, string> {
+  const r = s.results[i];
+  if (!r || !s.doc) return {};
+  return Object.fromEntries(r.checks.flatMap((c) => {
+    const change = bibliographyCorrection(s.doc!, r, c);
+    return change && s.approvedFields[i]?.[change.key] === change.value ? [[change.key, change.value]] : [];
+  }));
+}
+
+function bibValue(value: string) {
+  return '{' + value.replace(/[\\{}%#&_~^$]/g, (c) => (
+    c === '\\' ? '\\textbackslash{}' : c === '~' ? '\\textasciitilde{}' : c === '^' ? '\\textasciicircum{}' : '\\' + c
+  )).replace(/[\r\n]+/g, ' ') + '}';
+}
+
 export function correctedBibtex(s: State): string {
-  return s.results
-    .filter((r): r is RefResult => !!r && !!r.match && (r.verdict === 'verified' || r.verdict === 'verified_minor' || r.verdict === 'metadata_error' || r.verdict === 'retracted'))
-    .map((r) => `% [${r.index + 1}] ${VERDICT[r.verdict].label}\n${toBibtex(r.match!)}`)
-    .join('\n\n');
+  const doc = s.doc;
+  if (!doc) return '';
+  const patches: { from: number; to: number; value: string }[] = [];
+  if (doc.bibtex) {
+    doc.bibtex.entries.forEach((entry, i) => {
+      for (const [key, value] of Object.entries(approvedValues(s, i))) {
+        const span = entry.fieldSpans[key];
+        if (span) patches.push({ from: span[0], to: span[1], value: bibValue(value) });
+      }
+      if (s.results[i]?.verdict === 'retracted') {
+        patches.push({ from: entry.start, to: entry.start, value: '% Veracite: RETRACTED. Retained for manual replacement.\n' });
+      }
+    });
+    let original = doc.bibtex.source;
+    for (const { from, to, value } of patches.sort((a, b) => b.from - a.from)) {
+      original = original.slice(0, from) + value + original.slice(to);
+    }
+    return original;
+  }
+
+  const used = new Set<string>();
+  return doc.references.map((p, i) => {
+    const basename = p.label && /^[\w.:+-]+$/.test(p.label) ? p.label : `ref-${i + 1}`;
+    let key = basename;
+    for (let j = 2; used.has(key); j++) key = basename + '-' + j;
+    used.add(key);
+    const changes = approvedValues(s, i);
+    const verdict = s.results[i]?.verdict;
+    const fields = { ...changes, note: doc.rawReferences[i] ?? p.raw };
+    const label = verdict === 'retracted' ? 'RETRACTED. Retained for manual replacement.' : verdict ? VERDICT[verdict].label : 'Awaiting verification';
+    return `% ${label}\n@misc{${key},\n${Object.entries(fields).map(([name, value]) => `  ${name} = ${bibValue(value)}`).join(',\n')}\n}`;
+  }).join('\n\n') + '\n';
 }

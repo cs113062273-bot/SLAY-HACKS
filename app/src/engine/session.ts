@@ -33,9 +33,9 @@ export interface ClaimCheck {
 export type Mode = 'quick' | 'full';
 export function savedMode(): Mode {
   try {
-    return localStorage.getItem('veracite-mode') === 'quick' ? 'quick' : 'full';
+    return localStorage.getItem('veracite-mode') === 'full' ? 'full' : 'quick';
   } catch {
-    return 'full';
+    return 'quick';
   }
 }
 export function saveMode(m: Mode) {
@@ -50,11 +50,15 @@ export interface State {
   mode: Mode;
   phase: 'idle' | 'reading' | 'checking' | 'done' | 'error';
   inputName?: string;
+  focusReference?: number;
   manuscriptUrl?: string;
   readProgress: number;
   doc: Doc | null;
   results: (RefResult | null)[];
   claims: ClaimCheck[];
+  eligibleClaims?: number;
+  reviewed: Record<number, boolean>;
+  approvedFields: Record<number, Record<string, string>>;
   claimPhase: 'idle' | 'loading-model' | 'running' | 'done' | 'unavailable';
   modelProgress: number;
   error?: string;
@@ -66,8 +70,9 @@ export interface State {
 }
 
 const initial: State = {
-  mode: 'full', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], claimPhase: 'idle', modelProgress: 0, sourceStatus: {},
-  inputName: undefined, manuscriptUrl: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
+  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, eligibleClaims: undefined,
+  claimPhase: 'idle', modelProgress: 0, sourceStatus: {},
+  inputName: undefined, focusReference: undefined, manuscriptUrl: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
 };
 
 let state: State = initial;
@@ -86,6 +91,17 @@ export function useSession<T>(sel: (s: State) => T): T {
   );
 }
 export const getState = () => state;
+export function markReferenceReviewed(index: number, reviewed: boolean) {
+  set((s) => ({ reviewed: { ...s.reviewed, [index]: reviewed } }));
+}
+export function approveBibliographyField(index: number, field: string, value?: string) {
+  set((s) => {
+    const fields = { ...s.approvedFields[index] };
+    if (value === undefined) delete fields[field];
+    else fields[field] = value;
+    return { approvedFields: { ...s.approvedFields, [index]: fields } };
+  });
+}
 // read-only handle for diagnostics (scripts/e2e.ts)
 (globalThis as Record<string, unknown>).__veracite = getState;
 
@@ -155,7 +171,7 @@ function releaseManuscriptUrl() {
   if (state.manuscriptUrl?.startsWith('blob:')) URL.revokeObjectURL(state.manuscriptUrl);
 }
 
-export type Input = { kind: 'file'; file: File } | { kind: 'text'; text: string; name?: string } | { kind: 'arxiv'; id: string } | { kind: 'sample'; url: string; name: string; seed?: string };
+export type Input = { kind: 'file'; file: File } | { kind: 'text'; text: string; name?: string } | { kind: 'arxiv'; id: string } | { kind: 'sample'; url: string; name: string; seed?: string; focusReference?: number };
 
 /** what a quick check needs to start claim support later without re-reading the document */
 let claimCtx: { my: number; http: Http; mod: Promise<typeof import('./claims') | null> } | null = null;
@@ -165,6 +181,7 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
   claimCtx = null;
   releaseManuscriptUrl();
   set({ ...initial, mode, phase: 'reading', inputName: input.kind === 'file' ? input.file.name : input.kind === 'arxiv' ? `arXiv:${input.id}` : input.kind === 'sample' ? input.name : (input.name ?? 'Pasted text'), startedAt: Date.now() });
+  if (input.kind === 'sample') set({ focusReference: input.focusReference });
   try {
     let doc: Doc;
     let manuscript: string | File | undefined;
@@ -300,7 +317,7 @@ export async function retryUnchecked() {
       set((st) => {
         const results = st.results.slice();
         results[i] = r;
-        return { results };
+        return { results, reviewed: { ...st.reviewed, [i]: false }, approvedFields: { ...st.approvedFields, [i]: {} } };
       });
   }
   if (my === runId) set({ phase: 'done' });

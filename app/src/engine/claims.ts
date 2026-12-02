@@ -118,25 +118,33 @@ export function labelFromProbs(p: number[], nRefs = 1): SupportLabel {
   return 'unclear';
 }
 
+export function planClaimChecks(citances: NonNullable<ReturnType<Getter>['doc']>['citances'], results: (RefResult | null)[]) {
+  const ranked: { task: ClaimCheck; priority: number }[] = [];
+  for (const c of citances) {
+    if (!isProse(c.claim)) continue;
+    const quantitative = /\b\d+(?:\.\d+)?\s*(?:%|times\b|fold\b|points?\b)|\b(?:increas|decreas|reduc|improv|outperform)\w*/i.test(c.claim);
+    for (const ri of c.refIndices) {
+      const r = results[ri];
+      if (!r || !r.match || !['verified', 'verified_minor', 'metadata_error'].includes(r.verdict)) continue;
+      ranked.push({
+        task: { citanceId: c.id, refIndex: ri, status: 'queued', evidence: [] },
+        priority: Number(quantitative) + 2 * Number(r.verdict === 'metadata_error'),
+      });
+    }
+  }
+  return { eligible: ranked.length, tasks: ranked.sort((a, b) => b.priority - a.priority).slice(0, MAX_TASKS).map(({ task }) => task) };
+}
+
 export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http) {
   const st = get();
   const doc = st.doc!;
   const results = st.results;
-  const tasks: ClaimCheck[] = [];
-  for (const c of doc.citances) {
-    for (const ri of c.refIndices) {
-      const r = results[ri];
-      if (!r || !r.match || !['verified', 'verified_minor', 'metadata_error', 'retracted'].includes(r.verdict)) continue;
-      if (c.claim.split(/\s+/).length < 5 || !isProse(c.claim)) continue;
-      tasks.push({ citanceId: c.id, refIndex: ri, status: 'queued', evidence: [] });
-      if (tasks.length >= MAX_TASKS) break;
-    }
-  }
+  const { eligible, tasks } = planClaimChecks(doc.citances, results);
   if (!tasks.length) {
-    set({ claimPhase: 'done', claims: [] });
+    set({ claimPhase: 'done', claims: [], eligibleClaims: eligible });
     return;
   }
-  set({ claims: tasks, claimPhase: 'loading-model' });
+  set({ claims: tasks, eligibleClaims: eligible, claimPhase: 'loading-model' });
   const update = (i: number, patch: Partial<ClaimCheck>) =>
     my === current() &&
     set((s) => {
