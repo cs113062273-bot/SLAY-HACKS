@@ -60,3 +60,7 @@ Source: slayy-hacks.devpost.com (rules and overview, rechecked 2026-11-20).
 - [ ] A 95/100 readiness claim is not justified while the false-alarm gate fails on independent data.
 
 Live target: https://cs113062273-bot.github.io/SLAY-HACKS/. No video will be recorded and no Devpost submission will be made without the owner's later instruction.
+
+## December 1 acceptance update
+
+Fourth frozen PDF audit complete. The candidate at `5155430` scored 469/589 (79.6%) capped count completeness, 18/469 (3.84%) false alarms and 373/469 (79.5%) verified coverage. Full review and scope corrections are in `docs/EVALUATION.md` and `data/blind4/`. All three pre-registered quality targets remain open for a new independent end-to-end evaluation of the repaired candidate.

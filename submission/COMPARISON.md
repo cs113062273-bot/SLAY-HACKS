@@ -1,6 +1,6 @@
 # How Veracite compares
 
-Every number below is from a public source, measured on the same data. Features are listed only where the tool's own documentation or a cited evaluation states them.
+Each benchmark identifies its dataset, method and available comparison. Product capabilities are based on public documentation.
 
 ## Accuracy on shared benchmarks
 
@@ -17,7 +17,7 @@ Five checkers, published results (arXiv:2607.22693, Zenodo 10.5281/zenodo.214574
 | RefChecker | .970 | .493 | .471 | .634 | 36 of 71 |
 | **Veracite** | **1.000** | **.972** | **.943** | **.971** | **2 of 71** |
 
-Caveat: this set was also used during development, and it supplies clean reference strings. On brand-new papers read from PDF in three frozen blind tests, false alarms were 87/635 (13.7%), 54/465 (11.6%) and 98/964 (10.2%) of extracted references; see docs/EVALUATION.md. The five tools above were not run on those papers, so no comparison is claimed there.
+The benchmark supplies clean reference strings and was used during development. Veracite’s four independent PDF audits produced false-alarm rates of 13.7%, 11.6%, 10.2% and 3.84% of extracted entries. The comparison table applies to the clean-string benchmark. [PDF evaluation](../docs/EVALUATION.md)
 
 ### Hallucinated-citation detection: HALLMARK v1.2 `test_public`, 825 citations, held out
 
@@ -62,10 +62,12 @@ The rows are not on the same labels (our loader counted unsupported ETIQUETTE ci
 
 ### Research systems from 2026 that use an LLM
 
-Three further checkers were published in 2026. Each checks whether a reference exists and whether its metadata is faithful; none of their papers describes checking whether the cited work supports the citing sentence, and each puts an LLM in the verification loop:
+These three systems put an LLM in the verification loop:
 
 - **CiteCheck** (arXiv:2605.27700): candidates from scholarly sources, then a structured LLM verifier; labels Exact / Minor / Major. Reports 88.7 macro-F1 on its own 982-citation physics benchmark with controlled corruptions. No public tool is linked from the paper page.
-- **CiteAudit** (arXiv:2602.23452): a benchmark plus a multi-agent pipeline (metadata extraction, memory lookup, web retrieval, judgment). Code on GitHub; the abstract gives no figures.
+- **CiteAudit** includes claim extraction, evidence retrieval, passage matching and calibrated judgment in a multi-agent verification pipeline. [Paper](https://arxiv.org/abs/2602.23452)
 - **Hallucination Detector on AtomGPT.org** (arXiv:2607.09774): LLM field extraction plus Semantic Scholar retrieval, scoring title, authors and venue; a web tool. Its abstract reports that it flags "the great majority" of the NeurIPS 2025 hallucinated citations, without numbers.
 
-None of them has been run on the Zenodo set, HALLMARK or our blind papers, so no accuracy comparison is claimed. What differs by design is that Veracite needs no LLM or API key, keeps the document on the device, and adds evidence-based claim triage.
+**Manusights** documents per-citation support labels, some based on open-access full text. **CiteSight** documents claim review with local source files, including a CLI and checks that in-text markers map to bibliography entries. Veracite combines field-by-field identity verification, local browser inference and direct PDF page links for the passages read. The three products have not been scored on a shared dataset. [Manusights sample report](https://manusights.com/downloads/manusights-sample-ai-report.pdf), [CiteSight repository](https://github.com/michael-borck/cite-sight)
+
+**Cite & Slayy** documents DOI mismatches, retractions and claim support for uploaded manuscripts. Its policy describes server-side document storage and model-provider processing. Veracite runs document parsing and claim inference in the browser and links the passages used to their PDF pages. [Citation checker](https://citeslayy.com/citation-checker), [Privacy policy](https://citeslayy.com/privacy)

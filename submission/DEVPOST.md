@@ -34,7 +34,7 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). Veracite:
 2. **Checks every reference against the scholarly record**: Crossref, OpenAlex, Semantic Scholar, DataCite and Europe PMC (INSPIRE-HEP for physics), plus GitHub and Hugging Face for software and models.
 3. **Cross-verifies field by field.** The title, every author, year, venue and identifier must all point to *the same* record. This is what catches a hijacked DOI, swapped co-authors, a preprint cited as a journal paper, a near-miss title or a retracted work.
 4. **Separates "unverifiable" from "fabricated".** Websites, standards, software and old books that no index covers are labelled as such and never counted as fabrications.
-5. **Checks claim support.** For each citing sentence it retrieves the most relevant passages of the cited work and runs a fine-tuned verifier. It shows those passages and labels the claim *Supported*, *Needs review* or *Inconclusive*.
+5. **Checks claim support.** The browser retrieves passages from the resolved work and sends whole passages to the local verifier. The report shows the manuscript page, the passages the model read and direct links to the cited PDF pages when available.
 6. **Fixes what it can.** A per-field diff against the published record, a suggested correction, one-click corrected BibTeX, and Markdown / JSON audit reports.
 
 There are two modes: **Quick check** (references only) and **Full audit** (references, then claim support). Results stream in as they arrive.
@@ -54,22 +54,22 @@ There are two modes: **Quick check** (references only) and **Full audit** (refer
 |---|---|---|
 | 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | Hallucinator F1 .644 (28 of 71 flagged) |
 | HALLMARK v1.2 test, 825 citations, historical held-out run | **F1 .959**, no LLM | Claude Sonnet 4.6 alone .916; paid agent cascade .986 |
-| Citation-Integrity claim support, test split (labels mapped differently from the published rows, so not a ranking) | macro-F1 .486, micro .634, in the browser | MultiVerS (GPU) .52 / .59; GPT-4 .45 / .65 |
-| Blind test 1: 14 new papers from 14 fields, code frozen, every flag checked by hand | 635 references: 80% confirmed, 4 labelled real errors, **87 false alarms (13.7% of references)**, 0 misses in a random sample of 42 | n/a (no published tool has been run on these papers) |
+| Claim review workflow, local browser test | 5 of 5 passages linked to their starting PDF pages, with the same evidence in the JSON export | *Attention Is All You Need*, citation [34], in the recorded index snapshot |
+| Fourth frozen PDF audit, 14 papers | 469/589 capped extraction, 373/469 verified, 7 correct flags and 18 false alarms (3.84%) | Prospective run, manual review of every flag |
 | Blind test 2: 14 more papers from 12 further fields, after the fixes | 465 references: 77.8% verified, 7 real errors, 54 false alarms (11.6% of references), 2 uncertain flags; 0/41 sampled misses | n/a |
 | Blind test 3: 14 more papers from 12 further fields plus PLOS ONE, code frozen | every PDF yielded its reference list; 964 of 969 entries found; **81.1% verified**; 1 real error, 2 uncertain, 98 false alarms (**10.2%** of references; median paper 3.7%); 0/42 sampled misses; field accuracy on 70 sampled references: year 100%, venue 91%, authors 89%, title 86% | n/a |
 
 ## Challenges we ran into
 
-- **False alarms are the real enemy, and benchmarks hide them.** On clean benchmark strings we flag 2 of 71 genuine references. On real PDFs it is different. Our first run on six unseen papers flagged 95 references, and only 5 were real errors. So we stopped trusting anything we had already looked at. Three times we froze the code, picked 14 brand-new papers by a rule fixed in code before opening any, ran once, and judged every flag by hand. False alarms went from 13.7% to 11.6% to 10.2% of references, against a 2% target we have not met. Each round moved the bottleneck. First it was parsing (title words read as authors, years glued onto titles, REVTeX lists with no heading). In round 3, extraction was solved (no failed PDF, 99.5% of entries found). The rest was field conventions: two physics papers produced 70 of the 98 false alarms ("JHEP", LaTeX math in arXiv titles, collaboration names), while the other twelve papers were at 4.3%. Real-world citation style is a long tail, and we publish every flag with our judgement of it.
+- **PDF layout changes what gets checked.** We ran four frozen audits and reviewed every flag. The fourth audit exposed two bibliography failures that clean reference strings could never exercise. One list used titleless, mostly single-line entries, and the other document had independently numbered main and supplementary lists. The repaired parser recovers 87 entries in the first paper and the 43 main entries in the second.
 - **Free APIs fail in interesting ways.** Crossref's throttle responses carry no CORS headers, so they look like network errors. OpenAlex's anonymous allowance is a daily dollar budget. A service-worker reload on first visit interrupted IndexedDB and made every lookup hang. Each one is now handled, and a reference whose indexes did not answer is shown as *unchecked*, never as fabricated.
 - **Shrinking a 700 MB model to run in a browser tab.** Dynamic int8 quantization destroyed DeBERTa (macro-F1 .49 → .11), because it quantizes activations inside the disentangled attention. 4-bit weight-only quantization kept accuracy intact.
 - **Being honest with ourselves.** A retrained verifier looked clearly better on our dev set (+.10 macro-F1, statistically significant), but failed our preset cross-field selection rule. We briefly shipped it and also scored the test split, where it was worse. We restored the model required by the original selection rule and disclose the extra test exposure in the README. No further model selection uses that test.
 
 ## Accomplishments that we're proud of
 
-- The lowest false-alarm rate on the public reference benchmark: 2 genuine references flagged out of 71, where the published tools flag 20 to 53. On brand-new papers the rate was much higher (13.7%, 11.6% and 10.2% of references in three frozen blind tests), and we publish those numbers with every flag and our judgement of it.
-- Three pre-registered blind audits of 42 real papers from 36 arXiv categories and PLOS ONE, 2,064 references, every flag checked by hand with a source link. Frozen outputs are never edited.
+- Two false alarms among 71 genuine entries on the public benchmark used during development. Five published checkers flagged between 20 and 53 of those entries.
+- Four frozen PDF audits of 56 papers and 2,533 extracted entries, with a human judgement and source link for every flag.
 - The strongest system without a paid LLM on the held-out HALLMARK test, ahead of every LLM evaluated on its own.
 - Claim checking with evidence, running privately on the reader's own laptop.
 - A production privacy audit of a three-reference DOCX with two claim tasks: zero non-GET requests and no matches for five contiguous seven-word body windows in observed requests. Bibliographic metadata reaches public indexes; the audit's scope is documented in `VALIDATION.md`.
@@ -88,7 +88,7 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 ## Limitations (disclosed)
 
 - Claim support is weakest on subtle misrepresentation ("not substantiated"), a class where GPT-4 also fails. That is why the interface never states that verdict.
-- False alarms on new papers: the frozen blind sets had 87/635 (13.7%), 54/465 (11.6%) and 98/964 (10.2%), far above our 2% target. Fixes made after the third set and a later systemic pass bring the three sets to about 1.0–1.5%, but they were used to write the fixes, so this is not an independent result. Each flag shows the record it was compared with and the fields that differ, so a reader can dismiss a false alarm quickly, but it is still a false alarm.
+- The fourth frozen audit recorded 3.84% false alarms, above the 2% target. It also missed the main bibliography in two papers. The parser repair has since recovered those lists in development checks. A new independent run is needed to estimate its end-to-end false-alarm rate.
 - Separately numbered supplementary bibliographies are not included in the main-bibliography audit.
 - Papers that cite with superscript numbers (common in AIP physics journals) get reference checks but no claim checks.
 - Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable*, and is reported that way.

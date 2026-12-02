@@ -10,8 +10,8 @@ Built for SLAY HACKS 2026.
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |
 | HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
-| Three blind audits of real PDFs (42 papers, 2,064 references, every flag judged by hand) | latest frozen round: 99.5% of entries extracted, 81.1% verified, false alarms 10.2% of references (about 1.0–1.5% after later fixes, on the same now-spent papers; development, not independent) |
-| Claim support (Citation-Integrity test) | micro-F1 .634 in the browser vs GPT-4 .65, MultiVerS .59 |
+| Four frozen PDF audits (56 papers, 2,533 extracted entries) | Round 4 measured 79.6% capped extraction, 79.5% verified coverage and 3.84% false alarms. A later parser repair recovered the two largest bibliography losses. |
+| Claim support | On-device inference with links from the manuscript sentence to every cited PDF passage the model read. |
 
 ## The problem
 
@@ -35,7 +35,7 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
    - preprints cited as published
    - near-miss titles, incomplete author lists, placeholder text and future dates
    - retracted works (Crossref update notices, OpenAlex)
-4. **Checks claim support.** For each citing sentence it retrieves the most relevant passages from the cited abstract, or the open-access full text when available (arXiv). Retrieval is hybrid: BM25 plus e5 embeddings with reciprocal rank fusion. A fine-tuned verifier then classifies the claim as *supported*, *not supported* or *unrelated* and shows the passages it relied on.
+4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available.
 5. **Reports and fixes.** The report gives a per-field diff against the published record and a suggested correction built from that record. Exports are an audit report (Markdown), a corrected bibliography (BibTeX) and full results (JSON).
 
 ## Results
@@ -43,7 +43,7 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
 Two kinds of evidence are kept apart:
 
 - **Public benchmarks** supply clean reference strings, and some of them were used during development. On them Veracite has the best F1 of the evaluated free tools.
-- **Blind audits of real PDFs.** There were three rounds: 42 papers from 36 arXiv categories and PLOS ONE, 2,064 references. Each round's papers were chosen by a rule fixed in code before any was opened, and each ran once with the code frozen. Every flag was then judged by hand against the publisher's record. In the latest round (frozen `3e47ac9`), extraction found 964 of 969 reference entries, and 81.1% of references were verified. One error was real; 98 flags were false alarms, which is **10.2% of all references**, far above our 2% target. The full protocol, per-paper tables and causes are in [docs/EVALUATION.md](docs/EVALUATION.md).
+- **Blind audits of real PDFs.** Four frozen runs cover 56 papers and 2,533 extracted references. In round 4 (`5155430`), manual review classified 7 of 25 flags as real errors and 18 as false alarms. The run lost an 87-entry titleless bibliography and switched to a supplement in a paper with 43 main entries. The repaired parser recovered both lists in development checks. End-to-end results for the repaired candidate await a new held-out audit. [Evaluation and review evidence](docs/EVALUATION.md)
 
 Provenance: Zenodo and HALLMARK dev are rechecked on the current core after every change. HALLMARK test .959 is a historical held-out run. The claim-model results concern the retained model described below.
 
@@ -79,7 +79,7 @@ Among these evaluated systems, the historical Veracite run has the highest F1 wi
 
 Per type: perfect on fabricated DOIs, future dates, hybrid fabrications, merged citations, placeholder authors, plausible fabrications and preprint-as-published. Weakest on nonexistent venues (26/37) and near-miss titles (34/40). Historical output: `data/hm_test.txt`. Later commits change the core, so running the test on the latest source would be a new experiment. Current regression uses `cd app && npx tsx scripts/bench-hallmark.ts --split dev_public --per-type 15 --valid 100`.
 
-### Blind audits of real papers: three frozen rounds, every flag judged by hand
+### The first three frozen PDF audits
 
 | | Blind 1 | Blind 2 | **Blind 3** |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Where the remaining claim errors come from (dev only, `ml/error_analysis.py`): g
 
 Would a stronger off-the-shelf checker help? We scored the best small open grounding checkers zero-shot on the same dev claims (`ml/zeroshot.py`, `data/claim_zeroshot_dev.txt`): MiniCheck RoBERTa-L, DeBERTa-v3-L and Flan-T5-L (Tang et al., EMNLP 2024; 355M–770M parameters, trained on synthetic subtle errors) and a DeBERTa-v3-large NLI model, the verifier used by the BibAgent pipeline. Each saw the retrieved passages, the gold evidence, and the top 20 retrieved sentences chunked. None separates "accurate" from "not accurate" better than the shipped 4-bit model (AUROC at most .69 vs .70, a slim margin), and stacking changes little (5-fold CV macro-F1 .493–.515 vs .502 for the shipped probabilities alone). By error type, with retrieved evidence, the shipped model scores .70 on contradictions (others at most .69) and .78 on unsubstantiated claims (at most .74); oversimplification is near or below chance for every model (.40–.57, only 8 cases). An earlier version of this paragraph compared against the withdrawn variant's probabilities by mistake; see the correction in `data/claim_zeroshot_dev.txt`. Recent systems that do better on misrepresentation (BibAgent, DeepSciVerify, Gemini 1.5 Pro at 69% accuracy on this corpus) rely on large hosted LLMs, which a free, fully client-side tool cannot call. We therefore keep the 102 MB model and present claim support as evidence finding with two high-precision labels, not as a misrepresentation detector.
 
-Training data: Citation-Integrity train + SciFact, with evidence counts randomised between 2 and 6 so a short abstract does not break the model. Retrieval is BM25 + e5-small-v2 with reciprocal rank fusion. On dev it reaches R@5 .36 against .31 for the paper's BM25+MonoT5. 4-bit weight-only quantization and vocabulary pruning (128k → 45k pieces) leave dev accuracy unchanged (macro-F1 .525 vs .523 fp32). Dynamic int8 quantization, by contrast, broke the model (.11), because it quantizes activations inside DeBERTa's disentangled attention.
+Training data: Citation-Integrity train + SciFact, with evidence counts randomised between 2 and 6. Retrieval is BM25 + e5-small-v2 with reciprocal rank fusion. On dev it reaches R@5 .36 against .31 for the paper's BM25+MonoT5. The historical quantization experiment measured .525 macro-F1 at 4 bits and .523 in fp32. The current evaluation harness gives a different absolute dev score (.485), so those figures describe only the earlier quantization run. Dynamic int8 scored .11 in that run.
 
 ## Responsible use
 

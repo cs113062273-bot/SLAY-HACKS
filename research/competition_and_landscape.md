@@ -1,5 +1,13 @@
 # SLAY HACKS 2026: research notes (gathered 2026-11-18)
 
+## December 1 recheck
+
+The public gallery remains unpublished. The listed judge is Dr. Aliza Bano, researcher and educator. The official rules accept a working demonstration or video. The December 7, 5:00 pm EST deadline is December 8, 06:00 in Taiwan. The overview and official rules still display different rubric weights. [Overview](https://slayy-hacks.devpost.com/), [Rules](https://slayy-hacks.devpost.com/rules), [Gallery](https://slayy-hacks.devpost.com/project-gallery)
+
+The closest documented workflows include Manusights’ per-citation support assessment, CiteSight’s local full-text claim review, and CiteAudit’s multi-agent claim-to-passage matching. Veracite combines citation identity checks with the exact passages read by the browser verifier, direct PDF page links and the same evidence in the export. [Manusights sample report](https://manusights.com/downloads/manusights-sample-ai-report.pdf), [CiteSight](https://github.com/michael-borck/cite-sight), [CiteAudit](https://arxiv.org/html/2602.23452v1)
+
+Cite & Slayy lists Aliza Bano as its cofounder and CEO. Its own checker documents DOI mismatch detection, retractions and claim support. Its privacy policy describes uploaded manuscripts and service-provider processing. The closest point of distinction is Veracite’s ability to run the document and claim checks locally on an unpublished manuscript while exposing the exact passages used. [Cite & Slayy team](https://citeslayy.com/about), [Citation checker](https://citeslayy.com/citation-checker), [Privacy policy](https://citeslayy.com/privacy)
+
 ## Competition facts (source: slayy-hacks.devpost.com, /rules, /resources)
 - Online, Devpost-hosted global AI hackathon. Nov 7 – **Dec 7, 2026 5:00pm EST** submission deadline. Judging Dec 8–14, winners Dec 16.
 - Eligibility: above age of majority, **students only**, companies excluded. Teams or individuals.
