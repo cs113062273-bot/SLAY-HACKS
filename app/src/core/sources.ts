@@ -65,7 +65,7 @@ export function fromCrossref(it: any): WorkRecord {
     doi: it.DOI?.toLowerCase(),
     volume: it.volume,
     issue: it.issue,
-    pages: it.page,
+    pages: it.page ?? it['article-number'],
     abstract: stripTags(it.abstract?.replace(/<jats:title>[^<]*<\/jats:title>/g, '')),
     updates: (it['update-to'] ?? []).map((u: any) => ({ type: u.type, doi: u.DOI, label: u.label })),
     // Crossref embeds the notices that update a work (including Retraction Watch data): no extra query needed
