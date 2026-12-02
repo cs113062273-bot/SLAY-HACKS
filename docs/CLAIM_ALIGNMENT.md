@@ -74,9 +74,9 @@ The validation split produced 2,008 assertions from 1,004 prompts and 308 articl
 |---|---:|---:|---:|---:|
 | Whole-claim NLI | 335 | 147 | 69.5% | 23.9% |
 | NLI with explicit effect comparison | 335 | 147 | 69.5% | 23.9% |
-| NLI with effect comparison and direction probe | 331 | 94 | 77.9% | 21.0% |
+| NLI with effect comparison and original direction probe | 331 | 94 | 77.9% | 21.0% |
 
-The test contains 2,020 assertions from 1,010 prompts and 318 papers. All fit the model input. The new method moved 53 contradictions and four entailments from Supported to Inconclusive. Supported precision rose by 8.4 percentage points (95% paired article-bootstrap interval +6.2 to +10.5). Retention of previously Supported entailments was 98.8% (95% interval 97.6% to 99.7%). The model assessed an alternative for 482 assertions. Baseline Needs review counts were retained.
+The test contains 2,020 assertions from 1,010 prompts and 318 papers. All fit the model input. The original probe moved 53 contradictions and four entailments from Supported to Inconclusive. Supported precision rose by 8.4 percentage points (95% paired article-bootstrap interval +6.2 to +10.5). Retention of previously Supported entailments was 98.8% (95% interval 97.6% to 99.7%). The model assessed an alternative for 482 assertions. Baseline Needs review counts were retained.
 
 The product checks an opposite direction only for eligible single-source claims that the baseline still supports. It uses the exact same complete passages for the alternate and records that hypothesis in the report and JSON if it changes the verdict. A desktop browser smoke test passed with a validation example and two displayed passages. The model and downloads are unchanged. The measured gain concerns effect directions in article evidence supplied by the benchmark.
 
@@ -91,3 +91,19 @@ Use the [author's v2.0 release archive](https://github.com/jayded/evidence-infer
 The [2,020-row inference artifact](../data/claim_v2/evidence-inference-test.json) is the JSON written by the original held-out run. Each row records the prompt ID, PMC report ID, gold label, baseline and prose verdicts, original Supported score, opposite Supported score when evaluated, and decision at the frozen `.05` margin. Each included prompt occurs twice in source order, first for the increase hypothesis and then for the decrease hypothesis. This joins back to the author's data using `ml/eval_effect_probe.py` and the selection protocol above. The archived run records support scores for each hypothesis and its verdict.
 
 The run used the repository's **deb_base_sf_k26** DeBERTa-v3-base checkpoint, 4-bit ONNX build, with CPUExecutionProvider and a 512-token budget. The [frozen model and evaluator source](https://github.com/cs113062273-bot/SLAY-HACKS/tree/4fbc6f7e2801e64808ec11c0d80b1adb720262a8) pin the exact tokenizer, weights, label order, selection, and probe code. The paper-level interval uses 3,000 resamples with seed 20261202. Reproduce using that revision and the command above.
+
+### Product compatibility replay
+
+The shipped main-clause gate in `f23085b` accepted 1,758 of the 2,020 original hypotheses. It accepted 415 of the 482 hypotheses with a recorded alternate score. The replay checks that each accepted hypothesis is exactly the one scored in the original run. It reproduced all 2,020 published original decisions and then applied the shipped gate and the unchanged `.05` margin to the saved scores.
+
+| Method | Supported entailments | Supported contradictions | Supported precision | Supported coverage |
+|---|---:|---:|---:|---:|
+| NLI with explicit effect comparison | 335 | 147 | 69.5% | 23.9% |
+| Original probe | 331 | 94 | 77.9% | 21.0% |
+| Shipped probe with main-clause gate | 331 | 100 | 76.8% | 21.3% |
+
+On the original 2,020 assertions, the shipped rule removes 47 of the 147 baseline false Supported verdicts (32.0%) and retains 331 of the 335 baseline Supported entailments (98.8%). Precision increases by 7.3 percentage points (95% paired article-bootstrap interval +5.2 to +9.4). The six decisions that differ from the original probe are contradictions that return to Supported because the gate skips their hypotheses. The [replay artifact](../data/claim_v2/evidence-inference-product-replay.json) lists all 262 excluded hypotheses by prompt, paper and direction. This is a paired score replay on the original test set. The [separate natural citation evaluation](NATURAL_CITATIONS.md) found zero changed verdicts on 250 journal citations.
+
+```console
+python ml/replay_effect_probe.py .runs/evidence-inference-2.0.zip data/claim_v2/evidence-inference-test.json data/claim_v2/evidence-inference-product-replay.json
+```
