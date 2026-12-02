@@ -1084,26 +1084,37 @@ a:hover {
 .claim .meta .gauge {
   margin-left: auto;
 }
+.claim-manuscript {
+  margin: 20px 0 0;
+}
+.passage-heading {
+  justify-content: space-between;
+}
+.passage-heading a,
+.document-page,
+.ev li a {
+  color: var(--accent);
+  font-family: var(--f-ui);
+  font-size: var(--t-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  text-underline-offset: 3px;
+}
 .ev {
   margin: 10px 0 0;
   padding: 0;
   list-style: none;
-  border-top: 1px dashed var(--rule-2);
+  border-top: 1px solid var(--rule-2);
 }
 .ev li {
-  padding: 8px 0 0;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
   font-size: var(--t-sm);
   color: var(--ink-2);
-  display: grid;
-  grid-template-columns: 22px 1fr;
-  gap: 6px;
-}
-.ev li i {
-  font-style: normal;
-  font-family: var(--f-mono);
-  color: var(--ink-3);
-  font-size: var(--t-xs);
-  padding-top: 2px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
 }
 .ev li.top {
   color: var(--ink);

@@ -12,7 +12,7 @@ export type SupportLabel = 'supported' | 'review' | 'unclear' | 'mention';
 export interface Evidence {
   text: string;
   score: number;
-  section?: 'abstract' | 'full text';
+  page?: number;
 }
 
 export interface ClaimCheck {
@@ -23,6 +23,7 @@ export interface ClaimCheck {
   probs?: Record<string, number>;
   evidence: Evidence[];
   sourceKind?: 'abstract' | 'full text';
+  sourceUrl?: string;
   note?: string;
   /** within 'review': the cited text looks unrelated to the claim (NEI dominates) */
   unrelated?: boolean;
@@ -49,6 +50,7 @@ export interface State {
   mode: Mode;
   phase: 'idle' | 'reading' | 'checking' | 'done' | 'error';
   inputName?: string;
+  manuscriptUrl?: string;
   readProgress: number;
   doc: Doc | null;
   results: (RefResult | null)[];
@@ -65,7 +67,7 @@ export interface State {
 
 const initial: State = {
   mode: 'full', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], claimPhase: 'idle', modelProgress: 0, sourceStatus: {},
-  inputName: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
+  inputName: undefined, manuscriptUrl: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
 };
 
 let state: State = initial;
@@ -149,6 +151,10 @@ function readHeaders(): Record<string, Record<string, string>> {
 
 let runId = 0;
 
+function releaseManuscriptUrl() {
+  if (state.manuscriptUrl?.startsWith('blob:')) URL.revokeObjectURL(state.manuscriptUrl);
+}
+
 export type Input = { kind: 'file'; file: File } | { kind: 'text'; text: string; name?: string } | { kind: 'arxiv'; id: string } | { kind: 'sample'; url: string; name: string; seed?: string };
 
 /** what a quick check needs to start claim support later without re-reading the document */
@@ -157,21 +163,27 @@ let claimCtx: { my: number; http: Http; mod: Promise<typeof import('./claims') |
 export async function analyze(input: Input, mode: Mode = savedMode()) {
   const my = ++runId;
   claimCtx = null;
+  releaseManuscriptUrl();
   set({ ...initial, mode, phase: 'reading', inputName: input.kind === 'file' ? input.file.name : input.kind === 'arxiv' ? `arXiv:${input.id}` : input.kind === 'sample' ? input.name : (input.name ?? 'Pasted text'), startedAt: Date.now() });
   try {
     let doc: Doc;
+    let manuscript: string | File | undefined;
     const runCache = input.kind === 'sample' ? new MemoryCache() : cache;
     activeCache = runCache;
     const onProgress = (p: number) => my === runId && set({ readProgress: p });
     if (input.kind === 'file') {
       const name = input.file.name.toLowerCase();
       const buf = await input.file.arrayBuffer();
-      if (name.endsWith('.pdf') || input.file.type === 'application/pdf') doc = await docFromPdf(buf, onProgress);
+      if (name.endsWith('.pdf') || input.file.type === 'application/pdf') {
+        doc = await docFromPdf(buf, onProgress);
+        manuscript = input.file;
+      }
       else if (name.endsWith('.docx')) doc = await docFromDocx(buf);
       else if (name.endsWith('.bib')) doc = docFromBibtex(new TextDecoder().decode(buf));
       else doc = docFromText(new TextDecoder().decode(buf));
     } else if (input.kind === 'arxiv') {
       doc = await docFromPdf(await fetchArxivPdf(input.id), onProgress);
+      manuscript = `https://arxiv.org/pdf/${input.id}`;
     } else if (input.kind === 'sample') {
       if (input.seed) {
         try {
@@ -187,17 +199,24 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
       }
       const r = await fetch(input.url);
       if (!r.ok) throw new Error(`Could not download the sample (${r.status}).`);
-      doc = /\.pdf$|\/pdf\//.test(input.url) ? await docFromPdf(await r.arrayBuffer(), onProgress) : docFromText(await r.text());
+      if (/\.pdf$|\/pdf\//.test(input.url)) {
+        doc = await docFromPdf(await r.arrayBuffer(), onProgress);
+        manuscript = input.url;
+      } else doc = docFromText(await r.text());
     } else {
       const ax = parseArxivInput(input.text);
-      doc = ax ? await docFromPdf(await fetchArxivPdf(ax), onProgress) : docFromText(input.text);
+      if (ax) {
+        doc = await docFromPdf(await fetchArxivPdf(ax), onProgress);
+        manuscript = `https://arxiv.org/pdf/${ax}`;
+      } else doc = docFromText(input.text);
     }
     if (my !== runId) return;
     if (!doc.references.length) {
       set({ phase: 'error', error: 'No reference list found. Upload a paper with a References section, a .bib file, or paste the reference list.' });
       return;
     }
-    set({ doc, phase: 'checking', results: doc.references.map(() => null) });
+    const manuscriptUrl = manuscript instanceof File ? URL.createObjectURL(manuscript) : manuscript;
+    set({ doc, manuscriptUrl, phase: 'checking', results: doc.references.map(() => null) });
     // fetch the claim-check code now, so a connection lost during reference checks cannot break the report later
     const claimsMod = import('./claims').catch(() => null);
     // full audit: download the models in the background while references are checked (off the critical path)
@@ -291,6 +310,7 @@ export function reset() {
   runId++;
   claimCtx = null;
   activeCache = cache;
+  releaseManuscriptUrl();
   if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   set(initial);
 }

@@ -1,5 +1,11 @@
 # Production acceptance evidence
 
+## Claim evidence provenance (December 1, local production build)
+
+The browser test replays the bundled Attention index snapshot and serves local copies of both public PDFs. Other external requests receive a local 404. The selected claim starts on manuscript page 2. ONNX inference reads five passages, starting on cited-work pages 8, 1, 7, 1 and 1. The p.7 passage continues on p.8. The report links to all five starting pages, and the JSON export preserves the exact passages and page numbers. An uploaded manuscript opens from a browser-local URL, which is released on reset. The test also checks that an unverified manuscript arXiv ID cannot supply evidence for a different matched record.
+
+Reproduce with `npx tsx scripts/claim-provenance-e2e.ts <1706.03762.pdf> <1503.08895.pdf>` from `app/` against the production preview. This is a workflow check for one real claim. [Manuscript, page 2](https://arxiv.org/pdf/1706.03762#page=2), [cited work, page 8](https://arxiv.org/pdf/1503.08895#page=8)
+
 November 20, 2026. Site: https://cs113062273-bot.github.io/SLAY-HACKS/
 
 Source/protocol freeze: `497cb22`. [Pages workflow](https://github.com/cs113062273-bot/SLAY-HACKS/actions/runs/44759629091): application TypeScript check, production build and deployment succeeded. HTTP 200 verified. At 1500×1000, the production landing page has no horizontal overflow and crossOriginIsolated is true; screenshot `shots/1-landing.png`.

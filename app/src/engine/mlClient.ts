@@ -50,3 +50,7 @@ export function loadModels(progress?: (loaded: number, total: number) => void, d
 
 export const embed = (texts: string[], query = false) => call<number[][]>({ type: 'embed', texts, query });
 export const verifyPairs = (pairs: { claim: string; evidence: string }[]) => call<number[][]>({ type: 'verify', pairs });
+
+export type RankedPassage = { text: string; position: number };
+export const verifyPassages = (claim: string, passages: RankedPassage[]) =>
+  call<{ probs?: number[]; count: number }>({ type: 'verifyPassages', claim, passages });

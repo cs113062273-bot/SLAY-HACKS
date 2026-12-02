@@ -31,7 +31,7 @@ const BENCH: { name: string; what: string; metric: string; bars: { label: string
       { label: 'Veracite', v: 0.971, ours: true },
       { label: 'Hallucinator (best of 5)', v: 0.644 },
     ],
-    note: 'Badalova & Mayr 2026, Zenodo 10.5281/zenodo.21457492; used during development. On real PDFs, three frozen blind audits falsely flagged 87/635 (13.7%), 54/465 (11.6%) and 98/964 (10.2%) of references.',
+    note: 'Badalova & Mayr 2026, Zenodo 10.5281/zenodo.21457492. The fourth frozen PDF audit flagged 18 of 469 extracted entries in error (3.84%).',
   },
   {
     name: 'Hallucinated-citation detection',
@@ -43,17 +43,6 @@ const BENCH: { name: string; what: string; metric: string; bars: { label: string
       { label: 'Claude Sonnet 4.6', v: 0.916 },
     ],
     note: 'Reizinger et al. 2026; baselines from the paper. Cascade = bibtex-updater + Claude Sonnet 4.6 agent. OpenAlex quota ran out during our run.',
-  },
-  {
-    name: 'Claim support',
-    what: 'Citation-Integrity test split: does the cited abstract support the citing sentence? Model chosen on dev.',
-    metric: 'Macro-F1',
-    bars: [
-      { label: 'MultiVerS (GPU)', v: 0.52 },
-      { label: 'Veracite (in-browser)', v: 0.486, ours: true },
-      { label: 'GPT-4, in-context', v: 0.45 },
-    ],
-    note: 'Sarol et al. 2024; baselines from the paper. Veracite: 102 MB 4-bit model, top-5 retrieved evidence. Weakest on subtle misrepresentation. A withdrawn retrained variant was also scored on this split (.456).',
   },
 ];
 
@@ -101,10 +90,10 @@ export function Landing() {
           <div>
             <div className="eyebrow">Citation integrity audit</div>
             <h1 style={{ marginTop: 12 }}>
-              Every reference, <em>checked against the record</em>.
+              Verify the reference. <em>Trace the claim.</em>
             </h1>
             <p className="lede">
-              Veracite reads a paper's reference list and its citing sentences. It confirms each source exists as cited, catches fabricated and misattributed references, and tests whether the cited work actually supports the claim. It all runs in your browser.
+              Audit a manuscript before you submit it. Find wrong identifiers, mismatched references and claims that need a closer look. Open the passages behind each assessment directly from the report.
             </p>
             <div className="proof">
               <div>
@@ -197,11 +186,11 @@ export function Landing() {
           <div>
             <div className="eyebrow">Read</div>
             <h3>Layout-aware parsing</h3>
-            <p>Splits two-column PDFs, isolates the reference section and links every in-text marker, numeric or author–year, to its entry.</p>
+            <p>Reads two-column PDFs and connects numbered and author–year citations to their bibliography entries.</p>
           </div>
           <div>
             <div className="eyebrow">Resolve</div>
-            <h3>Five scholarly indexes</h3>
+            <h3>Scholarly indexes</h3>
             <p>Crossref, OpenAlex, Semantic Scholar, DataCite, Europe PMC and INSPIRE-HEP, plus GitHub and Hugging Face for software and models.</p>
           </div>
           <div>
@@ -212,7 +201,7 @@ export function Landing() {
           <div>
             <div className="eyebrow">Ground</div>
             <h3>Claim support</h3>
-            <p>A fine-tuned verifier reads the cited abstract or open-access full text and shows the sentence that backs, or fails to back, each claim.</p>
+            <p>Inspect the passages the local AI read and jump to the cited PDF page when available.</p>
           </div>
         </section>
         <section className="bench">

@@ -35,11 +35,16 @@ export function markdownReport(s: State): string {
   }
   const done = s.claims.filter((c) => c.status === 'done' && c.label === 'review');
   if (done.length) {
-    lines.push('## Citing sentences to review', '', 'The cited passages do not clearly back these sentences. On Citation-Integrity validation data, 76% of sentences flagged this way were confirmed citation errors.', '');
+    lines.push('## Citing sentences to review', '');
     for (const c of done) {
       const ci = doc.citances[c.citanceId];
-      lines.push(`- **${SUPPORT[c.label!].label}** (ref ${c.refIndex + 1}, ${c.sourceKind}): “${ci.claim}”`);
-      if (c.evidence[0]) lines.push(`  - Closest evidence: “${c.evidence[0].text}”`);
+      const page = doc.sentencePages?.[ci.sentenceIndex];
+      const source = c.sourceUrl ? `[${c.sourceKind}](<${c.sourceUrl}>)` : c.sourceKind;
+      lines.push(`- **${SUPPORT.review.label}** (ref ${c.refIndex + 1}${page ? `, manuscript page ${page}` : ''}, ${source})`, `  > ${ci.sentence}`);
+      for (const e of c.evidence) {
+        const location = e.page && c.sourceUrl ? ` ([source page ${e.page}](<${c.sourceUrl}#page=${e.page}>))` : '';
+        lines.push(`  - “${e.text}”${location}`);
+      }
     }
   }
   return lines.join('\n');
@@ -52,7 +57,14 @@ export function jsonReport(s: State): string {
       date: new Date().toISOString(),
       input: s.inputName,
       references: s.results.map((r) => r && { index: r.index + 1, reference: r.parsed.raw, verdict: r.verdict, confidence: r.confidence, issues: r.issues, checks: r.checks, match: r.match && { title: r.match.title, doi: r.match.doi, arxiv: r.match.arxivId, url: r.match.url, source: r.match.source } }),
-      claims: s.claims.map((c: ClaimCheck) => ({ claim: s.doc!.citances[c.citanceId].claim, reference: c.refIndex + 1, status: c.status, label: c.label, probs: c.probs, source: c.sourceKind, evidence: c.evidence.slice(0, 3).map((e) => e.text) })),
+      claims: s.claims.map((c: ClaimCheck) => {
+        const ci = s.doc!.citances[c.citanceId];
+        return {
+          claim: ci.claim, reference: c.refIndex + 1, status: c.status, label: c.label, probs: c.probs,
+          manuscriptPage: s.doc!.sentencePages?.[ci.sentenceIndex], source: c.sourceKind, sourceUrl: c.sourceUrl,
+          evidence: c.evidence.map((e) => e.text), evidencePages: c.evidence.map((e) => e.page ?? null),
+        };
+      }),
     },
     null,
     1,

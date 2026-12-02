@@ -17,7 +17,7 @@ export const VERDICT: Record<Verdict | 'pending', { label: string; short: string
 export const VERDICT_ORDER: (Verdict | 'pending')[] = ['fabricated', 'id_mismatch', 'not_found', 'retracted', 'metadata_error', 'verified_minor', 'verified', 'unverifiable', 'unchecked', 'pending'];
 
 export const SUPPORT: Record<SupportLabel | 'none', { label: string; help: string }> = {
-  supported: { label: 'Supported', help: 'The cited passages state what the sentence attributes to this work.' },
+  supported: { label: 'Supported', help: 'The verifier found support for this claim in the cited passages.' },
   review: { label: 'Needs review', help: 'The cited passages do not clearly back this sentence. Read them before relying on the citation.' },
   unclear: { label: 'Inconclusive', help: 'The evidence is mixed, so no verdict is shown. The passages below are the closest matches.' },
   mention: { label: 'Mention', help: 'The sentence names or gives the work as an example; it does not attribute a finding to it.' },

@@ -34,6 +34,8 @@ export interface Citance {
 export interface Doc {
   title?: string;
   sentences: string[];
+  /** Physical PDF page on which each body sentence starts (PDF input only). */
+  sentencePages?: number[];
   references: ParsedRef[];
   rawReferences: string[];
   /** PDF page on which each reference entry starts (PDF input only) */
@@ -593,6 +595,7 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
   const refPages = locatePages(refLines, rawReferences);
   // body text: join lines, fix hyphenation
   let body = '';
+  const pageStarts: { offset: number; page: number }[] = [];
   const bodySize = median(bodyLines.map((l) => l.size));
   for (const l of bodyLines) {
     if (l.size < bodySize * 0.9) continue; // footnotes, captions in small type (8–9 pt in a 10 pt body)
@@ -602,12 +605,22 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
       if (body && !/[.!?]$/.test(body)) body += '.';
       continue;
     }
-    const t = l.text.trim();
+    const t = t0.replace(/\s+/g, ' ');
     if (!t) continue;
-    if (body.endsWith('-') && /^\p{Ll}/u.test(t)) body = body.slice(0, -1) + t;
-    else body += (body ? ' ' : '') + t;
+    const joined = body.endsWith('-') && /^\p{Ll}/u.test(t);
+    const offset = joined ? body.length - 1 : body.length + Number(body.length > 0);
+    if (pageStarts.at(-1)?.page !== l.page) pageStarts.push({ offset, page: l.page });
+    body = (joined ? body.slice(0, -1) : body ? body + ' ' : '') + t;
   }
-  const sentences = splitSentences(body.replace(/\s+/g, ' '));
+  const sentences = splitSentences(body);
+  let from = 0;
+  let pageIndex = 0;
+  const sentencePages = sentences.map((sentence) => {
+    const start = body.indexOf(sentence, from);
+    from = start + sentence.length;
+    while (pageStarts[pageIndex + 1]?.offset <= start) pageIndex++;
+    return pageStarts[pageIndex].page;
+  });
   const { citances, style } = findCitations(sentences, references);
   // the largest line on page 1, joined with the lines of the same size right below it (titles often wrap)
   const p1 = lines.filter((l) => l.page === 1);
@@ -622,7 +635,7 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
     }
   }
   title = title?.replace(/[\s∗*†‡§¶]+$/u, '');
-  return { title, sentences, references, rawReferences, refPages, citances, style, stats: { pages: nPages, words: body.split(/\s+/).length } };
+  return { title, sentences, sentencePages, references, rawReferences, refPages, citances, style, stats: { pages: nPages, words: body.split(/\s+/).length } };
 }
 
 /** The page each entry starts on: find its opening words in the reference lines, in order. */
