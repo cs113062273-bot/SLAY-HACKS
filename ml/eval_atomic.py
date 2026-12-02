@@ -24,27 +24,38 @@ def app(mode, rows):
     return json.loads(run.stdout)
 
 
-def verify(rows):
-    ranks = app("rank", rows)
+def predictor():
     tokenizer = Tokenizer.from_file(str(MODEL / "tokenizer.json"))
     options = ort.SessionOptions()
     options.intra_op_num_threads = 4
     options.log_severity_level = 3
     session = ort.InferenceSession(str(MODEL / "onnx" / "model_q4.onnx"), options, providers=["CPUExecutionProvider"])
     input_names = {tensor.name for tensor in session.get_inputs()}
+
+    def predict(claim, evidence):
+        encoding = tokenizer.encode(claim, evidence)
+        if len(encoding.ids) > 512:
+            return None
+        feed = {"input_ids": encoding.ids, "attention_mask": encoding.attention_mask, "token_type_ids": encoding.type_ids}
+        logits = session.run(None, {name: np.asarray([feed[name]], dtype=np.int64) for name in input_names})[0][0]
+        exp = np.exp(logits - max(logits))
+        return (exp / exp.sum()).tolist()
+
+    return predict
+
+
+def verify(rows):
+    ranks = app("rank", rows)
+    predict = predictor()
     inference = []
     for row, rank in zip(rows, ranks, strict=True):
         used = []
         probs = None
         for count in range(len(rank), 0, -1):
             ordered = [row["passages"][j] for j in sorted(rank[:count])]
-            encoding = tokenizer.encode(row["claim"], " ".join(ordered))
-            if len(encoding.ids) > 512:
+            probs = predict(row["claim"], " ".join(ordered))
+            if probs is None:
                 continue
-            feed = {"input_ids": encoding.ids, "attention_mask": encoding.attention_mask, "token_type_ids": encoding.type_ids}
-            logits = session.run(None, {name: np.asarray([feed[name]], dtype=np.int64) for name in input_names})[0][0]
-            exp = np.exp(logits - max(logits))
-            probs = (exp / exp.sum()).tolist()
             used = [row["passages"][j] for j in rank[:count]]
             break
         inference.append({"claim": row["claim"], "passages": used, "probs": probs})

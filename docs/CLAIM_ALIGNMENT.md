@@ -16,7 +16,7 @@ python ml/eval_atomic.py /path/to/nli4ct .runs/atomic-nli4ct.json
 
 ## Independent results
 
-The order and outcomes were identical for both methods on 778 statements from 32 reports. All statements fit with at least one retrieved line. The rules extracted 11 claim structures and found zero comparable effects in the evidence lines. This test found no improvement. Clinical registry results put arm names, endpoints and values in separate fields that the prose rules do not bind.
+The order and outcomes at `356bee0` were identical for both methods on 778 statements from 32 reports. All statements fit with at least one retrieved line. The rules extracted 11 claim structures and found zero comparable effects in the evidence lines. This test found no improvement. Clinical registry results put arm names, endpoints and values in separate fields that the prose rules do not bind.
 
 | Scope | Verdict | Entailment | Contradiction |
 |---|---|---:|---:|
@@ -38,6 +38,8 @@ The [24 controlled cases](../data/claim_v2/atomic_controls.json) pair twelve sup
 
 The two changes were percentage points versus percent, and association versus causation. Both shifted to Inconclusive. One entailment stayed Inconclusive in both arms.
 
+The newer prose comparison also retains hazard ratios, odds ratios and risk ratios as distinct quantities. Reported confidence intervals stay attached to their estimates and their passage. The implementation compares explicit values in context and flags a changed or omitted interval for review.
+
 ```console
 python ml/eval_atomic.py data/claim_v2/atomic_controls.json .runs/atomic-controls.json --controlled
 ```
@@ -55,3 +57,13 @@ The [published label mapping](https://academic.oup.com/bioinformatics/article/40
 | DeBERTa-v3-large NLI | .725 | .690 |
 
 The four open scores come from the existing zero-shot runs, rescored with the corrected labels using `python ml/zeroshot.py --rescore-paper` and the local dev cache. [MiniCheck paper](https://aclanthology.org/2024.emnlp-main.499/)
+
+## Opposite-direction hypotheses on research prose
+
+The previous experiment found that exact prose frames rarely matched clinical registry tables. The follow-up tests whether the same local verifier judges two incompatible effect directions differently when the study context is held fixed. Either direction changes one token. The original intervention, comparator, endpoint and evidence remain identical. A strong opposite reading can change Supported to Inconclusive.
+
+Evidence Inference 2.0 provides intervention, comparator and outcome prompts from trial papers with expert-annotated evidence passages and signed results. Use the official article-level validation and test splits. Include prompts with at least two distinct annotators who provided valid labels and reasoning, unanimous direction, all three prompt fields, and an evidence span. Take the first nonempty expert passage in release order. Generate one increase and one decrease assertion. Null results yield two contradictions. Keep input-limit failures in the denominator.
+
+Evaluate unchanged NLI, the existing prose comparison, and the direction probe using exactly the same passages and thresholds otherwise. Select one margin on validation from −.15, −.10, −.05, 0, .05 and .10. Prefer the largest reduction in Supported contradictions subject to retaining at least 95% of the existing Supported entailments and increasing Supported precision. Record separately any assertion whose direction cannot be probed. Freeze the margin before the official test. These are prompted assertions evaluated on expert-selected passages from real papers. Full-document retrieval and independently written manuscript claims have different demands. [Evidence Inference 2.0 paper](https://aclanthology.org/2020.bionlp-1.13/)
+
+The validation split produced 2,008 assertions from 1,004 prompts and 308 articles. Baseline Supported precision was 70.5% (337 entailments and 141 contradictions). At the selected margin of .05, precision was 75.5% (323 entailments and 105 contradictions), retaining 95.8% of the baseline Supported entailments. A zero margin retained 320/337, just below the 95% floor. The official test uses .05 alone. Enable the probe only if the test also improves precision and retains at least 95% of its baseline Supported entailments.
