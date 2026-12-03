@@ -1,0 +1,209 @@
+## astro-ph.SR_2612.02226.pdf [40] verified_minor
+CITED: Spencer Jones, H. 1928, MNRAS, 88, 660
+MATCH: The Radial Velocity Variations of a Orionis and a Scorpii | Spencer Jones | 1928 | Monthly Notices of the Royal Astronomical Society | 10.1093/mnras/88.8.660
+JUDGEMENT: 
+
+## astro-ph.SR_2612.02226.pdf [37] verified_minor
+CITED: Sana, H., de Mink, S. E., de Koter, A., et al. 2012, Science, 337, 444
+MATCH: Binary Interaction Dominates the Evolution of Massive Stars | Sana, de Mink, de Koter, Langer, Evans, Gieles, Gosset, Izzard, Le Bouquin, Schneider | 2012 | Science | 10.1126/science.1223344
+JUDGEMENT: 
+
+## astro-ph.SR_2612.02226.pdf [27] verified_minor
+CITED: Montargès, M., Chiavassa, A., Kervella, P., et al. 2017, A&A, 605, A108
+MATCH: The convective surface of the red supergiant Antares: VLTI/PIONIER interferometry in the near infrared⋆ | Montargès, Chiavassa, Kervella, Ridgway, Perrin, Le Bouquin, Lacour | 2017 | Astronomy &amp; Astrophysics | 10.1051/0004-6361/201629985
+JUDGEMENT: 
+
+## astro-ph.IM_2612.00650.pdf [7] verified
+CITED: [7] A. G. Abac et al. (LIGO Scientific, KAGRA, Virgo), GWTC-4.0: An Introduction to Version 4.0 of the Gravitational-Wave Transient Catalog, Astrophys. J. Lett. 995, L18 (2025), arXiv:2508.18080 [gr-qc].
+MATCH: GWTC-4.0: An Introduction to Version 4.0 of the Gravitational-Wave Transient Catalog | Abac, Abouelfettouh, Acernese, Ackley, Adhicary, Adhikari, Adhikari, Adhikari, Adkins, Afroz, Agarwal, Agathos, Abchouyeh, Aguiar, Ahmadzadeh, Aiello, Ain, Ajith, Akcay, Akutsu, Albanesi, Alfaidi, Al-Jodah, Alléné, Allocca, Al-Shammari, Altin, Alvarez-Lopez, Amarasinghe, Amato, Amra, Ananyeva, Anderson, Anderson, Andia, Ando, Andrade, Andrés-Carcasona, Andrić, Anglin, Ansoldi, Antelis, Antier, Aoumi, Appavuravther, Appert, Apple, Arai, Araya, Araya, Sedda, Areeda, Argianas, Aritomi, Armato, Armstrong, Arnaud, Arogeti, Aronson, Ashton, Aso, Assiduo, de Souza Melo, Aston, Astone, Attadio, Aubin, AultONeal, Avallone, Babak, Badaracco, Badger, Bae, Bagnasco, Bagui, Baiotti, Bajpai, Baka, Baker, Ball, Ballardin, Ballmer, Banagiri, Banerjee, Bankar, Baptiste, Baral, Barayoga, Barish, Barker, Barman, Barneo, Barone, Barr, Barsotti, Barsuglia, Barta, Bartoletti, Barton, Bartos, Basak, Basalaev, Bassiri, Basti, Bates, Bawaj, Baxi, Bayley, Baylor, Baynard, Bazzan, Bedakihale, Beirnaert, Bejger, Belardinelli, Bell, Bellie, Bellizzi, Benoit, Bentara, Bentley, Yaala, Bera, Bergamin, Berger, Bernuzzi, Beroiz, Berry, Bersanetti, Bertolini, Betzwieser, Beveridge, Bevilacqua, Bevins, Bhandare, Bhat, Bhatt, Bhattacharjee, Bhaumik, Bhowmick, Biancalana, Bianchi, Bilenko, Billingsley, Binetti, Bini, Binu, Birnholtz, Biscoveanu, Bisht, Bitossi, Bizouard, Blaber, Blackburn, Blagg, Blair, Blair, Bobba, Bode, Boileau, Boldrini, Bolingbroke, Bolliand, Bonavena, Bondarescu, Bondu, Bonilla, Bonilla, Bonino, Bonnand, Booker, Borchers, Borhanian, Boschi, Bose, Bossilkov, Boudon, Bozzi, Bradaschia, Brady, Branch, Branchesi, Braun, Briant, Brillet, Brinkmann, Brockill, Brockmueller, Brooks, Brown, Brown, Brozzetti, Brunett, Bruno, Bruntz, Bryant, Bu, Bucci, Buchanan, Bulashenko, Bulik, Bulten, Buonanno, Burtnyk, Buscicchio, Buskulic, Buy, Byer, Cabourn Davies, Cabras, Cabrita, Cáceres-Barbosa, Cadonati, Cagnoli, Cahillane, Calafat, Calderón Bustillo, Callister, Calloni, Canepa, Caneva Santoro, Cannon, Cao, Capistran, Capocasa, Capote, Capurri, Carapella, Carbognani, Carlassara, Carlin, Carlson, Carney, Carpinelli, Carrillo, Carter, Carullo, Diaz, Casentini, Castro-Lucas, Caudill, Cavaglià, Cavalieri, Cella, Cerdá-Durán, Cesarini, Chaibi, Chakraborty, Chakraborty, Subrahmanya, Chan, Chan, Chang, Chao, Charlton, Charlton, Chassande-Mottin, Chatterjee, Chatterjee, Chatterjee, Chaturvedi, Chaty, Chatziioannou, Checchia, Chen, Chen, Chen, Chen, Chen, Chen, Chen, Chen, Chen, Cheng, Chessa, Cheung, Cheung, Chiadini, Chiarini, Chierici, Chincarini, Chiofalo, Chiummo, Chou, Choudhary, Christensen, Chua, Chugh, Ciani, Ciecielag, Cieślar, Cifaldi, Ciolfi, Clara, Clark, Clarke, Clarke, Clearwater, Clesse, Clyne, Coccia, Codazzo, Cohadon, Colace, Colangeli, Colleoni, Collette, Collins, Colloms, Colombo, Compton, Connolly, Conti, Corbitt, Cordero-Carrión, Corezzi, Cornish, Corsi, Cortese, Cottingham, Coughlin, Couineaux, Coulon, Coupechoux, Couvares, Coward, Coyne, Craig, Creighton, Creighton, Cremonese, Criswell, Crook, Crouch, Csizmazia, Cudell, Cullen, Cumming, Cuoco, Cusinato, Dabadie, Da Conceição, Dal Canton, Dall'Osso, Dal Pra, Dálya, D'Angelo, Danilishin, D'Antonio, Danzmann, Darroch, Dartez, Dasgupta, Datta, Dattilo, Daumas, Davari, Dave, Davenport, Davier, Davies, Davis, Davis, Davis, Davis, Dax, De Bolle, Deenadayalan, Degallaix, Deka, De Laurentis, Deléglise, De Lillo, Dell'Aquila, Della Valle, Del Pozzo, De Marco, Demasi, De Matteis, D'Emilio, Demos, Depasse, DePergola, De Pietri, De Rosa, De Rossi, Desai, DeSalvo, DeSimone, De Simone, Dhani, Diab, Díaz, Di Cesare, Dideron, Didio, Dietrich, Di Fiore, Di Fronzo, Di Giovanni, Di Girolamo, Diksha, Di Michele, Ding, Di Pace, Di Palma, Di Renzo, Divyajyoti, Dmitriev, Doctor, Doerksen, Dohmen, Dominguez, D'Onofrio, Donovan, Dooley, Dooney, Doravari, Dorosh, Drago, Driggers, Ducoin, Dunn, Dupletsa, D'Urso, Duval, Dwyer, Eassa, Ebersold, Eckhardt, Eddolls, Edelman, Edo, Edy, Effler, Eichholz, Einsle, Eisenmann, Eisenstein, Ejlli, Emma, Endo, Enficiaud, Engl, Errico, Espinosa, Esposito, Essick, Estellés, Etzel, Evans, Evstafyeva, Ewing, Ezquiaga, Fabrizi, Faedi, Fafone, Fairhurst, Farah, Farr, Farr, Favaro, Favata, Fays, Fazio, Feicht, Fejer, Felicetti, Fenyvesi, Ferguson, Fernandes, Fernando, Ferraiuolo, Ferrante, Ferreira, Fidecaro, Figura, Fiori, Fiori, Fishbach, Fisher, Fittipaldi, Fiumara, Flaminio, Fleischer, Fleming, Floden, Fong, Font, Foo, Fornal, Forsyth, Franceschetti, Franchini, Frasca, Frasconi, Mascioli, Frei, Freise, Freitas, Frey, Frischhertz, Fritschel, Frolov, Fronzé, Fuentes-Garcia, Fujii, Fujimori, Fulda, Fyffe, Gadre, Gair, Galaudage, Galdi, Gallagher, Gallego, Gamba, Gamboa, Ganapathy, Ganguly, Garaventa, García-Bellido, Núñez, García-Quirós, Gardner, Gardner, Gargiulo, Garron, Garufi, Garver, Gasbarra, Gateley, Gautier, Gayathri, Gayer, Gemme, Gennai, Gennari, George, George, Gerberding, Gergely, Ghosh, Ghosh, Ghosh, Ghosh, Ghosh, Ghosh, Giaime, Giardina, Gibson, Gibson, Gier, Gkaitatzis, Glanzer, Glotin, Godfrey, Godwin, Goettel, Goetz, Golomb, Gomez Lopez, Goncharov, Gong, González, Goodarzi, Goode, Goodwin-Jones, Gosselin, Gouaty, Gould, Govorkova, Goyal, Grace, Grado, Graham, Granados, Granata, Granata, Gras, Grassia, Gray, Gray, Gray, Greco, Green, Green, Green, Gretarsson, Gretarsson, Griffith, Griffiths, Griggs, Grignani, Grimaud, Grote, Grunewald, Guerra, Guetta, Guidi, Guimaraes, Gulati, Gulminelli, Gunny, Guo, Guo, Guo, Gupta, Gupta, Gupta, Gupta, Gupta, Gupta, Gupta, Gupta, Gupte, Gurs, Gutierrez, Guzman, Haba, Haberland, Haino, Hall, Hamburg, Hamilton, Hammond, Han, Haney, Hanks, Hanna, Hannam, Hannuksela, Hanselman, Hansen, Hanson, Harada, Hardison, Harikumar, Haris, Harmark, Harms, Harry, Harry, Hart, Haskell, Haster, Haughian, Hayakawa, Hayama, Hayes, Heintze, Heinze, Heinzel, Heitmann, Heffernan, Hellman, Helmling-Cornell, Hemming, Henderson-Sapir, Hendry, Heng, Hennig, Henshaw, Heurs, Hewitt, Heyns, Higginbotham, Hild, Hill, Himemoto, Hirata, Hirose, Hochheim, Hofman, Holland, Holz, Honet, Hong, Hoshino, Hough, Hourihane, Howard, Howell, Hoy, Hrishikesh, Hsieh, Hsieh, Hsiung, Hsu, Hu, Huang, Huang, Huang, Huddart, Hughey, Hui, Hui, Husa, Huxford, Iampieri, Iandolo, Ianni, Ierardi, Iess, Imafuku, Inayoshi, Inoue, Iorio, Iosif, Iqbal, Irwin, Ishikawa, Isi, Itoh, Iwanaga, Iwaya, Iyer, Jacquet, Jacquet, Jadhav, Jadhav, Jain, James, James, Jamshidi, Jan, Jani, Janquart, Janssens, Janthalur, Jaraba, Jaranowski, Jaume, Javed, Jennings, Jia, Jiang, Jin, Johanson, Johns, Johnson, Johnson-McDaniel, Johnston, Johnston, Johny, Jones, Jones, Jones, Jones, Jose, Joshi, Joshi, Ju, Ju, Jung, Junker, Juste, Kabagoz, Kajita, Kaku, Kalogera, Kalomenopoulos, Kamiizumi, Kanda, Kandhasamy, Kang, Kannachel, Kanner, Kapadia, Kapasi, Karat, Kashyap, Kasprzack, Kastaun, Kato, Katsavounidis, Katzman, Kaushik, Kawabe, Kawamoto, Kazemi, Keitel, Kennington, Kesharwani, Key, Khadela, Khadka, Khalili, Khan, Khan, Khanam, Khursheed, Khusid, Kiendrebeogo, Kijbunchoo, Kim, Kim, Kim, Kim, Kim, Kim, Kimball, Kinley-Hanlon, Kinnear, Kissel, Klimenko, Knee, Knust, Kobayashi, Koch, Koehlenbeck, Koekoek, Kohri, Kokeyama, Koley, Kolitsidou, Komori, Kong, Kontos, Korobko, Kossak, Kou, Koushik, Kouvatsos, Kovalam, Kozak, Kranzhoff, Kringel, Krishnendu, Królak, Kruska, Kubisz, Kuehn, Kulkarni, Kulur Ramamohan, Kumar, Kumar, Kumar, Kumar, Kumar, Kume, Kuns, Kuntimaddi, Kuroyanagi, Kuwahara, Kwak, Kwan, Kwok, Lacaille, Lagabbe, Laghi, Lai, Lalande, Lalleman, Lalremruati, Landry, Lane, Lang, Lange, Langgin, Lantz, La Rana, La Rosa, Larsen, Lartaux-Vollard, Lasky, Lawrence, Lawrence, Laxen, Lazarte, Lazzarini, Lazzaro, Leaci, Leali, Lecoeuche, Lee, Lee, Lee, Lee, Lee, Lee, Lee, Lee, Lee, Legred, Lehmann, Lehner, Le Jean, Lemaître, Lenti, Leonardi, Lequime, Leroy, Lesovsky, Letendre, Lethuillier, Levin, Leyde, Li, Li, Li, Li, Li, Li, Lihos, Lin, Lin, Lin, Lin, Lindsay, Linker, Littenberg, Liu, Liu, Liu, Villarreal, Llobera-Querol, Lo, Locquet, Loizou, London, Longo, Lopez, Portilla, Lorenzo-Medina, Loriette, Lormand, Losurdo, Lotti, Lott, Lough, Loughlin, Lousto, Low, Lowry, Lu, Lucchesi, Lück, Lumaca, Lundgren, Lussier, Ma, Ma, Macas, Macedo, MacInnis, Maciy, Macleod, MacMillan, Macquet, Macri, Maeda, Maenaut, Magare, Magee, Maggio, Maggiore, Magnozzi, Mahesh, Maini, Majhi, Majorana, Makarem, Malakar, Malaquias-Reis, Mali, Maliakal, Malik, Mallick, Malz, Man, Mandic, Mangano, Mannix, Mansell, Mansingh, Manske, Mantovani, Mapelli, Marchesoni, Marinelli, Marín Pina, Marion, Márka, Márka, Markosyan, Markowitz, Maros, Marsat, Martelli, Martin, Martin, Martinez, Martinez, Martinez, Martini, Martins, Martynov, Marx, Massaro, Masserot, Masso-Reid, Mastrodicasa, Mastrogiovanni, Matcovich, Matiushechkina, Matsuyama, Mavalvala, Maxwell, McCarrol, McCarthy, McClelland, McCormick, McCuller, McEachin, McElhenny, McGhee, McGinn, McGowan, McIver, McLeod, McRae, Meacher, Meijer, Melatos, Melching, Mellaerts, Menoni, Mera, Mercer, Mereni, Merfeld, Merilh, Mérou, Merritt, Merzougui, Messenger, Messick, Mestichelli, Meyer-Conde, Meylahn, Mhaske, Miani, Miao, Michaloliakos, Michel, Michimura, Middleton, Miller, Millhouse, Milotti, Milotti, Minenkov, Mio, Mir, Mirasola, Miravet-Tenés, Miritescu, Mishra, Mishra, Mishra, Mishra, Mitchell, Mitchell, Mitra, Mitrofanov, Mittleman, Miyakawa, Miyamoto, Miyoki, Mo, Mobilia, Mohapatra, Mohite, Molina-Ruiz, Mondal, Mondin, Montani, Moore, Moraru, More, More, Moreno, Moreno, Morisaki, Moriwaki, Morras, Moscatello, Mould, Mourier, Mours, Mow-Lowry, Muciaccia, Mukherjee, Mukherjee, Mukherjee, Mukherjee, Mukherjee, Mukund, Mullavey, Mullock, Munch, Mundi, Mungioli, Murakami, Murakoshi, Murray, Muusse, Nabari, Nadji, Nagar, Nagarajan, Nakagaki, Nakamura, Nakano, Nakano, Nanadoumgar-Lacroze, Nandi, Napolano, Narayan, Nardecchia, Narikawa, Narola, Naticchioni, Nayak, Nela, Nelson, Nelson, Nery, Neunzert, Ng, Nguyen Quynh, Nichols, Nielsen, Nieradka, Nishino, Nishizawa, Nissanke, Nitoglia, Niu, Nocera, Norman, North, Novak, Siles, Nuttall, Obayashi, Oberling, O'Dell, Oertel, Offermans, Oganesyan, Oh, Oh, O'Hanlon, Ohashi, Ohkawa, Ohme, Oliveri, Omer, O'Neal, Oohara, O'Reilly, Oram, Ormsby, Orselli, O'Shaughnessy, O'Shea, Oshima, Oshino, Osthelder, Ota, Ottaway, Ouzriat, Overmier, Owen, Pace, Pagano, Page, Pai, Paiella, Pal, Pal, Palaia, Pálfi, Palma, Palomba, Palud, Pan, Pan, Panai, Panda, Pandey, Pandey, Pang, Pannarale, Pannone, Pant, Panther, Paoletti, Paolone, Papadopoulos, Papalexakis, Papalini, Papigkiotis, Paquis, Parisi, Park, Park, Parker, Pascale, Pascucci, Pasqualetti, Passaquieti, Passenger, Passuello, Patane, Pathak, Pathak, Patra, Patricelli, Patron, Patterson, Paul, Paul, Payne, Pearce, Pedraza, Pele, Pe na Arellano, Arellano, Penn, Penuliar, Perego, Pereira, Perez, Périgois, Perna, Perreca, Perret, Perriès, Perry, Pesios, Petracca, Petrillo, Pfeiffer, Pham, Pham, Phukon, Phurailatpam, Piarulli, Piccari, Piccinni, Pichot, Piendibene, Piergiovanni, Pierini, Pierra, Pierro, Pietrzak, Pillas, Pilo, Pinard, Pinto, Pinto, Piotrzkowski, Pirello, Pitkin, Placidi, Placidi, Planas, Plastino, Plunkett, Poggiani, Polini, Pompili, Poon, Porcelli, Porter, Posnansky, Poulton, Powell, Pracchia, Pradhan, Pradier, Prajapati, Prasai, Prasanna, Prasia, Pratten, Principe, Principe, Prodi, Prokhorov, Prosperi, Prosposito, Providence, Puecher, Pullin, Punturo, Puppo, Pürrer, Qi, Qin, Quéméner, Quetschke, Quinonez, Raab, Rainho, Raja, Rajan, Rajbhandari, Ramirez, Ramis Vidal, Ramos-Buades, Rana, Ranjan, Ransom, Rapagnani, Ratto, Ray, Raymond, Razzano, Read, Payo, Regimbau, Rei, Reid, Reitze, Relton, Renzini, Revenu, Reyes, Rezaei, Ricci, Ricci, Ricciardone, Richardson, Richardson, Rijal, Riles, Riley, Rinaldi, Rittmeyer, Robertson, Robinet, Robinson, Rocchi, Rolland, Rollins, Romano, Romano, Romero, Romero-Shaw, Romie, Ronchini, Roocke, Rosa, Rosauer, Rose, Rosińska, Ross, Rossello-Sastre, Rowan, Roy, Roy, Rozza, Ruggi, Ruhama, Ruiz Morales, Ruiz-Rocha, Sachdev, Sadecki, Sadiq, Saffarieh, Safi-Harb, Sah, Saha, Sainrat, Sajith Menon, Sakai, Sakellariadou, Sakon, Salafia, Salces-Carcoba, Salconi, Saleem, Salemi, Sallé, Salunkhe, Salvador, Samajdar, Sanchez, Sanchez, Sanchez, Sanchez, Sanchis-Gual, Sanders, Sänger, Santoliquido, Sarandrea, Saravanan, Sarin, Sarkar, Sasaoka, Sasli, Sassi, Sassolas, Sathyaprakash, Sato, Sato, Sauter, Savage, Sawada, Sawant, Sayah, Scacco, Schaetzl, Scheel, Schiebelbein, Schiworski, Schmidt, Schmidt, Schnabel, Schneewind, Schofield, Schouteden, Schulte, Schutz, Schwartz, Scialpi, Scott, Scott, Sedas, Seetharamu, Seglar-Arroyo, Sekiguchi, Sellers, Sengupta, Sentenac, Seo, Seo, Sequino, Serra, Servignat, Sevrin, Shaffer, Shah, Shahriar, Shaikh, Shao, Sharma, Sharma, Sharma, Chaudhary, Shaw, Shawhan, Shcheblanov, Shikano, Shikauchi, Shimode, Shinkai, Shiota, Shirke, Shoemaker, Shoemaker, Short, ShyamSundar, Sider, Siegel, Sigg, Silenzi, Simmonds, Singer, Singh, Singh, Singh, Singh, Singh, Singha, Sintes, Sipala, Skliris, Slagmolen, Slater, Slaven-Blair, Smetana, Smith, Smith, Smith, Smith, Somiya, Song, Soni, Soni, Sordini, Sorrentino, Sotani, Southgate, Spada, Spagnuolo, Spencer, Spera, Spinicelli, Sprague, Srivastava, Stachurski, Steer, Steinle, Steinlechner, Steinlechner, Stergioulas, Stevens, Stevenson, Stolzi, StPierre, Stratta, Strong, Strunk, Sturani, Stuver, Suchenek, Sudhagar, Sueltmann, Suleiman, Sullivan, Sullivan, Sun, Sun, Sunil, Suresh, Sutton, Sutton, Suzuki, Suzuki, Swinkels, Syx, Szczepańczyk, Szewczyk, Tacca, Tagoshi, Tait, Takahashi, Takahashi, Takamori, Takase, Takatani, Takeda, Takeshita, Talbot, Tamaki, Tamanini, Tanabe, Tanaka, Tanaka, Tanaka, Tang, Tanioka, Tanner, Tanner, Tao, Tapia, San Martín, Tarafder, Taranto, Taruya, Tasson, Tau, Tenorio, Themann, Theodoropoulos, Thirugnanasambandam, Thomas, Thomas, Thomas, Thompson, Thondapu, Thorne, Thrane, Tibrewal, Tissino, Tiwari, Tiwari, Tiwari, Tiwari, Todd, Toivonen, Toland, Tolley, Tomaru, Tomita, Tommasini, Tomura, Tong, Tong-Yu, Toriyama, Toropov, Torres-Forné, Torrie, Toscani, Melo, Tournefier, Nery, Trapananti, Travasso, Traylor, Trejo, Trevor, Tringali, Tripathee, Troian, Trovato, Trozzo, Trudeau, Tsang, Tsuchida, Tsukada, Turbang, Turconi, Turski, Ubach, Uchikata, Uchiyama, Udall, Uehara, Uematsu, Ueno, Undheim, Ushiba, Vacatello, Vahlbruch, Vajente, Vajpeyi, Valdes, Valencia, Valentini, Valentini, Vallejo-Peña, Vallero, Valsan, van Bakel, van Beuzekom, van Dael, van den Brand, Van Den Broeck, Vander-Hyde, van der Sluys, Van de Walle, van Dongen, Vandra, van Haevermaet, van Heijningen, Van Hove, Vanier, VanKeuren, Vanosky, van Putten, Van Ranst, van Remortel, Vardaro, Vargas, Varghese, Varma, Vazquez, Vecchio, Vedovato, Veitch, Veitch, Venikoudis, Venneberg, Verdier, Vereecken, Verkindt, Verma, Verma, Verma, Vermeulen, Vetrano, Veutro, Vibhute, Viceré, Vidyant, Viets, Vijaykumar, Vilkha, Villa-Ortega, Vincent, Vinet, Viret, Virtuoso, Vitale, Vives, Vocca, Voigt, von Reis, von Wrangel, Vujeva, Vyatchanin, Wack, Wade, Wade, Wagner, Wajid, Walker, Wallace, Wallace, Wang, Wang, Wang, Wang, Wang, Wang, Waratkar, Warner, Was, Washimi, Washington, Watarai, Wayt, Weaver, Weaver, Weaving, Webster, Weickhardt, Weinert, Weinstein, Weiss, Wellmann, Wen, Wessels, Wette, Whelan, Whiting, Whittle, Wickens, Wildberger, Wilken, Willadsen, Willetts, Williams, Williams, Williams, Willis, Willke, Wils, Winborn, Winterflood, Wipf, Woan, Woehler, Wolfe, Wong, Wong, Wright, Wright, Wu, Wu, Wu, Wuchner, Wysocki, Xu, Xu, Yadav, Yamamoto, Yamamoto, Yamamoto, Yamamoto, Yamamura, Yamazaki, Yan, Yang, Yang, Yang, Yang, Yarbrough, Yasui, Yeh, Yelikar, Yin, Yokoyama, Yokozawa, Yoo, Yu, Yuan, Yuzurihara, Zadrożny, Zanolin, Zeeshan, Zelenova, Zendri, Zeoli, Zerrad, Zevin, Zhang, Zhang, Zhang, Zhang, Zhang, Zhao, Zhao, Zhao, Zheng, Zhong, Zhou, Zhu, Zhu, Zimmerman, Zucker, Zweizig, LIGO Scientific Collaboration, KAGRA Collaboration, VIRGO Collaboration | 2025 | Astrophys. J. Lett. | 10.3847/2041-8213/ae0c06
+JUDGEMENT: 
+
+## astro-ph.IM_2612.00650.pdf [6] verified
+CITED: [6] S. Olsen, T. Venumadhav, J. Mushkin, J. Roulet, B. Zackay, and M. Zaldarriaga, New binary black hole mergers in the LIGO-Virgo O3a data, Phys. Rev. D 106, 043009 (2022), arXiv:2201.02252 [astro-ph.HE].
+MATCH: New binary black hole mergers in the LIGO-Virgo O3a data | Olsen, Venumadhav, Mushkin, Roulet, Zackay, Zaldarriaga | 2022 | Physical Review D | 10.1103/physrevd.106.043009
+JUDGEMENT: 
+
+## astro-ph.IM_2612.00650.pdf [70] verified
+CITED: [70] S. Fairhurst, R. Green, C. Hoy, M. Hannam, and A. Muir, Two-harmonic approximation for gravitational waveforms from precessing binaries, Phys. Rev. D 102, 024055 (2020),
+MATCH: Two-harmonic approximation for gravitational waveforms from precessing binaries | Fairhurst, Green, Hoy, Hannam, Muir | 2020 | Physical Review D | 10.1103/physrevd.102.024055
+JUDGEMENT: 
+
+## astro-ph.GA_2612.02341.pdf [40] verified_minor
+CITED: Mackereth, J. T., & Bovy, J. 2020, Monthly Notices of the Royal Astronomical Society, 492, 3631, doi: 10.1093/mnras/staa047
+MATCH: Weighing the stellar constituents of the galactic halo with APOGEE red giant stars | Mackereth, Bovy | 2020 | Monthly Notices of the Royal Astronomical Society | 10.1093/mnras/staa047
+JUDGEMENT: 
+
+## astro-ph.GA_2612.02341.pdf [55] verified_minor
+CITED: Smith-Orlik, A., Ronaghi, N., Bozorgnia, N., et al. 2023, Journal of Cosmology and Astroparticle Physics, 2023, 070, doi: 10.1088/1475-7516/2023/10/070
+MATCH: The impact of the Large Magellanic Cloud on dark matter direct detection signals | Smith-Orlik, Ronaghi, Bozorgnia, Cautun, Fattahi, Besla, Frenk, Garavito-Camargo, Gómez, Grand, Marinacci, Peter | 2023 | Journal of Cosmology and Astroparticle Physics | 10.1088/1475-7516/2023/10/070
+JUDGEMENT: 
+
+## astro-ph.GA_2612.02341.pdf [11] verified_minor
+CITED: Donlon, T., Newberg, H. J., Kim, B., & Lépine, S. 2022, The Astrophysical Journal Letters, 932, L16, doi: 10.3847/2041-8213/ac7531
+MATCH: The Local Stellar Halo is Not Dominated by a Single Radial Merger Event | Donlon II, Newberg, Kim, Lépine | 2022 | The Astrophysical Journal Letters | 10.3847/2041-8213/ac7531
+JUDGEMENT: 
+
+## cs.CE_2612.00459.pdf [18] verified
+CITED: Eriksson D, Pearce M, Gardner J, et al (2019) Scalable global optimization via local Bayesian optimization. In: Wallach H, Larochelle H, Beygelzimer A, et al (eds) Advances in Neural Information Processing Systems, vol 32. Curran Associates, Inc., pp 5496-5507, URL https: //proceedings.neurips.cc/paper files/paper/2 019/file/6c990b7aca7bc7058f5e98ea909e924b-P aper.pdf
+MATCH: Scalable Global Optimization via Local Bayesian Optimization | Eriksson, Pearce, Gardner, Turner, Poloczek | 2019/2019 | Neural Information Processing Systems | 10.48550/arxiv.1910.01739
+JUDGEMENT: 
+
+## cs.CE_2612.00459.pdf [34] verified_minor
+CITED: Lindauer M, Eggensperger K, Feurer M, et al (2022) SMAC3: A versatile Bayesian optimization package for hyperparameter optimization. J Mach Learn Res 23(54):1-9. URL https://jm lr.org/papers/v23/21-0888.html
+MATCH: SMAC3: A Versatile Bayesian Optimization Package for Hyperparameter Optimization | Lindauer, Eggensperger, Feurer, Biedenkapp, Deng, Benjamins, Ruhkopf, Sass, Hutter | 2021/2021 | Journal of machine learning research | 10.48550/arxiv.2109.09831
+JUDGEMENT: 
+
+## cs.CE_2612.00459.pdf [5] verified
+CITED: Bergstra J, Bardenet R, Bengio Y, et al (2011) Algorithms for Hyper-Parameter Optimization. In: Shawe-Taylor J, Zemel R, Bartlett P, et al (eds) Advances in Neural Information Processing Systems, vol 24. Curran Associates, Inc., URL https://proceedings.neurips.cc/paper fil es/paper/2011/file/86e8f7ab32cfd12577bc2619 bc635690-Paper.pdf
+MATCH: Algorithms for Hyper-Parameter Optimization | Bergstra, Bardenet, Bengio, Kégl | 2011/2011 | Neural Information Processing Systems | https://www.semanticscholar.org/paper/03911c85305d42aa2eeb02be82ef6fb7da644dd0
+JUDGEMENT: 
+
+## cs.CG_2612.02301.pdf [22] verified
+CITED: 22 M. R. Garey and D. S. Johnson. The rectilinear Steiner tree problem is NP-complete. SIAM Journal on Applied Mathematics, 32(4):826-834, 1977. doi:10.1137/0132071.
+MATCH: The Rectilinear Steiner Tree Problem is NP-Complete | Garey, Johnson | 1977/2006 | SIAM Journal on Applied Mathematics | 10.1137/0132071
+JUDGEMENT: 
+
+## cs.CG_2612.02301.pdf [7] verified
+CITED: 7 Sébastien Bougleux, Luc Brun, Vincenzo Carletti, Pasquale Foggia, Benoit Gaüzère, and Mario Vento. Graph edit distance as a quadratic assignment problem. Pattern Recognition Letters, 87:38-46, 2017. doi:10.1016/j.patrec.2016.10.001.
+MATCH: Graph edit distance as a quadratic assignment problem | Bougleux, Brun, Carletti, Foggia, Gaüzère, Vento | 2017 | Pattern Recognition Letters | 10.1016/j.patrec.2016.10.001
+JUDGEMENT: 
+
+## cs.CG_2612.02301.pdf [29] verified_minor
+CITED: 29 Michael Kerber, Dmitriy Morozov, and Arnur Nigmetov. Geometry helps to compare persistence diagrams. ACM Journal of Experimental Algorithmics, 22:1.4:1-1.4:20, 2017.
+MATCH: Geometry Helps to Compare Persistence Diagrams | Kerber, Morozov, Nigmetov | 2017 | ACM Journal of Experimental Algorithmics | 10.1145/3064175
+JUDGEMENT: 
+
+## cs.LG_2612.02448.pdf [48] verified
+CITED: Tianle Zhong, Neiwen Ling, Yifan Pi, Zijun Wei, Tianshu Yu, Geoffrey Fox, Peng Wu, and Xiao Yu. Diagnosing training inference mismatch in LLM reinforcement learning via a zeromismatch reference. arXiv preprint arXiv:2605.14220, 2026. URL https://arxiv.org/abs/2605.14220.
+MATCH: Diagnosing Training Inference Mismatch in LLM Reinforcement Learning via a Zero-Mismatch Reference | Zhong, Ling, Pi, Wei, Yu, Fox, Wu, Yu | 2026 | arXiv | 10.48550/arxiv.2605.14220
+JUDGEMENT: 
+
+## cs.LG_2612.02448.pdf [46] verified
+CITED: Chujie Zheng, Kai Dang, Bowen Yu, Mingze Li, Huiqiang Jiang, Junrong Lin, Yuqiong Liu, Hao Lin, Chencan Wu, Feng Hu, An Yang, Jingren Zhou, and Junyang Lin. Stabilizing reinforcement learning with LLMs: Formulation and practices. arXiv preprint arXiv:2512.01374, 2025a. URL https://arxiv.or g/abs/2512.01374.
+MATCH: Stabilizing Reinforcement Learning with LLMs: Formulation and Practices | Zheng, Dang, Yu, Li, Jiang, Lin, Liu, Lin, Wu, Hu, Yang, Zhou, Lin | 2025 | arXiv | 10.48550/arxiv.2512.01374
+JUDGEMENT: 
+
+## cs.LG_2612.02448.pdf [2] verified
+CITED: Yiming Dong, Kun Fu, Haoyu Li, Xinyuan Zhu, Yurou Liu, Lijing Shao, Jieping Ye, and Zheng Wang. Probing RLVR training instability through the lens of objective-level hacking. In Proceedings of the 43rd International Conference on Machine Learning, 2026. URL https://openreview.net/forum? id=KlGj06E8Wa.
+MATCH: Probing RLVR training instability through the lens of objective-level hacking | Dong, Fu, Li, Zhu, Liu, Shao, Ye, Wang | 2026 | International Conference on Machine Learning | 10.48550/arxiv.2602.01103
+JUDGEMENT: 
+
+## math.AG_2612.02343.pdf [3] verified
+CITED: [3] J. Bruinier and M. Westerholt-Raum. Kudla’s modularity conjecture and formal Fourier-Jacobi series. Forum Math. Pi 3 2015.
+MATCH: KUDLA’S MODULARITY CONJECTURE AND FORMAL FOURIER–JACOBI SERIES | BRUINIER, WESTERHOLT-RAUM | 2015 | Forum of Mathematics, Pi | 10.1017/fmp.2015.6
+JUDGEMENT: 
+
+## math.AG_2612.02343.pdf [13] verified
+CITED: [13] E. Freitag. Siegelsche Modulfunktionen. Vol. 254. Grundlehren der mathematischen Wissenschaften [Fundamental Principles of Mathematical Sciences]. Springer-Verlag, Berlin, 1983.
+MATCH: Siegelsche Modulfunktionen | Freitag | 1983 | Grundlehren der mathematischen Wissenschaften | 10.1007/978-3-642-68649-8
+JUDGEMENT: 
+
+## math.AG_2612.02343.pdf [20] verified
+CITED: [20] R. Pandharipande. Descendent bounds for effective divisors on Mg. J. Algebraic Geom. 21(2) 2012.
+MATCH: Descendent bounds for effective divisors on \overline{𝑀}_{𝑔} | Pandharipande | 2011 | Journal of Algebraic Geometry | 10.1090/s1056-3911-2010-00554-1
+JUDGEMENT: 
+
+## math.GT_2612.00396.pdf [17] verified_minor
+CITED: [EM87] D. B. A. Epstein and A. Marden. Convex hulls in hyperbolic space, a theorem of Sullivan, and measured pleated surfaces. In Analytical and geometric aspects of hyperbolic space (Coventry/Durham, 1984), volume 111 of London Math. Soc. Lecture Note Ser., pages 113-253. Cambridge Univ. Press, Cambridge, 1987.
+MATCH: CONVEX HULLS IN HYPERBOLIC SPACE, A THEOREM OF SULLIVAN, AND MEASURED PLEATED SURFACES | Epstein, Marden | 2006 |  | https://openalex.org/W3015055341
+JUDGEMENT: 
+
+## math.GT_2612.00396.pdf [48] verified
+CITED: [Sch01] Jean-Marc Schlenker. Einstein manifolds with convex boundaries. Comment. Math. Helv., 76(1):1-28, 2001.
+MATCH: Einstein manifolds with convex boundaries | Schlenker | 2001 | Commentarii Mathematici Helvetici | 10.1007/s000140050148
+JUDGEMENT: 
+
+## math.GT_2612.00396.pdf [35] verified
+CITED: [Mar74] Albert Marden. The geometry of finitely generated Kleinian groups. Ann. of Math. (2), 99(3):383-462, 1974.
+MATCH: The Geometry of Finitely Generated Kleinian Groups | Marden | 1974 | The Annals of Mathematics | 10.2307/1971059
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2611.39385.pdf [1] verified_minor
+CITED: [1] M. V. Berry, Quantal phase factors accompanying adiabatic changes, Proc. R. Soc. Lond. A 392, 45 (1984).
+MATCH: Quantal phase factors accompanying adiabatic changes | Berry | 1984 | Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences | 10.1098/rspa.1984.0023
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2611.39385.pdf [25] verified
+CITED: [26] T. Kitagawa, E. Berg, M. Rudner, and E. Demler, Topological characterization of periodically driven quantum systems, Phys. Rev. B 82, 235114 (2010).
+MATCH: Topological characterization of periodically driven quantum systems | Kitagawa, Berg, Rudner, Demler | 2010 | Physical Review B | 10.1103/physrevb.82.235114
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2611.39385.pdf [82] verified
+CITED: [83] K. Wintersperger, M. Bukov, J. Näger, S. Lellouch, E. Demler, U. Schneider, I. Bloch, N. Goldman, and M. Aidelsburger, Parametric instabilities of interacting bosons in periodically driven 1D optical lattices, Phys. Rev. X 10, 011030 (2020).
+MATCH: Parametric Instabilities of Interacting Bosons in Periodically Driven 1D Optical Lattices | Wintersperger, Bukov, Näger, Lellouch, Demler, Schneider, Bloch, Goldman, Aidelsburger | 2020 | Physical Review X | 10.1103/physrevx.10.011030
+JUDGEMENT: 
+
+## physics.data-an_2611.34998.pdf [33] verified
+CITED: Mirouze, I. and Weaver, A. T.: Representation of correlation functions in variational assimilation using an implicit diffusion operator, Quarterly Journal of the Royal Meteorological Society, 136, 1421-1443, https://doi.org/10.1002/qj.643, 2010.
+MATCH: Representation of correlation functions in variational assimilation using an implicit diffusion operator | Mirouze, Weaver | 2010 | Quarterly Journal of the Royal Meteorological Society | 10.1002/qj.643
+JUDGEMENT: 
+
+## physics.data-an_2611.34998.pdf [21] verified
+CITED: Fisher, M. and Gürol, S.: Parallelization in the time dimension of four-dimensional variational data assimilation, Quarterly Journal of the Royal Meteorological Society, 143, 1136-1147, https://doi.org/10.1002/qj.2997, 2017.
+MATCH: Parallelization in the time dimension of four‐dimensional variational data assimilation | Fisher, Gürol | 2017 | Quarterly Journal of the Royal Meteorological Society | 10.1002/qj.2997
+JUDGEMENT: 
+
+## physics.data-an_2611.34998.pdf [37] verified
+CITED: Nocedal, J. and Wright, S. J.: Numerical Optimization, Springer Series in Operations Research and Financial Engineering, Springer New York, ISBN 978-0-387-30303-1, https://doi.org/10.1007/978-0-387-40065-5, 2006.
+MATCH: Numerical Optimization | Nocedal, Wright | 2006 | Springer Series in Operations Research and Financial Engineering | 10.1007/978-0-387-40065-5
+JUDGEMENT: 
+
+## physics.comp-ph_2611.41464.pdf [36] verified
+CITED: [36] Z. Zong, X. Li, M. Li, M. M. Chiaramonte, W. Matusik, E. Grinspun, K. Carlberg, C. Jiang, P. Y. Chen, Neural stress fields for reduced-order elastoplasticity and fracture, in: SIGGRAPH Asia 2023 Conference Papers, 2023, pp. 1-11.
+MATCH: Neural Stress Fields for Reduced-order Elastoplasticity and Fracture | Zong, Li, Li, Chiaramonte, Matusik, Grinspun, Carlberg, Jiang, Chen | 2023 | SIGGRAPH Asia 2023 Conference Papers | 10.1145/3610548.3618207
+JUDGEMENT: 
+
+## physics.comp-ph_2611.41464.pdf [37] verified
+CITED: [37] Y. Bar-Sinai, S. Hoyer, J. Hickey, M. P. Brenner, Learning datadriven discretizations for partial differential equations, Proceedings of the National Academy of Sciences 116 (31) (2019) 15344-15349. doi:10.1073/pnas.1814058116. URL https://doi.org/10.1073/pnas.1814058116
+MATCH: Learning data-driven discretizations for partial differential equations | Bar-Sinai, Hoyer, Hickey, Brenner | 2019 | Proceedings of the National Academy of Sciences | 10.1073/pnas.1814058116
+JUDGEMENT: 
+
+## physics.comp-ph_2611.41464.pdf [3] verified
+CITED: [3] Y. Jiang, M. Li, C. Jiang, F. Alonso-Marroquin, A hybrid materialpoint spheropolygon-element method for solid and granular material interaction, International Journal for Numerical Methods in Engineering 121 (14) (2020) 3021-3047. doi:10.1002/nme.6345. URL https://doi.org/10.1002/nme.6345
+MATCH: A hybrid material‐point spheropolygon‐element method for solid and granular material interaction | Jiang, Li, Jiang, Alonso‐Marroquin | 2020 | International Journal for Numerical Methods in Engineering | 10.1002/nme.6345
+JUDGEMENT: 
+
+## astro-ph.CO_2612.02202.pdf [22] verified
+CITED: [22] R. C. Nunes, S. Vagnozzi, S. Kumar, E. Di Valentino, and O. Mena, New tests of dark sector interactions from the full-shape galaxy power spectrum, Phys. Rev. D 105 (2022), no. 12 123506, [arXiv:2203.08093].
+MATCH: New tests of dark sector interactions from the full-shape galaxy power spectrum | Nunes, Vagnozzi, Kumar, Di Valentino, Mena | 2022 | Physical Review D | 10.1103/physrevd.105.123506
+JUDGEMENT: 
+
+## astro-ph.CO_2612.02202.pdf [5] verified
+CITED: [5] W. Yang, S. Zhang, D. Barbosa, M. A. Alvarez, S. Pan, and L. Graef, Do DESI-DR2 BAO data imply a coupling of dark matter and dark energy?, Phys. Rev. D 114 (2026), no. 6 063549, [arXiv:2609.05660].
+MATCH: Do DESI-DR2 BAO data imply a coupling of dark matter and dark energy? | Yang, Zhang, Barbosa, Alvarez, Pan, Graef | 2026 | Physical Review D | 10.1103/6kdf-vzq4
+JUDGEMENT: 
+
+## astro-ph.CO_2612.02202.pdf [18] verified_minor
+CITED: [18] G. Caldera-Cabral, R. Maartens, and B. M. Schaefer, The Growth of Structure in Interacting Dark Energy Models, JCAP 07 (2009) 027, [arXiv:0905.0492].
+MATCH: The growth of structure in interacting dark energy models | Caldera-Cabral, Maartens, Schaefer | 2009 | Journal of Cosmology and Astroparticle Physics | 10.1088/1475-7516/2009/07/027
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0360927.pdf [32] verified
+CITED: 32. Mohasoa IP. Substance abuse among male adolescents. [Doctoral dissertation]. University of South Africa; 2010.
+MATCH: Substance abuse among male adolescents | Mohasoa | 2010/2010 |  | https://www.semanticscholar.org/paper/0657b8442f33b552d352db30465a1e6d79985e18
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0360927.pdf [79] verified
+CITED: 79. Bryan A, Moran R, Farrell E, O’Brien M. Drug-related knowledge, attitudes and beliefs in Ireland: Report of a Nation-wide survey. Dublin: The Health Research Board; 2000. Available from: https://www.drugs.ie/resourcesfiles/research/2000/852-1614.pdf
+MATCH: Drug-related knowledge, attitudes and beliefs in Ireland: report of a nation wide survey. | Bryan, Farrell, Moran, O'Brien | 2000 | HRB National Drugs Library (Health Research Board) | https://www.semanticscholar.org/paper/5e5f33966fa9eb84a9d703b4d5ec1b4179da850b
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0360927.pdf [82] verified
+CITED: 82. Zimet GD, Dahlem NW, Zimet SG, Farley GK. The multidimensional scale of perceived social support. J Pers Assess. 1988;52(1):30-41. https:// doi.org/10.1207/s15327752jpa5201_2
+MATCH: The Multidimensional Scale of Perceived Social Support | Zimet, Dahlem, Zimet, Farley | 1988 | Journal of Personality Assessment | 10.1207/s15327752jpa5201_2
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363362.pdf [6] verified
+CITED: 6. Zhang Y, Liang D, Dong L, Ge X, Xu F, Chen W, et al. Anti-inflammatory effects of novel curcumin analogs in experimental acute lung injury. Respir Res. 2015;16(1):43. https://doi.org/10.1186/s12931-015-0199-1 PMID: 25889862
+MATCH: Anti-inflammatory effects of novel curcumin analogs in experimental acute lung injury | Zhang, Liang, Dong, Ge, Xu, Chen, Dai, Li, Zou, Yang, Liang | 2015 | Respiratory Research | 10.1186/s12931-015-0199-1
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363362.pdf [9] verified
+CITED: 9. Wang L, Wu N, Zhang W, Huang D, Li Y. Curcumin alleviates sepsis-associated acute kidney injury potentially by inhibiting ferroptosis through the ACSL4/GPX4 signaling pathway. Drug Dev Res. 2025;86(7):e70181. https://doi.org/10.1002/ddr.70181 PMID: 41140036
+MATCH: Curcumin Alleviates Sepsis‐Associated Acute Kidney Injury Potentially by Inhibiting Ferroptosis Through the ACSL4/GPX4 Signaling Pathway | Wang, Wu, Zhang, Huang, Li | 2025 | Drug Development Research | 10.1002/ddr.70181
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363362.pdf [30] verified
+CITED: 30. Laorodphun P, Cherngwelling R, Panya A, Arjinajarn P. Curcumin protects rats against gentamicin-induced nephrotoxicity by amelioration of oxidative stress, endoplasmic reticulum stress and apoptosis. Pharm Biol. 2022;60(1):491-500. https://doi.org/10.1080/13880209.2022.2037663 PMID: 35188833
+MATCH: Curcumin protects rats against gentamicin-induced nephrotoxicity by amelioration of oxidative stress, endoplasmic reticulum stress and apoptosis | Laorodphun, Cherngwelling, Panya, Arjinajarn | 2022 | Pharmaceutical Biology | 10.1080/13880209.2022.2037663
+JUDGEMENT: 

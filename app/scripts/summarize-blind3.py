@@ -2,6 +2,7 @@
 
 Run after blind3 has finished. Fill results.json flags' judgement/review, miss_sample.txt JUDGEMENT ("correct" / "missed error"),
 and field_sample.json correct fields (true / false / "na") against primary evidence, then rerun.
+If reviews.json exists, read the adjudications from that file and preserve the raw run artifacts.
 For blind5 and blind6, scope_review.json maps every PDF filename to {mainEntries, note}.
 """
 import json
@@ -19,13 +20,18 @@ if run['commit'] != manifest['freezeCommit'] or run['srcDirty']:
     raise RuntimeError('Frozen source identity does not match the manifest')
 
 papers = run['papers']
+review_path = ROOT / 'reviews.json'
+adjudications = json.loads(review_path.read_text(encoding='utf-8')) if review_path.exists() else {}
 refs = sum(p['refs'] for p in papers)
 truth = sum(p['truthRefs'] for p in papers)
 counts = {}
 for paper in papers:
     for label, count in paper['counts'].items():
         counts[label] = counts.get(label, 0) + count
-flags = [f for p in papers for f in p['flags']]
+flags = [
+    {**f, **adjudications.get('flags', {}).get(f"{p['file']}#{f['n']}", {})}
+    for p in papers for f in p['flags']
+]
 judged = {'real': 0, 'false': 0, 'uncertain': 0, 'pending': 0}
 flag_evidence_pending = 0
 for flag in flags:
@@ -37,6 +43,10 @@ for flag in flags:
         flag_evidence_pending += 1
 
 field_rows = json.loads((ROOT / 'field_sample.json').read_text(encoding='utf-8'))
+field_rows = [
+    {**r, **adjudications.get('fields', {}).get(f"{r['file']}#{r['n']}", {})}
+    for r in field_rows
+]
 expected_fields = {p['file']: min(5, p['refs']) for p in papers if p['refs']}
 if dict(Counter(r['file'] for r in field_rows)) != expected_fields or len({(r['file'], r['n']) for r in field_rows}) != len(field_rows):
     raise RuntimeError('Field sample size or unique references do not match the registered sample')
@@ -51,7 +61,11 @@ for key in ('segmentation', 'title', 'authors', 'year', 'venue', 'identifiers'):
                    'accuracyAmongReviewedApplicable': good / (good + bad) if good + bad else None}
 
 miss_text = (ROOT / 'miss_sample.txt').read_text(encoding='utf-8')
-miss_judgements = [line.split(':', 1)[1].strip() for line in miss_text.splitlines() if line.startswith('JUDGEMENT:')]
+miss_blocks = re.findall(r'^## ([^\r\n]+?) \[(\d+)\].*?^JUDGEMENT:[ \t]*([^\r\n]*)', miss_text, re.M | re.S)
+miss_judgements = [
+    adjudications.get('misses', {}).get(f'{file}#{n}', embedded.strip())
+    for file, n, embedded in miss_blocks
+]
 expected_misses = {p['file']: min(3, p['counts'].get('verified', 0) + p['counts'].get('verified_minor', 0)) for p in papers}
 expected_misses = {k: v for k, v in expected_misses.items() if v}
 if dict(Counter(re.findall(r'^## (.+) \[\d+\]', miss_text, re.M))) != expected_misses or len(miss_judgements) != sum(expected_misses.values()):
@@ -123,5 +137,10 @@ if ROOT.name in ('blind5', 'blind6'):
     summary['rawCappedCountCompleteness'] = raw_completeness
     summary['scopeEvidencePending'] = scope_pending
     summary['wrongScopeEntries'] = wrong_scope if scope_pending == 0 else None
+if ROOT.name == 'blind6':
+    identities = [scopes.get(p['file'], {}).get('separateSourceIdentities') for p in papers]
+    if all(type(n) is int and 0 <= n <= min(p['refs'], p['truthRefs']) for p, n in zip(papers, identities)):
+        summary['separatelyExtractedSourceIdentities'] = sum(identities)
+        summary['identityExtractionRecall'] = sum(identities) / truth if truth else None
 (ROOT / 'summary.json').write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 print(json.dumps(summary, indent=2, ensure_ascii=False))

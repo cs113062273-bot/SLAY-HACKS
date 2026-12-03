@@ -1,0 +1,1229 @@
+{
+  "about": "Manual audit judgments. Physical PDF pages are from independent PyMuPDF text extraction and inspection of the version-pinned citing document. Field grades compare the parsed entry with the printed text. Bibliographic coordinates in a parsed venue or missing meaningful title characters count as field errors.",
+  "flags": {
+    "astro-ph.SR_2612.02226.pdf#7": {
+      "judgement": "false alarm",
+      "review": "PDF p.4 prints the full PASP 125, 306 citation. The parser dropped 306. The original article confirms the authors, year and coordinates. https://iopscience.iop.org/article/10.1086/670067/pdf"
+    },
+    "astro-ph.SR_2612.02226.pdf#20": {
+      "judgement": "false alarm",
+      "review": "PDF p.4 names Lelkes, Molnár and Jadlovský and the 2026 TASC10/KASC17 workshop. The authors' lab publication list identifies the Antares presentation and Zenodo deposit 21410780. https://seismolab.konkoly.hu/publications.html"
+    },
+    "astro-ph.SR_2612.02226.pdf#33": {
+      "judgement": "false alarm",
+      "review": "PDF p.4 prints Pollmann and Bennett, JAAVSO 48, 118 (2020). The publisher article and its first page confirm both authors and the journal coordinates. https://apps.aavso.org/jaavso/article/3583/ https://apps.aavso.org/media/jaavso/3583_adrRCxe.pdf"
+    },
+    "astro-ph.IM_2612.00650.pdf#58": {
+      "judgement": "false alarm",
+      "review": "PDF p.8 has the line-wrapped arXiv gr-qc/0505041. The parser removed the intrinsic hyphen. The arXiv record confirms title, group, year and Phys. Rev. D 72, 082001. https://arxiv.org/abs/gr-qc/0505041"
+    },
+    "astro-ph.GA_2612.02341.pdf#1": {
+      "judgement": "false alarm",
+      "review": "PDF p.13 has a titleless journal citation. The publisher confirms the DOI, authors, year, journal and volume. https://astro.theoj.org/article/168199-energy-space-analysis-of-tidal-stripping-in-stellar-dark-matter-systems"
+    },
+    "astro-ph.GA_2612.02341.pdf#16": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 cites Fairbairn, Douce and Swift, Astroparticle Physics 47, 45 (2013). The authors' institutional record confirms all printed fields and the DOI. https://kclpure.kcl.ac.uk/portal/en/publications/quantifying-astrophysical-uncertainties-on-dark-matter-direct-det/"
+    },
+    "astro-ph.GA_2612.02341.pdf#22": {
+      "judgement": "real error",
+      "review": "PDF p.14 cites Gómez, Helmi, Brown and Li, MNRAS 408, 935. The stated DOI resolves to an unrelated supernova-remnant study. The intended paper has DOI 10.1111/j.1365-2966.2010.17225.x. https://academic.oup.com/mnras/article/408/2/935/1026550 https://academic.oup.com/mnras/article/408/1/607/1060812"
+    },
+    "astro-ph.GA_2612.02341.pdf#32": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 has the titleless Hénon 1959, Annales d’Astrophysique 22, 126 citation. The scanned original article confirms the coordinates. https://adsabs.harvard.edu/pdf/1959AnAp...22..126H"
+    },
+    "astro-ph.GA_2612.02341.pdf#38": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 gives Lewin and Smith, Astroparticle Physics 6, 87 (1996). Elsevier confirms the citation and DOI. https://www.sciencedirect.com/science/article/abs/pii/S0927650596000473"
+    },
+    "astro-ph.GA_2612.02341.pdf#47": {
+      "judgement": "false alarm",
+      "review": "PDF p.15 gives Orkney and Laporte, MNRAS 548, staf2154 (2026). The Oxford journal record confirms the citation and DOI. https://academic.oup.com/mnras/article/548/4/staf2154/8667673"
+    },
+    "cs.CE_2612.00459.pdf#11": {
+      "judgement": "false alarm",
+      "review": "PDF p.23 titles the repository CrashProof Knowledge Centre (CrashProofLab). The DOI and first author uniquely identify it, with the full lab name in parentheses on Zenodo. https://zenodo.org/records/11500722"
+    },
+    "cs.CE_2612.00459.pdf#16": {
+      "judgement": "real error",
+      "review": "PDF p.23 prints unfinished editorial instructions after the workshop name. The 2013 work and workshop are real. https://ml.informatik.uni-freiburg.de/profile/eggensperger/"
+    },
+    "cs.CE_2612.00459.pdf#28": {
+      "judgement": "false alarm",
+      "review": "PDF p.24 prints the Springer chapter DOI. The underscore was lost in parsed text and the mangled DOI flagged. https://link.springer.com/chapter/10.1007/978-3-642-25566-3_40"
+    },
+    "cs.CE_2612.00459.pdf#40": {
+      "judgement": "false alarm",
+      "review": "PDF p.25 cites the correct Altair Radioss documentation, with underscores in its hyperlink. https://help.altair.com/2024/hwsolvers/rad/topics/solvers/rad/inter_type25_starter_r.htm"
+    },
+    "cs.CE_2612.00459.pdf#43": {
+      "judgement": "real error",
+      "review": "PDF p.25 prints unfinished editorial instructions after Owen's page range. The publisher DOI resolves to the cited article. https://doi.org/10.1006/jcom.1998.0487"
+    },
+    "cs.CE_2612.00459.pdf#48": {
+      "judgement": "false alarm",
+      "review": "PDF p.25 lists the AeroBest venue and the HAL deposit link. The authors' institutional repository identifies the same proceedings paper and venue. https://publications.polymtl.ca/54728/"
+    },
+    "cs.CE_2612.00459.pdf#52": {
+      "judgement": "false alarm",
+      "review": "PDF p.25 cites the SMAC3 2.3.1 documentation. The exact versioned documentation page exists. https://automl.github.io/SMAC3/v2.3.1/api/smac/facade/hyperparameter_optimization_facade/"
+    },
+    "cs.CE_2612.00459.pdf#54": {
+      "judgement": "real error",
+      "review": "PDF p.25 prints unfinished editorial instructions following the Sobol' DOI. Elsevier confirms the visible translation journal, volume, issue and pages. https://www.sciencedirect.com/science/article/abs/pii/0041555367901449"
+    },
+    "cs.CG_2612.02301.pdf#9": {
+      "judgement": "false alarm",
+      "review": "PDF p.31 [9] names a real CCCG 2026 paper, with the same authors and title on Munch's publication list. Wenk's CV lists pp. 295–301 versus the PDF's 295–302; the verifier flagged existence and the proceedings pagination is unconfirmed. https://elizabethmunch.com/research/ https://www.cs.tulane.edu/~carola/cvCW.html"
+    },
+    "cs.CG_2612.02301.pdf#19": {
+      "judgement": "false alarm",
+      "review": "PDF p.32 [19] includes Stéphane Vialette as the fourth author, consistent with the Elsevier article. The parser split the surname. https://www.sciencedirect.com/science/article/pii/S0304397524004286"
+    },
+    "math.GT_2612.00396.pdf#46": {
+      "judgement": "false alarm",
+      "review": "PDF p.28. The date string prefixed to the indexed title is absent from the original arXiv title, which agrees with [RS00]. https://arxiv.org/abs/math/0001176"
+    },
+    "math.GT_2612.00396.pdf#51": {
+      "judgement": "false alarm",
+      "review": "PDF p.28. [Thu22] cites volume IV of the 2022 Collected Works, with Kerckhoff's preface, rather than the early course notes picked by the verifier. https://books.google.com/books/about/The_Geometry_and_Topology_of_Three_Manif.html?id=dKF9EAAAQBAJ https://ci.nii.ac.jp/ncid/BD10768267"
+    },
+    "cond-mat.quant-gas_2611.39385.pdf#4": {
+      "judgement": "false alarm",
+      "review": "PDF p.7. The published [4] is by F. D. M. Haldane, as printed. Initials were split into an extra author by the parser. https://doi.org/10.1103/PhysRevLett.61.2015"
+    },
+    "physics.data-an_2611.34998.pdf#2": {
+      "judgement": "false alarm",
+      "review": "PDF p.25. The SIAM front matter confirms the authors and short title Data Assimilation. The corresponding book DOI is printed correctly; the parser appended series and ISBN text to the title. https://epubs.siam.org/doi/abs/10.1137/1.9781611974546.fm"
+    },
+    "physics.data-an_2611.34998.pdf#5": {
+      "judgement": "false alarm",
+      "review": "PDF p.25. The printed ANL-21/39 revision 3.24 is correctly linked to DOI 10.2172/2998643 in the PETSc 3.24 release documentation. https://sources.debian.org/data/main/p/petsc/3.24.5%2Bdfsg1-2/docs/index.html"
+    },
+    "physics.data-an_2611.34998.pdf#10": {
+      "judgement": "false alarm",
+      "review": "PDF p.26. The ECMWF technical memorandum confirms the title, 2017 date and author team. https://www.ecmwf.int/sites/default/files/elibrary/2017/17179-strategy-data-assimilation.pdf"
+    },
+    "physics.data-an_2611.34998.pdf#28": {
+      "judgement": "false alarm",
+      "review": "PDF p.26. The Firedrake authors give the same manual title and DOI. The institution list belongs to the publishing details and was moved into the parser title. https://www.firedrakeproject.org/firedrake/citing.html"
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#15": {
+      "judgement": "real error",
+      "review": "PDF p.19. The PDF expands the third author's published mononym, Mamta, to Nebhinani M. The first-page byline confirms the discrepancy in the cited author name. https://journals.sagepub.com/doi/pdf/10.1177/09731342221096503"
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#27": {
+      "judgement": "false alarm",
+      "review": "PDF p.20. The PDF correctly prints Econ Hum Biol. The question mark in the article title caused part of the title to be parsed as journal text. The DOI and publisher record identify the printed article. https://doi.org/10.1016/j.ehb.2024.101415"
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#28": {
+      "judgement": "false alarm",
+      "review": "PDF p.20. The publisher provides both the English title printed in the bibliography and the Portuguese title chosen during identifier resolution, for the same DOI. https://www.scielo.br/j/csp/a/GyRs4hJtV7BTsSqwxYBMW5p/?lang=en https://pubmed.ncbi.nlm.nih.gov/29538516/"
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#31": {
+      "judgement": "false alarm",
+      "review": "PDF p.20. The journal itself prints the same author, title, article number and DOI on the published paper despite the unsuccessful DOI lookup. https://www.omicsonline.org/open-access-pdfs/the-role-of-peer-influence-in-the-onset-and-maintenance-of-adolescent-substance-use-disorders.pdf"
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#56": {
+      "judgement": "uncertain",
+      "review": "PDF p.21. The DOI leads to the Drexel thesis record. The lookup lists Nezu alongside Garvey, and cites a deposit year; the original title page or contributor roles could not be recovered. A subsequent article lists Garvey alone and cites the abstract publication in 2000. https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/991021888758104721 https://www.sciencedirect.com/science/article/abs/pii/S0740547202002453"
+    }
+  },
+  "fields": {
+    "astro-ph.SR_2612.02226.pdf#38": {
+      "pdfPage": 4,
+      "expected": {
+        "entry": "Smartt, Eldridge, Crockett and Maund (2009), MNRAS 395, 1409."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.02226.pdf#44": {
+      "pdfPage": 4,
+      "expected": {
+        "entry": "Weber, Granzer and Strassmeier (2012), SPIE Conference Series volume 8451, proceedings title Software and Cyberinfrastructure for Astronomy II, 84510K."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.02226.pdf#37": {
+      "pdfPage": 4,
+      "expected": {
+        "entry": "Sana, de Mink, de Koter et al. (2012), Science 337, 444."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.02226.pdf#34": {
+      "pdfPage": 4,
+      "expected": {
+        "entry": "Pugh and Gray (2013a), AJ 145, 38."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.02226.pdf#43": {
+      "pdfPage": 4,
+      "expected": {
+        "entry": "Van Winckel, Prins, Raskin et al. (2026), A&A 715, A245."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "astro-ph.IM_2612.00650.pdf#32": {
+      "pdfPage": 7,
+      "expected": {
+        "entry": "[32] Akyüz, Kacanja, Dhurkunde and Nitz, Search for Eccentric Neutron Star-Black Hole Binaries …, arXiv:2610.37997 (2026)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Nitz leaked into title and was lost from authors."
+    },
+    "astro-ph.IM_2612.00650.pdf#68": {
+      "pdfPage": 8,
+      "expected": {
+        "entry": "[68] Zhou et al., last author M. Zaldarriaga, Searching for precessing binary systems …, arXiv:2603.05784 (2026)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Zaldarriaga leaked into title and was lost from authors."
+    },
+    "astro-ph.IM_2612.00650.pdf#54": {
+      "pdfPage": 7,
+      "expected": {
+        "entry": "[54] Gupta et al., last author E. Katsavounidis, AI-enabled gravitational-waves searches …, arXiv:2607.01372 (2026)."
+      },
+      "correct": {
+        "segmentation": false,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "Terminal arXiv line and last author were lost. Author surname leaked into title."
+    },
+    "astro-ph.IM_2612.00650.pdf#72": {
+      "pdfPage": 8,
+      "expected": {
+        "entry": "[72] Ransom, Eikenberry and Middleditch, Astron. J. 124, 1788 (2002), arXiv:astro-ph/0204349."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "Volume in venue and old-style arXiv identifier missing."
+    },
+    "astro-ph.IM_2612.00650.pdf#61": {
+      "pdfPage": 8,
+      "expected": {
+        "entry": "[61] Zackay, Dai, Venumadhav, Roulet and Zaldarriaga, Phys. Rev. D 104, 063030 (2021), arXiv:1910.09528."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Volume in venue."
+    },
+    "astro-ph.GA_2612.02341.pdf#19": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Frandsen, Kahlhoefer, McCabe, Sarkar and Schmidt-Hoberg, JCAP 2012, 024, DOI 10.1088/1475-7516/2012/01/024."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.02341.pdf#43": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Navarro, Frenk and White, ApJ 490, 493 (1997), DOI 10.1086/304888."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.02341.pdf#60": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Wu, Zhao, Xue, Bird and Yang, ApJ 924, 23 (2022), DOI 10.3847/1538-4357/ac31ac."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.02341.pdf#9": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "de Salas, Malhan, Freese, Hattori and Valluri, JCAP 2019, 037, DOI 10.1088/1475-7516/2019/10/037."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.02341.pdf#62": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Zhang, Thoyas, Necib, Wetzel and Arora (2026), arXiv:2603.25783 and its synonymous arXiv DOI."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CE_2612.00459.pdf#6": {
+      "pdfPage": 23,
+      "expected": {
+        "entry": "Bisagni, Lanzi and Ricci (2002), J Aircr 39(2):296–304, DOI 10.2514/2.2927."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "DOI recovered but a malformed URL was also extracted."
+    },
+    "cs.CE_2612.00459.pdf#31": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "Jones, Schonlau and Welch (1998), J Glob Optim 13:455–492, DOI 10.1023/A:1008306431147."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Coordinates leaked into venue."
+    },
+    "cs.CE_2612.00459.pdf#55": {
+      "pdfPage": 25,
+      "expected": {
+        "entry": "Surjanovic and Bingham, Virtual library of simulation experiments: Test functions and datasets, Ackley function (2013), SFU URL ending in ackley.html."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "Broken URL parsed as venue and a truncated URL captured."
+    },
+    "cs.CE_2612.00459.pdf#5": {
+      "pdfPage": 23,
+      "expected": {
+        "entry": "Bergstra, Bardenet, Bengio et al. (2011), Advances in Neural Information Processing Systems 24, NeurIPS proceedings PDF link."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "Truncated URL."
+    },
+    "cs.CE_2612.00459.pdf#13": {
+      "pdfPage": 23,
+      "expected": {
+        "entry": "Deb (2000), Comput Methods Appl Mech Eng 186:311–338, DOI 10.1016/S0045-7825(99)00389-8."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Coordinates leaked into venue."
+    },
+    "cs.CG_2612.02301.pdf#4": {
+      "pdfPage": 31,
+      "expected": {
+        "entry": "[4] Baker, Approximation algorithms for NP-complete problems on planar graphs, JACM (1994), DOI 10.1145/174644.174650."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CG_2612.02301.pdf#14": {
+      "pdfPage": 31,
+      "expected": {
+        "entry": "[14] Cohen-Steiner, Edelsbrunner, Harer and Mileyko, Lipschitz functions have Lp-stable persistence, FoCM (2010), DOI 10.1007/s10208-010-9060-6."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CG_2612.02301.pdf#44": {
+      "pdfPage": 33,
+      "expected": {
+        "entry": "[44] Zeng, Tung, Wang, Feng and Zhou, Comparing stars, PVLDB (2009), DOI 10.14778/1687627.1687631."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CG_2612.02301.pdf#43": {
+      "pdfPage": 33,
+      "expected": {
+        "entry": "[43] Xu, Jiao and Berger, A parameterized algorithm for protein structure alignment, J Comput Biol (2007), with an earlier conference version in 2006."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": false,
+        "identifiers": "na"
+      },
+      "note": "Selected the preliminary publication year."
+    },
+    "cs.CG_2612.02301.pdf#35": {
+      "pdfPage": 33,
+      "expected": {
+        "entry": "[35] Majhi and Wenk, Distance measures for geometric graphs, Computational Geometry (2024), arXiv:2209.12869 and DOI 10.1016/j.comgeo.2023.102056."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.LG_2612.02448.pdf#13": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "Khatri et al., The art of scaling reinforcement learning compute for LLMs, ICLR (2026), OpenReview FMjeC9Msws."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "The OpenReview ID was cut at a line wrap."
+    },
+    "cs.LG_2612.02448.pdf#26": {
+      "pdfPage": 17,
+      "expected": {
+        "entry": "Precup, Sutton and Singh, Eligibility traces for off-policy policy evaluation, ICML (2000), pp.759–766."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.LG_2612.02448.pdf#35": {
+      "pdfPage": 17,
+      "expected": {
+        "entry": "Sheng et al., HybridFlow: A flexible and efficient RLHF framework, arXiv:2409.19256 (2024), with an arXiv URL."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "The identifier survived but a truncated URL was also extracted."
+    },
+    "cs.LG_2612.02448.pdf#20": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "Marek and Ryabinin, Score centering stabilizes off-policy reinforcement learning, arXiv:2609.20807 (2026), with an arXiv URL."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": false
+      },
+      "note": "The identifier survived but the URL was cut within the ID."
+    },
+    "cs.LG_2612.02448.pdf#29": {
+      "pdfPage": 17,
+      "expected": {
+        "entry": "Qi et al., Rethinking the trust region in LLM reinforcement learning, arXiv:2602.04879 (2026), with the corresponding URL."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "math.AG_2612.02343.pdf#10": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Faber, Algorithms for computing intersection numbers …, in New trends in algebraic geometry (Warwick, 1996), Cambridge University Press (1999)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "The venue was cut at the comma in the conference name."
+    },
+    "math.AG_2612.02343.pdf#2": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Boucksom, Favre and Jonsson, Differentiability of volumes of divisors and a problem of Teissier, J. Algebraic Geom. 18(2) (2009)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.AG_2612.02343.pdf#13": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Freitag, Siegelsche Modulfunktionen, Grundlehren der mathematischen Wissenschaften 254, Springer-Verlag (1983)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "The series volume and publishing coordinates leaked into venue."
+    },
+    "math.AG_2612.02343.pdf#18": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Mirzakhani, Growth of Weil-Petersson volumes and random hyperbolic surfaces of large genus, J. Differential Geom. 94(2) (2013)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.AG_2612.02343.pdf#16": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Harris and Morrison, Slopes of effective divisors on the moduli space of stable curves, Invent. Math. 99(2) (1990)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.GT_2612.00396.pdf#41": {
+      "pdfPage": 27,
+      "expected": {
+        "entry": "Matsuzaki and Taniguchi, Hyperbolic manifolds and Kleinian groups, Oxford Mathematical Monographs, Clarendon/Oxford (1998)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Venue mixes the series, publisher and place."
+    },
+    "math.GT_2612.00396.pdf#24": {
+      "pdfPage": 27,
+      "expected": {
+        "entry": "Keen and Series, Continuity of convex hull boundaries, Pacific J. Math. 168(1) (1995)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.GT_2612.00396.pdf#2": {
+      "pdfPage": 26,
+      "expected": {
+        "entry": "Bridgeman and Canary, Renormalized volume and the volume of the convex core, Ann. Inst. Fourier (Grenoble) 67(5) (2017)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.GT_2612.00396.pdf#44": {
+      "pdfPage": 28,
+      "expected": {
+        "entry": "Prosanov, Schlenker and Smith, On (2, 1)-dimensional anti-de Sitter spacetimes with convex boundary, arXiv:2610.05506 (2026)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Title and authors bled into one another. Part of the title became venue."
+    },
+    "math.GT_2612.00396.pdf#13": {
+      "pdfPage": 26,
+      "expected": {
+        "entry": "Dular and Schlenker, Convex co-compact hyperbolic manifolds are determined by their pleating lamination (2024), to appear in Annals of Mathematics, arXiv:2403.10090."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cond-mat.quant-gas_2611.39385.pdf#65": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "[66] Nagaoka, Theory of Anderson localization: A historical survey, Prog. Theor. Phys. Suppl. 84, 1 (1985)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2611.39385.pdf#45": {
+      "pdfPage": 8,
+      "expected": {
+        "entry": "[46] Thouless, Electrons in disordered systems and the theory of localization, Phys. Rep. 13, 93 (1974)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2611.39385.pdf#66": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "[67] Bardarson, Tworzydlo, Brouwer and Beenakker, One-parameter scaling at the Dirac point in graphene, Phys. Rev. Lett. 99, 106801 (2007)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2611.39385.pdf#40": {
+      "pdfPage": 8,
+      "expected": {
+        "entry": "[41] Semeghini et al., Measurement of the mobility edge for 3D Anderson localization, Nat. Phys. 11, 554 (2015)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2611.39385.pdf#56": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "[57] Leung et al., Interaction-enhanced group velocity of bosons in the flat band of an optical Kagome lattice, Phys. Rev. Lett. 125, 133001 (2020)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": "The compound lost a meaningful hyphen and the venue retained the volume."
+    },
+    "physics.data-an_2611.34998.pdf#22": {
+      "pdfPage": 26,
+      "expected": {
+        "entry": "Gander, 50 Years of Time Parallel Time Integration, in Multiple Shooting and Time Domain Decomposition Methods (2015), DOI 10.1007/978-3-319-23321-5_3."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Book, editors, series and page range attached to title."
+    },
+    "physics.data-an_2611.34998.pdf#23": {
+      "pdfPage": 26,
+      "expected": {
+        "entry": "Ghelichkhan et al., Automatic adjoint-based inversion schemes for geodynamics: reconstructing the evolution of Earth’s mantle in space and time, Geoscientific Model Development 17 (2024), DOI 10.5194/gmd-17-5057-2024."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Journal and pagination attached to title."
+    },
+    "physics.data-an_2611.34998.pdf#40": {
+      "pdfPage": 27,
+      "expected": {
+        "entry": "Rathgeber et al., PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes, 2012 SC Companion (2012), DOI 10.1109/SC.Companion.2012.134."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Proceedings, pages, publisher and ISBN attached to title."
+    },
+    "physics.data-an_2611.34998.pdf#49": {
+      "pdfPage": 27,
+      "expected": {
+        "entry": "Weaver and Mirouze, On the Diffusion Equation and Its Application to Isotropic and Anisotropic Correlation Modelling in Variational Assimilation: Isotropic and Anisotropic Correlation Modelling with a Diffusion Equation, Quarterly Journal of the Royal Meteorological Society (2013), DOI 10.1002/qj.1955."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Journal and pagination attached to title."
+    },
+    "physics.data-an_2611.34998.pdf#2": {
+      "pdfPage": 25,
+      "expected": {
+        "entry": "Asch, Bocquet and Nodet, Data Assimilation, Fundamentals of Algorithms, SIAM (2016), DOI 10.1137/1.9781611974546."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Series and publisher appended to title."
+    },
+    "physics.comp-ph_2611.41464.pdf#33": {
+      "pdfPage": 72,
+      "expected": {
+        "entry": "[33] Smaragdakis, Learning geometric-aware quadrature rules for functional minimization, Numerical Algorithms, online 14 February 2026, DOI 10.1007/s11075-026-02331-w."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "Publication-date note is glued to the venue."
+    },
+    "physics.comp-ph_2611.41464.pdf#36": {
+      "pdfPage": 73,
+      "expected": {
+        "entry": "[36] Zong et al., Neural stress fields for reduced-order elastoplasticity and fracture, SIGGRAPH Asia 2023 Conference Papers (2023)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "physics.comp-ph_2611.41464.pdf#3": {
+      "pdfPage": 68,
+      "expected": {
+        "entry": "[3] Jiang, Li, Jiang and Alonso-Marroquin, A hybrid materialpoint spheropolygon-element method for solid and granular material interaction, IJNME 121(14) (2020), DOI 10.1002/nme.6345."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "physics.comp-ph_2611.41464.pdf#9": {
+      "pdfPage": 69,
+      "expected": {
+        "entry": "[9] Bardenhagen and Kober, The generalized interpolation material point method, CMES 5 (2004), DOI 10.3970/cmes.2004.005.477."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "physics.comp-ph_2611.41464.pdf#13": {
+      "pdfPage": 70,
+      "expected": {
+        "entry": "[13] Sun et al., An improved quadrature scheme in B-spline material point method for large-deformation problem analysis, Engineering Analysis with Boundary Elements 138 (2022), DOI 10.1016/j.enganabound.2022.03.004."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.CO_2612.02202.pdf#24": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "[24] Chamings et al., Understanding the suppression of structure formation from dark matter-dark energy momentum coupling, Phys. Rev. D 101 (2020), arXiv:1912.09858."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.CO_2612.02202.pdf#21": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "[21] Pourtsidou, Skordis and Copeland, Models of dark matter coupled to dark energy, Phys. Rev. D 88 (2013), arXiv:1307.0458."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.CO_2612.02202.pdf#5": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "[5] Yang et al., Do DESI-DR2 BAO data imply a coupling of dark matter and dark energy?, Phys. Rev. D 114 (2026), arXiv:2609.05660."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.CO_2612.02202.pdf#28": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "[28] eBOSS Collaboration, Alam et al., Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory, Phys. Rev. D 103 (2021), arXiv:2007.08991."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": false,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "The collaboration syntax caused author, title and venue boundaries to cross."
+    },
+    "astro-ph.CO_2612.02202.pdf#2": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "[2] Tsujikawa, Crossing the phantom divide in scalar-tensor and vector-tensor theories, Phys. Rev. D 113 (2026), arXiv:2508.17231."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#48": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[48] Lynch, Long and Moorhead, Young men, help-seeking, and mental health services: Exploring barriers and solutions, Am J Mens Health (2018), DOI 10.1177/1557988315619469."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": "The audit checks the DOI/URL/arXiv fields represented by the parsed schema."
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#81": {
+      "pdfPage": 22,
+      "expected": {
+        "entry": "[81] Mousavi Hondori and Khademi, A review on technical and clinical impact of microsoft kinect on physical therapy and rehabilitation, J Med Eng (2014), DOI 10.1155/2014/846514."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#80": {
+      "pdfPage": 22,
+      "expected": {
+        "entry": "[80] Al-Zurfi et al., Knowledge, attitudes and beliefs related to drugs among Pahang Matriculation students in Malaysia, Int J Public Health Res (2016)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#49": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[49] Bandura, Social learning theory, General Learning Press (1971)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0360927.pdf#51": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[51] Arsat and Besar, Penyalahgunaan dadah di kalangan pelajar: Satu kajian di Pusat Serenti Tiang Dua, Melaka, Universiti Teknologi Malaysia (2008), Google Books J9y-nQAACAAJ."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "venue": true,
+        "year": false,
+        "identifiers": true
+      },
+      "note": "Authors moved into title and access year won over publication year."
+    },
+    "plos_10_1371_journal_pone_0363362.pdf#7": {
+      "pdfPage": 12,
+      "expected": {
+        "entry": "[7] Zhang et al., Antifibrotic effects of curcumin are associated with overexpression of cathepsins K and L in bleomycin treated mice and human fibroblasts, Respir Res (2011), DOI 10.1186/1465-9921-12-154."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363362.pdf#14": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "[14] Karimi et al., Therapeutic effects of curcumin on sepsis and mechanisms of action: A systematic review of preclinical studies, Phytother Res (2019), DOI 10.1002/ptr.6467."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363362.pdf#21": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "[21] Delano and Ward, The immune system’s role in sepsis progression, resolution, and long-term outcome, Immunol Rev (2016), DOI 10.1111/imr.12499."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363362.pdf#24": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "[24] Lee et al., Anti-inflammatory effect of Curcuma longa and Allium hookeri Co-treatment via NF-κB and COX-2 Pathways, Sci Rep (2020), DOI 10.1038/s41598-020-62749-7."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363362.pdf#27": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "[27] Ou et al., Apoptotic vesicles: Therapeutic mechanisms and critical issues, J Dent Res (2024), DOI 10.1177/00220345241265676."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "venue": true,
+        "year": true,
+        "identifiers": true
+      },
+      "note": ""
+    }
+  },
+  "misses": {
+    "astro-ph.SR_2612.02226.pdf#40": "correct — PDF p.4, Spencer Jones, MNRAS 88, 660 (1928). https://doi.org/10.1093/mnras/88.8.660",
+    "astro-ph.SR_2612.02226.pdf#37": "correct — PDF p.4, Sana et al., Science 337, 444 (2012). https://doi.org/10.1126/science.1223344",
+    "astro-ph.SR_2612.02226.pdf#27": "correct — PDF p.4, Montargès et al., A&A 605, A108 (2017). https://doi.org/10.1051/0004-6361/201629985",
+    "astro-ph.IM_2612.00650.pdf#7": "correct — PDF p.6 [7], Abac et al., ApJL 995 L18 (2025), arXiv:2508.18080. https://arxiv.org/abs/2508.18080",
+    "astro-ph.IM_2612.00650.pdf#6": "correct — PDF p.6 [6], Olsen et al., PRD 106, 043009 (2022), arXiv:2201.02252. https://doi.org/10.1103/PhysRevD.106.043009",
+    "astro-ph.IM_2612.00650.pdf#70": "correct — PDF p.8 [70], Fairhurst et al., PRD 102, 024055 (2020). https://doi.org/10.1103/PhysRevD.102.024055",
+    "astro-ph.GA_2612.02341.pdf#40": "correct — PDF p.14, Mackereth and Bovy, MNRAS 492, 3631 (2020). https://doi.org/10.1093/mnras/staa047",
+    "astro-ph.GA_2612.02341.pdf#55": "correct — PDF p.15, Smith-Orlik et al., JCAP 2023, 070. https://doi.org/10.1088/1475-7516/2023/10/070",
+    "astro-ph.GA_2612.02341.pdf#11": "correct — PDF p.14, Donlon et al., ApJL 932, L16 (2022). https://doi.org/10.3847/2041-8213/ac7531",
+    "cs.CE_2612.00459.pdf#18": "correct — PDF p.24, Eriksson et al., NeurIPS 32 (2019). https://proceedings.neurips.cc/paper/2019/hash/6c990b7aca7bc7058f5e98ea909e924b-Abstract.html",
+    "cs.CE_2612.00459.pdf#34": "correct — PDF p.24 correctly cites the 2022 JMLR edition. https://www.jmlr.org/papers/v23/21-0888.html",
+    "cs.CE_2612.00459.pdf#5": "correct — PDF p.23, Bergstra et al., NeurIPS 24 (2011). https://proceedings.neurips.cc/paper/2011/hash/86e8f7ab32cfd12577bc2619bc635690-Abstract.html",
+    "cs.CG_2612.02301.pdf#22": "correct — PDF p.32 [22], Garey and Johnson, SIAM J Appl Math 32(4), 826–834 (1977). https://doi.org/10.1137/0132071",
+    "cs.CG_2612.02301.pdf#7": "correct — PDF p.31 [7], Bougleux et al., Pattern Recognition Letters 87, 38–46 (2017). https://doi.org/10.1016/j.patrec.2016.10.001",
+    "cs.CG_2612.02301.pdf#29": "correct — PDF p.32 [29], Kerber, Morozov and Nigmetov, J Exp Algorithmics 22 (2017). https://doi.org/10.1145/3064175",
+    "cs.LG_2612.02448.pdf#48": "correct — PDF p.17, Zhong et al. (2026), the printed arXiv ID identifies the same work. https://arxiv.org/abs/2605.14220",
+    "cs.LG_2612.02448.pdf#46": "correct — PDF p.17, Zheng et al. (2025a), the printed arXiv ID identifies the same work. https://arxiv.org/abs/2512.01374",
+    "cs.LG_2612.02448.pdf#2": "correct — PDF p.16, Dong et al., the ICML 2026 OpenReview record confirms the citation. https://openreview.net/forum?id=KlGj06E8Wa",
+    "math.AG_2612.02343.pdf#3": "correct — PDF p.14, Bruinier and Westerholt-Raum, Forum of Mathematics Pi 3 (2015). https://doi.org/10.1017/fmp.2015.6",
+    "math.AG_2612.02343.pdf#13": "correct — PDF p.14, Freitag's 1983 monograph and original publication year agree. https://doi.org/10.1007/978-3-642-68649-8",
+    "math.AG_2612.02343.pdf#20": "correct — PDF p.14, Pandharipande, Journal of Algebraic Geometry 21(2) (2012). The PDF uses the issue year. https://doi.org/10.1090/S1056-3911-2010-00554-1",
+    "math.GT_2612.00396.pdf#17": "correct: PDF p.27, Epstein and Marden, the 1987 original chapter in volume 111. Cambridge confirms the chapter and first page 113. https://books.google.com/books/about/Analytical_and_Geometric_Aspects_of_Hype.html?id=D2IAtwEACAAJ",
+    "math.GT_2612.00396.pdf#48": "correct — PDF p.28, Schlenker, Comment. Math. Helv. 76(1), 1–28 (2001). https://doi.org/10.1007/s000140050148",
+    "math.GT_2612.00396.pdf#35": "correct — PDF p.27, Marden, Annals of Mathematics 99(3), 383–462 (1974). https://doi.org/10.2307/1971059",
+    "cond-mat.quant-gas_2611.39385.pdf#1": "correct — PDF p.7, [1] Berry, Proc. R. Soc. Lond. A 392, 45 (1984). https://doi.org/10.1098/rspa.1984.0023",
+    "cond-mat.quant-gas_2611.39385.pdf#25": "correct — PDF p.8, [26] Kitagawa et al., Phys. Rev. B 82, 235114 (2010). https://doi.org/10.1103/PhysRevB.82.235114",
+    "cond-mat.quant-gas_2611.39385.pdf#82": "correct — PDF p.9, [83] Wintersperger et al., Phys. Rev. X 10, 011030 (2020). https://doi.org/10.1103/PhysRevX.10.011030",
+    "physics.data-an_2611.34998.pdf#33": "correct — PDF p.27, Mirouze and Weaver, QJRMS 136, 1421–1443 (2010). https://doi.org/10.1002/qj.643",
+    "physics.data-an_2611.34998.pdf#21": "correct — PDF p.26, Fisher and Gürol, QJRMS 143, 1136–1147 (2017). https://doi.org/10.1002/qj.2997",
+    "physics.data-an_2611.34998.pdf#37": "correct — PDF p.27, Nocedal and Wright, Numerical Optimization, Springer (2006). https://doi.org/10.1007/978-0-387-40065-5",
+    "physics.comp-ph_2611.41464.pdf#36": "correct — PDF p.73, Zong et al., SIGGRAPH Asia 2023, same title and authors. https://doi.org/10.1145/3610548.3618207",
+    "physics.comp-ph_2611.41464.pdf#37": "correct — PDF p.73, Bar-Sinai et al., PNAS 116(31), 15344–15349 (2019). https://doi.org/10.1073/pnas.1814058116",
+    "physics.comp-ph_2611.41464.pdf#3": "correct — PDF p.68, Jiang, Li, Jiang and Alonso-Marroquin, IJNME 121(14), 3021–3047 (2020). https://doi.org/10.1002/nme.6345",
+    "astro-ph.CO_2612.02202.pdf#22": "correct — PDF p.20, [22] Nunes et al., Phys. Rev. D 105, 123506 (2022), matches the article. https://doi.org/10.1103/PhysRevD.105.123506",
+    "astro-ph.CO_2612.02202.pdf#5": "correct — PDF p.19, [5] Yang et al., Phys. Rev. D 114, 063549 (2026), matches the article. https://doi.org/10.1103/6kdf-vzq4",
+    "astro-ph.CO_2612.02202.pdf#18": "correct — PDF p.19, [18] Caldera-Cabral, Maartens and Schaefer, JCAP 07, 027 (2009), matches the article. https://doi.org/10.1088/1475-7516/2009/07/027",
+    "plos_10_1371_journal_pone_0360927.pdf#32": "missed error — PDF p.20, [32] marks Mohasoa's thesis as doctoral. The original UNISA thesis title page states Master of Arts. https://ir.unisa.ac.za/bitstream/10500/3551/1/dissertation_mohasoa_i.pdf",
+    "plos_10_1371_journal_pone_0360927.pdf#79": "correct — PDF p.22, [79] Bryan, Moran, Farrell and O’Brien, the 2000 Health Research Board report. https://www.drugs.ie/resourcesfiles/research/2000/852-1614.pdf",
+    "plos_10_1371_journal_pone_0360927.pdf#82": "correct — PDF p.22, [82] Zimet, Dahlem, Zimet and Farley, J Pers Assess 52(1), 30–41 (1988). https://doi.org/10.1207/s15327752jpa5201_2",
+    "plos_10_1371_journal_pone_0363362.pdf#6": "correct — PDF p.12, [6] Zhang et al., Respir Res 16(1), 43 (2015), bibliography agrees with the publisher record. https://doi.org/10.1186/s12931-015-0199-1",
+    "plos_10_1371_journal_pone_0363362.pdf#9": "correct — PDF p.13, [9] Wang et al., Drug Dev Res 86(7), e70181 (2025), bibliography agrees with the publisher record. https://doi.org/10.1002/ddr.70181",
+    "plos_10_1371_journal_pone_0363362.pdf#30": "correct — PDF p.13, [30] Laorodphun et al., Pharm Biol 60(1), 491–500 (2022), bibliography agrees with the publisher record. https://doi.org/10.1080/13880209.2022.2037663"
+  }
+}

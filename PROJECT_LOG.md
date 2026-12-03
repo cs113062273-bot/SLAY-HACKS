@@ -4,6 +4,7 @@ Read this first in any new session. Details are in research/competition_and_land
 
 ## December 4 sixth independent PDF audit
 
+- Frozen execution and manual review are complete. The run processed 14/14 PDFs. Separate main-bibliography identity recall was 783/786 (99.62%) and verified coverage was 706/783 (90.17%). The audit failed the registered 2% false-alarm ceiling with 26/783 (3.32%). The 32 alerts comprise five real errors, 26 false alarms and one unresolved case, for 15.63% precision. One of 42 verified samples contained a wrong thesis degree. The raw run, separate manual adjudications, source identity map, allowance history and reproducible summary are in `data/blind6/`.
 - The original allowance waiter stopped before acquiring a run lock. The user asked to start, so the original launcher was restarted from the clean freeze `0fd0b96311239884720a8535326b715526a6ed91`, using the same 14 selected PDFs and 786 source bibliography entries. The anonymous gate reported 999 free OpenAlex credits and zero prepaid balance. The one-shot run acquired its lock at 00:44 Taiwan time, with Node PID 24584.
 - The runner writes progress to `data/blind6/run-resumed.log` and errors to `data/blind6/run-resumed.err`. Retain the earlier wait and rate-limit records. Use the existing lock and result files to resume review. Do not rerun the frozen verifier. The raw per-paper results, scoped extraction comparison and citation adjudications are needed for final acceptance.
 

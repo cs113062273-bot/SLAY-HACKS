@@ -1,0 +1,3693 @@
+[
+  {
+    "file": "astro-ph.SR_2612.02226.pdf",
+    "parsed": {
+      "raw": "Smartt, S. J., Eldridge, J. J., Crockett, R. M., & Maund, J. R. 2009, MNRAS, 395, 1409",
+      "clean": "Smartt, S. J., Eldridge, J. J., Crockett, R. M., & Maund, J. R. 2009, MNRAS, 395, 1409",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2009,
+      "years": [
+        2009
+      ],
+      "authors": [
+        {
+          "family": "Smartt",
+          "given": "S. J."
+        },
+        {
+          "family": "Eldridge",
+          "given": "J. J."
+        },
+        {
+          "family": "Crockett",
+          "given": "R. M."
+        },
+        {
+          "family": "Maund",
+          "given": "J. R"
+        }
+      ],
+      "authorsText": "Smartt, S. J., Eldridge, J. J., Crockett, R. M., & Maund, J. R.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "MNRAS",
+      "volume": "395",
+      "pages": "1409",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 38,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.02226.pdf",
+    "parsed": {
+      "raw": "Weber, M., Granzer, T., & Strassmeier, K. G. 2012, in Society of Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 8451, Software and Cyberinfrastructure for Astronomy II, ed. N. M. Radziwill & G. Chiozzi, 84510K",
+      "clean": "Weber, M., Granzer, T., & Strassmeier, K. G. 2012, in Society of Photo-Optical Instrumentation Engineers (SPIE) Conference Series, Vol. 8451, Software and Cyberinfrastructure for Astronomy II, ed. N. M. Radziwill & G. Chiozzi, 84510K",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Weber",
+          "given": "M."
+        },
+        {
+          "family": "Granzer",
+          "given": "T."
+        },
+        {
+          "family": "Strassmeier",
+          "given": "K. G"
+        }
+      ],
+      "authorsText": "Weber, M., Granzer, T., & Strassmeier, K. G.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "Society of Photo-Optical Instrumentation Engineers (SPIE) Conference Series",
+      "volume": "8451",
+      "pages": "84510K",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 44,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.02226.pdf",
+    "parsed": {
+      "raw": "Sana, H., de Mink, S. E., de Koter, A., et al. 2012, Science, 337, 444",
+      "clean": "Sana, H., de Mink, S. E., de Koter, A., et al. 2012, Science, 337, 444",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Sana",
+          "given": "H."
+        },
+        {
+          "family": "de Mink",
+          "given": "S. E."
+        },
+        {
+          "family": "de Koter",
+          "given": "A"
+        }
+      ],
+      "authorsText": "Sana, H., de Mink, S. E., de Koter, A., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "Science",
+      "volume": "337",
+      "pages": "444",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 37,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.02226.pdf",
+    "parsed": {
+      "raw": "Pugh, T. & Gray, D. F. 2013a, AJ, 145, 38",
+      "clean": "Pugh, T. & Gray, D. F. 2013a, AJ, 145, 38",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Pugh",
+          "given": "T."
+        },
+        {
+          "family": "Gray",
+          "given": "D. F"
+        }
+      ],
+      "authorsText": "Pugh, T. & Gray, D. F.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "AJ",
+      "volume": "145",
+      "pages": "38",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 34,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.02226.pdf",
+    "parsed": {
+      "raw": "Van Winckel, H., Prins, S., Raskin, G., et al. 2026, A&A, 715, A245",
+      "clean": "Van Winckel, H., Prins, S., Raskin, G., et al. 2026, A&A, 715, A245",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Van Winckel",
+          "given": "H."
+        },
+        {
+          "family": "Prins",
+          "given": "S."
+        },
+        {
+          "family": "Raskin",
+          "given": "G"
+        }
+      ],
+      "authorsText": "Van Winckel, H., Prins, S., Raskin, G., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "A&A",
+      "volume": "715",
+      "pages": "A245",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 43,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.00650.pdf",
+    "parsed": {
+      "raw": "[32] A. Akyüz, K. Kacanja, R. Dhurkunde, and A. H. Nitz, Search for Eccentric Neutron Star-Black Hole Binaries in Advanced LIGO’s Fourth Observing Run using Effective-One-Body Waveforms (2026), arXiv:2610.37997 [astroph.HE].",
+      "clean": "A. Akyüz, K. Kacanja, R. Dhurkunde, and A. H. Nitz, Search for Eccentric Neutron Star-Black Hole Binaries in Advanced LIGO’s Fourth Observing Run using Effective-One-Body Waveforms (2026). arXiv.",
+      "label": "32",
+      "dois": [],
+      "arxivIds": [
+        "2610.37997"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Akyüz",
+          "given": "A."
+        },
+        {
+          "family": "Kacanja",
+          "given": "K."
+        },
+        {
+          "family": "Dhurkunde",
+          "given": "R."
+        }
+      ],
+      "authorsText": "A. Akyüz, K. Kacanja, R. Dhurkunde, and A. H",
+      "etAl": false,
+      "title": "Nitz, Search for Eccentric Neutron Star-Black Hole Binaries in Advanced LIGO’s Fourth Observing Run using Effective-One-Body Waveforms (2026)",
+      "venue": "arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 32,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.00650.pdf",
+    "parsed": {
+      "raw": "[68] Z. Zhou, D. Wadekar, J. Roulet, O. Ivashtenko, T. Venumadhav, T. Islam, A. K. Mehta, J. Mushkin, M. H.-Y. Cheung, B. Zackay, and M. Zaldarriaga, Searching for precessing binary systems with mode-by-mode filtering and marginalization (2026), arXiv:2603.05784 [gr-qc].",
+      "clean": "Z. Zhou, D. Wadekar, J. Roulet, O. Ivashtenko, T. Venumadhav, T. Islam, A. K. Mehta, J. Mushkin, M. H.-Y. Cheung, B. Zackay, and M. Zaldarriaga, Searching for precessing binary systems with mode-by-mode filtering and marginalization (2026). arXiv.",
+      "label": "68",
+      "dois": [],
+      "arxivIds": [
+        "2603.05784"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Zhou",
+          "given": "Z."
+        },
+        {
+          "family": "Wadekar",
+          "given": "D."
+        },
+        {
+          "family": "Roulet",
+          "given": "J."
+        },
+        {
+          "family": "Ivashtenko",
+          "given": "O."
+        },
+        {
+          "family": "Venumadhav",
+          "given": "T."
+        },
+        {
+          "family": "Islam",
+          "given": "T."
+        },
+        {
+          "family": "Mehta",
+          "given": "A. K."
+        },
+        {
+          "family": "Mushkin",
+          "given": "J."
+        },
+        {
+          "family": "Cheung",
+          "given": "M. H.-Y."
+        },
+        {
+          "family": "Zackay",
+          "given": "B."
+        }
+      ],
+      "authorsText": "Z. Zhou, D. Wadekar, J. Roulet, O. Ivashtenko, T. Venumadhav, T. Islam, A. K. Mehta, J. Mushkin, M. H.-Y. Cheung, B. Zackay, and M",
+      "etAl": false,
+      "title": "Zaldarriaga, Searching for precessing binary systems with mode-by-mode filtering and marginalization (2026)",
+      "venue": "arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 68,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.00650.pdf",
+    "parsed": {
+      "raw": "[54] B. Gupta, D. Chatterjee, W. Benoit, E. Marx, C. Reissel, S. Tsukamoto, K. Yoon, M. W. Coughlin, P. Harris, and E. Katsavounidis, AI-enabled gravitational-waves searches for binary neutron stars at optimal sensitivity (2026),",
+      "clean": "B. Gupta, D. Chatterjee, W. Benoit, E. Marx, C. Reissel, S. Tsukamoto, K. Yoon, M. W. Coughlin, P. Harris, and E. Katsavounidis, AI-enabled gravitational-waves searches for binary neutron stars at optimal sensitivity (2026),",
+      "label": "54",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Gupta",
+          "given": "B."
+        },
+        {
+          "family": "Chatterjee",
+          "given": "D."
+        },
+        {
+          "family": "Benoit",
+          "given": "W."
+        },
+        {
+          "family": "Marx",
+          "given": "E."
+        },
+        {
+          "family": "Reissel",
+          "given": "C."
+        },
+        {
+          "family": "Tsukamoto",
+          "given": "S."
+        },
+        {
+          "family": "Yoon",
+          "given": "K."
+        },
+        {
+          "family": "Coughlin",
+          "given": "M. W."
+        },
+        {
+          "family": "Harris",
+          "given": "P."
+        }
+      ],
+      "authorsText": "B. Gupta, D. Chatterjee, W. Benoit, E. Marx, C. Reissel, S. Tsukamoto, K. Yoon, M. W. Coughlin, P. Harris, and E",
+      "etAl": false,
+      "title": "Katsavounidis, AI-enabled gravitational-waves searches for binary neutron stars at optimal sensitivity (2026)",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 54,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.00650.pdf",
+    "parsed": {
+      "raw": "[72] S. M. Ransom, S. S. Eikenberry, and J. Middleditch, Fourier techniques for very long astrophysical time series analysis, Astron. J. 124, 1788 (2002), arXiv:astroph/0204349.",
+      "clean": "S. M. Ransom, S. S. Eikenberry, and J. Middleditch, Fourier techniques for very long astrophysical time series analysis, Astron. J. 124, 1788 (2002), arXiv:astroph/0204349.",
+      "label": "72",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2002,
+      "years": [
+        2002
+      ],
+      "authors": [
+        {
+          "family": "Ransom",
+          "given": "S. M."
+        },
+        {
+          "family": "Eikenberry",
+          "given": "S. S."
+        },
+        {
+          "family": "Middleditch",
+          "given": "J."
+        }
+      ],
+      "authorsText": "S. M. Ransom, S. S. Eikenberry, and J. Middleditch",
+      "etAl": false,
+      "title": "Fourier techniques for very long astrophysical time series analysis",
+      "venue": "Astron. J. 124",
+      "volume": "1788",
+      "issue": "2002",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 72,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.00650.pdf",
+    "parsed": {
+      "raw": "[61] B. Zackay, L. Dai, T. Venumadhav, J. Roulet, and M. Zaldarriaga, Detecting gravitational waves with disparate detector responses: Two new binary black hole mergers, Phys. Rev. D 104, 063030 (2021), arXiv:1910.09528 [astro-ph.HE].",
+      "clean": "B. Zackay, L. Dai, T. Venumadhav, J. Roulet, and M. Zaldarriaga, Detecting gravitational waves with disparate detector responses: Two new binary black hole mergers, Phys. Rev. D 104, 063030 (2021). arXiv.",
+      "label": "61",
+      "dois": [],
+      "arxivIds": [
+        "1910.09528"
+      ],
+      "urls": [],
+      "year": 2021,
+      "years": [
+        2021
+      ],
+      "authors": [
+        {
+          "family": "Zackay",
+          "given": "B."
+        },
+        {
+          "family": "Dai",
+          "given": "L."
+        },
+        {
+          "family": "Venumadhav",
+          "given": "T."
+        },
+        {
+          "family": "Roulet",
+          "given": "J."
+        },
+        {
+          "family": "Zaldarriaga",
+          "given": "M."
+        }
+      ],
+      "authorsText": "B. Zackay, L. Dai, T. Venumadhav, J. Roulet, and M. Zaldarriaga",
+      "etAl": false,
+      "title": "Detecting gravitational waves with disparate detector responses: Two new binary black hole mergers",
+      "venue": "Phys. Rev. D 104",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 61,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.02341.pdf",
+    "parsed": {
+      "raw": "Frandsen, M. T., Kahlhoefer, F., McCabe, C., Sarkar, S., & Schmidt-Hoberg, K. 2012, Journal of Cosmology and Astroparticle Physics, 2012, 024, doi: 10.1088/1475-7516/2012/01/024",
+      "clean": "Frandsen, M. T., Kahlhoefer, F., McCabe, C., Sarkar, S., & Schmidt-Hoberg, K. 2012, Journal of Cosmology and Astroparticle Physics, 2012, 024,",
+      "dois": [
+        "10.1088/1475-7516/2012/01/024"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012,
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Frandsen",
+          "given": "M. T."
+        },
+        {
+          "family": "Kahlhoefer",
+          "given": "F."
+        },
+        {
+          "family": "McCabe",
+          "given": "C."
+        },
+        {
+          "family": "Sarkar",
+          "given": "S."
+        },
+        {
+          "family": "Schmidt-Hoberg",
+          "given": "K"
+        }
+      ],
+      "authorsText": "Frandsen, M. T., Kahlhoefer, F., McCabe, C., Sarkar, S., & Schmidt-Hoberg, K.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "volume": "2012",
+      "pages": "024",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 19,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.02341.pdf",
+    "parsed": {
+      "raw": "Navarro, J. F., Frenk, C. S., & White, S. D. M. 1997, The Astrophysical Journal, 490, 493, doi: 10.1086/304888",
+      "clean": "Navarro, J. F., Frenk, C. S., & White, S. D. M. 1997, The Astrophysical Journal, 490, 493,",
+      "dois": [
+        "10.1086/304888"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1997,
+      "years": [
+        1997
+      ],
+      "authors": [
+        {
+          "family": "Navarro",
+          "given": "J. F."
+        },
+        {
+          "family": "Frenk",
+          "given": "C. S."
+        },
+        {
+          "family": "White",
+          "given": "S. D. M"
+        }
+      ],
+      "authorsText": "Navarro, J. F., Frenk, C. S., & White, S. D. M.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "The Astrophysical Journal",
+      "volume": "490",
+      "pages": "493",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 43,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.02341.pdf",
+    "parsed": {
+      "raw": "Wu, W., Zhao, G., Xue, X.-X., Bird, S. A., & Yang, C. 2022, The Astrophysical Journal, 924, 23, doi: 10.3847/1538-4357/ac31ac",
+      "clean": "Wu, W., Zhao, G., Xue, X.-X., Bird, S. A., & Yang, C. 2022, The Astrophysical Journal, 924, 23,",
+      "dois": [
+        "10.3847/1538-4357/ac31ac"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2022,
+      "years": [
+        2022
+      ],
+      "authors": [
+        {
+          "family": "Wu",
+          "given": "W."
+        },
+        {
+          "family": "Zhao",
+          "given": "G."
+        },
+        {
+          "family": "Xue",
+          "given": "X.-X."
+        },
+        {
+          "family": "Bird",
+          "given": "S. A."
+        },
+        {
+          "family": "Yang",
+          "given": "C"
+        }
+      ],
+      "authorsText": "Wu, W., Zhao, G., Xue, X.-X., Bird, S. A., & Yang, C.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "The Astrophysical Journal",
+      "volume": "924",
+      "pages": "23",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 60,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.02341.pdf",
+    "parsed": {
+      "raw": "de Salas, P., Malhan, K., Freese, K., Hattori, K., & Valluri, M. 2019, Journal of Cosmology and Astroparticle Physics, 2019, 037, doi: 10.1088/1475-7516/2019/10/037",
+      "clean": "de Salas, P., Malhan, K., Freese, K., Hattori, K., & Valluri, M. 2019, Journal of Cosmology and Astroparticle Physics, 2019, 037,",
+      "dois": [
+        "10.1088/1475-7516/2019/10/037"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2019,
+      "years": [
+        2019,
+        2019
+      ],
+      "authors": [
+        {
+          "family": "de Salas",
+          "given": "P."
+        },
+        {
+          "family": "Malhan",
+          "given": "K."
+        },
+        {
+          "family": "Freese",
+          "given": "K."
+        },
+        {
+          "family": "Hattori",
+          "given": "K."
+        },
+        {
+          "family": "Valluri",
+          "given": "M"
+        }
+      ],
+      "authorsText": "de Salas, P., Malhan, K., Freese, K., Hattori, K., & Valluri, M.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "volume": "2019",
+      "pages": "037",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 9,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.02341.pdf",
+    "parsed": {
+      "raw": "Zhang, X., Thoyas, A., Necib, L., Wetzel, A., & Arora, A. 2026, arXiv e-prints, arXiv:2603.25783, doi: 10.48550/arXiv.2603.25783",
+      "clean": "Zhang, X., Thoyas, A., Necib, L., Wetzel, A., & Arora, A. 2026, arXiv e-prints. arXiv. ,",
+      "dois": [],
+      "arxivIds": [
+        "2603.25783"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Zhang",
+          "given": "X."
+        },
+        {
+          "family": "Thoyas",
+          "given": "A."
+        },
+        {
+          "family": "Necib",
+          "given": "L."
+        },
+        {
+          "family": "Wetzel",
+          "given": "A."
+        },
+        {
+          "family": "Arora",
+          "given": "A"
+        }
+      ],
+      "authorsText": "Zhang, X., Thoyas, A., Necib, L., Wetzel, A., & Arora, A.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 62,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.00459.pdf",
+    "parsed": {
+      "raw": "Bisagni C, Lanzi L, Ricci S (2002) Optimization of Helicopter Subfloor Components Under Crashworthiness Requirements Using Neural Networks. J Aircr 39(2):296-304. https://doi.or g/10.2514/2.2927",
+      "clean": "Bisagni C, Lanzi L, Ricci S (2002) Optimization of Helicopter Subfloor Components Under Crashworthiness Requirements Using Neural Networks. J Aircr 39(2):296-304. g/10.2514/2.2927",
+      "dois": [
+        "10.2514/2.2927"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.or"
+      ],
+      "year": 2002,
+      "years": [
+        2002
+      ],
+      "authors": [
+        {
+          "family": "Bisagni",
+          "given": "C"
+        },
+        {
+          "family": "Lanzi",
+          "given": "L"
+        },
+        {
+          "family": "Ricci",
+          "given": "S"
+        }
+      ],
+      "authorsText": "Bisagni C, Lanzi L, Ricci S",
+      "etAl": false,
+      "title": "Optimization of Helicopter Subfloor Components Under Crashworthiness Requirements Using Neural Networks",
+      "venue": "J Aircr",
+      "volume": "39",
+      "issue": "2",
+      "pages": "296-304",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 6,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.00459.pdf",
+    "parsed": {
+      "raw": "Jones DR, Schonlau M, Welch WJ (1998) Efficient Global Optimization of Expensive Black-Box Functions. J Glob Optim 13:455-492. https: //doi.org/10.1023/A:1008306431147",
+      "clean": "Jones DR, Schonlau M, Welch WJ (1998) Efficient Global Optimization of Expensive Black-Box Functions. J Glob Optim 13:455-492.",
+      "dois": [
+        "10.1023/a:1008306431147"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1023/A:1008306431147"
+      ],
+      "year": 1998,
+      "years": [
+        1998
+      ],
+      "authors": [
+        {
+          "family": "Jones",
+          "given": "DR"
+        },
+        {
+          "family": "Schonlau",
+          "given": "M"
+        },
+        {
+          "family": "Welch",
+          "given": "WJ"
+        }
+      ],
+      "authorsText": "Jones DR, Schonlau M, Welch WJ",
+      "etAl": false,
+      "title": "Efficient Global Optimization of Expensive Black-Box Functions",
+      "venue": "J Glob Optim 13:455-492",
+      "pages": "455-492",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 31,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.00459.pdf",
+    "parsed": {
+      "raw": "Surjanovic S, Bingham D (2013) Virtual library of simulation experiments: Test functions and datasets, Ackley function. URL https://ww w.sf u.ca/∼ssurjano/ackley.html, accessed 9 November 2026",
+      "clean": "Surjanovic S, Bingham D (2013) Virtual library of simulation experiments: Test functions and datasets, Ackley function. w.sf u.ca/∼ssurjano/ackley.html, accessed 9 November 2026",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://ww"
+      ],
+      "year": 2013,
+      "years": [
+        2013,
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Surjanovic",
+          "given": "S"
+        },
+        {
+          "family": "Bingham",
+          "given": "D"
+        }
+      ],
+      "authorsText": "Surjanovic S, Bingham D",
+      "etAl": false,
+      "title": "Virtual library of simulation experiments: Test functions and datasets, Ackley function",
+      "venue": "w.sf u.ca/∼ssurjano/ackley.html, accessed 9 November",
+      "kind": "web",
+      "placeholders": []
+    },
+    "n": 55,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.00459.pdf",
+    "parsed": {
+      "raw": "Bergstra J, Bardenet R, Bengio Y, et al (2011) Algorithms for Hyper-Parameter Optimization. In: Shawe-Taylor J, Zemel R, Bartlett P, et al (eds) Advances in Neural Information Processing Systems, vol 24. Curran Associates, Inc., URL https://proceedings.neurips.cc/paper fil es/paper/2011/file/86e8f7ab32cfd12577bc2619 bc635690-Paper.pdf",
+      "clean": "Bergstra J, Bardenet R, Bengio Y, et al (2011) Algorithms for Hyper-Parameter Optimization. In: Shawe-Taylor J, Zemel R, Bartlett P, et al (eds) Advances in Neural Information Processing Systems, vol 24. Curran Associates, Inc., fil es/paper/2011/file/86e8f7ab32cfd12577bc2619 bc635690-Paper.pdf",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://proceedings.neurips.cc/paper"
+      ],
+      "year": 2011,
+      "years": [
+        2011
+      ],
+      "authors": [
+        {
+          "family": "Bergstra",
+          "given": "J"
+        },
+        {
+          "family": "Bardenet",
+          "given": "R"
+        },
+        {
+          "family": "Bengio",
+          "given": "Y"
+        }
+      ],
+      "authorsText": "Bergstra J, Bardenet R, Bengio Y, et al",
+      "etAl": true,
+      "title": "Algorithms for Hyper-Parameter Optimization",
+      "venue": "Advances in Neural Information Processing Systems",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 5,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.00459.pdf",
+    "parsed": {
+      "raw": "Deb K (2000) An efficient constraint handling method for genetic algorithms. Comput Methods Appl Mech Eng 186:311-338. https://doi. org/10.1016/S0045-7825(99)00389-8",
+      "clean": "Deb K (2000) An efficient constraint handling method for genetic algorithms. Comput Methods Appl Mech Eng 186:311-338.",
+      "dois": [
+        "10.1016/s0045-7825(99)00389-8"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1016/S0045-7825(99)00389-8"
+      ],
+      "year": 2000,
+      "years": [
+        2000
+      ],
+      "authors": [
+        {
+          "family": "Deb",
+          "given": "K"
+        }
+      ],
+      "authorsText": "Deb K",
+      "etAl": false,
+      "title": "An efficient constraint handling method for genetic algorithms",
+      "venue": "Comput Methods Appl Mech Eng 186:311-338",
+      "pages": "311-338",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 13,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.02301.pdf",
+    "parsed": {
+      "raw": "4 Brenda S. Baker. Approximation algorithms for NP-complete problems on planar graphs. Journal of the ACM, 41(1):153-180, 1994. doi:10.1145/174644.174650.",
+      "clean": "Brenda S. Baker. Approximation algorithms for NP-complete problems on planar graphs. Journal of the ACM, 41(1):153-180, 1994.",
+      "label": "4",
+      "dois": [
+        "10.1145/174644.174650"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1994,
+      "years": [
+        1994
+      ],
+      "authors": [
+        {
+          "family": "Baker",
+          "given": "Brenda S."
+        }
+      ],
+      "authorsText": "Brenda S. Baker.",
+      "etAl": false,
+      "title": "Approximation algorithms for NP-complete problems on planar graphs",
+      "venue": "Journal of the ACM",
+      "volume": "41",
+      "issue": "1",
+      "pages": "153-180",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 4,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.02301.pdf",
+    "parsed": {
+      "raw": "14 David Cohen-Steiner, Herbert Edelsbrunner, John Harer, and Yuriy Mileyko. Lipschitz functions have Lp-stable persistence. Foundations of Computational Mathematics, 10(2):127- 139, 2010. doi:10.1007/s10208-010-9060-6.",
+      "clean": "David Cohen-Steiner, Herbert Edelsbrunner, John Harer, and Yuriy Mileyko. Lipschitz functions have Lp-stable persistence. Foundations of Computational Mathematics, 10(2):127- 139, 2010.",
+      "label": "14",
+      "dois": [
+        "10.1007/s10208-010-9060-6"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2010,
+      "years": [
+        2010
+      ],
+      "authors": [
+        {
+          "family": "Cohen-Steiner",
+          "given": "David"
+        },
+        {
+          "family": "Edelsbrunner",
+          "given": "Herbert"
+        },
+        {
+          "family": "Harer",
+          "given": "John"
+        },
+        {
+          "family": "Mileyko",
+          "given": "Yuriy"
+        }
+      ],
+      "authorsText": "David Cohen-Steiner, Herbert Edelsbrunner, John Harer, and Yuriy Mileyko.",
+      "etAl": false,
+      "title": "Lipschitz functions have Lp-stable persistence",
+      "venue": "Foundations of Computational Mathematics",
+      "volume": "10",
+      "issue": "2",
+      "pages": "127-139",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 14,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.02301.pdf",
+    "parsed": {
+      "raw": "44 Zhiping Zeng, Anthony K. H. Tung, Jianyong Wang, Jianhua Feng, and Lizhu Zhou. Comparing stars: on approximating graph edit distance. Proceedings of the VLDB Endowment, 2(1):25-36, 2009. doi:10.14778/1687627.1687631.",
+      "clean": "Zhiping Zeng, Anthony K. H. Tung, Jianyong Wang, Jianhua Feng, and Lizhu Zhou. Comparing stars: on approximating graph edit distance. Proceedings of the VLDB Endowment, 2(1):25-36, 2009.",
+      "label": "44",
+      "dois": [
+        "10.14778/1687627.1687631"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2009,
+      "years": [
+        2009
+      ],
+      "authors": [
+        {
+          "family": "Zeng",
+          "given": "Zhiping"
+        },
+        {
+          "family": "Tung",
+          "given": "Anthony K. H."
+        },
+        {
+          "family": "Wang",
+          "given": "Jianyong"
+        },
+        {
+          "family": "Feng",
+          "given": "Jianhua"
+        },
+        {
+          "family": "Zhou",
+          "given": "Lizhu"
+        }
+      ],
+      "authorsText": "Zhiping Zeng, Anthony K. H. Tung, Jianyong Wang, Jianhua Feng, and Lizhu Zhou.",
+      "etAl": false,
+      "title": "Comparing stars: on approximating graph edit distance",
+      "venue": "Proceedings of the VLDB Endowment",
+      "volume": "2",
+      "issue": "1",
+      "pages": "25-36",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 44,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.02301.pdf",
+    "parsed": {
+      "raw": "43 Jinbo Xu, Feng Jiao, and Bonnie Berger. A parameterized algorithm for protein structure alignment. Journal of Computational Biology, 14(5):564-577, 2007. Preliminary version in RECOMB 2006.",
+      "clean": "Jinbo Xu, Feng Jiao, and Bonnie Berger. A parameterized algorithm for protein structure alignment. Journal of Computational Biology, 14(5):564-577, 2007. Preliminary version in RECOMB 2006.",
+      "label": "43",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2006,
+      "years": [
+        2007,
+        2006
+      ],
+      "authors": [
+        {
+          "family": "Xu",
+          "given": "Jinbo"
+        },
+        {
+          "family": "Jiao",
+          "given": "Feng"
+        },
+        {
+          "family": "Berger",
+          "given": "Bonnie"
+        }
+      ],
+      "authorsText": "Jinbo Xu, Feng Jiao, and Bonnie Berger.",
+      "etAl": false,
+      "title": "A parameterized algorithm for protein structure alignment",
+      "venue": "Journal of Computational Biology",
+      "volume": "14",
+      "issue": "5",
+      "pages": "564-577",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 43,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.02301.pdf",
+    "parsed": {
+      "raw": "35 Sushovan Majhi and Carola Wenk. Distance measures for geometric graphs. Computational Geometry, 118:102056, 2024. arXiv:2209.12869. doi:10.1016/j.comgeo.2023.102056.",
+      "clean": "Sushovan Majhi and Carola Wenk. Distance measures for geometric graphs. Computational Geometry, 118:102056, 2024. arXiv.",
+      "label": "35",
+      "dois": [
+        "10.1016/j.comgeo.2023.102056"
+      ],
+      "arxivIds": [
+        "2209.12869"
+      ],
+      "urls": [],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Majhi",
+          "given": "Sushovan"
+        },
+        {
+          "family": "Wenk",
+          "given": "Carola"
+        }
+      ],
+      "authorsText": "Sushovan Majhi and Carola Wenk.",
+      "etAl": false,
+      "title": "Distance measures for geometric graphs",
+      "venue": "Computational Geometry",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 35,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.02448.pdf",
+    "parsed": {
+      "raw": "Devvrit Khatri, Lovish Madaan, Rishabh Tiwari, Rachit Bansal, Sai Surya Duvvuri, Manzil Zaheer, Inderjit S. Dhillon, David Brandfonbrener, and Rishabh Agarwal. The art of scaling reinforcement learning compute for LLMs. In The Fourteenth International Conference on Learning Representations, 2026. URL https://openreview.net/forum?id=FMjeC9M sws.",
+      "clean": "Devvrit Khatri, Lovish Madaan, Rishabh Tiwari, Rachit Bansal, Sai Surya Duvvuri, Manzil Zaheer, Inderjit S. Dhillon, David Brandfonbrener, and Rishabh Agarwal. The art of scaling reinforcement learning compute for LLMs. In The Fourteenth International Conference on Learning Representations, 2026. sws.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://openreview.net/forum?id=FMjeC9M"
+      ],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Khatri",
+          "given": "Devvrit"
+        },
+        {
+          "family": "Madaan",
+          "given": "Lovish"
+        },
+        {
+          "family": "Tiwari",
+          "given": "Rishabh"
+        },
+        {
+          "family": "Bansal",
+          "given": "Rachit"
+        },
+        {
+          "family": "Duvvuri",
+          "given": "Sai Surya"
+        },
+        {
+          "family": "Zaheer",
+          "given": "Manzil"
+        },
+        {
+          "family": "Dhillon",
+          "given": "Inderjit S."
+        },
+        {
+          "family": "Brandfonbrener",
+          "given": "David"
+        },
+        {
+          "family": "Agarwal",
+          "given": "Rishabh"
+        }
+      ],
+      "authorsText": "Devvrit Khatri, Lovish Madaan, Rishabh Tiwari, Rachit Bansal, Sai Surya Duvvuri, Manzil Zaheer, Inderjit S. Dhillon, David Brandfonbrener, and Rishabh Agarwal.",
+      "etAl": false,
+      "title": "The art of scaling reinforcement learning compute for LLMs",
+      "venue": "The Fourteenth International Conference on Learning Representations",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 13,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.02448.pdf",
+    "parsed": {
+      "raw": "Doina Precup, Richard S. Sutton, and Satinder Singh. Eligibility traces for off-policy policy evaluation. In Proceedings of the Seventeenth International Conference on Machine Learning (ICML), pp. 759-766, 2000.",
+      "clean": "Doina Precup, Richard S. Sutton, and Satinder Singh. Eligibility traces for off-policy policy evaluation. In Proceedings of the Seventeenth International Conference on Machine Learning (ICML), pp. 759-766, 2000.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2000,
+      "years": [
+        2000
+      ],
+      "authors": [
+        {
+          "family": "Precup",
+          "given": "Doina"
+        },
+        {
+          "family": "Sutton",
+          "given": "Richard S."
+        },
+        {
+          "family": "Singh",
+          "given": "Satinder"
+        }
+      ],
+      "authorsText": "Doina Precup, Richard S. Sutton, and Satinder Singh.",
+      "etAl": false,
+      "title": "Eligibility traces for off-policy policy evaluation",
+      "venue": "Proceedings of the Seventeenth International Conference on Machine Learning (ICML)",
+      "pages": "759-766",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 26,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.02448.pdf",
+    "parsed": {
+      "raw": "Guangming Sheng, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng, Haibin Lin, and Chuan Wu. HybridFlow: A flexible and efficient RLHF framework. arXiv preprint arXiv:2409.19256, 2024. URL https://arxiv.or g/abs/2409.19256.",
+      "clean": "Guangming Sheng, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng, Haibin Lin, and Chuan Wu. HybridFlow: A flexible and efficient RLHF framework. arXiv. , 2024. g/abs/2409.19256.",
+      "dois": [],
+      "arxivIds": [
+        "2409.19256"
+      ],
+      "urls": [
+        "https://arxiv.or"
+      ],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Sheng",
+          "given": "Guangming"
+        },
+        {
+          "family": "Zhang",
+          "given": "Chi"
+        },
+        {
+          "family": "Ye",
+          "given": "Zilingfeng"
+        },
+        {
+          "family": "Wu",
+          "given": "Xibin"
+        },
+        {
+          "family": "Zhang",
+          "given": "Wang"
+        },
+        {
+          "family": "Zhang",
+          "given": "Ru"
+        },
+        {
+          "family": "Peng",
+          "given": "Yanghua"
+        },
+        {
+          "family": "Lin",
+          "given": "Haibin"
+        },
+        {
+          "family": "Wu",
+          "given": "Chuan"
+        }
+      ],
+      "authorsText": "Guangming Sheng, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng, Haibin Lin, and Chuan Wu.",
+      "etAl": false,
+      "title": "HybridFlow: A flexible and efficient RLHF framework",
+      "venue": "arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 35,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.02448.pdf",
+    "parsed": {
+      "raw": "Martin Marek and Max Ryabinin. Score centering stabilizes off-policy reinforcement learning. arXiv preprint arXiv:2609.20807, 2026. URL https://arxiv.org/abs/2609.20 807.",
+      "clean": "Martin Marek and Max Ryabinin. Score centering stabilizes off-policy reinforcement learning. arXiv. , 2026. 807.",
+      "dois": [],
+      "arxivIds": [
+        "2609.20807"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2609.20"
+      ],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Marek",
+          "given": "Martin"
+        },
+        {
+          "family": "Ryabinin",
+          "given": "Max"
+        }
+      ],
+      "authorsText": "Martin Marek and Max Ryabinin.",
+      "etAl": false,
+      "title": "Score centering stabilizes off-policy reinforcement learning",
+      "venue": "arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 20,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.02448.pdf",
+    "parsed": {
+      "raw": "Penghui Qi, Xiangxin Zhou, Zichen Liu, Tianyu Pang, Chao Du, Min Lin, and Wee Sun Lee. Rethinking the trust region in LLM reinforcement learning. arXiv preprint arXiv:2602.04879, 2026. URL https://arxiv.org/abs/2602.04879.",
+      "clean": "Penghui Qi, Xiangxin Zhou, Zichen Liu, Tianyu Pang, Chao Du, Min Lin, and Wee Sun Lee. Rethinking the trust region in LLM reinforcement learning. arXiv. , 2026.",
+      "dois": [],
+      "arxivIds": [
+        "2602.04879"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2602.04879"
+      ],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Qi",
+          "given": "Penghui"
+        },
+        {
+          "family": "Zhou",
+          "given": "Xiangxin"
+        },
+        {
+          "family": "Liu",
+          "given": "Zichen"
+        },
+        {
+          "family": "Pang",
+          "given": "Tianyu"
+        },
+        {
+          "family": "Du",
+          "given": "Chao"
+        },
+        {
+          "family": "Lin",
+          "given": "Min"
+        },
+        {
+          "family": "Lee",
+          "given": "Wee Sun"
+        }
+      ],
+      "authorsText": "Penghui Qi, Xiangxin Zhou, Zichen Liu, Tianyu Pang, Chao Du, Min Lin, and Wee Sun Lee.",
+      "etAl": false,
+      "title": "Rethinking the trust region in LLM reinforcement learning",
+      "venue": "arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 29,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.02343.pdf",
+    "parsed": {
+      "raw": "[10] C. Faber. “Algorithms for computing intersection numbers on moduli spaces of curves, with an application to the class of the locus of Jacobians”. New trends in algebraic geometry (Warwick, 1996). Vol. 264. London Math. Soc. Lecture Note Ser. Cambridge Univ. Press, Cambridge, 1999.",
+      "clean": "C. Faber. “Algorithms for computing intersection numbers on moduli spaces of curves, with an application to the class of the locus of Jacobians”. New trends in algebraic geometry (Warwick, 1996). Vol. 264. London Math. Soc. Lecture Note Ser. Cambridge Univ. Press, Cambridge, 1999.",
+      "label": "10",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1999,
+      "years": [
+        1996,
+        1999
+      ],
+      "authors": [
+        {
+          "family": "Faber",
+          "given": "C."
+        }
+      ],
+      "authorsText": "C. Faber",
+      "etAl": false,
+      "title": "Algorithms for computing intersection numbers on moduli spaces of curves, with an application to the class of the locus of Jacobians",
+      "venue": "New trends in algebraic geometry (Warwick",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 10,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.02343.pdf",
+    "parsed": {
+      "raw": "[2] S. Boucksom, C. Favre, and M. Jonsson. Differentiability of volumes of divisors and a problem of Teissier. J. Algebraic Geom. 18(2) 2009.",
+      "clean": "S. Boucksom, C. Favre, and M. Jonsson. Differentiability of volumes of divisors and a problem of Teissier. J. Algebraic Geom. 18(2) 2009.",
+      "label": "2",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2009,
+      "years": [
+        2009
+      ],
+      "authors": [
+        {
+          "family": "Boucksom",
+          "given": "S."
+        },
+        {
+          "family": "Favre",
+          "given": "C."
+        },
+        {
+          "family": "Jonsson",
+          "given": "M."
+        }
+      ],
+      "authorsText": "S. Boucksom, C. Favre, and M. Jonsson.",
+      "etAl": false,
+      "title": "Differentiability of volumes of divisors and a problem of Teissier",
+      "venue": "J. Algebraic Geom",
+      "volume": "18",
+      "issue": "2",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 2,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.02343.pdf",
+    "parsed": {
+      "raw": "[13] E. Freitag. Siegelsche Modulfunktionen. Vol. 254. Grundlehren der mathematischen Wissenschaften [Fundamental Principles of Mathematical Sciences]. Springer-Verlag, Berlin, 1983.",
+      "clean": "E. Freitag. Siegelsche Modulfunktionen. Vol. 254. Grundlehren der mathematischen Wissenschaften [Fundamental Principles of Mathematical Sciences]. Springer-Verlag, Berlin, 1983.",
+      "label": "13",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1983,
+      "years": [
+        1983
+      ],
+      "authors": [
+        {
+          "family": "Freitag",
+          "given": "E."
+        }
+      ],
+      "authorsText": "E. Freitag.",
+      "etAl": false,
+      "title": "Siegelsche Modulfunktionen",
+      "venue": "Vol. 254. Grundlehren der mathematischen Wissenschaften [Fundamental Principles of Mathematical Sciences]. Springer-Verlag, Berlin",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 13,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.02343.pdf",
+    "parsed": {
+      "raw": "[18] M. Mirzakhani. Growth of Weil-Petersson volumes and random hyperbolic surfaces of large genus. J. Differential Geom. 94(2) 2013.",
+      "clean": "M. Mirzakhani. Growth of Weil-Petersson volumes and random hyperbolic surfaces of large genus. J. Differential Geom. 94(2) 2013.",
+      "label": "18",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Mirzakhani",
+          "given": "M."
+        }
+      ],
+      "authorsText": "M. Mirzakhani.",
+      "etAl": false,
+      "title": "Growth of Weil-Petersson volumes and random hyperbolic surfaces of large genus",
+      "venue": "J. Differential Geom",
+      "volume": "94",
+      "issue": "2",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 18,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.02343.pdf",
+    "parsed": {
+      "raw": "[16] J. Harris and I. Morrison. Slopes of effective divisors on the moduli space of stable curves. Invent. Math. 99(2) 1990.",
+      "clean": "J. Harris and I. Morrison. Slopes of effective divisors on the moduli space of stable curves. Invent. Math. 99(2) 1990.",
+      "label": "16",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1990,
+      "years": [
+        1990
+      ],
+      "authors": [
+        {
+          "family": "Harris",
+          "given": "J."
+        },
+        {
+          "family": "Morrison",
+          "given": "I."
+        }
+      ],
+      "authorsText": "J. Harris and I. Morrison.",
+      "etAl": false,
+      "title": "Slopes of effective divisors on the moduli space of stable curves",
+      "venue": "Invent. Math",
+      "volume": "99",
+      "issue": "2",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 16,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.00396.pdf",
+    "parsed": {
+      "raw": "[MT98] Katsuhiko Matsuzaki and Masahiko Taniguchi. Hyperbolic manifolds and Kleinian groups. Oxford Mathematical Monographs. The Clarendon Press, Oxford University Press, New York, 1998. Oxford Science Publications.",
+      "clean": "Katsuhiko Matsuzaki and Masahiko Taniguchi. Hyperbolic manifolds and Kleinian groups. Oxford Mathematical Monographs. The Clarendon Press, Oxford University Press, New York, 1998. Oxford Science Publications.",
+      "label": "MT98",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1998,
+      "years": [
+        1998
+      ],
+      "authors": [
+        {
+          "family": "Matsuzaki",
+          "given": "Katsuhiko"
+        },
+        {
+          "family": "Taniguchi",
+          "given": "Masahiko"
+        }
+      ],
+      "authorsText": "Katsuhiko Matsuzaki and Masahiko Taniguchi.",
+      "etAl": false,
+      "title": "Hyperbolic manifolds and Kleinian groups",
+      "venue": "Oxford Mathematical Monographs. The Clarendon Press, Oxford University Press, New York",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 41,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.00396.pdf",
+    "parsed": {
+      "raw": "[KS95] Linda Keen and Caroline Series. Continuity of convex hull boundaries. Pacific J. Math., 168(1):183-206, 1995.",
+      "clean": "Linda Keen and Caroline Series. Continuity of convex hull boundaries. Pacific J. Math., 168(1):183-206, 1995.",
+      "label": "KS95",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1995,
+      "years": [
+        1995
+      ],
+      "authors": [
+        {
+          "family": "Keen",
+          "given": "Linda"
+        },
+        {
+          "family": "Series",
+          "given": "Caroline"
+        }
+      ],
+      "authorsText": "Linda Keen and Caroline Series.",
+      "etAl": false,
+      "title": "Continuity of convex hull boundaries",
+      "venue": "Pacific J. Math",
+      "volume": "168",
+      "issue": "1",
+      "pages": "183-206",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 24,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.00396.pdf",
+    "parsed": {
+      "raw": "[BC17] Martin Bridgeman and Richard D. Canary. Renormalized volume and the volume of the convex core. Ann. Inst. Fourier (Grenoble), 67(5):2083-2098, 2017.",
+      "clean": "Martin Bridgeman and Richard D. Canary. Renormalized volume and the volume of the convex core. Ann. Inst. Fourier (Grenoble), 67(5):2083-2098, 2017.",
+      "label": "BC17",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2017,
+      "years": [
+        2017
+      ],
+      "authors": [
+        {
+          "family": "Bridgeman",
+          "given": "Martin"
+        },
+        {
+          "family": "Canary",
+          "given": "Richard D."
+        }
+      ],
+      "authorsText": "Martin Bridgeman and Richard D. Canary.",
+      "etAl": false,
+      "title": "Renormalized volume and the volume of the convex core",
+      "venue": "Ann. Inst. Fourier (Grenoble)",
+      "volume": "67",
+      "issue": "5",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 2,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.00396.pdf",
+    "parsed": {
+      "raw": "[PSS26] Roman Prosanov, Jean-Marc Schlenker, and Graham Andrew Smith. On (2, 1)dimensional anti-de sitter spacetimes with convex boundary. arXiv preprint arXiv:2610.05506, 2026.",
+      "clean": "Roman Prosanov, Jean-Marc Schlenker, and Graham Andrew Smith. On (2, 1)dimensional anti-de sitter spacetimes with convex boundary. arXiv. , 2026.",
+      "label": "PSS26",
+      "dois": [],
+      "arxivIds": [
+        "2610.05506"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Prosanov",
+          "given": "Roman"
+        }
+      ],
+      "authorsText": "Roman Prosanov",
+      "etAl": false,
+      "title": "Jean-Marc Schlenker, and Graham Andrew Smith. On (2",
+      "venue": "1)dimensional anti-de sitter spacetimes with convex boundary. arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 44,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.00396.pdf",
+    "parsed": {
+      "raw": "[DS24] Bruno Dular and Jean-Marc Schlenker. Convex co-compact hyperbolic manifolds are determined by their pleating lamination, 2024. To appear, Annals of Mathematics. arXiv:2403.10090.",
+      "clean": "Bruno Dular and Jean-Marc Schlenker. Convex co-compact hyperbolic manifolds are determined by their pleating lamination, 2024. To appear, Annals of Mathematics. arXiv.",
+      "label": "DS24",
+      "dois": [],
+      "arxivIds": [
+        "2403.10090"
+      ],
+      "urls": [],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Dular",
+          "given": "Bruno"
+        },
+        {
+          "family": "Schlenker",
+          "given": "Jean-Marc"
+        }
+      ],
+      "authorsText": "Bruno Dular and Jean-Marc Schlenker.",
+      "etAl": false,
+      "title": "Convex co-compact hyperbolic manifolds are determined by their pleating lamination",
+      "venue": "To appear, Annals of Mathematics. arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 13,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.39385.pdf",
+    "parsed": {
+      "raw": "[66] Y. Nagaoka, Theory of Anderson localization: A historical survey, Prog. Theor. Phys. Suppl. 84, 1 (1985).",
+      "clean": "Y. Nagaoka, Theory of Anderson localization: A historical survey, Prog. Theor. Phys. Suppl. 84, 1 (1985).",
+      "label": "66",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1985,
+      "years": [
+        1985
+      ],
+      "authors": [
+        {
+          "family": "Nagaoka",
+          "given": "Y."
+        }
+      ],
+      "authorsText": "Y. Nagaoka",
+      "etAl": false,
+      "title": "Theory of Anderson localization: A historical survey",
+      "venue": "Prog. Theor. Phys. Suppl. 84",
+      "volume": "1",
+      "issue": "1985",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 65,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.39385.pdf",
+    "parsed": {
+      "raw": "[46] D. J. Thouless, Electrons in disordered systems and the theory of localization, Phys. Rep. 13, 93 (1974).",
+      "clean": "D. J. Thouless, Electrons in disordered systems and the theory of localization, Phys. Rep. 13, 93 (1974).",
+      "label": "46",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1974,
+      "years": [
+        1974
+      ],
+      "authors": [
+        {
+          "family": "Thouless",
+          "given": "D. J."
+        }
+      ],
+      "authorsText": "D. J. Thouless",
+      "etAl": false,
+      "title": "Electrons in disordered systems and the theory of localization",
+      "venue": "Phys. Rep. 13",
+      "volume": "93",
+      "issue": "1974",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 45,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.39385.pdf",
+    "parsed": {
+      "raw": "[67] J. H. Bardarson, J. Tworzydlo, P. W. Brouwer, and C. W. J. Beenakker, One-parameter scaling at the Dirac point in graphene, Phys. Rev. Lett. 99, 106801 (2007).",
+      "clean": "J. H. Bardarson, J. Tworzydlo, P. W. Brouwer, and C. W. J. Beenakker, One-parameter scaling at the Dirac point in graphene, Phys. Rev. Lett. 99, 106801 (2007).",
+      "label": "67",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2007,
+      "years": [
+        2007
+      ],
+      "authors": [
+        {
+          "family": "Bardarson",
+          "given": "J. H."
+        },
+        {
+          "family": "Tworzydlo",
+          "given": "J."
+        },
+        {
+          "family": "Brouwer",
+          "given": "P. W."
+        },
+        {
+          "family": "Beenakker",
+          "given": "C. W. J."
+        }
+      ],
+      "authorsText": "J. H. Bardarson, J. Tworzydlo, P. W. Brouwer, and C. W. J. Beenakker",
+      "etAl": false,
+      "title": "One-parameter scaling at the Dirac point in graphene",
+      "venue": "Phys. Rev. Lett. 99",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 66,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.39385.pdf",
+    "parsed": {
+      "raw": "[41] G. Semeghini, M. Landini, P. Castilho, S. Roy, G. Spagnolli, A. Trenkwalder, M. Fattori, M. Inguscio, and G. Modugno, Measurement of the mobility edge for 3D Anderson localization, Nat. Phys. 11, 554 (2015).",
+      "clean": "G. Semeghini, M. Landini, P. Castilho, S. Roy, G. Spagnolli, A. Trenkwalder, M. Fattori, M. Inguscio, and G. Modugno, Measurement of the mobility edge for 3D Anderson localization, Nat. Phys. 11, 554 (2015).",
+      "label": "41",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2015,
+      "years": [
+        2015
+      ],
+      "authors": [
+        {
+          "family": "Semeghini",
+          "given": "G."
+        },
+        {
+          "family": "Landini",
+          "given": "M."
+        },
+        {
+          "family": "Castilho",
+          "given": "P."
+        },
+        {
+          "family": "Roy",
+          "given": "S."
+        },
+        {
+          "family": "Spagnolli",
+          "given": "G."
+        },
+        {
+          "family": "Trenkwalder",
+          "given": "A."
+        },
+        {
+          "family": "Fattori",
+          "given": "M."
+        },
+        {
+          "family": "Inguscio",
+          "given": "M."
+        },
+        {
+          "family": "Modugno",
+          "given": "G."
+        }
+      ],
+      "authorsText": "G. Semeghini, M. Landini, P. Castilho, S. Roy, G. Spagnolli, A. Trenkwalder, M. Fattori, M. Inguscio, and G. Modugno",
+      "etAl": false,
+      "title": "Measurement of the mobility edge for 3D Anderson localization",
+      "venue": "Nat. Phys. 11",
+      "volume": "554",
+      "issue": "2015",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 40,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2611.39385.pdf",
+    "parsed": {
+      "raw": "[57] T.-H. Leung, M. N. Schwarz, S.-W. Chang, C. D. Brown, G. Unnikrishnan, and D. Stamper-Kurn, Interactionenhanced group velocity of bosons in the flat band of an optical Kagome lattice, Phys. Rev. Lett. 125, 133001 (2020).",
+      "clean": "T.-H. Leung, M. N. Schwarz, S.-W. Chang, C. D. Brown, G. Unnikrishnan, and D. Stamper-Kurn, Interactionenhanced group velocity of bosons in the flat band of an optical Kagome lattice, Phys. Rev. Lett. 125, 133001 (2020).",
+      "label": "57",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Leung",
+          "given": "T.-H."
+        },
+        {
+          "family": "Schwarz",
+          "given": "M. N."
+        },
+        {
+          "family": "Chang",
+          "given": "S.-W."
+        },
+        {
+          "family": "Brown",
+          "given": "C. D."
+        },
+        {
+          "family": "Unnikrishnan",
+          "given": "G."
+        },
+        {
+          "family": "Stamper-Kurn",
+          "given": "D."
+        }
+      ],
+      "authorsText": "T.-H. Leung, M. N. Schwarz, S.-W. Chang, C. D. Brown, G. Unnikrishnan, and D. Stamper-Kurn",
+      "etAl": false,
+      "title": "Interactionenhanced group velocity of bosons in the flat band of an optical Kagome lattice",
+      "venue": "Phys. Rev. Lett. 125",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 56,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.34998.pdf",
+    "parsed": {
+      "raw": "Gander, M. J.: 50 Years of Time Parallel Time Integration, in: Multiple Shooting and Time Domain Decomposition Methods, edited by Carraro, T., Geiger, M., Körkel, S., and Rannacher, R., Contributions in Mathematical and Computational Sciences, pp. 69- 113, Springer International Publishing, Cham, ISBN 978-3-319- 23321-5, https://doi.org/10.1007/978-3-319-23321-5_3, 2015.",
+      "clean": "Gander, M. J.: 50 Years of Time Parallel Time Integration, in: Multiple Shooting and Time Domain Decomposition Methods, edited by Carraro, T., Geiger, M., Körkel, S., and Rannacher, R., Contributions in Mathematical and Computational Sciences, pp. 69- 113, Springer International Publishing, Cham, ISBN 978-3-319- 23321-5, 2015.",
+      "dois": [
+        "10.1007/978-3-319-23321-5_3"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1007/978-3-319-23321-5_3"
+      ],
+      "year": 2015,
+      "years": [
+        2015
+      ],
+      "authors": [
+        {
+          "family": "Gander",
+          "given": "M. J"
+        }
+      ],
+      "authorsText": "Gander, M. J.",
+      "etAl": false,
+      "title": "50 Years of Time Parallel Time Integration, in: Multiple Shooting and Time Domain Decomposition Methods, edited by Carraro, T., Geiger, M., Körkel, S., and Rannacher, R., Contributions in Mathematical and Computational Sciences, pp. 69- 113, Springer International Publishing, Cham, ISBN 978-3-319- 23321-5",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 22,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.34998.pdf",
+    "parsed": {
+      "raw": "Ghelichkhan, S., Gibson, A., Davies, D. R., Kramer, S. C., and Ham, D. A.: Automatic adjoint-based inversion schemes for geodynamics: reconstructing the evolution of Earth’s mantle in space and time, Geoscientific Model Development, 17, 5057-5086, https://doi.org/10.5194/gmd-17-5057-2024, 2024.",
+      "clean": "Ghelichkhan, S., Gibson, A., Davies, D. R., Kramer, S. C., and Ham, D. A.: Automatic adjoint-based inversion schemes for geodynamics: reconstructing the evolution of Earth’s mantle in space and time, Geoscientific Model Development, 17, 5057-5086, 2024.",
+      "dois": [
+        "10.5194/gmd-17-5057-2024"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.5194/gmd-17-5057-2024"
+      ],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Ghelichkhan",
+          "given": "S."
+        },
+        {
+          "family": "Gibson",
+          "given": "A."
+        },
+        {
+          "family": "Davies",
+          "given": "D. R."
+        },
+        {
+          "family": "Kramer",
+          "given": "S. C."
+        },
+        {
+          "family": "Ham",
+          "given": "D. A"
+        }
+      ],
+      "authorsText": "Ghelichkhan, S., Gibson, A., Davies, D. R., Kramer, S. C., and Ham, D. A.",
+      "etAl": false,
+      "title": "Automatic adjoint-based inversion schemes for geodynamics: reconstructing the evolution of Earth’s mantle in space and time, Geoscientific Model Development, 17, 5057-5086",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 23,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.34998.pdf",
+    "parsed": {
+      "raw": "Rathgeber, F., Markall, G. R., Mitchell, L., Loriant, N., Ham, D. A., Bertolli, C., and Kelly, P. H.: PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes, in: 2012 SC Companion: High Performance Computing, Networking Storage and Analysis, p. 1116-1123, IEEE, Salt Lake City, UT, USA, ISBN 978-1-4673-6218-4, https://doi.org/10.1109/SC.Companion.2012.134, 2012.",
+      "clean": "Rathgeber, F., Markall, G. R., Mitchell, L., Loriant, N., Ham, D. A., Bertolli, C., and Kelly, P. H.: PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes, in: 2012 SC Companion: High Performance Computing, Networking Storage and Analysis, p. 1116-1123, IEEE, Salt Lake City, UT, USA, ISBN 978-1-4673-6218-4, 2012.",
+      "dois": [
+        "10.1109/sc.companion.2012.134"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1109/SC.Companion.2012.134"
+      ],
+      "year": 2012,
+      "years": [
+        2012,
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Rathgeber",
+          "given": "F."
+        },
+        {
+          "family": "Markall",
+          "given": "G. R."
+        },
+        {
+          "family": "Mitchell",
+          "given": "L."
+        },
+        {
+          "family": "Loriant",
+          "given": "N."
+        },
+        {
+          "family": "Ham",
+          "given": "D. A."
+        },
+        {
+          "family": "Bertolli",
+          "given": "C."
+        },
+        {
+          "family": "Kelly",
+          "given": "P. H"
+        }
+      ],
+      "authorsText": "Rathgeber, F., Markall, G. R., Mitchell, L., Loriant, N., Ham, D. A., Bertolli, C., and Kelly, P. H.",
+      "etAl": false,
+      "title": "PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes, in: 2012 SC Companion: High Performance Computing, Networking Storage and Analysis, p. 1116-1123, IEEE, Salt Lake City, UT, USA, ISBN 978-1-4673-6218-4",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 40,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.34998.pdf",
+    "parsed": {
+      "raw": "Weaver, A. T. and Mirouze, I.: On the Diffusion Equation and Its Application to Isotropic and Anisotropic Correlation Modelling in Variational Assimilation: Isotropic and Anisotropic Correlation Modelling with a Diffusion Equation, Quarterly Journal of the Royal Meteorological Society, 139, 242-260, https://doi.org/10.1002/qj.1955, 2013.",
+      "clean": "Weaver, A. T. and Mirouze, I.: On the Diffusion Equation and Its Application to Isotropic and Anisotropic Correlation Modelling in Variational Assimilation: Isotropic and Anisotropic Correlation Modelling with a Diffusion Equation, Quarterly Journal of the Royal Meteorological Society, 139, 242-260, 2013.",
+      "dois": [
+        "10.1002/qj.1955"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1002/qj.1955"
+      ],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Weaver",
+          "given": "A. T."
+        },
+        {
+          "family": "Mirouze",
+          "given": "I"
+        }
+      ],
+      "authorsText": "Weaver, A. T. and Mirouze, I.",
+      "etAl": false,
+      "title": "On the Diffusion Equation and Its Application to Isotropic and Anisotropic Correlation Modelling in Variational Assimilation: Isotropic and Anisotropic Correlation Modelling with a Diffusion Equation, Quarterly Journal of the Royal Meteorological Society, 139, 242-260",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 49,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2611.34998.pdf",
+    "parsed": {
+      "raw": "Asch, M., Bocquet, M., and Nodet, M.: Data Assimilation, Fundamentals of Algorithms, Society for Industrial and Applied Mathematics, ISBN 978-1-61197-453-9, https://doi.org/10.1137/1.9781611974546, 2016.",
+      "clean": "Asch, M., Bocquet, M., and Nodet, M.: Data Assimilation, Fundamentals of Algorithms, Society for Industrial and Applied Mathematics, ISBN 978-1-61197-453-9, 2016.",
+      "dois": [
+        "10.1137/1.9781611974546"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1137/1.9781611974546"
+      ],
+      "year": 2016,
+      "years": [
+        2016
+      ],
+      "authors": [
+        {
+          "family": "Asch",
+          "given": "M."
+        },
+        {
+          "family": "Bocquet",
+          "given": "M."
+        },
+        {
+          "family": "Nodet",
+          "given": "M"
+        }
+      ],
+      "authorsText": "Asch, M., Bocquet, M., and Nodet, M.",
+      "etAl": false,
+      "title": "Data Assimilation, Fundamentals of Algorithms, Society for Industrial and Applied Mathematics, ISBN 978-1-61197-453-9",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 2,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41464.pdf",
+    "parsed": {
+      "raw": "[33] C. Smaragdakis, Learning geometric-aware quadrature rules for functional minimization, Numerical AlgorithmsPublished online 14 February 2026 (2026). doi:10.1007/s11075-026-02331-w. URL https://doi.org/10.1007/s11075-026-02331-w",
+      "clean": "C. Smaragdakis, Learning geometric-aware quadrature rules for functional minimization, Numerical AlgorithmsPublished online 14 February 2026 (2026).",
+      "label": "33",
+      "dois": [
+        "10.1007/s11075-026-02331-w"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1007/s11075-026-02331-w"
+      ],
+      "year": 2026,
+      "years": [
+        2026,
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Smaragdakis",
+          "given": "C."
+        }
+      ],
+      "authorsText": "C. Smaragdakis",
+      "etAl": false,
+      "title": "Learning geometric-aware quadrature rules for functional minimization",
+      "venue": "Numerical AlgorithmsPublished online 14 February",
+      "volume": "2026",
+      "issue": "2026",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 33,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41464.pdf",
+    "parsed": {
+      "raw": "[36] Z. Zong, X. Li, M. Li, M. M. Chiaramonte, W. Matusik, E. Grinspun, K. Carlberg, C. Jiang, P. Y. Chen, Neural stress fields for reduced-order elastoplasticity and fracture, in: SIGGRAPH Asia 2023 Conference Papers, 2023, pp. 1-11.",
+      "clean": "Z. Zong, X. Li, M. Li, M. M. Chiaramonte, W. Matusik, E. Grinspun, K. Carlberg, C. Jiang, P. Y. Chen, Neural stress fields for reduced-order elastoplasticity and fracture, in: SIGGRAPH Asia 2023 Conference Papers, 2023, pp. 1-11.",
+      "label": "36",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2023,
+      "years": [
+        2023,
+        2023
+      ],
+      "authors": [
+        {
+          "family": "Zong",
+          "given": "Z."
+        },
+        {
+          "family": "Li",
+          "given": "X."
+        },
+        {
+          "family": "Li",
+          "given": "M."
+        },
+        {
+          "family": "Chiaramonte",
+          "given": "M. M."
+        },
+        {
+          "family": "Matusik",
+          "given": "W."
+        },
+        {
+          "family": "Grinspun",
+          "given": "E."
+        },
+        {
+          "family": "Carlberg",
+          "given": "K."
+        },
+        {
+          "family": "Jiang",
+          "given": "C."
+        },
+        {
+          "family": "Chen",
+          "given": "P. Y."
+        }
+      ],
+      "authorsText": "Z. Zong, X. Li, M. Li, M. M. Chiaramonte, W. Matusik, E. Grinspun, K. Carlberg, C. Jiang, P. Y. Chen",
+      "etAl": false,
+      "title": "Neural stress fields for reduced-order elastoplasticity and fracture",
+      "venue": "SIGGRAPH Asia 2023 Conference Papers",
+      "pages": "1-11",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 36,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41464.pdf",
+    "parsed": {
+      "raw": "[3] Y. Jiang, M. Li, C. Jiang, F. Alonso-Marroquin, A hybrid materialpoint spheropolygon-element method for solid and granular material interaction, International Journal for Numerical Methods in Engineering 121 (14) (2020) 3021-3047. doi:10.1002/nme.6345. URL https://doi.org/10.1002/nme.6345",
+      "clean": "Y. Jiang, M. Li, C. Jiang, F. Alonso-Marroquin, A hybrid materialpoint spheropolygon-element method for solid and granular material interaction, International Journal for Numerical Methods in Engineering 121 (14) (2020) 3021-3047.",
+      "label": "3",
+      "dois": [
+        "10.1002/nme.6345"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1002/nme.6345"
+      ],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Jiang",
+          "given": "Y."
+        },
+        {
+          "family": "Li",
+          "given": "M."
+        },
+        {
+          "family": "Jiang",
+          "given": "C."
+        },
+        {
+          "family": "Alonso-Marroquin",
+          "given": "F."
+        }
+      ],
+      "authorsText": "Y. Jiang, M. Li, C. Jiang, F. Alonso-Marroquin",
+      "etAl": false,
+      "title": "A hybrid materialpoint spheropolygon-element method for solid and granular material interaction",
+      "venue": "International Journal for Numerical Methods in Engineering",
+      "volume": "121",
+      "issue": "14",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 3,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41464.pdf",
+    "parsed": {
+      "raw": "[9] S. G. Bardenhagen, E. M. Kober, The generalized interpolation material point method, Computer Modeling in Engineering and Sciences 5 (2004) 477-496. doi:10.3970/cmes.2004.005.477.",
+      "clean": "S. G. Bardenhagen, E. M. Kober, The generalized interpolation material point method, Computer Modeling in Engineering and Sciences 5 (2004) 477-496.",
+      "label": "9",
+      "dois": [
+        "10.3970/cmes.2004.005.477"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2004,
+      "years": [
+        2004
+      ],
+      "authors": [
+        {
+          "family": "Bardenhagen",
+          "given": "S. G."
+        },
+        {
+          "family": "Kober",
+          "given": "E. M."
+        }
+      ],
+      "authorsText": "S. G. Bardenhagen, E. M. Kober",
+      "etAl": false,
+      "title": "The generalized interpolation material point method",
+      "venue": "Computer Modeling in Engineering and Sciences",
+      "volume": "5",
+      "issue": "2004",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 9,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2611.41464.pdf",
+    "parsed": {
+      "raw": "[13] Z. Sun, Y. Gan, J. Tao, Z. Huang, X. Zhou, An improved quadrature scheme in B-spline material point method for large-deformation problem analysis, Engineering Analysis with Boundary Elements 138 (2022) 301- 318. doi:10.1016/j.enganabound.2022.03.004. URL https://doi.org/10.1016/j.enganabound.2022.03.004",
+      "clean": "Z. Sun, Y. Gan, J. Tao, Z. Huang, X. Zhou, An improved quadrature scheme in B-spline material point method for large-deformation problem analysis, Engineering Analysis with Boundary Elements 138 (2022) 301- 318.",
+      "label": "13",
+      "dois": [
+        "10.1016/j.enganabound.2022.03.004"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1016/j.enganabound.2022.03.004"
+      ],
+      "year": 2022,
+      "years": [
+        2022
+      ],
+      "authors": [
+        {
+          "family": "Sun",
+          "given": "Z."
+        },
+        {
+          "family": "Gan",
+          "given": "Y."
+        },
+        {
+          "family": "Tao",
+          "given": "J."
+        },
+        {
+          "family": "Huang",
+          "given": "Z."
+        },
+        {
+          "family": "Zhou",
+          "given": "X."
+        }
+      ],
+      "authorsText": "Z. Sun, Y. Gan, J. Tao, Z. Huang, X. Zhou",
+      "etAl": false,
+      "title": "An improved quadrature scheme in B-spline material point method for large-deformation problem analysis",
+      "venue": "Engineering Analysis with Boundary Elements",
+      "volume": "138",
+      "issue": "2022",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 13,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.CO_2612.02202.pdf",
+    "parsed": {
+      "raw": "[24] F. N. Chamings, A. Avgoustidis, E. J. Copeland, A. M. Green, and A. Pourtsidou, Understanding the suppression of structure formation from dark matter-dark energy momentum coupling, Phys. Rev. D 101 (2020), no. 4 043531, [arXiv:1912.09858].",
+      "clean": "F. N. Chamings, A. Avgoustidis, E. J. Copeland, A. M. Green, and A. Pourtsidou, Understanding the suppression of structure formation from dark matter-dark energy momentum coupling, Phys. Rev. D 101 (2020), no. 4 043531, [. arXiv. ].",
+      "label": "24",
+      "dois": [],
+      "arxivIds": [
+        "1912.09858"
+      ],
+      "urls": [],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Chamings",
+          "given": "F. N."
+        },
+        {
+          "family": "Avgoustidis",
+          "given": "A."
+        },
+        {
+          "family": "Copeland",
+          "given": "E. J."
+        },
+        {
+          "family": "Green",
+          "given": "A. M."
+        },
+        {
+          "family": "Pourtsidou",
+          "given": "A."
+        }
+      ],
+      "authorsText": "F. N. Chamings, A. Avgoustidis, E. J. Copeland, A. M. Green, and A. Pourtsidou",
+      "etAl": false,
+      "title": "Understanding the suppression of structure formation from dark matter-dark energy momentum coupling",
+      "venue": "Phys. Rev. D",
+      "volume": "101",
+      "issue": "2020",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 24,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.CO_2612.02202.pdf",
+    "parsed": {
+      "raw": "[21] A. Pourtsidou, C. Skordis, and E. J. Copeland, Models of dark matter coupled to dark energy, Phys. Rev. D 88 (2013), no. 8 083505, [arXiv:1307.0458].",
+      "clean": "A. Pourtsidou, C. Skordis, and E. J. Copeland, Models of dark matter coupled to dark energy, Phys. Rev. D 88 (2013), no. 8 083505, [. arXiv. ].",
+      "label": "21",
+      "dois": [],
+      "arxivIds": [
+        "1307.0458"
+      ],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Pourtsidou",
+          "given": "A."
+        },
+        {
+          "family": "Skordis",
+          "given": "C."
+        },
+        {
+          "family": "Copeland",
+          "given": "E. J."
+        }
+      ],
+      "authorsText": "A. Pourtsidou, C. Skordis, and E. J. Copeland",
+      "etAl": false,
+      "title": "Models of dark matter coupled to dark energy",
+      "venue": "Phys. Rev. D",
+      "volume": "88",
+      "issue": "2013",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 21,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.CO_2612.02202.pdf",
+    "parsed": {
+      "raw": "[5] W. Yang, S. Zhang, D. Barbosa, M. A. Alvarez, S. Pan, and L. Graef, Do DESI-DR2 BAO data imply a coupling of dark matter and dark energy?, Phys. Rev. D 114 (2026), no. 6 063549, [arXiv:2609.05660].",
+      "clean": "W. Yang, S. Zhang, D. Barbosa, M. A. Alvarez, S. Pan, and L. Graef, Do DESI-DR2 BAO data imply a coupling of dark matter and dark energy?, Phys. Rev. D 114 (2026), no. 6 063549, [. arXiv. ].",
+      "label": "5",
+      "dois": [],
+      "arxivIds": [
+        "2609.05660"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Yang",
+          "given": "W."
+        },
+        {
+          "family": "Zhang",
+          "given": "S."
+        },
+        {
+          "family": "Barbosa",
+          "given": "D."
+        },
+        {
+          "family": "Alvarez",
+          "given": "M. A."
+        },
+        {
+          "family": "Pan",
+          "given": "S."
+        },
+        {
+          "family": "Graef",
+          "given": "L."
+        }
+      ],
+      "authorsText": "W. Yang, S. Zhang, D. Barbosa, M. A. Alvarez, S. Pan, and L. Graef",
+      "etAl": false,
+      "title": "Do DESI-DR2 BAO data imply a coupling of dark matter and dark energy?",
+      "venue": "Phys. Rev. D",
+      "volume": "114",
+      "issue": "2026",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 5,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.CO_2612.02202.pdf",
+    "parsed": {
+      "raw": "[28] eBOSS Collaboration, S. Alam et al., Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory, Phys. Rev. D 103 (2021), no. 8 083533, [arXiv:2007.08991].",
+      "clean": "eBOSS Collaboration, S. Alam et al., Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory, Phys. Rev. D 103 (2021), no. 8 083533, [. arXiv. ].",
+      "label": "28",
+      "dois": [],
+      "arxivIds": [
+        "2007.08991"
+      ],
+      "urls": [],
+      "year": 2021,
+      "years": [
+        2021
+      ],
+      "authors": [
+        {
+          "family": "Collaboration",
+          "given": "eBOSS"
+        },
+        {
+          "family": "Alam",
+          "given": "S."
+        },
+        {
+          "family": "Observatory",
+          "given": "Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point"
+        }
+      ],
+      "authorsText": "eBOSS Collaboration, S. Alam et al., Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory, Phys. Rev. D 103",
+      "etAl": true,
+      "title": "no. 8 083533, [",
+      "venue": "arXiv. ]",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 28,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.CO_2612.02202.pdf",
+    "parsed": {
+      "raw": "[2] S. Tsujikawa, Crossing the phantom divide in scalar-tensor and vector-tensor theories, Phys. Rev. D 113 (2026), no. 4 L041301, [arXiv:2508.17231].",
+      "clean": "S. Tsujikawa, Crossing the phantom divide in scalar-tensor and vector-tensor theories, Phys. Rev. D 113 (2026), no. 4 L041301, [. arXiv. ].",
+      "label": "2",
+      "dois": [],
+      "arxivIds": [
+        "2508.17231"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Tsujikawa",
+          "given": "S."
+        }
+      ],
+      "authorsText": "S. Tsujikawa",
+      "etAl": false,
+      "title": "Crossing the phantom divide in scalar-tensor and vector-tensor theories",
+      "venue": "Phys. Rev. D",
+      "volume": "113",
+      "issue": "2026",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 2,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0360927.pdf",
+    "parsed": {
+      "raw": "48. Lynch L, Long M, Moorhead A. Young men, help-seeking, and mental health services: Exploring barriers and solutions. Am J Mens Health. 2018;12(1):138-49. https://doi.org/10.1177/1557988315619469 PMID: 27365212",
+      "clean": "Lynch L, Long M, Moorhead A. Young men, help-seeking, and mental health services: Exploring barriers and solutions. Am J Mens Health. 2018;12(1):138-49.",
+      "label": "48",
+      "dois": [
+        "10.1177/1557988315619469"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1177/1557988315619469"
+      ],
+      "pmid": "27365212",
+      "year": 2018,
+      "years": [
+        2018
+      ],
+      "authors": [
+        {
+          "family": "Lynch",
+          "given": "L"
+        },
+        {
+          "family": "Long",
+          "given": "M"
+        },
+        {
+          "family": "Moorhead",
+          "given": "A"
+        }
+      ],
+      "authorsText": "Lynch L, Long M, Moorhead A",
+      "etAl": false,
+      "title": "Young men, help-seeking, and mental health services: Exploring barriers and solutions",
+      "venue": "Am J Mens Health",
+      "volume": "12",
+      "issue": "1",
+      "pages": "138-49",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 48,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0360927.pdf",
+    "parsed": {
+      "raw": "81. Mousavi Hondori H, Khademi M. A review on technical and clinical impact of microsoft kinect on physical therapy and rehabilitation. J Med Eng. 2014;2014:846514. https://doi.org/10.1155/2014/846514 PMID: 27006935",
+      "clean": "Mousavi Hondori H, Khademi M. A review on technical and clinical impact of microsoft kinect on physical therapy and rehabilitation. J Med Eng. 2014;2014:846514.",
+      "label": "81",
+      "dois": [
+        "10.1155/2014/846514"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1155/2014/846514"
+      ],
+      "pmid": "27006935",
+      "year": 2014,
+      "years": [
+        2014,
+        2014
+      ],
+      "authors": [
+        {
+          "family": "Mousavi Hondori",
+          "given": "H"
+        },
+        {
+          "family": "Khademi",
+          "given": "M"
+        }
+      ],
+      "authorsText": "Mousavi Hondori H, Khademi M",
+      "etAl": false,
+      "title": "A review on technical and clinical impact of microsoft kinect on physical therapy and rehabilitation",
+      "venue": "J Med Eng",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 81,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0360927.pdf",
+    "parsed": {
+      "raw": "80. Al-Zurfi BMN, Fuad MDF, Ghazi HF, Abdal Qader MA, Elnajeh M, Baobaid MF. Knowledge, attitudes and beliefs related to drugs among Pahang Matriculation students in Malaysia. Int J Public Health Res. 2016;6(2):750-6.",
+      "clean": "Al-Zurfi BMN, Fuad MDF, Ghazi HF, Abdal Qader MA, Elnajeh M, Baobaid MF. Knowledge, attitudes and beliefs related to drugs among Pahang Matriculation students in Malaysia. Int J Public Health Res. 2016;6(2):750-6.",
+      "label": "80",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2016,
+      "years": [
+        2016
+      ],
+      "authors": [
+        {
+          "family": "Al-Zurfi",
+          "given": "BMN"
+        },
+        {
+          "family": "Fuad",
+          "given": "MDF"
+        },
+        {
+          "family": "Ghazi",
+          "given": "HF"
+        },
+        {
+          "family": "Abdal Qader",
+          "given": "MA"
+        },
+        {
+          "family": "Elnajeh",
+          "given": "M"
+        },
+        {
+          "family": "Baobaid",
+          "given": "MF"
+        }
+      ],
+      "authorsText": "Al-Zurfi BMN, Fuad MDF, Ghazi HF, Abdal Qader MA, Elnajeh M, Baobaid MF.",
+      "etAl": false,
+      "title": "Knowledge, attitudes and beliefs related to drugs among Pahang Matriculation students in Malaysia",
+      "venue": "Int J Public Health Res",
+      "volume": "6",
+      "issue": "2",
+      "pages": "750-6",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 80,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0360927.pdf",
+    "parsed": {
+      "raw": "49. Bandura A. Social learning theory. General Learning Press; 1971.",
+      "clean": "Bandura A. Social learning theory. General Learning Press; 1971.",
+      "label": "49",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1971,
+      "years": [
+        1971
+      ],
+      "authors": [
+        {
+          "family": "Bandura",
+          "given": "A"
+        }
+      ],
+      "authorsText": "Bandura A",
+      "etAl": false,
+      "title": "Social learning theory",
+      "venue": "General Learning Press",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 49,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0360927.pdf",
+    "parsed": {
+      "raw": "51. Arsat M, Besar A. Penyalahgunaan dadah di kalangan pelajar: Satu kajian di Pusat Serenti Tiang Dua, Melaka. Universiti Teknologi Malaysia; 2008 [cited 2025 Jun 15]. Available from: https://books.google.com.my/books?id=J9y-nQAACAAJ",
+      "clean": "Arsat M, Besar A. Penyalahgunaan dadah di kalangan pelajar: Satu kajian di Pusat Serenti Tiang Dua, Melaka. Universiti Teknologi Malaysia; 2008 [cited 2025 Jun 15].",
+      "label": "51",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://books.google.com.my/books?id=J9y-nQAACAAJ"
+      ],
+      "year": 2025,
+      "years": [
+        2008,
+        2025
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "Arsat M, Besar A. Penyalahgunaan dadah di kalangan pelajar: Satu kajian di Pusat Serenti Tiang Dua, Melaka",
+      "venue": "Universiti Teknologi Malaysia",
+      "kind": "web",
+      "placeholders": []
+    },
+    "n": 51,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363362.pdf",
+    "parsed": {
+      "raw": "7. Zhang D, Huang C, Yang C, Liu RJ, Wang J, Niu J, et al. Antifibrotic effects of curcumin are associated with overexpression of cathepsins K and L in bleomycin treated mice and human fibroblasts. Respir Res. 2011;12(1):154. https://doi.org/10.1186/1465-9921-12-154 PMID: 22126332",
+      "clean": "Zhang D, Huang C, Yang C, Liu RJ, Wang J, Niu J, et al. Antifibrotic effects of curcumin are associated with overexpression of cathepsins K and L in bleomycin treated mice and human fibroblasts. Respir Res. 2011;12(1):154.",
+      "label": "7",
+      "dois": [
+        "10.1186/1465-9921-12-154"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1186/1465-9921-12-154"
+      ],
+      "pmid": "22126332",
+      "year": 2011,
+      "years": [
+        2011
+      ],
+      "authors": [
+        {
+          "family": "Zhang",
+          "given": "D"
+        },
+        {
+          "family": "Huang",
+          "given": "C"
+        },
+        {
+          "family": "Yang",
+          "given": "C"
+        },
+        {
+          "family": "Liu",
+          "given": "RJ"
+        },
+        {
+          "family": "Wang",
+          "given": "J"
+        },
+        {
+          "family": "Niu",
+          "given": "J"
+        }
+      ],
+      "authorsText": "Zhang D, Huang C, Yang C, Liu RJ, Wang J, Niu J, et al.",
+      "etAl": true,
+      "title": "Antifibrotic effects of curcumin are associated with overexpression of cathepsins K and L in bleomycin treated mice and human fibroblasts",
+      "venue": "Respir Res",
+      "volume": "12",
+      "issue": "1",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 7,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363362.pdf",
+    "parsed": {
+      "raw": "14. Karimi A, Ghodsi R, Kooshki F, Karimi M, Asghariazar V, Tarighat-Esfanjani A. Therapeutic effects of curcumin on sepsis and mechanisms of action: A systematic review of preclinical studies. Phytother Res. 2019;33(11):2798-820. https://doi.org/10.1002/ptr.6467 PMID: 31429161",
+      "clean": "Karimi A, Ghodsi R, Kooshki F, Karimi M, Asghariazar V, Tarighat-Esfanjani A. Therapeutic effects of curcumin on sepsis and mechanisms of action: A systematic review of preclinical studies. Phytother Res. 2019;33(11):2798-820.",
+      "label": "14",
+      "dois": [
+        "10.1002/ptr.6467"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1002/ptr.6467"
+      ],
+      "pmid": "31429161",
+      "year": 2019,
+      "years": [
+        2019
+      ],
+      "authors": [
+        {
+          "family": "Karimi",
+          "given": "A"
+        },
+        {
+          "family": "Ghodsi",
+          "given": "R"
+        },
+        {
+          "family": "Kooshki",
+          "given": "F"
+        },
+        {
+          "family": "Karimi",
+          "given": "M"
+        },
+        {
+          "family": "Asghariazar",
+          "given": "V"
+        },
+        {
+          "family": "Tarighat-Esfanjani",
+          "given": "A"
+        }
+      ],
+      "authorsText": "Karimi A, Ghodsi R, Kooshki F, Karimi M, Asghariazar V, Tarighat-Esfanjani A",
+      "etAl": false,
+      "title": "Therapeutic effects of curcumin on sepsis and mechanisms of action: A systematic review of preclinical studies",
+      "venue": "Phytother Res",
+      "volume": "33",
+      "issue": "11",
+      "pages": "2798-820",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 14,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363362.pdf",
+    "parsed": {
+      "raw": "21. Delano MJ, Ward PA. The immune system’s role in sepsis progression, resolution, and long-term outcome. Immunol Rev. 2016;274(1):330-53. https://doi.org/10.1111/imr.12499 PMID: 27782333",
+      "clean": "Delano MJ, Ward PA. The immune system’s role in sepsis progression, resolution, and long-term outcome. Immunol Rev. 2016;274(1):330-53.",
+      "label": "21",
+      "dois": [
+        "10.1111/imr.12499"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1111/imr.12499"
+      ],
+      "pmid": "27782333",
+      "year": 2016,
+      "years": [
+        2016
+      ],
+      "authors": [
+        {
+          "family": "Delano",
+          "given": "MJ"
+        },
+        {
+          "family": "Ward",
+          "given": "PA"
+        }
+      ],
+      "authorsText": "Delano MJ, Ward PA.",
+      "etAl": false,
+      "title": "The immune system’s role in sepsis progression, resolution, and long-term outcome",
+      "venue": "Immunol Rev",
+      "volume": "274",
+      "issue": "1",
+      "pages": "330-53",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 21,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363362.pdf",
+    "parsed": {
+      "raw": "24. Lee S-Y, Cho S-S, Li Y, Bae C-S, Park KM, Park D-H. Anti-inflammatory effect of Curcuma longa and Allium hookeri Co-treatment via NF-κB and COX-2 Pathways. Sci Rep. 2020;10(1):5718. https://doi.org/10.1038/s41598-020-62749-7 PMID: 32235914",
+      "clean": "Lee S-Y, Cho S-S, Li Y, Bae C-S, Park KM, Park D-H. Anti-inflammatory effect of Curcuma longa and Allium hookeri Co-treatment via NF-κB and COX-2 Pathways. Sci Rep. 2020;10(1):5718.",
+      "label": "24",
+      "dois": [
+        "10.1038/s41598-020-62749-7"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1038/s41598-020-62749-7"
+      ],
+      "pmid": "32235914",
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Lee",
+          "given": "S-Y"
+        },
+        {
+          "family": "Cho",
+          "given": "S-S"
+        },
+        {
+          "family": "Li",
+          "given": "Y"
+        },
+        {
+          "family": "Bae",
+          "given": "C-S"
+        },
+        {
+          "family": "Park",
+          "given": "KM"
+        },
+        {
+          "family": "Park",
+          "given": "D-H"
+        }
+      ],
+      "authorsText": "Lee S-Y, Cho S-S, Li Y, Bae C-S, Park KM, Park D-H",
+      "etAl": false,
+      "title": "Anti-inflammatory effect of Curcuma longa and Allium hookeri Co-treatment via NF-κB and COX-2 Pathways",
+      "venue": "Sci Rep",
+      "volume": "10",
+      "issue": "1",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 24,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363362.pdf",
+    "parsed": {
+      "raw": "27. Ou Q, Huang W, Wang B, Niu L, Li Z, Mao X, et al. Apoptotic vesicles: Therapeutic mechanisms and critical issues. J Dent Res. 2024;103(11):1057-65. https://doi.org/10.1177/00220345241265676 PMID: 39272215",
+      "clean": "Ou Q, Huang W, Wang B, Niu L, Li Z, Mao X, et al. Apoptotic vesicles: Therapeutic mechanisms and critical issues. J Dent Res. 2024;103(11):1057-65.",
+      "label": "27",
+      "dois": [
+        "10.1177/00220345241265676"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1177/00220345241265676"
+      ],
+      "pmid": "39272215",
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Ou",
+          "given": "Q"
+        },
+        {
+          "family": "Huang",
+          "given": "W"
+        },
+        {
+          "family": "Wang",
+          "given": "B"
+        },
+        {
+          "family": "Niu",
+          "given": "L"
+        },
+        {
+          "family": "Li",
+          "given": "Z"
+        },
+        {
+          "family": "Mao",
+          "given": "X"
+        }
+      ],
+      "authorsText": "Ou Q, Huang W, Wang B, Niu L, Li Z, Mao X, et al.",
+      "etAl": true,
+      "title": "Apoptotic vesicles: Therapeutic mechanisms and critical issues",
+      "venue": "J Dent Res",
+      "volume": "103",
+      "issue": "11",
+      "pages": "1057-65",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 27,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  }
+]

@@ -183,6 +183,26 @@ The working version fixes titleless AAS entries, centered two-column bibliograph
 
 HALLMARK development remained at 0.986 F1, with zero flags on the 100 valid entries. The extraction development corpus remained at 1833/1839 capped entries across 37 PDFs. The sixth audit uses a new frozen candidate and a new 14-paper selection. [Sixth protocol](../data/blind6/PROTOCOL.md)
 
+## Sixth independent PDF audit (December 4, 2026 Taiwan time)
+
+The one-shot run at `0fd0b96311239884720a8535326b715526a6ed91` completed all 14 selected PDFs in 22 minutes 52 seconds with an empty starting cache. The original waiter stopped before acquiring the run lock. The same frozen runner subsequently started with 999 anonymous OpenAlex credits and zero prepaid balance. All 32 alerts, 70 parsed references and 42 sampled verified references were reviewed. [Protocol](../data/blind6/PROTOCOL.md) · [Selection](../data/blind6/manifest.json) · [Allowance log](../data/blind6/allowance.jsonl) · [Raw run](../data/blind6/results.json) · [Summary](../data/blind6/summary.json) · [Adjudications](../data/blind6/reviews.json)
+
+| Metric | Result | Review target |
+|---|---:|---:|
+| PDFs processed | 14/14 | 14/14 |
+| Main-bibliography identity recall | 783/786 (99.62%) | ≥98% |
+| Verified coverage among extracted references | 706/783 (90.17%) | ≥90% |
+| Confirmed false alarms among extracted references | 26/783 (3.32%) | ≤2% |
+| Alert precision, retaining the unresolved case in the denominator | 5/32 (15.63%) | ≥80% |
+| Unverifiable / unchecked | 40 / 5 | |
+| Misses among sampled verified references | 1/42 | |
+
+The frozen candidate failed the registered false-alarm limit. It passed the registered scope-adjusted count completeness (99.62% against 95%) and coverage (90.17% against 782/964) thresholds. Coverage against the source bibliography denominator was 706/786 (89.82%). The three extraction misses were one merged entry and two omitted entries. Every extracted row belongs to the main bibliography. [Page-level scope review](../data/blind6/scope_review.json) · [Source identity map](../data/blind6/source_identity_map.json)
+
+The five confirmed alerts cover a mismatched DOI, a published author-name discrepancy and three printed editorial placeholders. One alert remains unresolved because the original thesis contributor roles could not be established. The sampled verified miss was a master's thesis described as doctoral. Other false alerts arose from truncated coordinates, author parsing, title and venue boundaries, a translated title, publication versions and index misses. The field audit measured 69/70 for segmentation, 48/60 for title, 64/70 for authors, 68/70 for year, 48/70 for venue and 39/47 for DOI, arXiv and URL fidelity among applicable samples. [Adjudications and primary records](../data/blind6/reviews.json)
+
+Median processing time was 80.8 seconds per PDF (range 27.7–281.5 seconds). Crossref, Semantic Scholar and OpenAlex returned 647, 348 and 189 HTTP 429 responses, respectively. These counters include retries and measure responses, with five unchecked references at the end of the run. The Node harness uses the browser verification core and registered settings. The sample requires a source bibliography or JATS reference list and excludes scanned-only PDFs and unavailable source. [Provider and timing counters](../data/blind6/summary.json)
+
 ## Earlier rounds
 
 ### Blind test: 14 new papers from 14 fields, code frozen

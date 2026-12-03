@@ -1,0 +1,161 @@
+{
+  "freezeCommit": "0fd0b96311239884720a8535326b715526a6ed91",
+  "startedAt": "2026-12-03T16:44:11.778Z",
+  "finishedAt": "2026-12-03T17:07:03.613Z",
+  "selectedPDFs": 14,
+  "selectionRejectedRecords": 84,
+  "extractionSuccesses": 14,
+  "extractionSuccessRate": 1.0,
+  "extractionFailures": [],
+  "references": 783,
+  "mainBibliographyTruthCount": 786,
+  "cappedCountCompleteness": 0.9961832061068703,
+  "excessEntries": 0,
+  "verified": 706,
+  "verifiedCoverage": 0.9016602809706258,
+  "verifiedCountOverTruthCount": 0.8982188295165394,
+  "unverifiable": 40,
+  "unchecked": 5,
+  "unverifiableShare": 0.05108556832694764,
+  "uncheckedShare": 0.006385696040868455,
+  "verdictCounts": {
+    "unverifiable": 40,
+    "verified_minor": 185,
+    "fabricated": 1,
+    "not_found": 8,
+    "verified": 521,
+    "id_mismatch": 8,
+    "metadata_error": 15,
+    "unchecked": 5
+  },
+  "flags": 32,
+  "flagReview": {
+    "real": 5,
+    "false": 26,
+    "uncertain": 1,
+    "pending": 0
+  },
+  "flagEvidencePending": 0,
+  "flagPrecision": 0.15625,
+  "falseAlarmsOverAllReferences": 0.033205619412515965,
+  "conditionalFalsePositiveRate": null,
+  "fieldSampleReferences": 70,
+  "fieldEvidencePending": 0,
+  "fields": {
+    "segmentation": {
+      "correct": 69,
+      "incorrect": 1,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9857142857142858
+    },
+    "title": {
+      "correct": 48,
+      "incorrect": 12,
+      "notApplicable": 10,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.8
+    },
+    "authors": {
+      "correct": 64,
+      "incorrect": 6,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9142857142857143
+    },
+    "year": {
+      "correct": 68,
+      "incorrect": 2,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9714285714285714
+    },
+    "venue": {
+      "correct": 48,
+      "incorrect": 22,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.6857142857142857
+    },
+    "identifiers": {
+      "correct": 39,
+      "incorrect": 8,
+      "notApplicable": 23,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.8297872340425532
+    }
+  },
+  "missSample": {
+    "selected": 42,
+    "pending": 0,
+    "unclassified": 0,
+    "missed": 1
+  },
+  "endToEndSeconds": {
+    "median": 80.812,
+    "min": 27.678,
+    "max": 281.498
+  },
+  "parseSeconds": 10.84,
+  "verifySeconds": 1360.087,
+  "hostStats": {
+    "api.crossref.org": {
+      "200": 1228,
+      "404": 14,
+      "429": 647,
+      "cache": 9
+    },
+    "api.semanticscholar.org": {
+      "200": 74,
+      "404": 51,
+      "429": 348,
+      "cache": 5
+    },
+    "api.openalex.org": {
+      "200": 100,
+      "404": 9,
+      "429": 189,
+      "cache": 3
+    },
+    "api.datacite.org": {
+      "200": 125,
+      "404": 12
+    },
+    "www.ebi.ac.uk": {
+      "200": 30,
+      "error": 10
+    },
+    "inspirehep.net": {
+      "200": 76,
+      "error": 1
+    },
+    "doi.org": {
+      "200": 1,
+      "404": 8,
+      "600": 1
+    },
+    "api.github.com": {
+      "200": 1
+    }
+  },
+  "manualReviewComplete": true,
+  "numericTargetsMet": false,
+  "overallAcceptance": "failed",
+  "coverageComparators": {
+    "blind1": 0.7968503937007874,
+    "blind2": 0.7784946236559139,
+    "blind3": 0.8112033195020747
+  },
+  "caveats": [
+    "Selection requires a >=10-entry .bbl or JATS; source availability limits generality.",
+    "Node uses the browser core/settings but does not reproduce browser CORS behavior.",
+    "The intended scope is the main bibliography. Count completeness can include entries from the wrong scope.",
+    "Uncertain flags remain in precision denominator; no flags means undefined precision.",
+    "No sampled misses does not establish zero misses overall."
+  ],
+  "rawCappedCountCompleteness": 0.9961832061068703,
+  "scopeEvidencePending": 0,
+  "wrongScopeEntries": 0,
+  "separatelyExtractedSourceIdentities": 783,
+  "identityExtractionRecall": 0.9961832061068703
+}

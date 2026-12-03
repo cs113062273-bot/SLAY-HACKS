@@ -1,0 +1,72 @@
+{
+  "astro-ph.SR_2612.02226.pdf": {
+    "mainEntries": 44,
+    "separateSourceIdentities": 44,
+    "note": "The bibliography occupies the right column of physical p.4. Ordered source alignment finds that Halm (1909) is merged into the Guo and Li (2002) row 11, with no separate Halm entry. Foreman-Mackey row 7 lost p.306 but retains its identity. The paper's appendix starts on p.5."
+  },
+  "astro-ph.IM_2612.00650.pdf": {
+    "mainEntries": 80,
+    "separateSourceIdentities": 80,
+    "note": "Physical pp.6–8 print main entries [1]–[81]. All extracted labels identify main entries [1]–[80]. [81], Xu, Tiwari and Drago's PycWB paper, is printed at the end of p.8 and missing in output. End Matter starts p.9."
+  },
+  "astro-ph.GA_2612.02341.pdf": {
+    "mainEntries": 64,
+    "separateSourceIdentities": 64,
+    "note": "Physical pp.13–15 contain the main bibliography. The 64 output rows align one-to-one with the source bibliography, beginning Arias and ending Zwicky. The observation appendix on p.13 is separate."
+  },
+  "cs.CE_2612.00459.pdf": {
+    "mainEntries": 63,
+    "separateSourceIdentities": 63,
+    "note": "Physical pp.23–26 contain the References section after appendices. All 63 rows align one-to-one with the selected main bibliography."
+  },
+  "cs.CG_2612.02301.pdf": {
+    "mainEntries": 45,
+    "separateSourceIdentities": 45,
+    "note": "Physical pp.31–33 contain the numbered References section. All 45 output rows map to distinct printed and source bibliography entries."
+  },
+  "cs.LG_2612.02448.pdf": {
+    "mainEntries": 48,
+    "separateSourceIdentities": 48,
+    "note": "The main bibliography occupies physical pp.16–17 before the appendices. All 48 rows map one-to-one to source entries."
+  },
+  "math.AG_2612.02343.pdf": {
+    "mainEntries": 23,
+    "separateSourceIdentities": 23,
+    "note": "Physical pp.14–15 show the main bibliography [1]–[23]. The 23 numbered output entries align with the biblatex source."
+  },
+  "math.GT_2612.00396.pdf": {
+    "mainEntries": 53,
+    "separateSourceIdentities": 53,
+    "note": "Main references start mid-page on physical p.26 and finish on p.28 above author affiliations. The 53 output identifiers and text correspond one-to-one to the source entries."
+  },
+  "cond-mat.quant-gas_2611.39385.pdf": {
+    "mainEntries": 92,
+    "separateSourceIdentities": 92,
+    "note": "Physical pp.7–9 print main entries [1]–[93]. [12], Meier et al., is printed on p.7 and has no separate extracted row. The supplemental material starts on p.10."
+  },
+  "physics.data-an_2611.34998.pdf": {
+    "mainEntries": 50,
+    "separateSourceIdentities": 50,
+    "note": "Physical pp.25–27 contain the main bibliography from Alnæs to Williamson. All 50 extracted rows align one-to-one with the selected bibliography."
+  },
+  "physics.comp-ph_2611.41464.pdf": {
+    "mainEntries": 44,
+    "separateSourceIdentities": 44,
+    "note": "Physical pp.68–74 print numbered references [1]–[44]. All output labels and titles align with the respective source entries."
+  },
+  "astro-ph.CO_2612.02202.pdf": {
+    "mainEntries": 30,
+    "separateSourceIdentities": 30,
+    "note": "Physical pp.19–20 print a single numbered References section [1]–[30]. All output rows align with those labels and source entries."
+  },
+  "plos_10_1371_journal_pone_0360927.pdf": {
+    "mainEntries": 115,
+    "separateSourceIdentities": 115,
+    "note": "Physical pp.19–23 print the main references [1]–[115]. All extracted labels and text match their JATS references one-to-one."
+  },
+  "plos_10_1371_journal_pone_0363362.pdf": {
+    "mainEntries": 32,
+    "separateSourceIdentities": 32,
+    "note": "Physical pp.12–13 print the main references [1]–[32]. All extracted labels and text match their JATS references one-to-one."
+  }
+}
