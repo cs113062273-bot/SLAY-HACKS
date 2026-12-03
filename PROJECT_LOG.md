@@ -2,6 +2,11 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 4 sixth independent PDF audit
+
+- The original allowance waiter stopped before acquiring a run lock. The user asked to start, so the original launcher was restarted from the clean freeze `0fd0b96311239884720a8535326b715526a6ed91`, using the same 14 selected PDFs and 786 source bibliography entries. The anonymous gate reported 999 free OpenAlex credits and zero prepaid balance. The one-shot run acquired its lock at 00:44 Taiwan time, with Node PID 24584.
+- The runner writes progress to `data/blind6/run-resumed.log` and errors to `data/blind6/run-resumed.err`. Retain the earlier wait and rate-limit records. Use the existing lock and result files to resume review. Do not rerun the frozen verifier. The raw per-paper results, scoped extraction comparison and citation adjudications are needed for final acceptance.
+
 ## December 2 sixth review
 
 - Finished the three desktop refinements. The score bar names the original model scores, the reference percentage uses all bibliography entries, and the remaining-claims action checks the same existing batch planner as the scheduler. The desktop case retains the 88% and 97% scores, the Inconclusive verdict and the same five evidence passages.
