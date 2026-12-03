@@ -44,7 +44,12 @@ const ABBREV = new Set(
 const ENTITIES: Record<string, string> = { amp: '&', apos: "'", quot: '"', lt: '<', gt: '>', nbsp: ' ', ndash: '–', mdash: '—' };
 
 export function decodeEntities(s: string): string {
-  return s.replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (m, e: string) => (e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)) : (ENTITIES[e.toLowerCase()] ?? m)));
+  return s.replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (entity, value: string) => {
+    if (value[0] !== '#') return ENTITIES[value.toLowerCase()] ?? entity;
+    const hex = value[1].toLowerCase() === 'x';
+    const code = parseInt(value.slice(hex ? 2 : 1), hex ? 16 : 10);
+    return code <= 0 || code > 0x10ffff || (code >= 0xd800 && code <= 0xdfff) ? entity : String.fromCodePoint(code);
+  });
 }
 
 export function cleanRefString(s: string): string {

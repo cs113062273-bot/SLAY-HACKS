@@ -17,7 +17,7 @@ const SAMPLES = [
   {
     title: 'Reference list with planted errors',
     note: '12 references · real fabrication patterns from NeurIPS 2025',
-    run: () => analyze({ kind: 'sample', url: `${import.meta.env.BASE_URL}samples/planted.txt`, name: 'Reference list with planted errors', seed: `${import.meta.env.BASE_URL}samples/planted.seed.json` }),
+    run: (focusReference?: number) => analyze({ kind: 'sample', url: `${import.meta.env.BASE_URL}samples/planted.txt`, name: 'Reference list with planted errors', seed: `${import.meta.env.BASE_URL}samples/planted.seed.json`, focusReference }, 'quick'),
   },
 ];
 
@@ -86,48 +86,67 @@ export function Landing() {
         <SettingsButton />
       </header>
       <main>
-        <section className="hero">
-          <div>
-            <div className="eyebrow">Citation integrity audit</div>
-            <h1 style={{ marginTop: 12 }}>
-              Verify the reference. <em>Trace the claim.</em>
-            </h1>
+        <section className="hero" aria-labelledby="audit-heading">
+          <div className="hero-intro">
+            <p className="hero-domain">Independent citation audit</p>
+            <h1 id="audit-heading">One identifier.<br />Two different papers.</h1>
             <p className="lede">
-              Audit a manuscript before you submit it. Find wrong identifiers, mismatched references and claims that need a closer look. Open the passages behind each assessment directly from the report.
+              Check what your manuscript cites, then trace its claims to the evidence. Your manuscript stays on your device.
             </p>
-            <div className="proof">
+            <div className="hero-actions">
+              <button className="btn primary" onClick={() => SAMPLES[2].run(3)}>Investigate this citation</button>
+              <a className="btn hero-upload" href="#manuscript">Audit a manuscript</a>
+            </div>
+            <a href="#benchmarks" className="hero-score"><strong>.959</strong> F1 on the historical HALLMARK test</a>
+          </div>
+          <figure className="evidence-case">
+            <figcaption>
+              <span>Reference audit</span>
+              <span className="chip v-id_mismatch">Wrong identifier</span>
+            </figcaption>
+            <div className="case-id"><a href="https://arxiv.org/abs/2107.13586" target="_blank" rel="noreferrer">arXiv:2107.13586 ↗</a><span>Identifier as cited</span></div>
+            <div className="case-papers">
               <div>
-                <div className="big">1 in 277</div>
-                <div className="lbl">PubMed Central papers in early 2026 cited at least one fabricated reference</div>
+                <span>Manuscript reference</span>
+                <h2>Efficient Few-Shot Learning with EFL</h2>
+                <p>Wang et al. · 2021</p>
               </div>
               <div>
-                <div className="big">100</div>
-                <div className="lbl">fabricated citations passed peer review into NeurIPS 2025 papers</div>
-              </div>
-              <div>
-                <div className="big">39%</div>
-                <div className="lbl">of citations in an annotated biomedical corpus had accuracy errors</div>
+                <span>Resolved publication</span>
+                <h2>Pre-train, Prompt, and Predict</h2>
+                <p>Liu et al. · 2021</p>
               </div>
             </div>
-            <figure className="specimen">
-              <figcaption>
-                <span className="chip v-id_mismatch">Wrong identifier</span>
-                <span className="eyebrow">From a paper accepted at NeurIPS 2025</span>
-              </figcaption>
-              <p className="cite">Alex Wang, Rishi Bommasani, Dan Hendrycks, Daniel Song, and Zhilin Zhang. Efficient few-shot learning with EFL: A single transformer for all tasks. <mark>arXiv:2107.13586</mark>, 2021.</p>
-              <div className="resolves">
-                <span className="mono">arXiv:2107.13586</span> resolves to
-                <b className="cite">Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing</b>
-                <small>Liu, Yuan, Fu, Jiang, Hayashi, Neubig · 2021. No author or title in common with the citation.</small>
-              </div>
-            </figure>
+            <dl className="case-diff">
+              <div><dt>Identifier</dt><dd>Resolves</dd></div>
+              <div className="conflict"><dt>Title</dt><dd>Mismatch</dd></div>
+              <div className="conflict"><dt>Authors</dt><dd>Mismatch</dd></div>
+              <div><dt>Year</dt><dd>Matches</dd></div>
+            </dl>
+            <p className="case-caption">Recorded case from a NeurIPS 2025 paper.</p>
+          </figure>
+        </section>
+        <section className="intake-area" id="manuscript" aria-labelledby="intake-heading">
+          <div className="intake-intro">
+            <h2 id="intake-heading">Audit a manuscript</h2>
+            <p>Review the bibliography first. Run claim checks when you’re ready to read the source evidence.</p>
+            <div className="samples">
+              <h3>Sample audits</h3>
+              {SAMPLES.slice(0, 2).map((s) => (
+                <button key={s.title} className="sample" onClick={() => s.run()}>
+                  <b>{s.title}</b>
+                  <small>{s.note}</small>
+                  <span className="go">Open</span>
+                </button>
+              ))}
+            </div>
           </div>
           <div className="intake">
             <div className="mode" role="radiogroup" aria-label="Audit depth">
               {(
                 [
-                  ['full', 'Full audit', 'References and claim support. Downloads 136 MB of models once.'],
                   ['quick', 'Quick check', 'References only, fastest. Claim support stays one click away.'],
+                  ['full', 'Full audit', 'References and claim support. Downloads 136 MB of models once.'],
                 ] as const
               ).map(([m, label, help]) => (
                 <button key={m} role="radio" aria-checked={mode === m} className={mode === m ? 'on' : ''} onClick={() => pickMode(m)}>
@@ -170,16 +189,6 @@ export function Landing() {
                 Audit pasted text
               </button>
             </div>
-            <div className="samples">
-              <div className="eyebrow">Try a sample</div>
-              {SAMPLES.map((s) => (
-                <button key={s.title} className="sample" onClick={s.run}>
-                  <b>{s.title}</b>
-                  <small>{s.note}</small>
-                  <span className="go">Run →</span>
-                </button>
-              ))}
-            </div>
           </div>
         </section>
         <section className="how">
@@ -204,7 +213,7 @@ export function Landing() {
             <p>Inspect the passages the local AI read and jump to the cited PDF page when available.</p>
           </div>
         </section>
-        <section className="bench">
+        <section className="bench" id="benchmarks">
           <div className="eyebrow">Measured on public benchmarks</div>
           <div className="bench-grid">
             {BENCH.map((b) => (
@@ -230,8 +239,7 @@ export function Landing() {
         </section>
       </main>
       <footer className="footer">
-        <span>Runs locally. Only reference strings are sent to public scholarly indexes.</span>
-        <span>Results are evidence for review, not a final ruling.</span>
+        <span>Document parsing and claim inference run locally. Reference details are sent to scholarly indexes.</span>
       </footer>
     </div>
   );

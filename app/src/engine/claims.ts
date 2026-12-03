@@ -3,12 +3,14 @@
  * (abstract, or full text when it is open access) and classify support with the in-browser verifier.
  */
 import { bm25, rrf } from '../core/bm25';
+import { ambiguousEffect, mainClauseOppositeEffect } from '../core/claimProbe';
 import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
 import type { RefResult } from '../core/types';
-import { cache, type ClaimCheck, type Getter, type Setter, type SupportLabel } from './session';
-import { CLAIM_CONFIG } from './claimConfig';
+import { cache, type ClaimCheck, type Getter, type Setter } from './session';
+import { assessClaim, CLAIM_CONFIG } from './claimConfig';
+import { planClaimChecks, type SelectedClaim } from './claimPlan';
 
 interface Source {
   kind: 'abstract' | 'full text';
@@ -17,8 +19,6 @@ interface Source {
   pages?: number[];
   vecs?: Map<number, number[]>;
 }
-
-const MAX_TASKS = 400;
 
 export function matchedArxivId(r: RefResult): string | undefined {
   const id = r.match?.arxivId ?? r.match?.doi?.match(/^10\.48550\/arxiv\.(.+)$/i)?.[1];
@@ -65,11 +65,11 @@ async function getSource(r: RefResult, http: Http): Promise<Source | null> {
     if (epmc?.pmcid && epmc.isOA) {
       const paras = await europePmcFullText(http, epmc.pmcid).catch(() => null);
       const sents = (paras ?? []).flatMap((p) => splitSentences(p)).filter((s) => s.length > 30 && s.length < 600);
-      if (sents.length > 20) return { kind: 'full text', url: `https://europepmc.org/articles/${epmc.pmcid}`, sentences: sents };
+      if (sents.length > 20) return { kind: 'full text', url: `https://pmc.ncbi.nlm.nih.gov/articles/${epmc.pmcid}/`, sentences: sents };
     }
     if (!abs && epmc?.abstract) {
       abs = epmc.abstract;
-      abstractUrl = epmc.pmcid ? `https://europepmc.org/articles/${epmc.pmcid}` : undefined;
+      abstractUrl = epmc.pmcid ? `https://pmc.ncbi.nlm.nih.gov/articles/${epmc.pmcid}/` : undefined;
     }
   }
   // 3. abstract from the matched record or from another index
@@ -92,56 +92,29 @@ async function getSource(r: RefResult, http: Http): Promise<Source | null> {
   return sents.length >= 2 ? { kind: 'abstract', url: abstractUrl ?? (m.doi ? `https://doi.org/${m.doi}` : undefined), sentences: sents } : null;
 }
 
-/** Prose sentences only: equations, table rows and figure text extracted from PDFs are not claims. */
-export function isProse(s: string): boolean {
-  const letters = (s.match(/\p{L}/gu) ?? []).length;
-  const nonSpace = s.replace(/\s/g, '').length || 1;
-  const math = (s.match(/[=|∑∏∫√≤≥≈∈∀∃⊂⊆⊠θλμσπ^_{}]/gu) ?? []).length;
-  const words = s.split(/\s+/).filter((w) => /^\p{L}{2,}[.,;:]?$/u.test(w)).length;
-  return letters / nonSpace > 0.78 && math <= 2 && words >= 5 && !/\b(?:Figure|Fig\.|Table|Algorithm)\s*\d+\s*[:.]/i.test(s);
-}
-
 function cosine(a: number[], b: number[]): number {
   let s = 0;
   for (let i = 0; i < a.length; i++) s += a[i] * b[i];
   return s;
 }
 
-/** Calibrated triage: show a verdict only where the model is reliable on held-out data; otherwise "unclear". */
-export function labelFromProbs(p: number[], nRefs = 1): SupportLabel {
-  const [acc, nacc, nei] = p;
-  const t = CLAIM_CONFIG.thresholds;
-  if (acc >= t.supported && acc >= nacc && acc >= nei) return 'supported';
-  // a sentence citing several works makes a joint claim; fault one work only if its text is clearly unrelated
-  if (nRefs >= 3) return nei >= t.unrelatedMulti ? 'review' : 'unclear';
-  if (nacc + nei >= t.review) return 'review';
-  return 'unclear';
-}
-
-export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http) {
+export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http, selected?: SelectedClaim) {
   const st = get();
   const doc = st.doc!;
   const results = st.results;
-  const tasks: ClaimCheck[] = [];
-  for (const c of doc.citances) {
-    for (const ri of c.refIndices) {
-      const r = results[ri];
-      if (!r || !r.match || !['verified', 'verified_minor', 'metadata_error', 'retracted'].includes(r.verdict)) continue;
-      if (c.claim.split(/\s+/).length < 5 || !isProse(c.claim)) continue;
-      tasks.push({ citanceId: c.id, refIndex: ri, status: 'queued', evidence: [] });
-      if (tasks.length >= MAX_TASKS) break;
-    }
-  }
+  const existing = st.claims.slice();
+  const { eligible, tasks } = planClaimChecks(doc.citances, results, selected, existing);
   if (!tasks.length) {
-    set({ claimPhase: 'done', claims: [] });
+    set({ claimPhase: 'done', eligibleClaims: selected ? st.eligibleClaims : eligible });
     return;
   }
-  set({ claims: tasks, claimPhase: 'loading-model' });
+  set({ claims: [...existing, ...tasks], eligibleClaims: selected ? st.eligibleClaims : eligible, claimPhase: 'loading-model' });
   const update = (i: number, patch: Partial<ClaimCheck>) =>
     my === current() &&
     set((s) => {
       const claims = s.claims.slice();
-      claims[i] = { ...claims[i], ...patch };
+      const j = i + existing.length;
+      claims[j] = { ...claims[j], ...patch };
       return { claims };
     });
 
@@ -231,13 +204,30 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       return;
     }
     try {
-      const { probs: p, count } = await ml.verifyPassages(claim, order.map(([, j]) => ({ text: src.sentences[j], position: j })));
+      const ranked = order.map(([, j]) => ({ text: src.sentences[j], position: j }));
+      const { probs: p, count } = await ml.verifyPassages(claim, ranked);
       if (!p) {
         update(i, { status: 'done', label: 'unclear', evidence, note: 'The claim and its closest passage exceed the verifier’s input limit.' });
         return;
       }
-      const label = labelFromProbs(p, doc.citances[t.citanceId].refIndices.length);
-      update(i, { status: 'done', evidence: evidence.slice(0, count), probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, label, unrelated: label === 'review' && p[2] > p[1] });
+      const used = evidence.slice(0, count);
+      const citedWorks = doc.citances[t.citanceId].refIndices.length;
+      const { modelLabel, bound, label } = assessClaim(p, citedWorks, claim, used);
+      const opposite = citedWorks === 1 && label === 'supported' ? mainClauseOppositeEffect(claim) : undefined;
+      let effectProbe: ClaimCheck['effectProbe'];
+      if (opposite && my === current()) {
+        const check = await ml.verifyPassages(opposite, ranked.slice(0, count)).catch(() => undefined);
+        if (check?.probs && check.count === count && ambiguousEffect(p[0], check.probs[0])) {
+          effectProbe = { opposite, support: check.probs[0] };
+        }
+      }
+      update(i, {
+        status: 'done', evidence: used, probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, modelLabel,
+        label: effectProbe ? 'unclear' : label, effectProbe,
+        note: effectProbe ? 'The verifier scored the opposite effect higher on these same passages.'
+          : bound ? 'The retrieved passages need review at the study or measurement level.' : undefined,
+        unrelated: !bound && label === 'review' && p[2] > p[1],
+      });
     } catch (e) {
       console.error('Claim verification failed:', e);
       update(i, { status: 'done', evidence, note: `Verifier error: ${(e as Error).message}` });

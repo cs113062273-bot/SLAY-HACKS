@@ -1,0 +1,5061 @@
+{
+  "summary": {
+    "rows": 250,
+    "papers": 180,
+    "excluded_overlap": [],
+    "without_passages": 8,
+    "eligible_legacy": 5,
+    "eligible_guarded": 1,
+    "alternates_computed": 0,
+    "counts": {
+      "baseline": {
+        "supported": {
+          "unclear": 63,
+          "review": 33,
+          "supported": 28
+        },
+        "partial": {
+          "unclear": 8,
+          "review": 4,
+          "supported": 2
+        },
+        "unsupported": {
+          "unclear": 34,
+          "review": 73,
+          "supported": 5
+        }
+      },
+      "prose": {
+        "supported": {
+          "unclear": 63,
+          "review": 33,
+          "supported": 28
+        },
+        "partial": {
+          "unclear": 8,
+          "review": 4,
+          "supported": 2
+        },
+        "unsupported": {
+          "unclear": 34,
+          "review": 73,
+          "supported": 5
+        }
+      },
+      "legacy": {
+        "supported": {
+          "unclear": 63,
+          "review": 33,
+          "supported": 28
+        },
+        "partial": {
+          "unclear": 8,
+          "review": 4,
+          "supported": 2
+        },
+        "unsupported": {
+          "unclear": 34,
+          "review": 73,
+          "supported": 5
+        }
+      },
+      "guarded": {
+        "supported": {
+          "unclear": 63,
+          "review": 33,
+          "supported": 28
+        },
+        "partial": {
+          "unclear": 8,
+          "review": 4,
+          "supported": 2
+        },
+        "unsupported": {
+          "unclear": 34,
+          "review": 73,
+          "supported": 5
+        }
+      }
+    },
+    "guarded_vs_prose_intervals": {
+      "precision_delta": [
+        0.0,
+        0.0
+      ],
+      "entailment_retention": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "row": 2,
+      "report": "10.1016/j.est.2021.103553",
+      "reference": "10.1155/2021/2087027",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.06864839047193527,
+        0.04764071851968765,
+        0.8837109208106995
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 3,
+      "report": "10.1016/j.est.2021.103553",
+      "reference": "10.1016/j.physa.2018.12.031",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0029953259509056807,
+        0.004495998378843069,
+        0.9925087094306946
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 4,
+      "report": "10.1155/2022/4601350",
+      "reference": "10.1088/1742-6596/1937/1/012038",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.011967764236032963,
+        0.8353469371795654,
+        0.15268535912036896
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 5,
+      "report": "10.1155/2022/2408685",
+      "reference": "10.1186/s12871-018-0543-3",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": true,
+      "eligible_guarded": false,
+      "probs": [
+        0.002638284582644701,
+        0.016156736761331558,
+        0.9812049865722656
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 6,
+      "report": "10.1155/2022/4783847",
+      "reference": "10.36410/jcpr.2022.23.3.312",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00029492247267626226,
+        0.0013730881037190557,
+        0.9983319640159607
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 7,
+      "report": "10.1155/2022/5955543",
+      "reference": "10.1049/cim2.12024",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0950765386223793,
+        0.2140725553035736,
+        0.6908509731292725
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 8,
+      "report": "10.1155/2022/9120772",
+      "reference": "10.1016/j.imbio.2021.152166",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0058049894869327545,
+        0.004530657082796097,
+        0.9896643757820129
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 9,
+      "report": "10.1155/2022/9120772",
+      "reference": "10.1007/s13139-021-00723-5",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0007151791360229254,
+        0.003755424404516816,
+        0.9955293536186218
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 10,
+      "report": "10.1155/2022/9120772",
+      "reference": "10.1016/j.jbiotec.2021.11.001",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.008709808811545372,
+        0.027128135785460472,
+        0.9641620516777039
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 11,
+      "report": "10.1155/2022/9120772",
+      "reference": "10.1016/j.jamcollsurg.2021.08.597",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00012887472985312343,
+        0.005200290121138096,
+        0.9946708083152771
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 12,
+      "report": "10.1155/2022/2120944",
+      "reference": "10.1109/ACCESS.2020.3008373",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.059499725699424744,
+        0.023632772266864777,
+        0.9168674945831299
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 13,
+      "report": "10.1155/2022/8032864",
+      "reference": "10.1016/j.sder.2010.06.006",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0025211498141288757,
+        0.0040028830990195274,
+        0.9934759736061096
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 14,
+      "report": "10.1155/2022/7702432",
+      "reference": "10.1155/2021/8527068",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.2938534915447235,
+        0.09076030552387238,
+        0.6153861880302429
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 15,
+      "report": "10.1155/2022/3702479",
+      "reference": "10.1155/2021/8527068",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.02497842162847519,
+        0.2912570834159851,
+        0.6837645173072815
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 16,
+      "report": "10.1155/2022/1875479",
+      "reference": "10.1080/13548506.2021.2014910",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        6.757773371646181e-05,
+        0.0010218560928478837,
+        0.9989105463027954
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 17,
+      "report": "10.1155/2022/5087610",
+      "reference": "10.1177/00219983221091871",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.011368872597813606,
+        0.010345298796892166,
+        0.9782857894897461
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 18,
+      "report": "10.1155/2022/9229415",
+      "reference": "10.36410/jcpr.2022.23.3.312",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00022049980179872364,
+        0.0020200253929942846,
+        0.9977594614028931
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 19,
+      "report": "10.1155/2022/3719469",
+      "reference": "10.1166/jctn.2016.5566",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0002567926421761513,
+        0.002191203413531184,
+        0.9975519776344299
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 20,
+      "report": "10.1155/2022/3719469",
+      "reference": "10.15575/join.v3i1.207",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.22359544038772583,
+        0.46993544697761536,
+        0.3064691424369812
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 21,
+      "report": "10.1155/2022/8695535",
+      "reference": "10.14704/WEB/V19I1/WEB19311",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0004957080818712711,
+        0.0032562746200710535,
+        0.9962480664253235
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 22,
+      "report": "10.1155/2022/2568162",
+      "reference": "10.1016/j.egyr.2022.01.183",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.01989845186471939,
+        0.0325000025331974,
+        0.9476016163825989
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 23,
+      "report": "10.1155/2022/6490194",
+      "reference": "10.1016/j.ipm.2021.102844",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.026829924434423447,
+        0.045184094458818436,
+        0.9279859662055969
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 24,
+      "report": "10.1155/2022/1827731",
+      "reference": "10.1093/bioinformatics/btz721",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0019704194273799658,
+        0.0019970450084656477,
+        0.9960325360298157
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 25,
+      "report": "10.1155/2023/1950220",
+      "reference": "10.1016/j.clon.2020.08.010",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.049768488854169846,
+        0.035669077187776566,
+        0.9145624041557312
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 26,
+      "report": "10.1155/2022/1349935",
+      "reference": "10.1055/s-0035-1553302",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00044744950719177723,
+        0.011600440368056297,
+        0.9879520535469055
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 27,
+      "report": "10.1155/2022/5901633",
+      "reference": "10.1038/26683",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0002778095658868551,
+        0.001150646130554378,
+        0.998571515083313
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 28,
+      "report": "10.1155/2022/9259389",
+      "reference": "10.1155/2021/8527068",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.020190466195344925,
+        0.5674380660057068,
+        0.4123714864253998
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 29,
+      "report": "10.1155/2023/3320547",
+      "reference": "10.1007/s11432-018-9811-0",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.01866941712796688,
+        0.28425663709640503,
+        0.6970739364624023
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 30,
+      "report": "10.1007/s13204-021-02330-4",
+      "reference": "10.1007/s10845-020-01590-1",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0011600214056670666,
+        0.002117984462529421,
+        0.9967220425605774
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 31,
+      "report": "10.1007/s13204-021-02330-5",
+      "reference": "10.1007/s11277-021-08484-2",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0012989555252715945,
+        0.005805603228509426,
+        0.9928954243659973
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 32,
+      "report": "10.1007/s13204-021-02330-6",
+      "reference": "10.1108/ec-02-2020-0107",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00023612804943695664,
+        0.0008144673192873597,
+        0.9989494681358337
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 33,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.1109/TII.2020.2994747",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.003194676246494055,
+        0.02590162865817547,
+        0.9709036946296692
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 34,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.3390/electronics9020219",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0002161090960726142,
+        0.0013555224286392331,
+        0.9984283447265625
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 35,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.1007/s12144-020-00844-8",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0002379191864747554,
+        0.0023252698592841625,
+        0.9974368214607239
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 36,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.1109/ACCESS.2019.2949741",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0250649843364954,
+        0.02608492597937584,
+        0.9488500952720642
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 37,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.32604/cmc.2020.013251",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        7.092896703397855e-05,
+        0.000786643591709435,
+        0.9991424083709717
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 38,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.1088/1757-899X/263/4/042143",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.015278932638466358,
+        0.018853282555937767,
+        0.9658677577972412
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 39,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.1177/0037549717742953",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0007885803934186697,
+        0.0011113599175587296,
+        0.9981001019477844
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 40,
+      "report": "10.1007/s10772-021-09921-0",
+      "reference": "10.1016/j.eiar.2020.106515",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.047363217920064926,
+        0.1319059580564499,
+        0.8207308650016785
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 41,
+      "report": "10.1038/s41598-022-13692-2",
+      "reference": "10.1186/s13660-018-1848-y",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0007746433839201927,
+        0.0020687980577349663,
+        0.9971565008163452
+      ],
+      "alternate_probs": null,
+      "passages": 1
+    },
+    {
+      "row": 42,
+      "report": "10.1038/s41598-022-13692-2",
+      "reference": "10.1186/s13660-015-0724-2",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0005456235958263278,
+        0.0014407882699742913,
+        0.9980136156082153
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 43,
+      "report": "10.1134/s0022476620070197",
+      "reference": "10.1109/ACCESS.2018.2865780",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0005401200614869595,
+        0.04781617596745491,
+        0.951643705368042
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 44,
+      "report": "10.1134/S0022476620070161",
+      "reference": "10.1039/C8TA00533H",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.001019108109176159,
+        0.0022073392756283283,
+        0.9967735409736633
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 45,
+      "report": "10.1134/S0022476620070161",
+      "reference": "10.1016/j.jhazmat.2019.03.064",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00607882346957922,
+        0.008730354718863964,
+        0.9851908087730408
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 46,
+      "report": "10.2298/gensr2103229y",
+      "reference": "10.1186/1742-4682-10-57",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.1987512707710266,
+        0.3459148705005646,
+        0.455333948135376
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 47,
+      "report": "10.2298/gensr2103229y",
+      "reference": "10.1186/s12877-020-1444-0",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00025357576669193804,
+        0.0012939240550622344,
+        0.9984525442123413
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 48,
+      "report": "10.2298/gensr2201173y",
+      "reference": "10.1098/rsbl.2019.0230",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.7482643127441406,
+        0.13640716671943665,
+        0.11532856523990631
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 49,
+      "report": "10.2298/gensr2201173y",
+      "reference": "10.2307/2656852",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.4539910852909088,
+        0.5429598689079285,
+        0.0030490607023239136
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 50,
+      "report": "10.2298/gensr2102769m",
+      "reference": "10.1016/j.omtn.2020.12.024",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00019097594486083835,
+        0.0012117951409891248,
+        0.9985972046852112
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 51,
+      "report": "10.2298/gensr2102769m",
+      "reference": "10.1038/s41392-021-00594-4",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.002875428181141615,
+        0.007467417512089014,
+        0.9896571040153503
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 52,
+      "report": "10.2298/gensr2102769m",
+      "reference": "10.1002/anie.202016233",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00020876567577943206,
+        0.002590755233541131,
+        0.9972004890441895
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 53,
+      "report": "10.2298/gensr2102769m",
+      "reference": "10.1002/smll.202006627",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00024193500576075166,
+        0.0012447424232959747,
+        0.9985132813453674
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 54,
+      "report": "10.2298/gensr2103331l",
+      "reference": "10.3103/S0095452718040102",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.030347807332873344,
+        0.042422834783792496,
+        0.9272294044494629
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 55,
+      "report": "10.2298/gensr2103287x",
+      "reference": "10.1039/C9FO02171J",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0027370075695216656,
+        0.07859143614768982,
+        0.9186716079711914
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 56,
+      "report": "10.2298/gensr2103273g",
+      "reference": "10.1261/rna.069112.118",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0609968900680542,
+        0.30933788418769836,
+        0.6296652555465698
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 57,
+      "report": "10.2298/gensr2201063n",
+      "reference": "10.2298/GENSR2003127J",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.001526862382888794,
+        0.0036343855317682028,
+        0.9948387742042542
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 58,
+      "report": "10.2298/gensr2103179b",
+      "reference": "10.1039/C9FO02171J",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0011701828334480524,
+        0.005841054487973452,
+        0.9929887652397156
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 59,
+      "report": "10.2298/gensr2103179b",
+      "reference": "10.2174/1574893615666200207094357",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.02066880278289318,
+        0.4249260127544403,
+        0.554405152797699
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 60,
+      "report": "10.1134/s0022476619110192",
+      "reference": "10.1016/j.ceramint.2018.12.150",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0069185239262878895,
+        0.010463899932801723,
+        0.9826175570487976
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 61,
+      "report": "10.1134/s0022476620040101",
+      "reference": "10.1007/s10853-018-2793-3",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00830757338553667,
+        0.5018316507339478,
+        0.48986080288887024
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 62,
+      "report": "10.1134/s0022476620040101",
+      "reference": "10.1109/ACCESS.2018.2886095",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00029475061455741525,
+        0.029049891978502274,
+        0.9706553220748901
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 63,
+      "report": "10.1088/1742-6596/1881/2/022099",
+      "reference": "10.1016/j.jclepro.2019.01.115",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00011711090337485075,
+        0.0006427551270462573,
+        0.9992401599884033
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 64,
+      "report": "10.1038/s41598-022-06049-2",
+      "reference": "10.3390/ma14247565",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00015296193305402994,
+        0.0014339154586195946,
+        0.9984130859375
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 65,
+      "report": "10.1038/s41598-022-06049-2",
+      "reference": "10.2166/ws.2021.027",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0008059722604230046,
+        0.011101149022579193,
+        0.988092839717865
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 66,
+      "report": "10.1038/s41598-022-06049-2",
+      "reference": "10.1016/j.molstruc.2021.131712",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00036337217898108065,
+        0.0020482870750129223,
+        0.9975883960723877
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 67,
+      "report": "10.1186/s13638-020-01751-z",
+      "reference": "10.1007/s00193-015-0584-1",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00012379382678773254,
+        0.0007580117089673877,
+        0.9991181492805481
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 68,
+      "report": "10.1007/s10586-017-1334-1",
+      "reference": "10.1016/j.ins.2010.01.014",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0607793964445591,
+        0.9293705224990845,
+        0.00985008291900158
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 69,
+      "report": "10.1007/s10586-017-1334-1",
+      "reference": "10.1007/s10462-013-9405-z",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0006893164245411754,
+        0.013632562942802906,
+        0.9856781363487244
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 70,
+      "report": "10.1007/s10586-017-1334-1",
+      "reference": "10.1007/s10462-013-9400-4",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0013629792956635356,
+        0.01665889285504818,
+        0.9819781184196472
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 71,
+      "report": "10.1007/s10586-017-1334-1",
+      "reference": "10.1016/j.ejor.2009.10.020",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.017542188987135887,
+        0.47214022278785706,
+        0.5103176236152649
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 72,
+      "report": "10.1007/s10586-017-1334-1",
+      "reference": "10.1109/ICPR.2016.7900086",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0010662175482138991,
+        0.0026599785778671503,
+        0.9962737560272217
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 73,
+      "report": "10.1007/s10586-017-1334-1",
+      "reference": "10.1109/ICTAI.2014.131",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00024641267373226583,
+        0.0009922621538862586,
+        0.9987612962722778
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 74,
+      "report": "10.1155/2022/3802603",
+      "reference": "10.1007/s10068-017-0005-6",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00016411168326158077,
+        0.0049834358505904675,
+        0.9948524832725525
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 75,
+      "report": "10.1155/2022/3802603",
+      "reference": "10.1021/mz300402x",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.017341388389468193,
+        0.07378335297107697,
+        0.9088752865791321
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 76,
+      "report": "10.1155/2022/3802603",
+      "reference": "10.1021/acs.est.8b01476",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 77,
+      "report": "10.1155/2022/3802603",
+      "reference": "10.1249/MSS.0000000000001940",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00021688133710995317,
+        0.0012823528377339244,
+        0.9985008239746094
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 78,
+      "report": "10.1007/s13204-021-02325-1",
+      "reference": "10.1515/ms-2021-0012",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.2365403175354004,
+        0.12180551886558533,
+        0.6416541934013367
+      ],
+      "alternate_probs": null,
+      "passages": 1
+    },
+    {
+      "row": 79,
+      "report": "10.1007/s13204-021-02325-1",
+      "reference": "10.1515/math-2021-0020",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.6155038475990295,
+        0.10430075973272324,
+        0.2801953852176666
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 80,
+      "report": "10.1007/s13204-021-02325-1",
+      "reference": "10.7153/jmi-2021-15-45",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0033133102115243673,
+        0.005383498966693878,
+        0.9913032054901123
+      ],
+      "alternate_probs": null,
+      "passages": 1
+    },
+    {
+      "row": 81,
+      "report": "10.1007/s13204-021-02325-1",
+      "reference": "10.1016/j.egyr.2021.04.046",
+      "source": "PubPeer",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.018833942711353302,
+        0.7589516639709473,
+        0.22221438586711884
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 82,
+      "report": "10.1037/amp0000819",
+      "reference": "10.3389/fnhum.2017.00430",
+      "source": "Correction",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0300544872879982,
+        0.16604717075824738,
+        0.8038983941078186
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 83,
+      "report": "10.3390/jcdd8050052",
+      "reference": "10.1016/j.bbamem.2017.05.016",
+      "source": "Correction",
+      "gold": "unsupported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.6668781042098999,
+        0.15605667233467102,
+        0.1770651936531067
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 84,
+      "report": "10.3390/jcdd8050052",
+      "reference": "10.1186/s12964-020-00558-1",
+      "source": "Correction",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0012259428622201085,
+        0.007011839188635349,
+        0.9917621612548828
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 85,
+      "report": "10.3390/jcdd8050052",
+      "reference": "10.3389/fncel.2014.00306",
+      "source": "Correction",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        6.660589133389294e-05,
+        0.0009658359922468662,
+        0.9989675283432007
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 86,
+      "report": "10.3390/cells10082086",
+      "reference": "10.1186/s13287-016-0344-x",
+      "source": "Correction",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.009168311953544617,
+        0.9851192831993103,
+        0.005712364334613085
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 87,
+      "report": "10.3390/cells10082086",
+      "reference": "10.1186/s13287-016-0344-x",
+      "source": "Correction",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00403272220864892,
+        0.0838702917098999,
+        0.9120969772338867
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 88,
+      "report": "10.3390/cells10082086",
+      "reference": "10.1007/s10350-007-9153-8",
+      "source": "Correction",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0018682776717469096,
+        0.0377010703086853,
+        0.9604306817054749
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 89,
+      "report": "10.1046/j.1365-4362.1999.00706.x",
+      "reference": "10.1111/j.1365-2133.1990.tb04194.x",
+      "source": "Lee & Lee, 1999",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.023086024448275566,
+        0.17602108418941498,
+        0.8008928894996643
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 90,
+      "report": "10.1111/j.1346-8138.1993.tb01389.x",
+      "reference": "10.1111/j.1365-2133.1986.tb06233.x",
+      "source": "Lee & Lee, 1999",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.3254340887069702,
+        0.16352401673793793,
+        0.5110419392585754
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 91,
+      "report": "10.1177/000348949710600103",
+      "reference": "10.1001/archderm.1993.01680250093014",
+      "source": "Fenton et al., 2000",
+      "gold": "partial",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0005021172692067921,
+        0.0020399712957441807,
+        0.9974579215049744
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 92,
+      "report": "10.1007/s00276-001-0051-9",
+      "reference": "10.1007/BF01627867",
+      "source": "Lukic et al., 2004",
+      "gold": "partial",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.8506806492805481,
+        0.10062530636787415,
+        0.048693977296352386
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 93,
+      "report": "10.1186/s12885-021-07871-z",
+      "reference": "10.1016/j.apmr.2006.04.006",
+      "source": "Handoll, 2015",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 94,
+      "report": "10.3389/fphys.2018.01549",
+      "reference": "10.1016/j.apmr.2006.04.006",
+      "source": "Handoll, 2015",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 95,
+      "report": "10.1038/srep35005",
+      "reference": "10.1016/j.apmr.2006.04.006",
+      "source": "Handoll, 2015",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 96,
+      "report": "10.1126/science.aag3055",
+      "reference": "10.1007/s00126-002-0312-5",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.3752957880496979,
+        0.3305971324443817,
+        0.294107049703598
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 97,
+      "report": "10.1126/science.aam7928",
+      "reference": "10.1073/pnas.1304046110",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9650294184684753,
+        0.027271917089819908,
+        0.00769865233451128
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 98,
+      "report": "10.1126/science.aal3222",
+      "reference": "10.1093/nar/gkt1229",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00022570470173377544,
+        0.0006035731639713049,
+        0.9991707801818848
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 99,
+      "report": "10.1126/science.aan0177",
+      "reference": "10.2320/matertrans.46.1839",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.46759721636772156,
+        0.2711225748062134,
+        0.2612801492214203
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 100,
+      "report": "10.1126/science.aaf6846",
+      "reference": "10.1074/jbc.271.35.21142",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.1397048979997635,
+        0.23926568031311035,
+        0.6210293769836426
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 101,
+      "report": "10.1126/science.aai9214",
+      "reference": "10.1126/science.1196263",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 102,
+      "report": "10.1126/science.aah3443",
+      "reference": "10.1038/ncomms11382",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.018278155475854874,
+        0.03139575570821762,
+        0.9503260850906372
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 103,
+      "report": "10.1126/science.aag3009",
+      "reference": "10.1146/annurev-immunol-031210-101345",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00010907842079177499,
+        0.0005238495650701225,
+        0.9993670582771301
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 104,
+      "report": "10.1126/science.aaj2239",
+      "reference": "10.1038/nrg2538",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.023504987359046936,
+        0.8911173343658447,
+        0.08537773787975311
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 105,
+      "report": "10.1126/science.aai7899",
+      "reference": "10.1039/c1jm12761f",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.05848361551761627,
+        0.3786620497703552,
+        0.5628543496131897
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 106,
+      "report": "10.1126/sciadv.1600983",
+      "reference": "10.1073/pnas.1208607109",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0018442084547132254,
+        0.00559604587033391,
+        0.9925597906112671
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 107,
+      "report": "10.1126/sciadv.1601540",
+      "reference": "10.1103/PhysRevLett.109.080501",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.03965289518237114,
+        0.04378334805369377,
+        0.9165637493133545
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 108,
+      "report": "10.1126/sciadv.1700732",
+      "reference": "10.1126/science.1210493",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.02973756566643715,
+        0.8658596277236938,
+        0.10440284013748169
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 109,
+      "report": "10.1126/sciadv.1701620",
+      "reference": "10.1016/j.jsb.2015.08.008",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0038849813863635063,
+        0.9944912195205688,
+        0.0016238430980592966
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 110,
+      "report": "10.1126/sciadv.1601360",
+      "reference": "10.1111/ibi.12258",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.009902757592499256,
+        0.36105042695999146,
+        0.6290467977523804
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 111,
+      "report": "10.1126/sciadv.1700623",
+      "reference": "10.1080/00021369.1971.10860050",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 112,
+      "report": "10.1126/sciadv.1501645",
+      "reference": "10.1038/nmeth.1640",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.020587395876646042,
+        0.04621781408786774,
+        0.9331947565078735
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 113,
+      "report": "10.1126/sciadv.aao5616",
+      "reference": "10.1038/ncomms15688",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.006516773719340563,
+        0.9893661737442017,
+        0.004117152653634548
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 114,
+      "report": "10.1073/pnas.1705154114",
+      "reference": "10.1038/NMETH.2888",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00040908149094320834,
+        0.003991041332483292,
+        0.9955998659133911
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 115,
+      "report": "10.1073/pnas.1710465114",
+      "reference": "10.1098/rsta.2014.0421",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00833011046051979,
+        0.5711892247200012,
+        0.4204806387424469
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 116,
+      "report": "10.1073/pnas.1621352114",
+      "reference": "10.1103/PhysRevB.75.205126",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.006412327755242586,
+        0.9797990322113037,
+        0.013788565061986446
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 117,
+      "report": "10.1073/pnas.1620293114",
+      "reference": "10.1155/2011/837474",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.487142413854599,
+        0.2873605489730835,
+        0.22549700736999512
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 118,
+      "report": "10.1073/pnas.1616377114",
+      "reference": "10.1103/PhysRevB.4.2029",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.19435670971870422,
+        0.30156731605529785,
+        0.5040759444236755
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 119,
+      "report": "10.1073/pnas.1612106114",
+      "reference": "10.1063/1.3382344",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.11378634721040726,
+        0.5602407455444336,
+        0.32597291469573975
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 120,
+      "report": "10.1073/pnas.1701478114",
+      "reference": "10.1038/nature20102",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.036857929080724716,
+        0.8684221506118774,
+        0.09471987932920456
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 121,
+      "report": "10.1073/pnas.1620503114",
+      "reference": "10.1038/nature11157",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.013761301524937153,
+        0.024157747626304626,
+        0.9620809555053711
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 122,
+      "report": "10.1073/pnas.1701078114",
+      "reference": "10.7554/eLife.25916",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.005107145290821791,
+        0.9796975255012512,
+        0.015195332467556
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 123,
+      "report": "10.1073/pnas.1702429114",
+      "reference": "10.1016/0022-3697(92)90056-J",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.5355413556098938,
+        0.4422045946121216,
+        0.022254059091210365
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 124,
+      "report": "10.1073/pnas.1614777114",
+      "reference": "10.1097/NEN.0000000000000140",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.23298338055610657,
+        0.6568073034286499,
+        0.11020930111408234
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 125,
+      "report": "10.1038/ncomms13828",
+      "reference": "10.1039/c3ta14929c",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0005039594834670424,
+        0.012603587470948696,
+        0.9868925213813782
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 126,
+      "report": "10.1038/s41467-017-00519-2",
+      "reference": "10.1149/1.2096425",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0899040699005127,
+        0.031079301610589027,
+        0.879016637802124
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 127,
+      "report": "10.1038/s41467-017-00519-2",
+      "reference": "10.1002/smll.201401837",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.11802303045988083,
+        0.8570732474327087,
+        0.024903666228055954
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 128,
+      "report": "10.1038/ncomms14606",
+      "reference": "10.1038/nphoton.2007.223",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0737689733505249,
+        0.15301750600337982,
+        0.7732135653495789
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 129,
+      "report": "10.1038/ncomms14606",
+      "reference": "10.1021/nl403643v",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.006120007019490004,
+        0.9812377095222473,
+        0.012642315588891506
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 130,
+      "report": "10.1038/ncomms15684",
+      "reference": "10.1038/nmat4014",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0054941666312515736,
+        0.2735688090324402,
+        0.7209370732307434
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 131,
+      "report": "10.1038/ncomms16099",
+      "reference": "10.1107/S0907444910007493",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.010986576788127422,
+        0.6802070140838623,
+        0.3088064193725586
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 132,
+      "report": "10.1038/s41467-017-00321-0",
+      "reference": "10.1364/OL.19.001870",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.19970087707042694,
+        0.5848182439804077,
+        0.21548087894916534
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 133,
+      "report": "10.1038/s41467-017-01208-w",
+      "reference": "10.1002/anie.201409334",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0473712757229805,
+        0.9392264485359192,
+        0.01340227760374546
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 134,
+      "report": "10.1038/ncomms13949",
+      "reference": "10.1016/j.nanoen.2012.12.008",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00026371836429461837,
+        0.00320416153408587,
+        0.9965320825576782
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 135,
+      "report": "10.1038/ncomms14969",
+      "reference": "10.1039/c5dt03631c",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0465063638985157,
+        0.7954484224319458,
+        0.1580452173948288
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 136,
+      "report": "10.1038/ncomms14969",
+      "reference": "10.1039/c6ta01900e",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": true,
+      "eligible_guarded": false,
+      "probs": [
+        0.02688281051814556,
+        0.22093144059181213,
+        0.7521857619285583
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 137,
+      "report": "10.1038/ncomms14768",
+      "reference": "10.1111/cas.12275",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.41516023874282837,
+        0.1682276874780655,
+        0.41661205887794495
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 138,
+      "report": "10.1038/ncomms14580",
+      "reference": "10.1103/PhysRevB.47.558",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0041703348979353905,
+        0.9718676805496216,
+        0.023961931467056274
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 139,
+      "report": "10.1038/ncomms14558",
+      "reference": "10.1038/nnano.2007.121",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.16629615426063538,
+        0.43145495653152466,
+        0.40224894881248474
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 140,
+      "report": "10.1038/ncomms16100",
+      "reference": "10.1021/ja0764308",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0041739181615412235,
+        0.6919962763786316,
+        0.30382975935935974
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 141,
+      "report": "10.1038/ncomms14049",
+      "reference": "10.1182/blood-2009-03-209262",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.98546302318573,
+        0.013964712619781494,
+        0.00057222944451496
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 142,
+      "report": "10.1038/nature23280",
+      "reference": "10.1103/PhysRevLett.109.063902",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.571690559387207,
+        0.17813169956207275,
+        0.2501777708530426
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 143,
+      "report": "10.1038/nature21374",
+      "reference": "10.1038/nbt.1883",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.01907089352607727,
+        0.17630887031555176,
+        0.8046202063560486
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 144,
+      "report": "10.1038/nature21707",
+      "reference": "10.1046/j.1523-1739.2003.02055.x",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "unsupported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.5648530721664429,
+        0.09938401728868484,
+        0.3357629179954529
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 145,
+      "report": "10.1038/nature21713",
+      "reference": "10.1186/gb-2014-15-2-r29",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.7738721966743469,
+        0.13238592445850372,
+        0.09374191612005234
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 146,
+      "report": "10.1038/nature22973",
+      "reference": "10.1126/science.1198056",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "partial",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.11561394482851028,
+        0.13447965681552887,
+        0.7499063611030579
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 147,
+      "report": "10.1038/nature23477",
+      "reference": "10.1093/bioinformatics/btu170",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.5895028114318848,
+        0.3925962746143341,
+        0.017900845035910606
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 148,
+      "report": "10.1038/nature23477",
+      "reference": "10.1093/bioinformatics/btv677",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9140986204147339,
+        0.06042948737740517,
+        0.0254720039665699
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 149,
+      "report": "10.1038/nature22047",
+      "reference": "10.1109/TBME.2015.2406113",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9943743944168091,
+        0.0047301677986979485,
+        0.0008954162476584315
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 150,
+      "report": "10.1038/nature21429",
+      "reference": "10.1016/j.jmb.2016.04.025",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.15913748741149902,
+        0.18874353170394897,
+        0.652118980884552
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 151,
+      "report": "10.1038/nature24621",
+      "reference": "10.1111/j.0030-1299.2008.16644.x",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.8337598443031311,
+        0.08552239090204239,
+        0.08071780949831009
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 152,
+      "report": "10.1126/science.aam8940",
+      "reference": "10.1038/nbt.2642",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.7309141159057617,
+        0.2669883966445923,
+        0.0020974718499928713
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 153,
+      "report": "10.1126/science.aag3055",
+      "reference": "10.1016/j.lithos.2014.03.014",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.2344067096710205,
+        0.2926577627658844,
+        0.47293558716773987
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 154,
+      "report": "10.1126/science.aag3055",
+      "reference": "10.1016/j.lithos.2015.06.025",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.6904714703559875,
+        0.23465496301651,
+        0.07487355917692184
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 155,
+      "report": "10.1126/science.aaf7230",
+      "reference": "10.1016/S0040-4039(00)85386-1",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.08136122673749924,
+        0.06232958287000656,
+        0.8563092350959778
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 156,
+      "report": "10.1126/science.aal1579",
+      "reference": "10.1103/PhysRevB.93.174308",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9705038070678711,
+        0.021381214261054993,
+        0.008114896714687347
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 157,
+      "report": "10.1126/science.aal1585",
+      "reference": "10.1038/ncomms3736",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.10675356537103653,
+        0.07467203587293625,
+        0.8185743689537048
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 158,
+      "report": "10.1126/science.aal1585",
+      "reference": "10.1038/nchem.2056",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.7469053268432617,
+        0.1980273276567459,
+        0.055067382752895355
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 159,
+      "report": "10.1126/science.aal1585",
+      "reference": "10.1038/nature01650",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.2142052799463272,
+        0.5064247846603394,
+        0.27936989068984985
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 160,
+      "report": "10.1126/science.aal2380",
+      "reference": "10.1016/j.ccr.2013.05.003",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.021073689684271812,
+        0.9720112681388855,
+        0.006915050093084574
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 161,
+      "report": "10.1126/science.aal3222",
+      "reference": "10.1038/nature12615",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.02128913626074791,
+        0.9766968488693237,
+        0.00201400020159781
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 162,
+      "report": "10.1126/science.aam7744",
+      "reference": "10.1038/ncomms9365",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.014028668403625488,
+        0.9834958910942078,
+        0.002475418383255601
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 163,
+      "report": "10.1126/science.aag2792",
+      "reference": "10.1103/PhysRevLett.114.017001",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.8825329542160034,
+        0.09917702525854111,
+        0.018290085718035698
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 164,
+      "report": "10.1126/science.aap9455",
+      "reference": "10.3847/0004-637X/829/2/110",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.07648931443691254,
+        0.8860380053520203,
+        0.037472762167453766
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 165,
+      "report": "10.1126/science.aal3573",
+      "reference": "10.1002/anie.201603204",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.49237772822380066,
+        0.4878900945186615,
+        0.019732167944312096
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 166,
+      "report": "10.1126/science.aam8743",
+      "reference": "10.1021/acs.chemrev.5b00059",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 167,
+      "report": "10.1126/science.aam8743",
+      "reference": "10.1002/adma.201104084",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": null,
+      "alternate_probs": null,
+      "passages": 0
+    },
+    {
+      "row": 168,
+      "report": "10.1126/science.aam6808",
+      "reference": "10.1038/nature15257",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": true,
+      "eligible_guarded": false,
+      "probs": [
+        0.15603141486644745,
+        0.4722262918949127,
+        0.371742308139801
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 169,
+      "report": "10.1126/science.aad4998",
+      "reference": "10.1021/ja300038p",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.042085714638233185,
+        0.07287730276584625,
+        0.8850370049476624
+      ],
+      "alternate_probs": null,
+      "passages": 1
+    },
+    {
+      "row": 170,
+      "report": "10.1126/science.aal4326",
+      "reference": "10.1529/biophysj.104.056994",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.06324377655982971,
+        0.8992345929145813,
+        0.03752165287733078
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 171,
+      "report": "10.1126/science.aam6620",
+      "reference": "10.1021/jp412407j",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.30562159419059753,
+        0.21822422742843628,
+        0.4761541783809662
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 172,
+      "report": "10.1126/science.aam9035",
+      "reference": "10.1126/science.1253150",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.16407713294029236,
+        0.12037020921707153,
+        0.7155526280403137
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 173,
+      "report": "10.1126/science.aai8478",
+      "reference": "10.1159/000438612",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.08137676119804382,
+        0.21943454444408417,
+        0.6991887092590332
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 174,
+      "report": "10.1126/science.aah4496",
+      "reference": "10.1073/pnas.1501381112",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        8.171509398380294e-05,
+        0.0015481156297028065,
+        0.9983702301979065
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 175,
+      "report": "10.1126/science.aan3211",
+      "reference": "10.1038/299802a0",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0028017396107316017,
+        0.013894667848944664,
+        0.9833035469055176
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 176,
+      "report": "10.1126/science.aai8535",
+      "reference": "10.1557/mrs2009.176",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.7586045265197754,
+        0.14441706240177155,
+        0.09697844088077545
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 177,
+      "report": "10.1126/science.aai8535",
+      "reference": "10.1126/science.1229675",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.294812947511673,
+        0.5307140350341797,
+        0.1744730919599533
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 178,
+      "report": "10.1126/science.aaf3627",
+      "reference": "10.1126/science.1206938",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.020540345460176468,
+        0.8569864630699158,
+        0.12247315794229507
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 179,
+      "report": "10.1126/science.aaf3627",
+      "reference": "10.1002/adma.201604743",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.11703865975141525,
+        0.1277392953634262,
+        0.7552220821380615
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 180,
+      "report": "10.1126/science.aaf3627",
+      "reference": "10.1002/adma.201302025",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.010151118971407413,
+        0.9517396092414856,
+        0.03810920938849449
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 181,
+      "report": "10.1126/science.aan6814",
+      "reference": "10.1039/c3nr03052k",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.01004572119563818,
+        0.9845897555351257,
+        0.005364489741623402
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 182,
+      "report": "10.1126/sciadv.1602373",
+      "reference": "10.1111/1365-294X.2006.03187.x",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.5765594840049744,
+        0.40778475999832153,
+        0.015655728057026863
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 183,
+      "report": "10.1126/sciadv.1603206",
+      "reference": "10.1038/ncomms5695",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.19195814430713654,
+        0.6461768746376038,
+        0.1618649959564209
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 184,
+      "report": "10.1126/sciadv.1601545",
+      "reference": "10.1126/science.aaa5632",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.16481325030326843,
+        0.22312766313552856,
+        0.6120591163635254
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 185,
+      "report": "10.1126/sciadv.1603015",
+      "reference": "10.1063/1.4966192",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.10281646996736526,
+        0.30065229535102844,
+        0.5965312123298645
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 186,
+      "report": "10.1126/sciadv.1602714",
+      "reference": "10.1103/PhysRevLett.117.256103",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9856541752815247,
+        0.013464690186083317,
+        0.000881141924764961
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 187,
+      "report": "10.1126/sciadv.1600946",
+      "reference": "10.1111/btp.12267",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.018953189253807068,
+        0.11927642673254013,
+        0.8617703914642334
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 188,
+      "report": "10.1126/sciadv.1601659",
+      "reference": "10.1038/ncomms10992",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.4626571536064148,
+        0.19493339955806732,
+        0.3424094021320343
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 189,
+      "report": "10.1126/sciadv.1601659",
+      "reference": "10.1038/ncomms7362",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.18245413899421692,
+        0.4993818402290344,
+        0.3181639611721039
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 190,
+      "report": "10.1126/sciadv.1600983",
+      "reference": "10.1016/j.gr.2010.02.011",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0003786459274124354,
+        0.002101504011079669,
+        0.9975197911262512
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 191,
+      "report": "10.1126/sciadv.1600983",
+      "reference": "10.1144/M36.2",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.08523373305797577,
+        0.10888790339231491,
+        0.8058784008026123
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 192,
+      "report": "10.1126/sciadv.1600983",
+      "reference": "10.1175/JPO-D-15-0224.1",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.16759845614433289,
+        0.815252959728241,
+        0.017148634418845177
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 193,
+      "report": "10.1126/sciadv.1602396",
+      "reference": "10.1038/nmat3169",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.4368452727794647,
+        0.5567850470542908,
+        0.0063696266151964664
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 194,
+      "report": "10.1126/sciadv.1600663",
+      "reference": "10.1073/pnas.0709214104",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0034880342427641153,
+        0.9629788398742676,
+        0.03353307023644447
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 195,
+      "report": "10.1126/sciadv.1701528",
+      "reference": "10.1088/0022-3727/43/35/354001",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.016749167814850807,
+        0.03521464765071869,
+        0.9480361938476562
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 196,
+      "report": "10.1126/sciadv.1701528",
+      "reference": "10.1002/2016JD026372",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9560114145278931,
+        0.04299616441130638,
+        0.0009923671605065465
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 197,
+      "report": "10.1126/sciadv.1601314",
+      "reference": "10.1038/ncomms7566",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0667206421494484,
+        0.9064912796020508,
+        0.02678803727030754
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 198,
+      "report": "10.1126/sciadv.1603068",
+      "reference": "10.1007/s12274-012-0191-8",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9321627616882324,
+        0.052999045699834824,
+        0.014838128350675106
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 199,
+      "report": "10.1126/sciadv.1600327",
+      "reference": "10.1016/j.synthmet.2005.01.003",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": true,
+      "eligible_guarded": true,
+      "probs": [
+        0.004867380950599909,
+        0.9907541275024414,
+        0.004378435667604208
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 200,
+      "report": "10.1126/sciadv.1701469",
+      "reference": "10.1073/pnas.1711744114",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0198679119348526,
+        0.8873134255409241,
+        0.09281860291957855
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 201,
+      "report": "10.1126/sciadv.1602548",
+      "reference": "10.1103/PhysRevLett.107.065701",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.056554585695266724,
+        0.20297622680664062,
+        0.7404691576957703
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 202,
+      "report": "10.1126/sciadv.1602548",
+      "reference": "10.1080/01621459.2015.1008697",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.16212216019630432,
+        0.1061684638261795,
+        0.7317094206809998
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 203,
+      "report": "10.1126/sciadv.1601649",
+      "reference": "10.1016/j.conb.2015.03.014",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00380444317124784,
+        0.134869784116745,
+        0.8613258004188538
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 204,
+      "report": "10.1126/sciadv.1602200",
+      "reference": "10.1126/science.aaf8810",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.2865806519985199,
+        0.4931079149246216,
+        0.2203114777803421
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 205,
+      "report": "10.1126/sciadv.1601935",
+      "reference": "10.1021/acsenergylett.6b00093",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.016421668231487274,
+        0.9727272391319275,
+        0.010851147584617138
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 206,
+      "report": "10.1126/sciadv.1601503",
+      "reference": "10.5194/cp-3-261-2007",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.014273833483457565,
+        0.9835330843925476,
+        0.0021931100636720657
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 207,
+      "report": "10.1126/sciadv.1602076",
+      "reference": "10.1103/PhysRevLett.100.056601",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.7045467495918274,
+        0.27966347336769104,
+        0.015789777040481567
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 208,
+      "report": "10.1126/sciadv.1603266",
+      "reference": "10.1088/1367-2630/9/9/356",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0013332990929484367,
+        0.004404486157000065,
+        0.9942622184753418
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 209,
+      "report": "10.1126/sciadv.1603266",
+      "reference": "10.1103/PhysRevLett.116.236401",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.08692145347595215,
+        0.04784005507826805,
+        0.8652384877204895
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 210,
+      "report": "10.1126/sciadv.1602814",
+      "reference": "10.1016/j.stem.2013.10.016",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9486120939254761,
+        0.04260193556547165,
+        0.008786029182374477
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 211,
+      "report": "10.1126/sciadv.1602326",
+      "reference": "10.1016/j.coche.2012.10.003",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9724456667900085,
+        0.024585656821727753,
+        0.0029686917550861835
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 212,
+      "report": "10.1126/sciadv.1700263",
+      "reference": "10.1007/s40641-016-0042-x",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.02002290077507496,
+        0.06135313957929611,
+        0.9186239838600159
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 213,
+      "report": "10.1126/sciadv.1700106",
+      "reference": "10.1021/acsami.5b08038",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.05421977490186691,
+        0.261887788772583,
+        0.6838924288749695
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 214,
+      "report": "10.1073/pnas.1608824114",
+      "reference": "10.1130/G36511.1",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.09413640201091766,
+        0.8211290836334229,
+        0.08473452180624008
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 215,
+      "report": "10.1073/pnas.1616148114",
+      "reference": "10.1002/jobm.201000171",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.031021704897284508,
+        0.9535147547721863,
+        0.015463602729141712
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 216,
+      "report": "10.1073/pnas.1616148114",
+      "reference": "10.1073/pnas.150237597",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.02355768531560898,
+        0.025032399222254753,
+        0.9514099359512329
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 217,
+      "report": "10.1073/pnas.1616148114",
+      "reference": "10.1073/pnas.1522149113",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.7774672508239746,
+        0.10426229983568192,
+        0.11827041208744049
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 218,
+      "report": "10.1073/pnas.1710465114",
+      "reference": "10.1111/gcb.12160",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.004854341968894005,
+        0.07242516428232193,
+        0.9227204918861389
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 219,
+      "report": "10.1073/pnas.1606036114",
+      "reference": "10.1029/2007GB002952",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.22372449934482574,
+        0.4584667384624481,
+        0.31780871748924255
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 220,
+      "report": "10.1073/pnas.1606036114",
+      "reference": "10.1108/20440831111167155",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.06688841432332993,
+        0.12504003942012787,
+        0.8080715537071228
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 221,
+      "report": "10.1073/pnas.1619489114",
+      "reference": "10.1021/jp205484v",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.16640886664390564,
+        0.12111106514930725,
+        0.7124800682067871
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 222,
+      "report": "10.1073/pnas.1703616114",
+      "reference": "10.1002/anie.201501782",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.03938693553209305,
+        0.03444373607635498,
+        0.9261692762374878
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 223,
+      "report": "10.1073/pnas.1620211114",
+      "reference": "10.1016/j.jglr.2008.11.013",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.202419251203537,
+        0.7964922785758972,
+        0.00108853611163795
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 224,
+      "report": "10.1073/pnas.1618088114",
+      "reference": "10.1016/j.cell.2006.09.026",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0031629831064492464,
+        0.072907455265522,
+        0.9239295721054077
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 225,
+      "report": "10.1073/pnas.1703856114",
+      "reference": "10.1002/oa.1390010107",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.038895733654499054,
+        0.9599051475524902,
+        0.0011990955099463463
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 226,
+      "report": "10.1073/pnas.1611675114",
+      "reference": "10.1287/opre.1060.0283",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.04168083518743515,
+        0.9304770827293396,
+        0.02784210629761219
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 227,
+      "report": "10.1073/pnas.1614842114",
+      "reference": "10.1016/S0016-7037(03)00209-6",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.02723459154367447,
+        0.424999475479126,
+        0.5477659106254578
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 228,
+      "report": "10.1073/pnas.1711725114",
+      "reference": "10.1002/adfm.201502782",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.028709271922707558,
+        0.05777657777070999,
+        0.9135141968727112
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 229,
+      "report": "10.1073/pnas.1621352114",
+      "reference": "10.1103/PhysRevB.93.205205",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.25146517157554626,
+        0.43914416432380676,
+        0.309390664100647
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 230,
+      "report": "10.1073/pnas.1711233114",
+      "reference": "10.1002/eji.200737271",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9715592861175537,
+        0.027584992349147797,
+        0.0008556405664421618
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 231,
+      "report": "10.1073/pnas.1711233114",
+      "reference": "10.1038/nm.4106",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.24262464046478271,
+        0.3868227005004883,
+        0.3705526292324066
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 232,
+      "report": "10.1073/pnas.1615324114",
+      "reference": "10.1073/pnas.1303834110",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.14607176184654236,
+        0.820292592048645,
+        0.033635757863521576
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 233,
+      "report": "10.1073/pnas.1620140114",
+      "reference": "10.1103/PhysRevB.92.155409",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.8820521831512451,
+        0.059523869305849075,
+        0.05842389911413193
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 234,
+      "report": "10.1073/pnas.1612608114",
+      "reference": "10.1126/science.1059514",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.8978312611579895,
+        0.09433946758508682,
+        0.007829178124666214
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 235,
+      "report": "10.1073/pnas.1620161114",
+      "reference": "10.2807/1560-7917.ES2014.19.14.20761",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.008675356395542622,
+        0.22455134987831116,
+        0.7667732834815979
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 236,
+      "report": "10.1073/pnas.1613305114",
+      "reference": "10.1038/nature15541",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.03003879263997078,
+        0.6817305088043213,
+        0.28823068737983704
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 237,
+      "report": "10.1073/pnas.1613305114",
+      "reference": "10.1007/s10557-007-6035-1",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0032343969214707613,
+        0.005363281350582838,
+        0.9914023280143738
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 238,
+      "report": "10.1073/pnas.1712377114",
+      "reference": "10.1016/0042-6822(83)90499-3",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.013678116723895073,
+        0.9821959137916565,
+        0.0041260262951254845
+      ],
+      "alternate_probs": null,
+      "passages": 2
+    },
+    {
+      "row": 239,
+      "report": "10.1073/pnas.1703516114",
+      "reference": "10.1103/PhysRevLett.108.110601",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.8783549070358276,
+        0.10733984410762787,
+        0.014305312186479568
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 240,
+      "report": "10.1073/pnas.1612920114",
+      "reference": "10.1038/nrurol.2009.177",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.00708790821954608,
+        0.06622414290904999,
+        0.9266879558563232
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 241,
+      "report": "10.1073/pnas.1618239114",
+      "reference": "10.1016/S0006-3495(00)76279-5",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.2800152003765106,
+        0.11792803555727005,
+        0.6020567417144775
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 242,
+      "report": "10.1073/pnas.1618239114",
+      "reference": "10.1016/j.bbrc.2010.02.034",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.20840248465538025,
+        0.3216378688812256,
+        0.46995967626571655
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 243,
+      "report": "10.1073/pnas.1701078114",
+      "reference": "10.1083/jcb.201503088",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0058533442206680775,
+        0.47393321990966797,
+        0.5202134251594543
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 244,
+      "report": "10.1073/pnas.1705768114",
+      "reference": "10.1073/pnas.94.5.2007",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0005250405520200729,
+        0.004957865457981825,
+        0.9945170283317566
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 245,
+      "report": "10.1073/pnas.1705768114",
+      "reference": "10.1038/nature12000",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0034436010755598545,
+        0.01889246143400669,
+        0.9776639342308044
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 246,
+      "report": "10.1073/pnas.1614777114",
+      "reference": "10.1007/s00018-013-1459-1",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "review",
+      "prose": "review",
+      "legacy": "review",
+      "guarded": "review",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.0005334348534233868,
+        0.009326966479420662,
+        0.9901395440101624
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 247,
+      "report": "10.1038/ncomms15218",
+      "reference": "10.1063/1.4889845",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.22301045060157776,
+        0.09216117113828659,
+        0.6848284006118774
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    },
+    {
+      "row": 248,
+      "report": "10.1038/ncomms16007",
+      "reference": "10.1038/345315a0",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.6965946555137634,
+        0.17865069210529327,
+        0.12475461512804031
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 249,
+      "report": "10.1038/s41467-017-00519-2",
+      "reference": "10.1016/j.diamond.2008.01.033",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "unclear",
+      "prose": "unclear",
+      "legacy": "unclear",
+      "guarded": "unclear",
+      "eligible_legacy": true,
+      "eligible_guarded": false,
+      "probs": [
+        0.48421674966812134,
+        0.33803674578666687,
+        0.1777465045452118
+      ],
+      "alternate_probs": null,
+      "passages": 3
+    },
+    {
+      "row": 250,
+      "report": "10.1038/ncomms15081",
+      "reference": "10.1101/gr.191098.115",
+      "source": "Smith & Cumberledge, 2020",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.9871879816055298,
+        0.012427454814314842,
+        0.00038464312092401087
+      ],
+      "alternate_probs": null,
+      "passages": 5
+    },
+    {
+      "row": 251,
+      "report": "10.1038/s41467-017-00166-7",
+      "reference": "10.1364/OE.20.015882",
+      "source": "Smith & Cumberledge, 2021",
+      "gold": "supported",
+      "baseline": "supported",
+      "prose": "supported",
+      "legacy": "supported",
+      "guarded": "supported",
+      "eligible_legacy": false,
+      "eligible_guarded": false,
+      "probs": [
+        0.91466224193573,
+        0.08365920931100845,
+        0.0016784640029072762
+      ],
+      "alternate_probs": null,
+      "passages": 4
+    }
+  ]
+}

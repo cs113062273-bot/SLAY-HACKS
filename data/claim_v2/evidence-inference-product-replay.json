@@ -1,0 +1,2688 @@
+{
+  "summary": {
+    "rows": 2020,
+    "papers": 318,
+    "legacy_eligible": 2020,
+    "guarded_eligible": 1758,
+    "legacy_inferences": 482,
+    "guarded_inferences": 415,
+    "legacy_reproduction_disagreements": 0,
+    "changed_from_legacy": 6,
+    "counts": {
+      "prose": {
+        "supported": {
+          "Entailment": 335,
+          "Contradiction": 147
+        },
+        "unclear": {
+          "Entailment": 234,
+          "Contradiction": 1041
+        },
+        "review": {
+          "Entailment": 22,
+          "Contradiction": 241
+        }
+      },
+      "legacy": {
+        "supported": {
+          "Entailment": 331,
+          "Contradiction": 94
+        },
+        "unclear": {
+          "Entailment": 238,
+          "Contradiction": 1094
+        },
+        "review": {
+          "Entailment": 22,
+          "Contradiction": 241
+        }
+      },
+      "guarded": {
+        "supported": {
+          "Entailment": 331,
+          "Contradiction": 100
+        },
+        "unclear": {
+          "Entailment": 238,
+          "Contradiction": 1088
+        },
+        "review": {
+          "Entailment": 22,
+          "Contradiction": 241
+        }
+      }
+    },
+    "guarded_vs_prose_intervals": {
+      "precision_delta": [
+        0.05186315770421861,
+        0.09391913270630652
+      ],
+      "entailment_retention": [
+        0.9756838905775076,
+        0.9972302984516533
+      ]
+    }
+  },
+  "excluded_by_gate": [
+    {
+      "id": "213",
+      "report": "2206488",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.0537608340382576,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "213",
+      "report": "2206488",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.057650916278362274,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "211",
+      "report": "2206488",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.06672552227973938,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "211",
+      "report": "2206488",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.06673303991556168,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "208",
+      "report": "2206488",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.009389628656208515,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "208",
+      "report": "2206488",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.022279931232333183,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "212",
+      "report": "2206488",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.04257819056510925,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "212",
+      "report": "2206488",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.05496944859623909,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "209",
+      "report": "2206488",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.040595535188913345,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "209",
+      "report": "2206488",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.025407865643501282,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "210",
+      "report": "2206488",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.01164807379245758,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "210",
+      "report": "2206488",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.017605703324079514,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "447",
+      "report": "2607225",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.01351477112621069,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "447",
+      "report": "2607225",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.03627670928835869,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "927",
+      "report": "4192987",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.5317097306251526,
+      "alternate": 0.6491934657096863,
+      "legacy": "unclear",
+      "guarded": "supported"
+    },
+    {
+      "id": "927",
+      "report": "4192987",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.6491934657096863,
+      "alternate": 0.5317097306251526,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "1254",
+      "report": "3172326",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.21132537722587585,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "1254",
+      "report": "3172326",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.17883411049842834,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "1252",
+      "report": "3172326",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.06658618897199631,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "1252",
+      "report": "3172326",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.6945744156837463,
+      "alternate": 0.06658618897199631,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "1253",
+      "report": "3172326",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.22480465471744537,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "1253",
+      "report": "3172326",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.16858871281147003,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "1613",
+      "report": "5934937",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9683395028114319,
+      "alternate": 0.577657163143158,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "1613",
+      "report": "5934937",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.577657163143158,
+      "alternate": 0.9683395028114319,
+      "legacy": "unclear",
+      "guarded": "supported"
+    },
+    {
+      "id": "1614",
+      "report": "5934937",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9877761602401733,
+      "alternate": 0.03298231214284897,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "1614",
+      "report": "5934937",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.03298231214284897,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2228",
+      "report": "3329148",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.7784491777420044,
+      "alternate": 0.06742990016937256,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "2228",
+      "report": "3329148",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.06742990016937256,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2229",
+      "report": "3329148",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.7069827318191528,
+      "alternate": 0.5544795393943787,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "2229",
+      "report": "3329148",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.5544795393943787,
+      "alternate": 0.7069827318191528,
+      "legacy": "unclear",
+      "guarded": "supported"
+    },
+    {
+      "id": "2230",
+      "report": "3329148",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.11435521394014359,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2230",
+      "report": "3329148",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.17223648726940155,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2589",
+      "report": "3850342",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.7163541913032532,
+      "alternate": 0.03219415247440338,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "2589",
+      "report": "3850342",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.03219415247440338,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2590",
+      "report": "3850342",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.3654414713382721,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2590",
+      "report": "3850342",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.07454552501440048,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2477",
+      "report": "4520847",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.622846782207489,
+      "alternate": 0.45677345991134644,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "2477",
+      "report": "4520847",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.45677345991134644,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2827",
+      "report": "3166670",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.30287566781044006,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "2827",
+      "report": "3166670",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.1549108773469925,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3063",
+      "report": "5377263",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.31225496530532837,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3063",
+      "report": "5377263",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.13691648840904236,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3067",
+      "report": "5377263",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.40377920866012573,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3067",
+      "report": "5377263",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.22930637001991272,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3064",
+      "report": "5377263",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.3248994052410126,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3064",
+      "report": "5377263",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.16930228471755981,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3066",
+      "report": "5377263",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.47407883405685425,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3066",
+      "report": "5377263",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.11891286820173264,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3065",
+      "report": "5377263",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.09586337953805923,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3065",
+      "report": "5377263",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.3671666979789734,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3123",
+      "report": "3775615",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.039661239832639694,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3123",
+      "report": "3775615",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.0599435418844223,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3190",
+      "report": "4836241",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.5216720104217529,
+      "alternate": 0.024649063125252724,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3190",
+      "report": "4836241",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.024649063125252724,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3186",
+      "report": "4836241",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.5669783353805542,
+      "alternate": 0.15715289115905762,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3186",
+      "report": "4836241",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.15715289115905762,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3189",
+      "report": "4836241",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.17679956555366516,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3189",
+      "report": "4836241",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.735367476940155,
+      "alternate": 0.17679956555366516,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3192",
+      "report": "4836241",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9772029519081116,
+      "alternate": 0.04057878255844116,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3192",
+      "report": "4836241",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.04057878255844116,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3147",
+      "report": "4435250",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.210520938038826,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3147",
+      "report": "4435250",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.2687673568725586,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3331",
+      "report": "5410668",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.8087241649627686,
+      "alternate": 0.6971466541290283,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3331",
+      "report": "5410668",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.6971466541290283,
+      "alternate": 0.8087241649627686,
+      "legacy": "unclear",
+      "guarded": "supported"
+    },
+    {
+      "id": "3329",
+      "report": "5410668",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.8823384642601013,
+      "alternate": 0.08635501563549042,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3329",
+      "report": "5410668",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.08635501563549042,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3332",
+      "report": "5410668",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.5551221966743469,
+      "alternate": 0.4201120436191559,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3332",
+      "report": "5410668",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.4201120436191559,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3454",
+      "report": "3702153",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.48543667793273926,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3454",
+      "report": "3702153",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.36368513107299805,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3455",
+      "report": "3702153",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.513870358467102,
+      "alternate": 0.6643877029418945,
+      "legacy": "unclear",
+      "guarded": "supported"
+    },
+    {
+      "id": "3455",
+      "report": "3702153",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.6643877029418945,
+      "alternate": 0.513870358467102,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3884",
+      "report": "5564101",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.35232219099998474,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3884",
+      "report": "5564101",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.04799193516373634,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3887",
+      "report": "5564101",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9263759255409241,
+      "alternate": 0.0967271476984024,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3887",
+      "report": "5564101",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.0967271476984024,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3728",
+      "report": "3034877",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.07783936709165573,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3728",
+      "report": "3034877",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.44940921664237976,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3729",
+      "report": "3034877",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.002692367183044553,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "3729",
+      "report": "3034877",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.005779802333563566,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "3781",
+      "report": "5789513",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.7311569452285767,
+      "alternate": 0.6386042237281799,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3781",
+      "report": "5789513",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.6386042237281799,
+      "alternate": 0.7311569452285767,
+      "legacy": "unclear",
+      "guarded": "supported"
+    },
+    {
+      "id": "3783",
+      "report": "5789513",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.2723757326602936,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3783",
+      "report": "5789513",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.6716036200523376,
+      "alternate": 0.2723757326602936,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3784",
+      "report": "5789513",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.45129522681236267,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3784",
+      "report": "5789513",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.670251727104187,
+      "alternate": 0.45129522681236267,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3885",
+      "report": "5564101",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9496570229530334,
+      "alternate": 0.1557903289794922,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3885",
+      "report": "5564101",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.1557903289794922,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4056",
+      "report": "4755968",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.05489567667245865,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4056",
+      "report": "4755968",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.08043222874403,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4057",
+      "report": "4755968",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.10509875416755676,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4057",
+      "report": "4755968",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.09712418913841248,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4058",
+      "report": "4755968",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.20256023108959198,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4058",
+      "report": "4755968",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.3310548961162567,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4059",
+      "report": "4755968",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.5737860798835754,
+      "alternate": 0.28614112734794617,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "4059",
+      "report": "4755968",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.28614112734794617,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "3886",
+      "report": "5564101",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.7508561611175537,
+      "alternate": 0.07396429032087326,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "3886",
+      "report": "5564101",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.07396429032087326,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4458",
+      "report": "5705350",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.9510835409164429,
+      "alternate": 0.07188134640455246,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "4458",
+      "report": "5705350",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.07188134640455246,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "4457",
+      "report": "5705350",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9447534084320068,
+      "alternate": 0.001993082696571946,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "4457",
+      "report": "5705350",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.001993082696571946,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "4459",
+      "report": "5705350",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.5884274244308472,
+      "alternate": 0.4604654610157013,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "4459",
+      "report": "5705350",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.4604654610157013,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5983",
+      "report": "3321723",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.49756142497062683,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5983",
+      "report": "3321723",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.3835594952106476,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5984",
+      "report": "3321723",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.12421922385692596,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5984",
+      "report": "3321723",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.16007760167121887,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5985",
+      "report": "3321723",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.5706474184989929,
+      "alternate": 0.08528144657611847,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "5985",
+      "report": "3321723",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.08528144657611847,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5988",
+      "report": "3321723",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.025111645460128784,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5988",
+      "report": "3321723",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.034418314695358276,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5990",
+      "report": "3321723",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.6312044262886047,
+      "alternate": 0.6051932573318481,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "5990",
+      "report": "3321723",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.6051932573318481,
+      "alternate": 0.6312044262886047,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "5991",
+      "report": "3321723",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.1613379418849945,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "5991",
+      "report": "3321723",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.8217290043830872,
+      "alternate": 0.1613379418849945,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "6010",
+      "report": "3604641",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.07610601931810379,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "6010",
+      "report": "3604641",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.6360271573066711,
+      "alternate": 0.07610601931810379,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "6012",
+      "report": "3604641",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.05549129843711853,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "6012",
+      "report": "3604641",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.0458579957485199,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7388",
+      "report": "5467351",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.2490338534116745,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7388",
+      "report": "5467351",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.08654418587684631,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7947",
+      "report": "4061773",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.6546168327331543,
+      "alternate": 0.21809132397174835,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "7947",
+      "report": "4061773",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.21809132397174835,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7949",
+      "report": "4061773",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.4162161350250244,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7949",
+      "report": "4061773",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.21282999217510223,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7547",
+      "report": "5940475",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.7026139497756958,
+      "alternate": 0.16300973296165466,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "7547",
+      "report": "5940475",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.16300973296165466,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7614",
+      "report": "5245138",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.05215113237500191,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7614",
+      "report": "5245138",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.03798096254467964,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8350",
+      "report": "2639329",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.06125268340110779,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8350",
+      "report": "2639329",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.641716480255127,
+      "alternate": 0.06125268340110779,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "8351",
+      "report": "2639329",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.2965640127658844,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8351",
+      "report": "2639329",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.19721782207489014,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8352",
+      "report": "2639329",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.14853662252426147,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8352",
+      "report": "2639329",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.12846127152442932,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8701",
+      "report": "3576910",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.12445618957281113,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8701",
+      "report": "3576910",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.06316538900136948,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8704",
+      "report": "3576910",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.15430593490600586,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8704",
+      "report": "3576910",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.00887229759246111,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "7611",
+      "report": "5245138",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.13573475182056427,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7611",
+      "report": "5245138",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.08788139373064041,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7612",
+      "report": "5245138",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.09680016338825226,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7612",
+      "report": "5245138",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.06374869495630264,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7613",
+      "report": "5245138",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.133078932762146,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7613",
+      "report": "5245138",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.10621040314435959,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7615",
+      "report": "5245138",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.18948502838611603,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "7615",
+      "report": "5245138",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.07456351071596146,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8837",
+      "report": "5620095",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.11805696040391922,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8837",
+      "report": "5620095",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.9843822121620178,
+      "alternate": 0.11805696040391922,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "8860",
+      "report": "5763662",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.3535926342010498,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8860",
+      "report": "5763662",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.29313400387763977,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8862",
+      "report": "5763662",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.13327746093273163,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8862",
+      "report": "5763662",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.9178893566131592,
+      "alternate": 0.13327746093273163,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "8353",
+      "report": "2639329",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.14143462479114532,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8353",
+      "report": "2639329",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.07172872871160507,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8703",
+      "report": "3576910",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.09761789441108704,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8703",
+      "report": "3576910",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.1846311092376709,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8834",
+      "report": "5620095",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.0011333258589729667,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "8834",
+      "report": "5620095",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.002091582166031003,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "8863",
+      "report": "5763662",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.19244855642318726,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8863",
+      "report": "5763662",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.902982771396637,
+      "alternate": 0.19244855642318726,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "8833",
+      "report": "5620095",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.47838541865348816,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8833",
+      "report": "5620095",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.7058037519454956,
+      "alternate": 0.47838541865348816,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "8835",
+      "report": "5620095",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9767751097679138,
+      "alternate": 0.0033101383596658707,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "8835",
+      "report": "5620095",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.0033101383596658707,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "8836",
+      "report": "5620095",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.03914414718747139,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8836",
+      "report": "5620095",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.0822201743721962,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8859",
+      "report": "5763662",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9631215929985046,
+      "alternate": 0.13161280751228333,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "8859",
+      "report": "5763662",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.13161280751228333,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8861",
+      "report": "5763662",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.29318124055862427,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "8861",
+      "report": "5763662",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.24777333438396454,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "10608",
+      "report": "4023937",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.0006107799708843231,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "10608",
+      "report": "4023937",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.0008462549885734916,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "10605",
+      "report": "4023937",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.09740044921636581,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "10605",
+      "report": "4023937",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.10163365304470062,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11368",
+      "report": "1913056",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.05823351815342903,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11368",
+      "report": "1913056",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.056507740169763565,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11447",
+      "report": "1676011",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.8562866449356079,
+      "alternate": 0.15325693786144257,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "11447",
+      "report": "1676011",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.15325693786144257,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11448",
+      "report": "1676011",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.36885106563568115,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11448",
+      "report": "1676011",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.39419564604759216,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11483",
+      "report": "1713262",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.491862416267395,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11483",
+      "report": "1713262",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.252469927072525,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11485",
+      "report": "1713262",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9569531083106995,
+      "alternate": 0.01904294081032276,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "11485",
+      "report": "1713262",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.01904294081032276,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "11533",
+      "report": "29022",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.026014994829893112,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11533",
+      "report": "29022",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.22375808656215668,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11662",
+      "report": "1994017",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.0108454879373312,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "11662",
+      "report": "1994017",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.9798606038093567,
+      "alternate": 0.0108454879373312,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "11674",
+      "report": "5980306",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9560170769691467,
+      "alternate": 0.20903024077415466,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "11674",
+      "report": "5980306",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.20903024077415466,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11675",
+      "report": "5809703",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.2234535664319992,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11675",
+      "report": "5809703",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.7564321160316467,
+      "alternate": 0.2234535664319992,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "11676",
+      "report": "5809703",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.862038791179657,
+      "alternate": 0.21427799761295319,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "11676",
+      "report": "5809703",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.21427799761295319,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11677",
+      "report": "5809703",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.3368891775608063,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11677",
+      "report": "5809703",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.13580520451068878,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11803",
+      "report": "4712164",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.12769803404808044,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11803",
+      "report": "4712164",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.1134883314371109,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11804",
+      "report": "4712164",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.02868739329278469,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11804",
+      "report": "4712164",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.03699415922164917,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11805",
+      "report": "4712164",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.13688348233699799,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11805",
+      "report": "4712164",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.11501384526491165,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11806",
+      "report": "4712164",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.07364849001169205,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11806",
+      "report": "4712164",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.08365122228860855,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11882",
+      "report": "5799931",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.14720556139945984,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11882",
+      "report": "5799931",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.5216285586357117,
+      "alternate": 0.14720556139945984,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "11883",
+      "report": "5799931",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.15547683835029602,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11883",
+      "report": "5799931",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.23660162091255188,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11884",
+      "report": "5799931",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.3028831481933594,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11884",
+      "report": "5799931",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.34212419390678406,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11958",
+      "report": "3264513",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.13350529968738556,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11958",
+      "report": "3264513",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.1828380674123764,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11959",
+      "report": "3264513",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.14774270355701447,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11959",
+      "report": "3264513",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.18807460367679596,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11961",
+      "report": "3264513",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.06558568775653839,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "11961",
+      "report": "3264513",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.05429268255829811,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "12555",
+      "report": "3659039",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.5961878299713135,
+      "alternate": 0.04736579954624176,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "12555",
+      "report": "3659039",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.04736579954624176,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "12556",
+      "report": "3659039",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.8392772674560547,
+      "alternate": 0.07299838960170746,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "12556",
+      "report": "3659039",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.07299838960170746,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "12558",
+      "report": "3659039",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.19648157060146332,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "12558",
+      "report": "3659039",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.13347622752189636,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13093",
+      "report": "2526991",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.099155955016613,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13093",
+      "report": "2526991",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.049590352922677994,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13120",
+      "report": "3687883",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.8571467399597168,
+      "alternate": 0.4058336317539215,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13120",
+      "report": "3687883",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.4058336317539215,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13163",
+      "report": "5411411",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.18793483078479767,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13163",
+      "report": "5411411",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.3096485733985901,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13164",
+      "report": "5411411",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.07103162258863449,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13164",
+      "report": "5411411",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.2065533697605133,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13165",
+      "report": "5411411",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.24467839300632477,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13165",
+      "report": "5411411",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.08636948466300964,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13166",
+      "report": "5411411",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.039627693593502045,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13166",
+      "report": "5411411",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.33833467960357666,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13221",
+      "report": "4210946",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.8495043516159058,
+      "alternate": 0.33487334847450256,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13221",
+      "report": "4210946",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.33487334847450256,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13451",
+      "report": "2365957",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.32529276609420776,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13451",
+      "report": "2365957",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.2637770175933838,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13452",
+      "report": "2365957",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.1416323482990265,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13452",
+      "report": "2365957",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.12772804498672485,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13453",
+      "report": "2365957",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.15574833750724792,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13453",
+      "report": "2365957",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.15635348856449127,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13454",
+      "report": "5066860",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.11703132092952728,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13454",
+      "report": "5066860",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.8213983774185181,
+      "alternate": 0.11703132092952728,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13455",
+      "report": "5066860",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.7481890320777893,
+      "alternate": 0.21290463209152222,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13455",
+      "report": "5066860",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.21290463209152222,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13668",
+      "report": "1550956",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.5968455672264099,
+      "alternate": 0.625300407409668,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13668",
+      "report": "1550956",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.625300407409668,
+      "alternate": 0.5968455672264099,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13787",
+      "report": "5093191",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.9732925295829773,
+      "alternate": 0.07725115865468979,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13787",
+      "report": "5093191",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.07725115865468979,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13788",
+      "report": "5093191",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.29119881987571716,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13788",
+      "report": "5093191",
+      "direction": "decrease",
+      "gold": "Entailment",
+      "original": 0.7750868797302246,
+      "alternate": 0.29119881987571716,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13790",
+      "report": "4733100",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.7801395654678345,
+      "alternate": 0.08825831860303879,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13790",
+      "report": "4733100",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.08825831860303879,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13791",
+      "report": "4733100",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.706848680973053,
+      "alternate": 0.16248701512813568,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13791",
+      "report": "4733100",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.16248701512813568,
+      "alternate": null,
+      "legacy": "unclear",
+      "guarded": "unclear"
+    },
+    {
+      "id": "13792",
+      "report": "4733100",
+      "direction": "increase",
+      "gold": "Entailment",
+      "original": 0.8399094343185425,
+      "alternate": 0.016414575278759003,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13792",
+      "report": "4733100",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.016414575278759003,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    },
+    {
+      "id": "13793",
+      "report": "4733100",
+      "direction": "increase",
+      "gold": "Contradiction",
+      "original": 0.7357873916625977,
+      "alternate": 0.013643668964505196,
+      "legacy": "supported",
+      "guarded": "supported"
+    },
+    {
+      "id": "13793",
+      "report": "4733100",
+      "direction": "decrease",
+      "gold": "Contradiction",
+      "original": 0.013643668964505196,
+      "alternate": null,
+      "legacy": "review",
+      "guarded": "review"
+    }
+  ]
+}

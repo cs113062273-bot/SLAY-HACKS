@@ -6,12 +6,14 @@ Built for SLAY HACKS 2026.
 
 **Try it:** [cs113062273-bot.github.io/SLAY-HACKS](https://cs113062273-bot.github.io/SLAY-HACKS/). No account, install or API key. Validated on desktop Chrome. Deployed from `main` by GitHub Actions; production acceptance evidence is in `submission/VALIDATION.md`. Local setup is below.
 
+[Desktop homepage](submission/shots/desktop-homepage.png) · [Citation review workspace](submission/shots/desktop-review-workspace.png) · [Effect-direction evidence](submission/shots/desktop-effect-direction.png)
+
 | At a glance | |
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |
 | HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
-| Three blind audits of real PDFs (42 papers, 2,064 references, every flag judged by hand) | latest frozen round: 99.5% of entries extracted, 81.1% verified, false alarms 10.2% of references (about 1.0–1.5% after later fixes, on the same now-spent papers; development, not independent) |
-| Claim support (Citation-Integrity test) | micro-F1 .634 in the browser vs GPT-4 .65, MultiVerS .59 |
+| Four frozen PDF audits (56 papers, 2,533 extracted entries) | Round 4 measured 79.6% capped extraction, 79.5% verified coverage and 3.84% false alarms. A later parser repair recovered the two largest bibliography losses. |
+| Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
 
 ## The problem
 
@@ -35,15 +37,15 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
    - preprints cited as published
    - near-miss titles, incomplete author lists, placeholder text and future dates
    - retracted works (Crossref update notices, OpenAlex)
-4. **Checks claim support.** For each citing sentence it retrieves the most relevant passages from the cited abstract, or the open-access full text when available (arXiv). Retrieval is hybrid: BM25 plus e5 embeddings with reciprocal rank fusion. A fine-tuned verifier then classifies the claim as *supported*, *not supported* or *unrelated* and shows the passages it relied on.
-5. **Reports and fixes.** The report gives a per-field diff against the published record and a suggested correction built from that record. Exports are an audit report (Markdown), a corrected bibliography (BibTeX) and full results (JSON).
+4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available.
+5. **Review and export.** Compare the manuscript and scholarly record, review issues in priority order, and choose which supported field changes to include in the bibliography. A BibTeX upload keeps its original keys and entries. The export labels retracted entries for manual replacement and the JSON records unfinished checks.
 
 ## Results
 
 Two kinds of evidence are kept apart:
 
 - **Public benchmarks** supply clean reference strings, and some of them were used during development. On them Veracite has the best F1 of the evaluated free tools.
-- **Blind audits of real PDFs.** There were three rounds: 42 papers from 36 arXiv categories and PLOS ONE, 2,064 references. Each round's papers were chosen by a rule fixed in code before any was opened, and each ran once with the code frozen. Every flag was then judged by hand against the publisher's record. In the latest round (frozen `3e47ac9`), extraction found 964 of 969 reference entries, and 81.1% of references were verified. One error was real; 98 flags were false alarms, which is **10.2% of all references**, far above our 2% target. The full protocol, per-paper tables and causes are in [docs/EVALUATION.md](docs/EVALUATION.md).
+- **Blind audits of real PDFs.** Four frozen runs cover 56 papers and 2,533 extracted references. In round 4 (`5155430`), manual review classified 7 of 25 flags as real errors and 18 as false alarms. The run lost an 87-entry titleless bibliography and switched to a supplement in a paper with 43 main entries. The repaired parser recovered both lists in development checks. End-to-end results for the repaired candidate await a new held-out audit. [Evaluation and review evidence](docs/EVALUATION.md)
 
 Provenance: Zenodo and HALLMARK dev are rechecked on the current core after every change. HALLMARK test .959 is a historical held-out run. The claim-model results concern the retained model described below.
 
@@ -79,7 +81,7 @@ Among these evaluated systems, the historical Veracite run has the highest F1 wi
 
 Per type: perfect on fabricated DOIs, future dates, hybrid fabrications, merged citations, placeholder authors, plausible fabrications and preprint-as-published. Weakest on nonexistent venues (26/37) and near-miss titles (34/40). Historical output: `data/hm_test.txt`. Later commits change the core, so running the test on the latest source would be a new experiment. Current regression uses `cd app && npx tsx scripts/bench-hallmark.ts --split dev_public --per-type 15 --valid 100`.
 
-### Blind audits of real papers: three frozen rounds, every flag judged by hand
+### The first three frozen PDF audits
 
 | | Blind 1 | Blind 2 | **Blind 3** |
 |---|---|---|---|
@@ -98,31 +100,17 @@ After this round, general fixes were made for the dominant causes (journal abbre
 
 Protocols, per-paper tables, cause tables, the development papers and the clean controls are in [docs/EVALUATION.md](docs/EVALUATION.md). Raw outputs are in `data/blind*/` (`results.json` holds every reference, its matched record and our judgement of each flag).
 
-### Claim support: Citation-Integrity (Sarol et al., 2024), test split
+### Claim support
 
-The shipped browser model (DeBERTa-v3-base, 4-bit, 102 MB) uses top-5 hybrid-retrieved evidence. Published systems use a GPU or a paid API:
+The in-browser verifier (DeBERTa-v3-base, 4-bit, 102 MB) compares a citing sentence with up to five passages selected by hybrid retrieval. Open an individual claim from its reference or check all eligible claims in a batch.
 
-| System | Micro-F1 | Macro-F1 | Accurate F1 | Not accurate F1 | Unrelated F1 |
-|---|---|---|---|---|---|
-| MultiVerS, Longformer 435M (paper's best) | .59 | **.52** | .69 | **.43** | .42 |
-| GPT-4, in-context | **.65** | .45 | **.80** | .09 | .48 |
-| **Veracite (in-browser)** | .634 | .486 | .768 | .152 | **.538** |
+- **Supported** when P(accurate) ≥ 0.5.
+- **Needs review** when P(not accurate or unrelated) ≥ 0.98.
+- **Inconclusive** otherwise, with the evidence passages still shown. Citations that only name a method or give an example are labelled **Mention**.
 
-These rows are not on the same labels. Our loader counted every citation without evidence segments as "unrelated", while Sarol et al. map the ETIQUETTE ones (300 of 442 in train) to "not accurate". The "not accurate", "unrelated" and macro columns, and micro-F1, are therefore not comparable with the published systems. Re-running our own dev evaluation of the shipped model (macro .485) also does not reproduce the .523/.525 quoted below; this is being investigated.
+For a single-source claim, effect alignment can move Supported to Needs review when a comparable passage conflicts, or to Inconclusive when the source reports a different subject, endpoint or condition. For eligible effect statements, the verifier compares the original and opposite direction against the same passages. Replaying the shipped main-clause gate on saved scores from 2,020 prompted assertions with evidence from 318 papers raised Supported precision from 69.5% to 76.8% and retained 331 of 335 baseline Supported entailments. See the [paired claim evaluation](docs/CLAIM_ALIGNMENT.md) for the original ungated result, the shipped-rule replay and its evidence scope. Training and test-set history are recorded in the [claim verifier protocol](data/claim_v2/PROTOCOL.md).
 
-Only the "accurate" column uses the same class definition in every row (.768 vs .69 for MultiVerS and .80 for GPT-4). Veracite is weak on "not accurate" citations, a class where GPT-4 also fails. The interface is built around that measured profile, so it never shows "not substantiated" as a verdict:
-
-- **Supported** when P(accurate) ≥ 0.5. Precision is .93 on SemanticCite (8 fields, used for calibration/selection rather than weight training) and .75 on Citation-Integrity dev. These are calibration results, not independent estimates for new papers.
-- **Needs review** when P(not accurate or unrelated) ≥ 0.98. Across fields this flags 8% of supported and 41% of unsupported citations.
-- **Inconclusive** otherwise, with the evidence passages still shown. Citations that only name a method or give an example are labelled **Mention** and are not judged.
-
-How the test split was used: the shipped model was chosen on dev and then scored on test. Later a retrained variant (adding perturbed claims and 12k MNLI pairs) scored much higher on dev (macro .577 vs .480; paired bootstrap 95% CI +.036 to +.156), but lower on the cross-field SemanticCite set (.817 vs .837). It was briefly shipped and scored on test: micro .609, macro .456. It was then withdrawn, because our pre-set rule required both dev and SemanticCite to improve. The test split has therefore now been scored for two models, so .486 is no longer a single-shot number. The lesson we drew is that our 255-row dev set no longer predicts held-out gains, so we stopped training.
-
-Where the remaining claim errors come from (dev only, `ml/error_analysis.py`): giving the verifier the gold evidence sentences instead of the retrieved ones does not help (macro-F1 .43 with gold evidence vs .48 retrieved; the paper reports .78 for MultiVerS with gold evidence). Retrieval is therefore not the bottleneck for this model; judging subtle misrepresentation is. "Not accurate" is barely separable from the rest (AUROC .58), while "accurate" (.75) and "unrelated" (.73) are. That is why the interface reports only *Supported* and *Needs review* and never a "misrepresented" verdict, and why we stopped retraining on a dev set that no longer predicts held-out gains instead of tuning further.
-
-Would a stronger off-the-shelf checker help? We scored the best small open grounding checkers zero-shot on the same dev claims (`ml/zeroshot.py`, `data/claim_zeroshot_dev.txt`): MiniCheck RoBERTa-L, DeBERTa-v3-L and Flan-T5-L (Tang et al., EMNLP 2024; 355M–770M parameters, trained on synthetic subtle errors) and a DeBERTa-v3-large NLI model, the verifier used by the BibAgent pipeline. Each saw the retrieved passages, the gold evidence, and the top 20 retrieved sentences chunked. None separates "accurate" from "not accurate" better than the shipped 4-bit model (AUROC at most .69 vs .70, a slim margin), and stacking changes little (5-fold CV macro-F1 .493–.515 vs .502 for the shipped probabilities alone). By error type, with retrieved evidence, the shipped model scores .70 on contradictions (others at most .69) and .78 on unsubstantiated claims (at most .74); oversimplification is near or below chance for every model (.40–.57, only 8 cases). An earlier version of this paragraph compared against the withdrawn variant's probabilities by mistake; see the correction in `data/claim_zeroshot_dev.txt`. Recent systems that do better on misrepresentation (BibAgent, DeepSciVerify, Gemini 1.5 Pro at 69% accuracy on this corpus) rely on large hosted LLMs, which a free, fully client-side tool cannot call. We therefore keep the 102 MB model and present claim support as evidence finding with two high-precision labels, not as a misrepresentation detector.
-
-Training data: Citation-Integrity train + SciFact, with evidence counts randomised between 2 and 6 so a short abstract does not break the model. Retrieval is BM25 + e5-small-v2 with reciprocal rank fusion. On dev it reaches R@5 .36 against .31 for the paper's BM25+MonoT5. 4-bit weight-only quantization and vocabulary pruning (128k → 45k pieces) leave dev accuracy unchanged (macro-F1 .525 vs .523 fp32). Dynamic int8 quantization, by contrast, broke the model (.11), because it quantizes activations inside DeBERTa's disentangled attention.
+On 250 natural journal citations with abstract evidence, the main-predicate gate accepted one candidate and the probe changed zero decisions. This measures the probe's applicability to an independent collection of original citing text. [Natural citation evaluation](docs/NATURAL_CITATIONS.md)
 
 ## Responsible use
 
@@ -205,4 +193,4 @@ The browser and Node evaluations share the same TypeScript core. Historical froz
 
 ## Data and licenses
 
-Benchmarks: Badalova & Mayr reference set (Zenodo), HALLMARK (MIT), Citation-Integrity (ScienceNLP-Lab), SciFact (CC BY-NC 2.0, training only). Metadata comes from Crossref, DataCite, OpenAlex (CC0), Semantic Scholar, Europe PMC and INSPIRE-HEP. Sample papers are fetched from arXiv at run time, not redistributed.
+Datasets include the Badalova & Mayr reference set, HALLMARK, Citation-Integrity and SciFact. The SciFact upstream license lists CC BY 4.0 for claims and evidence annotations and ODC-By 1.0 for corpus abstracts. Metadata comes from Crossref, DataCite, OpenAlex, Semantic Scholar, Europe PMC and INSPIRE-HEP. [SciFact license](https://github.com/allenai/scifact/blob/master/LICENSE.md)
