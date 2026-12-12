@@ -9,12 +9,12 @@ The production build of `054ec1d` passed locally. Fresh headless Chrome used pub
 | BibTeX | One real DOI verified and all three export formats opened. The unchanged BibTeX export preserved its original text. |
 | Pasted bibliography | One reference verified and one actual wrong DOI flagged. The cited identifier led to a different publication. |
 | arXiv and PDF upload | The same 23 references and 17 citing sentences from both inputs on 2612.02343v1. All 23 references verified with or without minor differences in this run. |
-| DOCX and local model | One reference verified. Full scope completed one claim against five passages from the cited open-access PDF and opened the source link. |
+| DOCX and local model | One reference verified. Full scope completed one claim against five passages from the cited work's OpenAlex abstract (`kind: abstract` in the production record). |
 | Scoped privacy | Zero non-GET requests or detected manuscript-body text across nine contiguous seven-word windows in the DOCX check. No page or same-origin asset errors in the run. |
 
 The parser development corpus retained 1,833 of 1,839 capped entries across 37 unique PDFs. Accuracy and coverage on independent papers are reported with their own protocols. [Evaluation](../docs/EVALUATION.md)
 
-GitHub Pages deployed `5d5a96d`, whose application source is the frozen `054ec1d` candidate. A fresh headless Chrome run on the public URL passed the same five inputs, all three exports and the automatic browser model check. The DOCX's one claim received Supported against five passages from the cited public full text. Nine body-text windows were checked, with zero observed leaks, non-GET requests, browser page errors or failed same-origin assets. [Pages workflow](https://github.com/cs113062273-bot/SLAY-HACKS/actions/runs/48917048501) · [Production observations](../data/production-dec12.json)
+GitHub Pages deployed `5d5a96d`, whose application source is the frozen `054ec1d` candidate. A fresh headless Chrome run on the public URL passed the same five inputs, all three exports and the automatic browser model check. The DOCX's one claim received Supported against five passages from the cited work's OpenAlex abstract; no full text was used in this run. Nine body-text windows were checked, with zero observed leaks, non-GET requests, browser page errors or failed same-origin assets. [Pages workflow](https://github.com/cs113062273-bot/SLAY-HACKS/actions/runs/48917048501) · [Production observations](../data/production-dec12.json)
 
 ## Desktop acceptance of the latest claim evidence workspace
 

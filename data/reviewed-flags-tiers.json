@@ -1,0 +1,2411 @@
+[
+ {
+  "key": "cs.DC_2611.26526.pdf#6",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Web resource: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "cs.DC_2611.26526.pdf#28",
+  "judgement": "uncertain",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "doi:10.1109/pyhpc49452.2019.00006 does not resolve to any record",
+   "Only a preprint was found; publication in “in IEEE/ACM 9th Workshop on Python for High-Performance and Scientific Computing (PyHPC), IEEE” could not be confirmed"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "cs.SI_2611.23175.pdf#32",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "math.NA_2611.25245.pdf#1",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Incomplete author list: 2 of 3 authors omitted without “et al.”",
+   "Year 2013 does not match the published record (1960/1960)",
+   "Published in “Mathematical Gazette”, not “Courier Corporation”"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "math.NA_2611.25245.pdf#8",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 2
+ },
+ {
+  "key": "math.NA_2611.25245.pdf#32",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "math.ST_2611.25163.pdf#15",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "math.ST_2611.25163.pdf#24",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Only a preprint was found; publication in “Proceedings of the 31st Conference On Learning Theory” could not be confirmed"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "physics.plasm-ph_2611.24523.pdf#2",
+  "judgement": "false",
+  "verdict": "not_found",
+  "tier": "not_located",
+  "basis": "No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.",
+  "issues": [
+   "OpenAlex did not respond; re-run later to confirm",
+   "No matching work in Crossref, Semantic Scholar, Europe PMC"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "physics.plasm-ph_2611.24523.pdf#21",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "physics.ins-det_2611.24776.pdf#5",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Only a preprint was found; publication in “Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)” could not be confirmed"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "physics.ins-det_2611.24776.pdf#7",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Published in “Science”, not “PARADIM, an NSF Materials Innovation Platform”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "physics.ins-det_2611.24776.pdf#8",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "physics.ins-det_2611.24776.pdf#13",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "cond-mat.mes-hall_2611.26616.pdf#5",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cond-mat.mes-hall_2611.26616.pdf#48",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cond-mat.mes-hall_2611.26616.pdf#60",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Closest real work has a different title: “Non-Hermitian dislocation modes: Stability and melting across exceptional points”"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#2",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Title differs from the published title (cited “triplet”)"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#8",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#12",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#14",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#15",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#21",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#28",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#50",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#69",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 2
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#70",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#86",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#91",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#111",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#117",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#132",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#134",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#139",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Title differs from the published title (cited “2”, published “numerical”, published “ii”)"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.HE_2611.26547.pdf#163",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#5",
+  "judgement": "uncertain",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#6",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#13",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#15",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#29",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#30",
+  "judgement": "false",
+  "verdict": "id_mismatch",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Author list does not match the published work: chadron not among its authors",
+   "doi:10.5281/zenodo.19446771 points to a different work: “HFLAV results for b-lifetimes and oscillations parameters”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#39",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#40",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#42",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#45",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#47",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#48",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#50",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#51",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#58",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#61",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#62",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#63",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#66",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#70",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#73",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#74",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#75",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#76",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#77",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#80",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#83",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#84",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#87",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#90",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#96",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#98",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#100",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#102",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#103",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#106",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#107",
+  "judgement": "false",
+  "verdict": "id_mismatch",
+  "tier": "possible",
+  "basis": "The identifier may have been broken across lines or belong to another version; open it to compare.",
+  "issues": [
+   "doi:10.5281/zenodo.19371140 points to a different work: “Zenodo upload for PDG results on CKM UT angles”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#109",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#112",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#113",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#117",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#123",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Title differs from the published title (cited “meson”)",
+   "Has published erratum notice(s)"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#124",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#125",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#126",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#132",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#133",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#135",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#137",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#138",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#143",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#144",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-ex_2611.26449.pdf#145",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "q-bio.BM_2611.19885.pdf#32",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "q-bio.BM_2611.19885.pdf#60",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Author list does not match the published work: Brehmer, Behrends, Haan, Cohen, Centre not among its authors",
+   "Year 2025 does not match the published record (2021)"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "nlin.CD_2611.23434.pdf#1",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "nlin.CD_2611.23434.pdf#2",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363220.pdf#1",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363220.pdf#27",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363220.pdf#28",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Book: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363220.pdf#39",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, DOI and year match the registered record, which lists 8 authors; the reference names 6 without “et al.”",
+  "issues": [
+   "Incomplete author list: 2 of 8 authors omitted without “et al.”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360499.pdf#2",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360499.pdf#7",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360499.pdf#9",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360499.pdf#10",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360499.pdf#21",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.MA_2611.23913.pdf#1",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "cs.MA_2611.23913.pdf#5",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, year match the record; Kandasamy is cited where the record lists Khamaru.",
+  "issues": [
+   "Author list does not match the published work: Kandasamy not among its authors"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "cs.GR_2611.20948.pdf#3",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Incomplete author list: 2 of 3 authors omitted without “et al.”"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "cs.GR_2611.20948.pdf#45",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "cs.GR_2611.20948.pdf#54",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "hep-lat_2611.21860.pdf#1",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "hep-lat_2611.21860.pdf#15",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-lat_2611.21860.pdf#18",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "hep-lat_2611.21860.pdf#19",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "math.DS_2611.26566.pdf#1",
+  "judgement": "false",
+  "verdict": "not_found",
+  "tier": "not_located",
+  "basis": "No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.",
+  "issues": [
+   "OpenAlex did not respond; re-run later to confirm",
+   "No matching work in Crossref, Semantic Scholar, DataCite, Europe PMC",
+   "Nearest record: “Roughness of Geodesic Flows on Compact Riemannian Manifolds of Negative Curvature” (77% title similarity)"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "math.DS_2611.26566.pdf#12",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Author list does not match the published work: Yu not among its authors"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "math.DS_2611.26566.pdf#13",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Author list does not match the published work: Yu not among its authors"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "math.DS_2611.26566.pdf#14",
+  "judgement": "real",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "q-bio.MN_2611.18062.pdf#19",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "physics.med-ph_2611.18301.pdf#19",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Closest real work has a different title: “Cross‐validation‐based kernel support selection for improved GRAPPA reconstruction”"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "physics.med-ph_2611.18301.pdf#38",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "physics.med-ph_2611.18301.pdf#50",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Author list does not match the published work: dL not among its authors"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "physics.med-ph_2611.18301.pdf#57",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Closest real work has a different title: “Calibrationless parallel imaging reconstruction based on structured low-rank matrix completion”"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "physics.med-ph_2611.18301.pdf#64",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Incomplete author list: 2 of 3 authors omitted without “et al.”"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "physics.med-ph_2611.18301.pdf#69",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The year may belong to another version or edition; compare with the source.",
+  "issues": [
+   "Year 2018 does not match the published record (2020)"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0359139.pdf#5",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Title differs from the published title (cited “africa”, published “nigeria”)",
+   "Author list does not match the published work: Thant, Mambimongo, Bataliack, Maina, Barango, Dangou not among its authors",
+   "Year 2023 does not match the published record (2020)",
+   "Published in “Jundishapur Journal of Chronic Disease Care”, not “Lagos, Nigeria”"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0359139.pdf#8",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Published in “TEXILA INTERNATIONAL JOURNAL OF PUBLIC HEALTH”, not “Hosp (Lond)”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0359139.pdf#21",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Published in “TEXILA INTERNATIONAL JOURNAL OF PUBLIC HEALTH”, not “Hosp”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0359139.pdf#41",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, DOI and year match the registered record, which lists 8 authors; the reference names 6 without “et al.”",
+  "issues": [
+   "Incomplete author list: 2 of 8 authors omitted without “et al.”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0359139.pdf#69",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, year match the registered record, which lists 8 authors; the reference names 6 without “et al.”",
+  "issues": [
+   "Incomplete author list: 2 of 8 authors omitted without “et al.”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#2",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#4",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#11",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#13",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#20",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#21",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#22",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#23",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#24",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#25",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#26",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#29",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#30",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#35",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#37",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#38",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#39",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#40",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#41",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#42",
+  "judgement": "false",
+  "verdict": "id_mismatch",
+  "tier": "possible",
+  "basis": "The identifier may have been broken across lines or belong to another version; open it to compare.",
+  "issues": [
+   "doi:10.1093/mnras/stab323 points to a different work: “A million binaries from Gaia eDR3: sample selection and validation of Gaia parallax uncertainties”"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#43",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#44",
+  "judgement": "uncertain",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#46",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#47",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#48",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#58",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#60",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#61",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#62",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#64",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#66",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#67",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#68",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#70",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#76",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#79",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#84",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#87",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#89",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#90",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#93",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#97",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#98",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#100",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#102",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#105",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2611.41878.pdf#106",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2611.40687.pdf#2",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2611.40687.pdf#6",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2611.40687.pdf#13",
+  "judgement": "uncertain",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Closest real work has a different title: “A brief introduction to the Surface Electrical Properties experiment”"
+  ],
+  "misses": 5
+ },
+ {
+  "key": "astro-ph.IM_2611.40687.pdf#15",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Technical report: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 6
+ },
+ {
+  "key": "astro-ph.IM_2611.40687.pdf#30",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.CE_2611.41158.pdf#29",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The year may belong to another version or edition; compare with the source.",
+  "issues": [
+   "Year 2002 does not match the published record (1991)"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "cs.CG_2611.41704.pdf#4",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.CG_2611.41704.pdf#5",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.CG_2611.41704.pdf#17",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.CG_2611.41704.pdf#20",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "math.AG_2611.41585.pdf#16",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 3
+ },
+ {
+  "key": "math.AG_2611.41585.pdf#29",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "math.GT_2611.41471.pdf#6",
+  "judgement": "uncertain",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "math.GT_2611.41471.pdf#8",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "math.GT_2611.41471.pdf#9",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cond-mat.dis-nn_2611.38226.pdf#14",
+  "judgement": "real",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 9
+ },
+ {
+  "key": "physics.comp-ph_2611.41624.pdf#4",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "physics.data-an_2611.37987.pdf#8",
+  "judgement": "real",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "astro-ph.SR_2612.02226.pdf#7",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 4
+ },
+ {
+  "key": "astro-ph.SR_2612.02226.pdf#20",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "astro-ph.SR_2612.02226.pdf#33",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 4
+ },
+ {
+  "key": "astro-ph.IM_2612.00650.pdf#58",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 10
+ },
+ {
+  "key": "astro-ph.GA_2612.02341.pdf#1",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "astro-ph.GA_2612.02341.pdf#16",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "astro-ph.GA_2612.02341.pdf#22",
+  "judgement": "real",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "astro-ph.GA_2612.02341.pdf#32",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 4
+ },
+ {
+  "key": "astro-ph.GA_2612.02341.pdf#38",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "astro-ph.GA_2612.02341.pdf#47",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#11",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#16",
+  "judgement": "real",
+  "verdict": "fabricated",
+  "tier": "confirmed",
+  "basis": "The reference contains unfinished text (unfilled template text).",
+  "issues": [
+   "Template / placeholder content: unfilled template text"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#28",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 14
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#40",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Web resource: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#43",
+  "judgement": "real",
+  "verdict": "fabricated",
+  "tier": "confirmed",
+  "basis": "The reference contains unfinished text (unfilled template text).",
+  "issues": [
+   "Template / placeholder content: unfilled template text"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#48",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#52",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Web resource: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cs.CE_2612.00459.pdf#54",
+  "judgement": "real",
+  "verdict": "fabricated",
+  "tier": "confirmed",
+  "basis": "The reference contains unfinished text (unfilled template text).",
+  "issues": [
+   "Template / placeholder content: unfilled template text"
+  ],
+  "misses": 14
+ },
+ {
+  "key": "cs.CG_2612.02301.pdf#9",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cs.CG_2612.02301.pdf#19",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "math.GT_2612.00396.pdf#46",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "math.GT_2612.00396.pdf#51",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 8
+ },
+ {
+  "key": "cond-mat.quant-gas_2611.39385.pdf#4",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "physics.data-an_2611.34998.pdf#2",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Book: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "physics.data-an_2611.34998.pdf#5",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Technical report: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "physics.data-an_2611.34998.pdf#10",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 7
+ },
+ {
+  "key": "physics.data-an_2611.34998.pdf#28",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Book: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360927.pdf#15",
+  "judgement": "real",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360927.pdf#27",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 12
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360927.pdf#28",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 12
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360927.pdf#31",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0360927.pdf#56",
+  "judgement": "uncertain",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "No scholarly index responded; retry later"
+  ],
+  "misses": 11
+ },
+ {
+  "key": "astro-ph.SR_2612.17111.pdf#12",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.SR_2612.17111.pdf#26",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Software: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 5
+ },
+ {
+  "key": "astro-ph.SR_2612.17111.pdf#72",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#2",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#13",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 5
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#21",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Incomplete author list: 2 of 4 authors omitted without “et al.”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#39",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.",
+  "issues": [
+   "Published in “IET Conference Proceedings”, not “11th International Conference on Renewable Power Generation (RPG”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#41",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Work located. Check the linked source to confirm the complete author list."
+  ],
+  "misses": 1
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#47",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
+  "issues": [
+   "Title differs from the published title (published “ssc25”, published “p2”)"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#57",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#68",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Work located. Check the linked source to confirm the complete author list."
+  ],
+  "misses": 1
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#69",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Author list does not match the published work: Melchiorri, Mari Rivero, Florio, Schiavina, Krasnodebska, Politis, Uhl, Pesaresi, Maffenini, Sulis, Crippa, Guizzardi, Pisoni, Belis, Oom, Branco, Mwaniki, Githira, Kochulem, Tommasi, Carioli, Ehrlich, Kemper, Dijkstra not among its authors"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#70",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Work located. Check the linked source to confirm the complete author list."
+  ],
+  "misses": 1
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#73",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#76",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#78",
+  "judgement": "false",
+  "verdict": "unverifiable",
+  "tier": "no longer flagged",
+  "issues": [
+   "Web resource: not indexed by scholarly databases; check manually"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "astro-ph.IM_2612.16208.pdf#85",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "astro-ph.GA_2612.17300.pdf#1",
+  "judgement": "false",
+  "verdict": "id_mismatch",
+  "tier": "possible",
+  "basis": "The identifier may have been broken across lines or belong to another version; open it to compare.",
+  "issues": [
+   "doi:10.3847/1538-4365/ac4414 points to a different work: “The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar, and APOGEE-2 Data”",
+   "doi:10.3847/1538-4357/ac7c74 points to a different work: “The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*”"
+  ],
+  "misses": 6
+ },
+ {
+  "key": "astro-ph.GA_2612.17300.pdf#45",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.CE_2612.16807.pdf#21",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.CG_2612.14988.pdf#8",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.CG_2612.14988.pdf#16",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "cs.LG_2612.17319.pdf#12",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.LG_2612.17319.pdf#15",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "cs.LG_2612.17319.pdf#16",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 2
+ },
+ {
+  "key": "cs.LG_2612.17319.pdf#32",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cs.LG_2612.17319.pdf#38",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "math.AG_2612.17021.pdf#22",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 4
+ },
+ {
+  "key": "math.AG_2612.17021.pdf#29",
+  "judgement": "real",
+  "verdict": "id_mismatch",
+  "tier": "confirmed",
+  "basis": "The printed identifier resolves to a different work. The cited title and authors match “A ‘strange' functional equation for Eisenstein series and miraculous duality on the moduli stack of bundles”, which has its own identifier.",
+  "issues": [
+   "doi:10.24033/asens.2641 points to a different work: “Algebraization Techniques and Rigid-Analytic Artin-Grothendieck Vanishing”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "math.AG_2612.17021.pdf#41",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "math.AG_2612.17021.pdf#66",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
+ },
+ {
+  "key": "math.AG_2612.17021.pdf#69",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "math.GT_2612.14207.pdf#16",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cond-mat.quant-gas_2612.16534.pdf#19",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "cond-mat.quant-gas_2612.16534.pdf#66",
+  "judgement": "false",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
+  "issues": [
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "cond-mat.quant-gas_2612.16534.pdf#69",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "physics.data-an_2612.12617.pdf#3",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "physics.comp-ph_2612.17116.pdf#51",
+  "judgement": "uncertain",
+  "verdict": "not_found",
+  "tier": "not_located",
+  "basis": "No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.",
+  "issues": [
+   "doi:10.18419/darus-6732(2026 does not resolve to any record"
+  ],
+  "misses": 3
+ },
+ {
+  "key": "cond-mat.mtrl-sci_2612.16970.pdf#13",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "The cited volume and page identify a published article by the same authors under another title.",
+  "issues": [
+   "The cited title belongs to the preprint. The published version at 2D Mater. 3, 011002 is titled “Visco elasticity in 2D materials”"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "cond-mat.mtrl-sci_2612.16970.pdf#15",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "The cited volume and page identify a published article by the same authors under another title.",
+  "issues": [
+   "The cited title belongs to the preprint. The published version at J. Phys. Soc. Jpn. 90, 064705 is titled “Hall and Spin Hall Viscosity in 2d Topological Systems”"
+  ],
+  "misses": 2
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363660.pdf#8",
+  "judgement": "false",
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363660.pdf#11",
+  "judgement": "false",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "issues": [
+   "Author list does not match the published work: JJ not among its authors"
+  ],
+  "misses": 1
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363660.pdf#38",
+  "judgement": "real",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, DOI and year match the registered record, which lists 9 authors; the reference names 6 without “et al.”",
+  "issues": [
+   "Incomplete author list: 3 of 9 authors omitted without “et al.”"
+  ],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0363660.pdf#53",
+  "judgement": "false",
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
+ },
+ {
+  "key": "plos_10_1371_journal_pone_0364468.pdf#12",
+  "judgement": "real",
+  "verdict": "id_mismatch",
+  "tier": "confirmed",
+  "basis": "The printed identifier resolves to a different work. The cited title and authors match “Sample Size Determination in Health Studies: A Practical Manual.”, which has its own identifier.",
+  "issues": [
+   "Incomplete author list: 1 of 3 authors omitted without “et al.”",
+   "doi:10.4324/9781315771113-22 points to a different work: “Case-control studies”"
+  ],
+  "misses": 0
+ }
+]

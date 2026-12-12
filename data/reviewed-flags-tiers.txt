@@ -1,0 +1,85 @@
+real      confirmed   plos_10_1371_journal_pone_0363220.pdf#39
+   39. Chuat M, Alcoba G, Eyong J, Wanda F, Comte E, Nkwescheu A. Dealing with snakebite in rural Cameroon: a qualitative investigation among victims and traditional healers. Toxicon 
+   ! Incomplete author list: 2 of 8 authors omitted without “et al.”
+   = Title, DOI and year match the registered record, which lists 8 authors; the reference names 6 without “et al.”
+   review: Incomplete author list: the publisher record lists 8 authors (Chuat, Alcoba, Eyong, Wanda, Comte, Nkwescheu, Chappuis, Hudelson); the entry lists the first 6 wi
+real      confirmed   cs.MA_2611.23913.pdf#5
+   [5] D. Malik, A. Pananjady, K. Bhatia, K. Kandasamy, P. L. Bartlett, and M. J. Wainwright, “Derivative-free methods for policy optimization: Guarantees for linear quadratic systems
+   ! Author list does not match the published work: Kandasamy not among its authors
+   = Title, year match the record; Kandasamy is cited where the record lists Khamaru.
+   review: PDF p.15 prints K. Kandasamy. The AISTATS proceedings list Koulik Khamaru as the fourth author. The title and page interval identify the same paper. https://pro
+real      possible    physics.med-ph_2611.18301.pdf#64
+   64. Yaman B. Zero-Shot Self-Supervised Learning for MRI Reconstruction. In: International Conference on Learning Representations. ICLR. 2022.
+   ! Incomplete author list: 2 of 3 authors omitted without “et al.”
+   = The author difference may come from how the list was read from the PDF or from the index record; compare with the source.
+   review: PDF p.15 lists Yaman alone without an abbreviation marker. The ICLR 2022 paper lists Burhaneddin Yaman, Seyed Amir Hossein Hosseini and Mehmet Akçakaya. https:/
+real      possible    plos_10_1371_journal_pone_0359139.pdf#8
+   8. Kiruyi S, Kalidi R, Mukooza EK, Walusimbi D, Higenyi E, Ansiima S. Adherence to self-care practices among diabetes mellitus patients at a tertiary hospital in eastern Uganda. Ho
+   ! Published in “TEXILA INTERNATIONAL JOURNAL OF PUBLIC HEALTH”, not “Hosp (Lond)”
+   = Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.
+   review: PDF p.19 prints ‘Hosp (Lond). 2023;27:28’. The six named authors and title identify the Texila International Journal of Public Health article, vol.11 no.2. Dupl
+real      possible    plos_10_1371_journal_pone_0359139.pdf#21
+   21. Kiruyi S, Kalidi R, Mukooza EK, Walusimbi D, Higenyi E, Ansiima S. Adherence to self-care practices among diabetes mellitus patients at a tertiary hospital in eastern Uganda. H
+   ! Published in “TEXILA INTERNATIONAL JOURNAL OF PUBLIC HEALTH”, not “Hosp”
+   = Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.
+   review: PDF p.20 prints ‘Hosp. 2023;27:28’. The matching title and authors occur in Texila International Journal of Public Health, vol.11 no.2. Duplicate of reference [
+real      confirmed   plos_10_1371_journal_pone_0359139.pdf#41
+   41. Muyer MTMC, Botomba S, Poka N, Mpunga D, Sibongwere DK, Peñalvo JL. Diabetes prevalence and risk factors, underestimated without oral glucose tolerance test, in rural Gombe-Mat
+   ! Incomplete author list: 2 of 8 authors omitted without “et al.”
+   = Title, DOI and year match the registered record, which lists 8 authors; the reference names 6 without “et al.”
+   review: PDF p.21 cites six authors followed by the title, with no et al. The publisher lists eight authors. https://www.nature.com/articles/s41598-022-18658-y
+real      confirmed   plos_10_1371_journal_pone_0359139.pdf#69
+   69. Sikhondze MM, Twesigye D, Odongo CN, Mutiibwa D, Tayebwa E, Tibaijuka L. Diabetic foot ulcers: Surgical characteristics, treatment modalities and short-term treatment outcomes 
+   ! Incomplete author list: 2 of 8 authors omitted without “et al.”
+   = Title, year match the registered record, which lists 8 authors; the reference names 6 without “et al.”
+   review: PDF p.22 cites six authors followed by the title, with no et al. The journal’s author list contains eight. https://doi.org/10.2147/OAS.S384235
+real      possible    cs.CE_2611.41158.pdf#29
+   Lin, J., 2002. Divergence measures based on the Shannon entropy. IEEE Transactions on Information Theory 37, 145-151.
+   ! Year 2002 does not match the published record (1991)
+   = The year may belong to another version or edition; compare with the source.
+   review: Citing PDF p. 32 says 2002. Publisher registers the same author, title, volume and pages in 1991. https://doi.org/10.1109/18.61115
+real      confirmed   cs.CE_2612.00459.pdf#16
+   Eggensperger K, Feurer M, Hutter F, et al (2013) Towards an empirical foundation for assessing Bayesian optimization of hyperparameters. In: NIPS Workshop on Bayesian Optimization 
+   ! Template / placeholder content: unfilled template text
+   = The reference contains unfinished text (unfilled template text).
+   review: PDF p.23 prints unfinished editorial instructions after the workshop name. The 2013 work and workshop are real. https://ml.informatik.uni-freiburg.de/profile/eg
+real      confirmed   cs.CE_2612.00459.pdf#43
+   Owen AB (1998) Scrambling Sobol’ and Niederreiter-Xing points. J Complex 14:466- 489. TODO: DOI not printed in the PDF (article no. CM980487); add after a check
+   ! Template / placeholder content: unfilled template text
+   = The reference contains unfinished text (unfilled template text).
+   review: PDF p.25 prints unfinished editorial instructions after Owen's page range. The publisher DOI resolves to the cited article. https://doi.org/10.1006/jcom.1998.04
+real      confirmed   cs.CE_2612.00459.pdf#54
+   Sobol’ IM (1967) On the distribution of points in a cube and the approximate evaluation of integrals. USSR Comput Math Math Phys 7(4):86- 112. https://doi.org/10.1016/0041-5553(67)
+   ! Template / placeholder content: unfilled template text
+   = The reference contains unfinished text (unfilled template text).
+   review: PDF p.25 prints unfinished editorial instructions following the Sobol' DOI. Elsevier confirms the visible translation journal, volume, issue and pages. https://
+real      confirmed   math.AG_2612.17021.pdf#29
+   [Gai17] Dennis Gaitsgory. “A “Strange” Functional Equation for Eisenstein Series and Miraculous Duality on the Moduli Stack of Bundles”. In: Annales scientifiques de l’École Normal
+   ! doi:10.24033/asens.2641 points to a different work: “Algebraization Techniques and Rigid-Analytic Artin-Grothendieck Vanishing”
+   = The printed identifier resolves to a different work. The cited title and authors match “A ‘strange' functional equation for Eisenstein series and miraculous duality on the moduli stack of bundles”, which has its own identifier.
+   review: PDF p.118 prints doi 10.24033/asens.2641 for Gaitsgory's strange functional equation paper. That DOI resolves to Gabber and Zavyalov's algebraization paper. The
+real      confirmed   cond-mat.mtrl-sci_2612.16970.pdf#13
+   [14] A. Cortijo, Y. Ferreirós, K. Landsteiner, and M. A. H. Vozmediano, Hall viscosity from elastic gauge fields in Dirac crystals, 2D Mater. 3, 011002 (2016).
+   ! The cited title belongs to the preprint. The published version at 2D Mater. 3, 011002 is titled “Visco elasticity in 2D materials”
+   = The cited volume and page identify a published article by the same authors under another title.
+   review: PDF p.9 pairs the arXiv title Hall viscosity from elastic gauge fields in Dirac crystals with 2D Mater. 3, 011002 (2016). That article is published as Visco ela
+real      confirmed   cond-mat.mtrl-sci_2612.16970.pdf#15
+   [16] T. Kimura, Hall and spin Hall viscosity ratio in 2d topological insulators, J. Phys. Soc. Jpn. 90, 064705 (2021).
+   ! The cited title belongs to the preprint. The published version at J. Phys. Soc. Jpn. 90, 064705 is titled “Hall and Spin Hall Viscosity in 2d Topological Systems”
+   = The cited volume and page identify a published article by the same authors under another title.
+   review: PDF p.9 cites Kimura, Hall and spin Hall viscosity ratio in 2d topological insulators, J. Phys. Soc. Jpn. 90, 064705 (2021). JPSJ published that article as Hall
+real      confirmed   plos_10_1371_journal_pone_0363660.pdf#38
+   38. Matin MM, Matin P, Rahman M d R, Ben Hadda T, Almalki FA, Mahmud S. Triazoles and their derivatives: Chemistry, synthesis, and therapeutic applications. Front Mol Biosci. 2022;
+   ! Incomplete author list: 3 of 9 authors omitted without “et al.”
+   = Title, DOI and year match the registered record, which lists 9 authors; the reference names 6 without “et al.”
+   review: PDF p.20 lists six authors, ending with Mahmud S, without et al. Europe PMC and Crossref list nine authors; Ghoneim MM, Alruwaily M and Alshehri S are omitted. 
+real      confirmed   plos_10_1371_journal_pone_0364468.pdf#12
+   12. Lwanga SK, Lemeshow S. Sample size determination in health studies: a practical manual. 1991. https://doi.org/10.4324/9781315771113-22
+   ! Incomplete author list: 1 of 3 authors omitted without “et al.” | doi:10.4324/9781315771113-22 points to a different work: “Case-control studies”
+   = The printed identifier resolves to a different work. The cited title and authors match “Sample Size Determination in Health Studies: A Practical Manual.”, which has its own identifier.
+   review: PDF p.11 cites Lwanga and Lemeshow's 1991 WHO sample-size manual with doi 10.4324/9781315771113-22. That DOI is the chapter Case-control studies in a 2014 Routl
+
+judgement            confirmed          possible       not_located no longer flagged     now unchecked
+false                        0                26                 2               186                26
+uncertain                    0                 2                 1                 2                 2
+real                        12                 4                 0                 2                 3

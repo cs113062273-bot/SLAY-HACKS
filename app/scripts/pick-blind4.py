@@ -18,15 +18,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from texrefs import files_of, from_bbl  # noqa: E402  (the .bbl count, shared with blind-truth.py)
 
 SET = os.environ.get('BLIND_SET', '4')
-if SET not in ('4', '5', '6', '7'):
-    raise RuntimeError('This selector supports blind sets 4–7')
+if SET not in ('4', '5', '6', '7', '8'):
+    raise RuntimeError('This selector supports blind sets 4–8')
 NAME = 'blind' + SET
 CATS = (['cs.MA', 'cs.GT', 'cs.IT', 'cs.GR', 'astro-ph.EP', 'cond-mat.supr-con', 'hep-lat', 'nucl-ex', 'math.DS',
          'q-bio.CB', 'physics.med-ph', 'physics.app-ph'] if SET == '4' else
         ['astro-ph.SR', 'astro-ph.IM', 'cs.DL', 'cs.CE', 'cs.CG', 'math.AG', 'math.GT', 'cond-mat.quant-gas',
          'cond-mat.dis-nn', 'physics.comp-ph', 'physics.data-an', 'q-fin.CP', 'math.LO', 'math.RT', 'stat.CO',
          'cs.PL', 'cs.FL', 'physics.ed-ph'])
-if SET in ('6', '7'):
+if SET in ('6', '7', '8'):
     CATS = ['astro-ph.SR', 'astro-ph.IM', 'astro-ph.GA', 'cs.CE', 'cs.CG', 'cs.LG', 'math.AG', 'math.GT',
             'cond-mat.quant-gas', 'physics.data-an', 'physics.comp-ph', 'q-fin.CP', 'astro-ph.CO', 'math.LO',
             'math.AP', 'cond-mat.mtrl-sci', 'cs.SY', 'stat.ML', 'cs.NA', 'quant-ph', 'physics.chem-ph', 'math.NA']
@@ -138,7 +138,7 @@ for cat in CATS:
         if SET != '4': json.dump(manifest, open(MANIFEST, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
 q = urllib.parse.quote('journal:"PLOS ONE" AND article_type:"Research Article"')
-plos_limit = 30 if SET in ('6', '7') else 10
+plos_limit = 30 if SET in ('6', '7', '8') else 10
 docs = json.loads(get(f'https://api.plos.org/search?q={q}&fq=doc_type:full&sort=publication_date%20desc&rows={plos_limit}&fl=id,title_display,publication_date'))['response']['docs']
 n = sum(p['source'] == 'PLOS ONE' for p in manifest['picked'])
 seen.update(p['id'] for p in manifest['picked'])

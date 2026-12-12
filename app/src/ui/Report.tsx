@@ -1,15 +1,19 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
-import type { FieldCheck, RefResult, Verdict } from '../core/types';
+import type { AlertTier, FieldCheck, RefResult, Verdict } from '../core/types';
 import { titleSim } from '../core/text';
 import { compareClaimEffects, type ClaimFrame } from '../core/claimAlignment';
 import { hasClaimSource } from '../engine/claimConfig';
 import { planClaimChecks } from '../engine/claimPlan';
 import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verify';
-import { approveBibliographyField, getState, markReferenceReviewed, reset, retryUnchecked, runClaimAudit, useSession, type ClaimCheck } from '../engine/session';
+import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, reset, retryUnchecked, runClaimAudit, useSession, type ClaimCheck } from '../engine/session';
 import { Brand } from './Brand';
 import { Tabs } from './Tabs';
 import { bibliographyCorrection, correctedBibtex, download, jsonReport, markdownReport } from './exporters';
-import { SUPPORT, VERDICT, VERDICT_ORDER, isProblem, shortLabel } from './labels';
+import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, VERDICT_ORDER, alertTier, isProblem, shortLabel } from './labels';
+
+type Filter = Verdict | AlertTier | 'problems' | null;
+const isTier = (f: Filter): f is AlertTier => f === 'confirmed' || f === 'possible' || f === 'not_located';
+const filterLabel = (f: Exclude<Filter, null>) => f === 'problems' ? 'Needs attention' : isTier(f) ? ALERT[f].label : VERDICT[f].label;
 
 type Sel = { kind: 'ref'; i: number } | { kind: 'claim'; i: number } | null;
 
@@ -22,7 +26,7 @@ export function Report() {
   const focusReference = useSession((s) => s.focusReference);
   const reviewed = useSession((s) => s.reviewed);
   const [tab, setTab] = useState<'refs' | 'claims'>('refs');
-  const [filter, setFilter] = useState<Verdict | 'problems' | null>(null);
+  const [filter, setFilter] = useState<Filter>(null);
   const [q, setQ] = useState('');
   const [sel, setSel] = useState<Sel>(null);
   const [toast, setToast] = useState<string | null>(null);
@@ -43,7 +47,8 @@ export function Report() {
   const refRows = useMemo(() => {
     if (!doc) return [];
     const ql = q.trim().toLowerCase();
-    const rank = (i: number, r: RefResult | null) => reviewed[i] ? 100 : r && isProblem(r.verdict) ? VERDICT_ORDER.indexOf(r.verdict) : r?.verdict === 'unchecked' ? 20 : 30;
+    // confirmed errors first, then differences to check, then works no index holds
+    const rank = (i: number, r: RefResult | null) => reviewed[i] ? 100 : r && isProblem(r.verdict) ? ALERT_ORDER.indexOf(alertTier(r)!) * 10 + VERDICT_ORDER.indexOf(r.verdict) : r?.verdict === 'unchecked' ? 40 : 50;
     return doc.references
       .map((p, i) => ({ p, i, r: results[i] }))
       .filter(({ p, i, r }) => {
@@ -51,6 +56,7 @@ export function Report() {
         if (!filter) return true;
         if (!r) return false;
         if (filter === 'problems') return isProblem(r.verdict) && !reviewed[i];
+        if (isTier(filter)) return alertTier(r) === filter;
         return r.verdict === filter;
       })
       .sort((a, b) => documentOrder ? a.i - b.i : rank(a.i, a.r) - rank(b.i, b.r) || a.i - b.i);
@@ -157,7 +163,7 @@ export function Report() {
               </select>}
             </div>
           {tab === 'refs' && filter && <div className="active-filter">
-            <span>{filter === 'problems' ? 'Needs attention' : VERDICT[filter].label}</span>
+            <span>{filterLabel(filter)}</span>
             <button className="linkbtn" onClick={() => { setFilter(null); setSel(null); }}>Clear filter</button>
           </div>}
           <div role="tabpanel" id={`review-panel-${tab}`} aria-labelledby={`review-tab-${tab}`} tabIndex={-1} className="list" ref={listRef} onKeyDown={navigateRows}>
@@ -172,7 +178,10 @@ export function Report() {
                       <b>{p.title ?? p.raw}</b>
                       <small>{r && r.issues[0] && isProblem(r.verdict) ? <span className="why">{r.issues[0]}</span> : [p.authors.slice(0, 3).map((a) => a.family).join(', ') + (p.authors.length > 3 || p.etAl ? ' et al.' : ''), p.year].filter(Boolean).join(' · ')}</small>
                     </span>
-                    {r ? <span className={`chip v-${reviewed[i] ? 'verified' : v}`}>{reviewed[i] ? 'Reviewed' : VERDICT[v].short}</span> : <span className="chip v-pending">Checking</span>}
+                    {r ? reviewed[i] ? <span className="chip v-verified">Reviewed</span>
+                      : isProblem(r.verdict) ? <span className={`chip a-${alertTier(r)}`} title={ALERT[alertTier(r)!].help}>{alertTier(r) === 'confirmed' ? VERDICT[v].short : ALERT[alertTier(r)!].short}</span>
+                      : <span className={`chip v-${v}`}>{VERDICT[v].short}</span>
+                      : <span className="chip v-pending">Checking</span>}
                   </button>
                 );
               })}
@@ -199,7 +208,7 @@ export function Report() {
 
 /* ------------------------------ ledger ------------------------------ */
 
-function Ledger({ filter, setFilter, openClaims }: { filter: Verdict | 'problems' | null; setFilter: (f: Verdict | 'problems' | null) => void; openClaims: () => void }) {
+function Ledger({ filter, setFilter, openClaims }: { filter: Filter; setFilter: (f: Filter) => void; openClaims: () => void }) {
   const claimSelection = useSession((s) => s.claimSelection);
   const doc = useSession((s) => s.doc)!;
   const results = useSession((s) => s.results);
@@ -238,11 +247,16 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Verdict | 'problems
           <span className="of num">of {total}</span>
         </div>
         {waiting > 0 ? (
-          <p className="attention">
-            <button className="linkbtn" aria-pressed={filter === 'problems'} onClick={() => setFilter(filter === 'problems' ? null : 'problems')}>
-              {waiting} {waiting === 1 ? 'reference needs' : 'references need'} attention
-            </button>
-          </p>
+          <ul className="alert-tiers" aria-label="Flags waiting for review">
+            {ALERT_ORDER.map((t) => {
+              const n = problems.filter((r) => !reviewed[r.index] && alertTier(r) === t).length;
+              return n ? <li key={t}>
+                <button className={`linkbtn tier-${t}`} aria-pressed={filter === t} title={ALERT[t].help} onClick={() => setFilter(filter === t ? null : t)}>
+                  <b className="num">{n}</b> {n === 1 && t === 'confirmed' ? 'confirmed error' : ALERT[t].plural}
+                </button>
+              </li> : null;
+            })}
+          </ul>
         ) : phase === 'done' && <p>{problems.length ? 'All flagged references reviewed' : 'No references flagged'}</p>}
         {phase === 'done' && unchecked > 0 && (
           <button className="linkbtn retry" onClick={() => retryUnchecked()}>
@@ -388,6 +402,37 @@ function ManuscriptPage({ page }: { page: number | undefined }) {
   return <a className="document-page" href={`${url}#page=${page}`} target="_blank" rel="noreferrer">PDF page {page} ↗</a>;
 }
 
+/** Check this reference's claims against the reader's own PDF of the cited work (read locally, never uploaded). */
+function OwnSource({ i, onToast }: { i: number; onToast: (m: string) => void }) {
+  const own = useSession((s) => s.userSources[i]);
+  const phase = useSession((s) => s.phase);
+  const claimPhase = useSession((s) => s.claimPhase);
+  const [busy, setBusy] = useState(false);
+  const input = useRef<HTMLInputElement>(null);
+  const ready = phase === 'done' && claimPhase !== 'loading-model' && claimPhase !== 'running' && !busy;
+  async function pick(file: File | undefined) {
+    if (!file) return;
+    setBusy(true);
+    try {
+      const n = await attachSourcePdf(i, file);
+      onToast(`Checked against ${n} passages from ${file.name}`);
+    } catch (e) {
+      onToast((e as Error).message);
+    } finally {
+      setBusy(false);
+      if (input.current) input.current.value = '';
+    }
+  }
+  return (
+    <div className="own-source">
+      <p>{own ? <>Claims are checked against <b>{own.name}</b> ({own.sentences.length} passages). The file stays on this device.</>
+        : 'Only the abstract or open full text is checked. If you have the cited paper, check its claims against your copy. The file stays on this device.'}</p>
+      <input ref={input} type="file" accept="application/pdf,.pdf" hidden onChange={(e) => pick(e.target.files?.[0])} />
+      <button className="btn" disabled={!ready} onClick={() => input.current?.click()}>{busy ? 'Reading PDF…' : own ? 'Use another PDF' : 'Check against my PDF'}</button>
+    </div>
+  );
+}
+
 function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m: string) => void; onReview: () => void; openClaim: (ci: number) => void }) {
   const doc = useSession((s) => s.doc)!;
   const r = useSession((s) => s.results[i]);
@@ -436,6 +481,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
     <>
       <div className="dhead">
         <span className="ref-no">[{shortLabel(p.label, i)}]</span>
+        {alertTier(r) && <span className={`chip a-${alertTier(r)}`} title={ALERT[alertTier(r)!].help}>{ALERT[alertTier(r)!].label}</span>}
         <span className={`chip v-${r.verdict}`}>{v.label}</span>
         <span className="eyebrow" style={{ marginLeft: 4 }}>{kindLabel(p.kind)}</span>
         <ManuscriptPage page={doc.refPages?.[i]} />
@@ -462,6 +508,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
             : catalogUrl && <a href={catalogUrl} target="_blank" rel="noreferrer">Open software catalog entry ↗</a>}
         </section>
       </div>
+      {r.alert && <p className={`alert-basis tier-${r.alert.tier}`}>{r.alert.basis}</p>}
       {(!conflict || r.issues.length > 1) && <div className={`callout ${tone}`}>
         {r.issues.length ? (
           <ul>
@@ -550,6 +597,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
               {citing.length} sentence{citing.length > 1 ? 's' : ''}
             </small>
           </div>
+          {citing.some((c) => c.kind === 'claim') && hasClaimSource(r) && <OwnSource i={i} onToast={onToast} />}
           {citing.map((c) => {
             const cc = myClaims.find((x) => doc.citances[x.c.citanceId].id === c.id);
             const canCheck = c.kind === 'claim' && hasClaimSource(r);
@@ -618,7 +666,7 @@ function ClaimCard({ claim, marker, check, onOpen, onCheck, checking }: { claim:
     <div className="claim">
       <div className="meta">
         {lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : check ? <span className="skeleton" /> : <span className="chip s-none">Not checked</span>}
-        {check?.sourceKind && <span>against the {check.sourceKind}</span>}
+        {check?.sourceKind && <span>against {check.sourceKind === 'your PDF' ? 'your PDF' : `the ${check.sourceKind}`}</span>}
         <span className="gauge-wrap" style={{ marginLeft: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
           <Gauge probs={check?.probs} />
           {onCheck && <button className="btn ghost" disabled={checking} onClick={onCheck}>Check this claim</button>}
@@ -690,6 +738,23 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
             <div><dt>Opposite direction</dt><dd>{Math.round(c.effectProbe.support * 100)}%</dd></div>
           </dl>
           <p className="cite">{c.effectProbe.opposite}</p>
+        </section>
+      )}
+      {c.parts && c.parts.length > 1 && (
+        <section className="claim-parts" aria-label="Parts of this claim">
+          <div className="section-h">
+            <h3>Parts of this claim</h3>
+            <small>Each part scored on the same passages</small>
+          </div>
+          <ul>
+            {c.parts.map((part, k) => (
+              <li key={k} className={part.support >= 0.5 ? 'part-supported' : 'part-open'}>
+                <span className="cite">{part.text}</span>
+                <span className="part-score num">{Math.round(part.support * 100)}%</span>
+              </li>
+            ))}
+          </ul>
+          {c.parts.some((part) => part.support < 0.5) && c.parts.some((part) => part.support >= 0.5) && <p className="parts-note">The passages support part of this sentence. Check the parts below 50% in the source.</p>}
         </section>
       )}
       {c.evidence.length > 0 && (

@@ -21,7 +21,10 @@ const perType = arg('--per-type') ? +arg('--per-type')! : 0;
 const nValid = arg('--valid') ? +arg('--valid')! : 0;
 const verbose = process.argv.includes('--verbose');
 
-const root = fileURLToPath(new URL('../../data/hallmark/data/v1.2/', import.meta.url));
+// --data ../data/hallmark-v1.2.3 reads another release; its outputs get the folder name as a suffix
+const dataDir = arg('--data');
+const root = dataDir ? dataDir.replace(/[\\/]?$/, '/') : fileURLToPath(new URL('../../data/hallmark/data/v1.2/', import.meta.url));
+const suffix = dataDir ? `_${dataDir.replace(/[\\/]+$/, '').split(/[\\/]/).pop()}` : '';
 let rows = readFileSync(root + `${split}.jsonl`, 'utf8')
   .split('\n')
   .filter(Boolean)
@@ -106,8 +109,8 @@ if (replay) {
   console.log(`Replay: ${rows.length - replayMisses.size}/${rows.length} entries answered entirely from recorded responses; errors with unrecorded lookups: ${wrong.filter((i) => replayMisses.has(i)).length}/${wrong.length}`);
 }
 
-const out = rows.map((r, i) => ({ bibtex_key: r.bibtex_key, label: pred[i] ? 'HALLUCINATED' : 'VALID', confidence: pred[i] ? 1 - results[i].confidence : results[i].confidence, reason: results[i].issues.join(' | ') }));
-if (!replay) writeFileSync(fileURLToPath(new URL(`../../data/hallmark_${split}_veracite.jsonl`, import.meta.url)), out.map((o) => JSON.stringify(o)).join('\n'));
+const out = rows.map((r, i) => ({ bibtex_key: r.bibtex_key, label: pred[i] ? 'HALLUCINATED' : 'VALID', confidence: pred[i] ? 1 - results[i].confidence : results[i].confidence, verdict: results[i].verdict, tier: results[i].alert?.tier, reason: results[i].issues.join(' | ') }));
+if (!replay) writeFileSync(fileURLToPath(new URL(`../../data/hallmark_${split}${suffix}_veracite.jsonl`, import.meta.url)), out.map((o) => JSON.stringify(o)).join('\n'));
 
 if (verbose) {
   rows.forEach((r, i) => {

@@ -6,6 +6,7 @@ import { parseReference } from '../src/core/parse';
 import type { Http } from '../src/core/http';
 import { venueGeneralCheck, verifyReference, type VerifyContext } from '../src/core/verify';
 import type { WorkRecord } from '../src/core/types';
+import { claimParts } from '../src/core/claimParts';
 
 // Reference algorithm from 497cb22, before the exact-span fast path.
 function frozenFuzzy(needle: string, haystack: string) {
@@ -131,4 +132,17 @@ assert.equal(parseReference('Anderson JR. Acquisition of cognitive skill. Psycho
 const accessed = parseReference('[75] Hersbach H, Bell B. ERA5 hourly data on single levels from 1940 to present. Copernicus Climate Change Service, 2023, doi:10.24381/cds.adbb2d47, accessed 19 October 2026.');
 assert.equal(accessed.year, 2023);
 assert.equal(parseReference('[Kha19] Adeel A. Khan. Virtual Fundamental Classes of Derived Stacks I. Sept. 2019. arXiv: 1909.01332 [math].').title, 'Virtual Fundamental Classes of Derived Stacks I');
-console.log(JSON.stringify({ passed: true, liveSmokeParsingAssertions: 5, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
+// Field-sample regressions against older frozen parsers (alphabetic keys with full names, full-name Vancouver lookalike, "spp.")
+const alphaFull = parseReference('[BCMV14] Aditya Bhaskara, Moses Charikar, Ankur Moitra, and Aravindan Vijayaraghavan. Smoothed analysis of tensor decompositions. In Proceedings of the 46th Annual ACM Symposium on Theory of Computing, pages 594-603, 2014.');
+assert.deepEqual([alphaFull.authors.length, alphaFull.title], [4, 'Smoothed analysis of tensor decompositions']);
+const alphaComma = parseReference('[AS87] Toshiaki Adachi and Toshikazu Sunada, Twisted Perron-Frobenius theorem and Lfunctions, J. Funct. Anal. 71 (1987), no. 1, 1-46. MR 879699');
+assert.deepEqual([alphaComma.authors.length, alphaComma.title, alphaComma.volume], [2, 'Twisted Perron-Frobenius theorem and Lfunctions', '71']);
+const middleInitials = parseReference('[17] Jenny C. A. Read, Andrew J. Parker, and Bruce G. Cumming. A simple model accounts for the response of disparity-tuned v1 neurons to anticorrelated images. Visual Neuroscience, 19(6): 735-753, 2002.');
+assert.deepEqual([middleInitials.authors.map((a) => a.family), middleInitials.venue], [['Read', 'Parker', 'Cumming'], 'Visual Neuroscience']);
+assert.equal(parseReference('21. Burri C, Schumann O, Schumann C, Gern L. Are Apodemus spp. mice and Myodes glareolus reservoirs for Borrelia miyamotoi? Ticks Tick-Borne Dis. 2014;5:245-51.').title, 'Are Apodemus spp. mice and Myodes glareolus reservoirs for Borrelia miyamotoi?');
+// compound citing sentences split into separate assertions; one noun phrase with "and" does not
+assert.deepEqual(claimParts('Exercise reduced systolic blood pressure by 5 mmHg, while diastolic pressure was unchanged in older adults.'), ['Exercise reduced systolic blood pressure by 5 mmHg.', 'Diastolic pressure was unchanged in older adults.']);
+assert.deepEqual(claimParts('Transformers outperform recurrent networks on translation; they also train faster on modern hardware.').length, 2);
+assert.deepEqual(claimParts('The effect of exercise on blood pressure and the effect of diet on weight in older adults.'), []);
+assert.deepEqual(claimParts('Prior work studied this and it failed.'), []);
+console.log(JSON.stringify({ passed: true, claimPartAssertions: 4, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));

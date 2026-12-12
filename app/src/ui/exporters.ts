@@ -2,7 +2,7 @@ import type { Doc } from '../core/doc';
 import { compareClaimEffects } from '../core/claimAlignment';
 import type { FieldCheck, RefResult } from '../core/types';
 import type { ClaimCheck, State } from '../engine/session';
-import { SUPPORT, VERDICT, isProblem } from './labels';
+import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, alertTier, isProblem } from './labels';
 
 export function download(name: string, text: string, type = 'text/plain') {
   const url = URL.createObjectURL(new Blob([text], { type }));
@@ -27,10 +27,14 @@ export function markdownReport(s: State): string {
   for (const r of rs) counts.set(r.verdict, (counts.get(r.verdict) ?? 0) + 1);
   lines.push('| Verdict | Count |', '|---|---|');
   for (const [v, n] of counts) lines.push(`| ${VERDICT[v as keyof typeof VERDICT].label} | ${n} |`);
+  const flagged = rs.filter((x) => isProblem(x.verdict));
+  if (flagged.length) lines.push('', `Flags: ${ALERT_ORDER.map((t) => `${flagged.filter((x) => alertTier(x) === t).length} ${ALERT[t].plural}`).join(', ')}.`);
   lines.push('', '## References needing attention', '');
-  for (const r of rs.filter((x) => isProblem(x.verdict))) {
+  for (const r of [...flagged].sort((a, b) => ALERT_ORDER.indexOf(alertTier(a)!) - ALERT_ORDER.indexOf(alertTier(b)!) || a.index - b.index)) {
     const pg = doc.refPages?.[r.index];
-    lines.push(`### [${r.index + 1}] ${VERDICT[r.verdict].label}${pg ? ` (PDF page ${pg})` : ''}`, '', `> ${r.parsed.raw}`, '');
+    const tier = alertTier(r)!;
+    lines.push(`### [${r.index + 1}] ${ALERT[tier].label}: ${VERDICT[r.verdict].label}${pg ? ` (PDF page ${pg})` : ''}`, '', `> ${r.parsed.raw}`, '');
+    if (r.alert?.basis) lines.push(r.alert.basis, '');
     if (s.reviewed[r.index]) lines.push('Reviewed by the reader.', '');
     if (r.match?.url && /^https?:\/\//i.test(r.match.url)) lines.push(`[Published record](<${r.match.url}>)`, '');
     for (const c of r.checks.filter((x) => x.status === 'mismatch')) lines.push(`- ${c.field}: cited “${c.cited ?? '—'}”, published record “${c.found ?? '—'}”${c.note ? ` (${c.note})` : ''}`);
@@ -50,6 +54,7 @@ export function markdownReport(s: State): string {
         const location = e.page && c.sourceUrl ? ` ([source page ${e.page}](<${c.sourceUrl}#page=${e.page}>))` : '';
         lines.push(`  - “${e.text}”${location}`);
       }
+      if (c.parts) lines.push(`  - Parts: ${c.parts.map((x) => `“${x.text}” ${Math.round(x.support * 100)}%`).join('; ')}`);
     }
   }
   return lines.join('\n');
@@ -72,7 +77,7 @@ export function jsonReport(s: State): string {
         const r = s.results[i];
         return {
           index: i + 1, key: p.label, reference: s.doc!.rawReferences[i], manuscriptPage: s.doc!.refPages?.[i],
-          verdict: r?.verdict ?? 'pending', confidence: r?.confidence, issues: r?.issues, checks: r?.checks,
+          verdict: r?.verdict ?? 'pending', alert: r?.alert, confidence: r?.confidence, issues: r?.issues, checks: r?.checks,
           reviewed: !!s.reviewed[i], approvedFields: approvedValues(s, i),
           match: r?.match && { title: r.match.title, doi: r.match.doi, arxiv: r.match.arxivId, url: r.match.url, source: r.match.source },
         };
@@ -86,6 +91,7 @@ export function jsonReport(s: State): string {
           alignment: c.status === 'done' && c.evidence.length ? compareClaimEffects(ci.claim, c.evidence) : undefined,
           modelLabel: c.modelLabel,
           effectProbe: c.effectProbe,
+          parts: c.parts,
         };
       }),
     },

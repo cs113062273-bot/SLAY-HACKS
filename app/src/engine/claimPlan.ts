@@ -3,7 +3,8 @@ import type { RefResult } from '../core/types';
 import { hasClaimSource } from './claimConfig';
 import type { ClaimCheck } from './session';
 
-export type SelectedClaim = Pick<ClaimCheck, 'citanceId' | 'refIndex'>;
+/** One claim, or (without citanceId) every claim citing one reference. */
+export type SelectedClaim = { refIndex: number; citanceId?: number };
 
 const MAX_TASKS = 400;
 
@@ -19,7 +20,7 @@ function isProse(s: string): boolean {
 export function planClaimChecks(citances: Citance[], results: (RefResult | null)[], selected?: SelectedClaim, existing: SelectedClaim[] = []) {
   const ranked: { task: ClaimCheck; priority: number }[] = [];
   for (const c of citances) {
-    if (selected ? c.id !== selected.citanceId || c.kind !== 'claim' : !isProse(c.claim)) continue;
+    if (selected?.citanceId !== undefined ? c.id !== selected.citanceId || c.kind !== 'claim' : !isProse(c.claim)) continue;
     const quantitative = /\b\d+(?:\.\d+)?\s*(?:%|times\b|fold\b|points?\b)|\b(?:increas|decreas|reduc|improv|outperform)\w*/i.test(c.claim);
     for (const ri of c.refIndices) {
       if (selected && ri !== selected.refIndex) continue;

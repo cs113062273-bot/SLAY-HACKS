@@ -60,7 +60,7 @@ const URL_RE = /\b(?:https?:\/\/|www\.)[^\s<>"]+/gi;
 
 /** Abbreviations after which a period does not end a sentence. */
 const ABBREV = new Set(
-  'al eds ed vol vols no nos pp p proc conf int intl j trans assoc comput natl acad sci res rev lett phys chem biol med eng univ dept tech rep inc ltd co corp st jr sr vs etc fig figs ch sec ser symp workshop annu adv appl math stat mach learn ling ieee acm amer am soc lect notes jpn mol cell sep sept oct nov dec jan feb mar apr jun jul aug dr prof mr mrs ms n.d'.split(
+  'al eds ed vol vols no nos pp p proc conf int intl j trans assoc comput natl acad sci res rev lett phys chem biol med eng univ dept tech rep inc ltd co corp st jr sr vs etc fig figs ch sec ser symp workshop annu adv appl math stat mach learn ling ieee acm amer am soc lect notes jpn mol cell sep sept oct nov dec jan feb mar apr jun jul aug dr prof mr mrs ms n.d spp subsp'.split(
     ' ',
   ),
 );
@@ -537,7 +537,8 @@ export function parseReference(input: string): ParsedRef {
   // The period after a Vancouver initial ends the author list, even when sentence segmentation keeps it.
   // "John R. Anderson. Title" and "Earl K. Miller and Jonathan D. Cohen. Title" are full names, not "John R" in Vancouver form
   const vancouverMatch = body.match(VANCOUVER_HEAD);
-  const vancouver = vancouverMatch && !(!vancouverMatch[1].includes(',') && /^\p{Lu}[\p{Ll}'’-]+(?:\.\s|,\s|\s+(?:and|&)\s)/u.test(vancouverMatch[2])) ? vancouverMatch : null;
+  // ("Jenny C. A. Read, Andrew J. Parker, and …": the "title" continues the initials and surname of a full name)
+  const vancouver = vancouverMatch && !(!vancouverMatch[1].includes(',') && /^(?:\p{Lu}\.\s?)*\p{Lu}[\p{Ll}'’-]+(?:\.\s|,\s|\s+(?:and|&)\s)/u.test(vancouverMatch[2])) ? vancouverMatch : null;
   if (vancouver) {
     authorsText = vancouver[1];
     const [first, ...rest] = segments(vancouver[2]);
@@ -632,7 +633,12 @@ export function parseReference(input: string): ParsedRef {
 
   // Alphabetic bibliographies can print full names before the first title delimiter.
   const alphabetic = !q && label && /^[A-Za-z][\w+]*\d{2}[a-z]?$/.test(label) && body.match(ALPHABETIC_AUTHOR_HEAD);
-  if (alphabetic && authorLikeness(alphabetic[1]) >= 0.8) {
+  // (not when the sentence split already found a longer author list that begins with these names:
+  // "[BCMV14] Aditya Bhaskara, Moses Charikar, …, and Aravindan Vijayaraghavan. Title." ends its list at the period)
+  const alphaNames = alphabetic ? alphabetic[1] : '';
+  const extraNames = authorsText && alphaNames && fold(authorsText).startsWith(fold(alphaNames)) ? authorsText.slice(alphaNames.length).replace(/\.$/, '') : '';
+  const longerList = /^,\s/.test(extraNames) && extraNames.trim().split(/\s+/).every((w) => /^(?:and|&|,|\p{Lu}[\p{L}\p{M}.'’-]*,?)$/u.test(w));
+  if (alphabetic && !longerList && authorLikeness(alphabetic[1]) >= 0.8) {
     const split = splitTitleComma(alphabetic[2]);
     if (split.after) {
       authorsText = alphabetic[1];

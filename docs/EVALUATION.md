@@ -12,7 +12,19 @@ The public benchmarks in the README supply clean reference strings and were used
 | 2 | `61f1844` | n/a | 77.8% | 7 / 2 / 54 | 11.6% | 0/41 |
 | 1 | `15daf9d` | n/a | 79.7% | 4 / 1 / 87 | 13.7% | 0/42 |
 
-Extraction is no longer the bottleneck: the last two rounds recovered 98.6% and 99.6% of main-bibliography entries. The false-alarm share fell from 13.7% to between 3.3% and 5.4% in the three latest completed rounds, but the registered 2% target has **not** been met in any round. The remaining false alarms mostly come from reading a reference correctly out of a PDF (wrapped identifiers, author boundaries, publication versions), not from finding the cited work.
+Finding the bibliography entries is no longer the bottleneck: the last two rounds recovered 98.6% and 99.6% of main-bibliography entries. Splitting each entry into fields still is. In the seventh round's 70-reference field sample, year was right 100% of the time, segmentation 97.1%, authors 87.1%, title 79.7%, identifiers 79.5% and venue only 58.8%. The false-alarm share fell from 13.7% to between 3.3% and 5.4% in the three latest completed rounds, but the registered 2% target has **not** been met in any round. The remaining false alarms mostly come from reading a reference correctly out of a PDF (wrapped identifiers, author boundaries, publication versions), not from finding the cited work.
+
+## Evidence tiers on the reviewed flags (development, December 12)
+
+Each flag is graded **confirmed error**, **possible issue** or **not located** (definitions in the README and `data/blind8/PROTOCOL.md`). `app/scripts/tier-eval.ts` re-verified the 268 manually judged flags from audits 3–7 offline, using recorded responses. Rows give the original human judgement; columns give the current outcome.
+
+| Judgement | Confirmed | Possible | Not located | No longer flagged | Unchecked in replay |
+|---|---:|---:|---:|---:|---:|
+| Real error (21) | 12 | 4 | 0 | 2 | 3 |
+| False alarm (240) | 0 | 26 | 2 | 186 | 26 |
+| Uncertain (7) | 0 | 2 | 1 | 2 | 2 |
+
+The tier rules were written and corrected on these flags. Four false alarms were confirmed before the last correction: a labelled dataset, a companion DOI, two interleaved references and an online-first year. So 12/12 confirmed precision is a development figure, not an estimate. The eighth audit scores confirmed-tier precision and recall on unseen papers, with the tier hidden during review.
 
 ## Seventh independent PDF audit (December 12, 2026 Taiwan time)
 

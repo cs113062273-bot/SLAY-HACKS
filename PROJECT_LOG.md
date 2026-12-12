@@ -2,6 +2,31 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 12 review.txt response (evidence tiers, own PDF, claim parts, competitors)
+
+- Every flag now carries an evidence tier (`alert` on RefResult; `alertEvidence` in verify.ts). **Confirmed error** needs fields other than the disputed one to tie the record to the citation, with the disputed value printed literally. Examples: title ≥.95 plus volume and page, DOI or year; retraction; placeholder text; or a single printed identifier that resolves to a work sharing no title word or author. **Possible issue** covers everything else with a record. **Not located** means no index holds the work. The verdict, and so the flag count, is unchanged: tiers order and explain flags, they do not hide them.
+- Development measure (`app/scripts/tier-eval.ts`, offline replay over the 268 reviewed flags from rounds 3–7 in `data/reviewed-flags.jsonl`):
+  - Real errors: 12 confirmed, 4 possible, 2 no longer flagged, 3 unchecked by replay.
+  - False alarms: 0 confirmed, 26 possible, 2 not located, 186 no longer flagged, 26 unchecked.
+  - These rules were written on this data, so the result is optimistic. The blind8 protocol scores confirmed-tier precision on unseen papers.
+  - Rules tightened after the replay showed 4 false confirmed errors:
+    - a dataset labelled `Dataset:` (the old regex held a literal backspace where `\b` was meant, so it never matched);
+    - references printing several identifiers (a companion Zenodo DOI; two column-interleaved references);
+    - an earlier cited year that is an online-first date (only a later year, or one ≥3 years earlier, is confirmed).
+- UI: tier chips in the queue and detail, clickable tier counts in the ledger, the evidence sentence in the detail, tiers in Markdown and JSON export. The landing page shows one real seventh-audit finding with its correction (Gaitsgory, printed DOI asens.2641 vs correct asens.2341) instead of feature bullets.
+- "Check against my PDF": the user can attach the cited paper's PDF to a reference. It is parsed locally (sentences of 30–600 characters, at least 5), and that reference's claims are rerun on it (source kind `your PDF`). Nothing is uploaded.
+- Atomic claims (display only): `claimParts` splits a compound citing sentence at `;`, `, while/whereas/but` and `and` + a new subject. It needs 2–4 parts, each with ≥5 words and a verb. Each part is scored on the same passages and shown under "Parts of this claim". The claim label is unchanged until a measured benefit exists.
+- Docs:
+  - VALIDATION abstract corrected.
+  - The README/EVALUATION extraction claim is qualified (venue 58.8%, title 79.7%, identifiers 79.5% field accuracy).
+  - COMPARISON adds paper-preflight (Zenodo P .725 R .879 from its own report) and Google Antigravity Citation Checker with caveats.
+  - HALLMARK v1.2.3 test_public is vendored in `data/hallmark-v1.2.3/` for a one-shot test after the freeze.
+- Parser: alphabetic keys followed by a longer author list, Vancouver names with middle initials, and `spp`/`subsp` abbreviations (4 regression assertions).
+- Owner decisions pending:
+  - running paper-preflight as a same-data comparator (the auto-mode classifier blocked it without approval);
+  - the name collision with veracite.ch and the VeraCite CLI;
+  - a human efficiency study (needs participants).
+
 ## December 12 seventh audit review and live-smoke fixes
 
 - Seventh frozen audit fully adjudicated (`data/blind7/`): recall 717/727 (98.62%), verified 626/717 (87.31%), false alarms 39/717 (5.44%), precision 5/45 (11.11%), 0/42 sampled misses. Recall passed; coverage, false alarms and precision failed. PLOS 0363660 #38 is a real error (six of nine authors, no et al.; Europe PMC).
@@ -16,7 +41,7 @@ Read this first in any new session. Details are in research/competition_and_land
 
 - Candidate `054ec1d` fixes titleless journal coordinates, PDF locator continuations, damaged identifiers, author names, DOI title variants and ambiguous author–year citation linkage. It also cancels queued source lookups when the audit changes and records report completeness in Markdown.
 - Sixth-set development replay processed 783 entries. Eleven of 26 known false alarms remain flagged, eight verify, and seven remain unconfirmed. All five real flags stay flagged. No new flags appear versus the frozen verifier with the same candidate responses. The replay cannot reconstruct all live source responses. [Replay summary](data/blind6/dec12-development-recheck.json)
-- A fresh browser passed all five inputs, all three export formats and an automatic full audit of a DOCX claim with five passages from the cited PDF. The DOI conflict, local model, Cross-Origin Isolation, and the nine-window privacy check passed. The 37-PDF extraction development check retained 1,833/1,839 entries.
+- A fresh browser passed all five inputs, all three export formats and an automatic full audit of a DOCX claim with five passages from the cited work's OpenAlex abstract (corrected Dec 12; the record says `kind: abstract`). The DOI conflict, local model, Cross-Origin Isolation, and the nine-window privacy check passed. The 37-PDF extraction development check retained 1,833/1,839 entries.
 - Protocol and source freeze `054ec1d` were committed before selecting seventh-round papers. Detached worktree `.runs/blind7-candidate` runs the independent protocol with an anonymous free-credit gate. The official event schedule currently shows December 26 at 06:00 Taipei as the submission cutoff. The rules body still contains the older December 7 date.
 
 ## December 12 desktop audit workspace

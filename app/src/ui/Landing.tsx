@@ -86,10 +86,15 @@ export function Landing() {
           <div className="hero-intro">
             <h1 id="audit-heading">Follow citations<br />to the <em>source.</em></h1>
             <p className="lede">Verify a paper’s references and read the evidence behind its claims.</p>
-            <div className="audit-scope">
-              <div><span className="scope-icon scope-record" aria-hidden="true" /><div><strong>Verify the reference</strong><p>Compare the cited work with its published record.</p></div></div>
-              <div><span className="scope-icon scope-evidence" aria-hidden="true" /><div><strong>Read the evidence</strong><p>Compare each checked claim with cited passages.</p></div></div>
-            </div>
+            <figure className="finding-preview" aria-labelledby="finding-caption">
+              <figcaption id="finding-caption"><span className="chip a-confirmed">Confirmed error</span><span>Flagged in the seventh frozen audit, checked against the publisher record</span></figcaption>
+              <p className="cite">Gaitsgory, D. “A ‘Strange’ Functional Equation for Eisenstein Series and Miraculous Duality on the Moduli Stack of Bundles”. <i>Ann. Sci. ÉNS</i> 50.5 (2017). doi: 10.24033/asens.<mark>2641</mark></p>
+              <dl>
+                <div><dt>Printed DOI resolves to</dt><dd>Algebraization Techniques and Rigid-Analytic Artin–Grothendieck Vanishing</dd></div>
+                <div><dt>Correct DOI</dt><dd className="mono">10.24033/asens.<mark>2341</mark></dd></div>
+              </dl>
+              <a className="linkbtn" href="#sample-planted">Open a sample report</a>
+            </figure>
           </div>
           <section className="intake" id="manuscript" aria-labelledby="intake-heading" tabIndex={-1}>
             <header className="intake-header">

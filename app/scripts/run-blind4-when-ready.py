@@ -15,8 +15,8 @@ import urllib.request
 
 APP = Path(__file__).resolve().parents[1]
 SET = os.environ.get('BLIND_SET', '4')
-if SET not in ('4', '5', '6', '7'):
-    raise RuntimeError('This runner supports blind sets 4–7')
+if SET not in ('4', '5', '6', '7', '8'):
+    raise RuntimeError('This runner supports blind sets 4–8')
 DATA = Path(os.environ.get('VERACITE_DATA_ROOT', str(APP.parent / 'data'))) / f'blind{SET}'
 
 

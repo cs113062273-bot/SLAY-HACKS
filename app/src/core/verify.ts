@@ -27,7 +27,8 @@ import {
   s2Search,
 } from './sources';
 import { contentTokens, expandAcronyms, fold, foldName, fuzzyFind, nameSim, ratio, titleSim, tokens } from './text';
-import type { FieldCheck, ParsedRef, Person, RefResult, SourceName, Verdict, WorkRecord } from './types';
+import { FLAGGED_VERDICTS } from './types';
+import type { AlertEvidence, FieldCheck, ParsedRef, Person, RefResult, SourceName, Verdict, WorkRecord } from './types';
 
 /* ------------------------------ venues ------------------------------ */
 
@@ -697,7 +698,9 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'Registered volume and first locator both differ' });
     } else if (!tOk && !(p.title === undefined && aOk) && !titleInText && !alternateTitle) {
       idProblems.push(`${id} points to a different work: “${rec.title}”`);
-      checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'identifier resolves to a different work' });
+      // (unrelated: no shared title words and no cited author among the record's authors)
+      const unrelated = !!p.title && overlap === 0 && a.authors.cited.length > 0 && a.authors.matched === 0;
+      checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, score: a.title, note: unrelated ? 'identifier resolves to an unrelated work: no title word or cited author in common' : 'identifier resolves to a different work' });
     } else {
       checks.push({ field: 'identifier', status: 'match', cited: id, found: rec.doi ?? rec.arxivId,
         note: !tOk && alternateTitle ? 'Another scholarly index confirms the cited title under this DOI' : undefined });
@@ -1116,6 +1119,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     parsed: p,
     verdict,
     confidence,
+    alert: FLAGGED_VERDICTS.includes(verdict) ? alertEvidence(p, verdict, checks, issues, best, aligned) : undefined,
     // (a reference without a title is matched by first author, year, volume and page: show that record too)
     match: best && (best.title >= 0.6 || verdict === 'verified' || matchedTitleless || (!p.title && verdict === 'verified_minor')) ? best.rec : undefined,
     checks,
@@ -1125,6 +1129,106 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     sourcesFailed: [...failed],
     suggestedFix: best && best.title >= 0.85 && verdict !== 'verified' && !review ? formatReference(best.rec) : undefined,
   };
+}
+
+/* --------------------------- alert evidence --------------------------- */
+
+const REGISTRY_SOURCES = new Set<SourceName>(['crossref', 'datacite', 'europepmc', 'inspire']);
+
+/**
+ * Grade a flag by its evidence. A flag is "confirmed" only when fields other than the disputed one tie the record
+ * to the citation (title, year, volume and page, identifier) and the disputed value is printed as such in the
+ * reference, so that neither a parsing slip nor a version or index difference explains it. Everything else that
+ * found a record is "possible"; a reference no index holds is "not_located".
+ */
+export function alertEvidence(p: ParsedRef, verdict: Verdict, checks: FieldCheck[], issues: string[], best: Alignment | undefined, aligned: Alignment[]): AlertEvidence {
+  if (verdict === 'retracted') return { tier: 'confirmed', basis: 'The publisher or index records a retraction of this work.' };
+  if (p.placeholders.length) return { tier: 'confirmed', basis: `The reference contains unfinished text (${p.placeholders[0]}).` };
+  if (verdict === 'not_found' || verdict === 'fabricated') return { tier: 'not_located', basis: 'No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.' };
+  const possible = (why: string): AlertEvidence => ({ tier: 'possible', basis: why });
+  if (!best) {
+    const unrelated = checks.find((c) => c.field === 'identifier' && c.status === 'mismatch' && c.note?.startsWith('identifier resolves to an unrelated work'));
+    const id = unrelated?.cited?.replace(/^(?:doi|arxiv):/i, '');
+    // with several printed identifiers one may be a companion record, or two references were read as one
+    if (unrelated && id && new Set([...p.dois, ...p.arxivIds].map((x) => x.toLowerCase())).size === 1 && fold(p.raw.replace(/\s+/g, ' ')).includes(fold(id))) return { tier: 'confirmed', basis: `The printed identifier ${unrelated.cited} resolves to “${unrelated.found}”, which shares no title word or author with this reference.` };
+    return possible('The difference rests on a weak or partial record match.');
+  }
+  const r = best.rec;
+  const au = best.authors;
+  const raw = p.raw.replace(/\s+/g, ' ');
+  const citedLoc = firstLocator(p.pages);
+  const coords = !!p.volume && !!r.volume && p.volume === r.volume && !!citedLoc && citedLoc === firstLocator(r.pages);
+  const doi = !!r.doi && p.dois.some((d) => d.toLowerCase() === r.doi!.toLowerCase());
+  const arxiv = !!r.arxivId && p.arxivIds.some((id) => id.replace(/v\d+$/, '') === r.arxivId!.replace(/v\d+$/, ''));
+  const title = best.title >= 0.95 && !!p.title;
+  const year = best.yearDiff === 0;
+  const authorsAgree = au.cited.length > 0 && au.firstOk && !au.unmatched.length && au.matched >= Math.min(2, au.cited.length);
+  const anchorNames = (xs: [boolean, string][]) => xs.filter(([ok]) => ok).map(([, n]) => n);
+  const listed = (names: string[]) => names.length <= 1 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
+  // another record of the same work that does not repeat the difference undermines it
+  const sameWork = aligned.filter((x) => x !== best && x.title >= 0.95 && x.authors.firstOk);
+  const bad = new Set(checks.filter((c) => c.status === 'mismatch').map((c) => c.field));
+  const supports: AlertEvidence[] = [];
+  // a reference that prints several identifiers may pair a companion record (data, erratum) with the work, or be two references read as one
+  const singleId = new Set([...p.dois, ...p.arxivIds].map((x) => x.toLowerCase())).size === 1;
+
+  // the cited identifier resolves to another work, while the cited title and authors identify the intended one
+  if (bad.has('identifier') && issues.some((i) => i.includes('different work'))) {
+    const printed = [...p.dois, ...p.arxivIds].some((id) => fold(raw).includes(fold(id)) && issues.some((i) => i.toLowerCase().includes(id.toLowerCase())));
+    const intended = title && au.firstOk && !au.unmatched.length && !!r.doi && !doi && !arxiv;
+    if (printed && intended && singleId) supports.push({ tier: 'confirmed', basis: `The printed identifier resolves to a different work. The cited title and authors match “${r.title}”, which has its own identifier.` });
+  }
+  // the printed identifier resolves to a work that shares no title word and no author with the citation
+  const unrelatedId = checks.find((c) => c.field === 'identifier' && c.status === 'mismatch' && c.note?.startsWith('identifier resolves to an unrelated work'));
+  if (unrelatedId?.cited) {
+    const id = unrelatedId.cited.replace(/^(?:doi|arxiv):/i, '');
+    if (singleId && fold(raw).includes(fold(id))) supports.push({ tier: 'confirmed', basis: `The printed identifier ${unrelatedId.cited} resolves to “${unrelatedId.found}”, which shares no title word or author with this reference.` });
+  }
+  // authors left out without "et al.", confirmed by the full title and another field, by an index that registers authorship
+  if (bad.has('authors') && issues.some((i) => i.startsWith('Incomplete author list'))) {
+    const anchors = anchorNames([[coords, 'volume and page'], [doi, 'DOI'], [year, 'year']]);
+    const noEllipsis = !/\bet\.?\s*al\b|\bothers\b|…|\.\s?\.\s?\./i.test(p.authorsText ?? raw.slice(0, 200));
+    const otherRecordsAgree = sameWork.every((x) => x.authors.omitted > 0 || x.rec.authors.length >= r.authors.length);
+    // the left-out names must be people written in the reference's script, not an organisation or a transliteration
+    const omittedPeople = au.missing.length > 0 && au.missing.every((x) => /^\p{Script=Latin}[\p{Script=Latin}\p{M}'’ -]+$/u.test(x.family) && !isGroupName(x) && !/["“”«»]/.test(x.family));
+    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
+      supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the registered record, which lists ${r.authors.length} authors; the reference names ${au.cited.length} without “et al.”` });
+  }
+  // a named co-author replaced by another person: same number of authors, the rest in place
+  if (bad.has('authors') && issues.some((i) => i.startsWith('Author list does not match'))) {
+    const anchors = anchorNames([[coords, 'volume and page'], [doi, 'DOI'], [year, 'year']]);
+    const people = r.authors.filter((x) => !isGroupName(x));
+    const properNames = au.unmatched.every((x) => /^\p{Lu}[\p{Ll}'’-]{2,}(?:[\s-]\p{Lu}[\p{Ll}'’-]+)*$/u.test(x.family) && !fold(`${r.title} ${r.venue ?? ''} ${p.title ?? ''} ${p.venue ?? ''}`).split(/\s+/).includes(fold(x.family)) && fold(raw).includes(fold(x.family)));
+    if (title && anchors.length && au.firstOk && au.unmatched.length >= 1 && au.unmatched.length <= 2 && au.cited.length === people.length && au.missing.length === au.unmatched.length && properNames)
+      supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the record; ${au.unmatched.map((x) => x.family).join(', ')} is cited where the record lists ${au.missing.map((x) => x.family).join(', ')}.` });
+  }
+  // a year that the matching volume and page (or DOI) place elsewhere
+  if (bad.has('year')) {
+    const span = r.years.length ? Math.max(...r.years) - Math.min(...r.years) : 0;
+    // an earlier cited year can be the online-first date of a later issue; a later one, or one far earlier, cannot
+    const recYears = r.years;
+    const impossible = !!p.year && recYears.length > 0 && (p.year > Math.max(...recYears) || Math.min(...recYears) - p.year >= 3);
+    if (title && authorsAgree && (coords || doi) && span <= 1 && (best.yearDiff ?? 0) >= 2 && impossible)
+      supports.push({ tier: 'confirmed', basis: `Title, authors and ${coords ? 'volume and page' : 'DOI'} match a record dated ${r.years.join('/')}, not ${p.year}.` });
+  }
+  // a journal that the record contradicts with its own volume as well
+  if (bad.has('venue') && !issues.some((i) => i.startsWith('Only a preprint') || i.startsWith('Venue mismatch'))) {
+    const volumeConflict = !!p.volume && !!r.volume && p.volume !== r.volume;
+    if (p.kind === 'article' && !/(?:^|[\s.;\]])(?:dataset|data set|software|code)\s*:/i.test(raw) && title && authorsAgree && volumeConflict && REGISTRY_SOURCES.has(r.source) && !PREPRINT_RE.test(r.venue ?? ''))
+      supports.push({ tier: 'confirmed', basis: `Title and authors match the registered record in ${r.venue}, volume ${r.volume}; the reference gives ${p.venue}, volume ${p.volume}.` });
+  }
+  // a preprint title attached to the coordinates of a differently titled published article
+  if (bad.has('title') && issues.some((i) => i.startsWith('The cited title belongs to the preprint')))
+    supports.push({ tier: 'confirmed', basis: 'The cited volume and page identify a published article by the same authors under another title.' });
+
+  if (supports.length) return supports[0];
+  const why = bad.has('venue') ? 'Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.'
+    : bad.has('authors') ? 'The author difference may come from how the list was read from the PDF or from the index record; compare with the source.'
+      : bad.has('identifier') ? 'The identifier may have been broken across lines or belong to another version; open it to compare.'
+        : bad.has('year') ? 'The year may belong to another version or edition; compare with the source.'
+          : bad.has('title') ? 'The title differs from the closest record; it may be another version or a different work.'
+            : 'The difference has not been confirmed by independent fields.';
+  return possible(why);
 }
 
 /** A same-titled record with no author in common and a distant year is a different work (generic titles). */
