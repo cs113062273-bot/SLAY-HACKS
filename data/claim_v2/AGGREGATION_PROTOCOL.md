@@ -1,0 +1,42 @@
+# Passage aggregation: protocol (committed before any run, December 12, 2026)
+
+## Question
+
+The retrieval comparison ([protocol](RETRIEVAL_PROTOCOL.md), [results](../../docs/CLAIM_ALIGNMENT.md)) found that putting more text in front of the verifier raised the share of claims whose input contains a gold sentence (59.6% → 72.6% on Citation-Integrity dev), but lowered Supported recall. The browser joins its top passages into a single 512-token input. Document-level fact checkers such as SummaC and MiniCheck score each passage separately and aggregate. This study asks whether scoring passages separately recovers that lost support without adding false Supported labels.
+
+## Data
+
+- **Selection:** Citation-Integrity dev, the same 316 claims as the retrieval study.
+- **Confirmation, run once after the choice is committed:** Citation-Integrity test (606 claims). It has been used only to report the shipped verifier, never to choose retrieval or aggregation.
+
+## Arms
+
+All arms use the browser ranking (BM25 top 40 → e5-small-v2 → RRF), the shipped 4-bit verifier and its thresholds (Supported: P(accurate) ≥ .5 and the largest; Needs review: P(not accurate) + P(unrelated) ≥ .98).
+
+| Arm | Verifier input | Aggregation |
+|---|---|---|
+| concat5 | top 5 sentences joined, longest prefix within 512 tokens (the browser) | one score |
+| max_sent5 | each of the top 5 sentences alone | the passage with the highest P(accurate) gives the label |
+| max_ctx5 | each of the top 5 sentences with its neighbours before and after | the same |
+| max_sent10 | each of the top 10 sentences alone | the same |
+
+The best passage's probabilities give the label, so an arm returns Needs review only when even its best-supporting passage points away from the claim.
+
+## Measures
+
+Supported precision; Supported recall and Needs review on ACCURATE claims; labels by gold class; verifier calls per claim, as a cost.
+
+## Decision rule (fixed now)
+
+On dev, an arm replaces concat5 only if it meets all three conditions:
+- Supported recall on ACCURATE claims rises by at least 5 points;
+- Supported precision does not fall by more than 2 points;
+- Needs review on ACCURATE claims does not rise by more than 1 point.
+
+If several arms qualify, the one with the higher Supported recall is chosen; on a tie within 1 point, the one with fewer verifier calls. The chosen arm and concat5 are then run once on test, and both are reported whatever the outcome. The arm ships only if it also meets the first two conditions on test. If no arm qualifies on dev, test is not run and the browser is unchanged.
+
+Taking the best of several passages gives a weak passage more chances to look supportive. The precision condition is there to catch that.
+
+## Script
+
+`ml/eval_aggregation.py --split dev|test --out data/claim_v2/aggregation-<split>.json`. Python BM25 and PyTorch e5 stand in for the browser's implementations, as in the retrieval study.
