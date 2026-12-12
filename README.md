@@ -1,18 +1,16 @@
 # Veracite
 
-**Citation integrity audit that runs in your browser.** Drop in a paper, thesis or BibTeX file. Veracite checks every reference against the scholarly record, catches fabricated, hijacked and misattributed citations, and tests whether each cited work supports the sentence that cites it. Every flag comes with its evidence.
+**Citation integrity audit that runs in your browser.** Upload a manuscript, paste references or import an arXiv PDF. Compare cited details with the published record, check claims against source passages and approve specific bibliography corrections.
 
 Built for SLAY HACKS 2026.
 
 **Try it:** [cs113062273-bot.github.io/SLAY-HACKS](https://cs113062273-bot.github.io/SLAY-HACKS/). No account, install or API key. Validated on desktop Chrome. Deployed from `main` by GitHub Actions; production acceptance evidence is in `submission/VALIDATION.md`. Local setup is below.
 
-[Desktop homepage](submission/shots/desktop-homepage.png) · [Citation review workspace](submission/shots/desktop-review-workspace.png) · [Effect-direction evidence](submission/shots/desktop-effect-direction.png)
-
 | At a glance | |
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |
 | HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
-| Four frozen PDF audits (56 papers, 2,533 extracted entries) | Round 4 measured 79.6% capped extraction, 79.5% verified coverage and 3.84% false alarms. A later parser repair recovered the two largest bibliography losses. |
+| Sixth independent PDF audit (14 previously unseen papers) | **783/786** main-bibliography entries recovered, **706/783** verified, **26/783** confirmed false alarms. |
 | Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
 
 ## The problem
@@ -27,7 +25,7 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
 
 ## What Veracite does
 
-1. **Reads the document.** It does layout-aware PDF parsing (two-column pages, running headers, appendices), isolates the reference section and splits it into entries. It links every in-text marker, numeric (`[3–7]`) or author–year (`Smith et al., 2020`), to its entry. DOCX, BibTeX, plain text and arXiv IDs are also accepted.
+1. **Reads the document.** It parses two-column PDFs, isolates the reference list and links numeric or author–year citations to identifiable bibliography entries. It also accepts DOCX, BibTeX, plain text and arXiv IDs.
 2. **Resolves each reference** against Crossref, DataCite, Semantic Scholar, OpenAlex and Europe PMC (and INSPIRE-HEP for physics and astronomy), plus GitHub and Hugging Face for software and models. Lookups are tiered: identifiers and Crossref first, and rate-limited indexes only when needed.
 3. **Cross-verifies field by field.** Title, every author, year, venue and identifier must point to the *same* record. The candidate record is aligned back onto the raw reference string, so a weak parse doesn't break verification. This catches:
    - fabricated works
@@ -42,12 +40,8 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
 
 ## Results
 
-Two kinds of evidence are kept apart:
-
-- **Public benchmarks** supply clean reference strings, and some of them were used during development. On them Veracite has the best F1 of the evaluated free tools.
-- **Blind audits of real PDFs.** Four frozen runs cover 56 papers and 2,533 extracted references. In round 4 (`5155430`), manual review classified 7 of 25 flags as real errors and 18 as false alarms. The run lost an 87-entry titleless bibliography and switched to a supplement in a paper with 43 main entries. The repaired parser recovered both lists in development checks. End-to-end results for the repaired candidate await a new held-out audit. [Evaluation and review evidence](docs/EVALUATION.md)
-
-Provenance: Zenodo and HALLMARK dev are rechecked on the current core after every change. HALLMARK test .959 is a historical held-out run. The claim-model results concern the retained model described below.
+- The **Zenodo reference benchmark** was used during development. The **HALLMARK test** is the historical one-shot held-out result on its recorded commit.
+- In the **sixth independent PDF audit**, desktop-scale documents yielded 783 of 786 actual bibliography entries. Manual review found five real errors, 26 false alarms and one unresolved flag. The observed false-alarm share was 3.32%, above the registered 2% target. The December revision addresses the dominant parsing and identifier issues and has its own development results. [PDF audit protocols, results and reviews](docs/EVALUATION.md)
 
 ### Reference verification: same 104 references the five leading tools were evaluated on
 

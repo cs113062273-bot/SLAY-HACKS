@@ -1,5 +1,19 @@
 # Production acceptance evidence
 
+## December 12 candidate acceptance
+
+The production build of `054ec1d` passed locally. Fresh headless Chrome used public citations and manuscripts through the ordinary file, paste and arXiv entry points. The app made no requests for recorded index responses in these checks.
+
+| Check | Observed result |
+|---|---|
+| BibTeX | One real DOI verified and all three export formats opened. The unchanged BibTeX export preserved its original text. |
+| Pasted bibliography | One reference verified and one actual wrong DOI flagged. The cited identifier led to a different publication. |
+| arXiv and PDF upload | The same 23 references and 17 citing sentences from both inputs on 2612.02343v1. All 23 references verified with or without minor differences in this run. |
+| DOCX and local model | One reference verified. Full scope completed one claim against five passages from the cited open-access PDF and opened the source link. |
+| Scoped privacy | Zero non-GET requests or detected manuscript-body text across nine contiguous seven-word windows in the DOCX check. No page or same-origin asset errors in the run. |
+
+The parser development corpus retained 1,833 of 1,839 capped entries across 37 unique PDFs. Accuracy and coverage on independent papers are reported with their own protocols. [Evaluation](../docs/EVALUATION.md)
+
 ## Desktop acceptance of the latest claim evidence workspace
 
 On December 2, 2026, fresh Chrome sessions at 1440 × 1000 opened the deployed `c5a6c87` application. The homepage opened the recorded identifier mismatch in the review workspace, which showed the manuscript reference and the resolved publication side by side. The cited arXiv link opened its public record. [Homepage](shots/desktop-homepage.png), [Review workspace](shots/desktop-review-workspace.png), [Open arXiv record](https://arxiv.org/abs/2107.13586)

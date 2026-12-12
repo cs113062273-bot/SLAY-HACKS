@@ -1,7 +1,6 @@
 # SLAY HACKS 2026 submission checklist
 
-Deadline: **Dec 7, 2026, 5:00 pm EST** (Dec 8, 06:00 Taiwan time). Judging Dec 8–14, winners Dec 16.
-Source: slayy-hacks.devpost.com (rules and overview, rechecked 2026-11-20).
+The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) closes submissions on **December 25, 2026 at 17:00 EST** (December 26 at 06:00 Taiwan time). It lists judging on December 26–30 and results on December 31, EST. The [rules body](https://slayy-hacks.devpost.com/rules) retains December 7 and refers to the deadline shown on the submission page. Rechecked December 12, 2026.
 
 ## Required by the rules
 

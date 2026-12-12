@@ -17,7 +17,7 @@ Five checkers, published results (arXiv:2607.22693, Zenodo 10.5281/zenodo.214574
 | RefChecker | .970 | .493 | .471 | .634 | 36 of 71 |
 | **Veracite** | **1.000** | **.972** | **.943** | **.971** | **2 of 71** |
 
-The benchmark supplies clean reference strings and was used during development. Veracite’s four independent PDF audits produced false-alarm rates of 13.7%, 11.6%, 10.2% and 3.84% of extracted entries. The comparison table applies to the clean-string benchmark. [PDF evaluation](../docs/EVALUATION.md)
+The benchmark supplies clean reference strings and was used during development. In the sixth independent PDF audit, 783 of 786 bibliography entries were recovered, 706 of 783 were verified and 26 of 783 were confirmed false alarms. The 32 flags included five real errors and one unresolved case. [PDF evaluation](../docs/EVALUATION.md)
 
 ### Hallucinated-citation detection: HALLMARK v1.2 `test_public`, 825 citations, held out
 

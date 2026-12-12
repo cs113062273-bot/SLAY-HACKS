@@ -2,6 +2,13 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 12 full product acceptance
+
+- Candidate `054ec1d` fixes titleless journal coordinates, PDF locator continuations, damaged identifiers, author names, DOI title variants and ambiguous author–year citation linkage. It also cancels queued source lookups when the audit changes and records report completeness in Markdown.
+- Sixth-set development replay processed 783 entries. Eleven of 26 known false alarms remain flagged, eight verify, and seven remain unconfirmed. All five real flags stay flagged. No new flags appear versus the frozen verifier with the same candidate responses. The replay cannot reconstruct all live source responses. [Replay summary](data/blind6/dec12-development-recheck.json)
+- A fresh browser passed all five inputs, all three export formats and an automatic full audit of a DOCX claim with five passages from the cited PDF. The DOI conflict, local model, Cross-Origin Isolation, and the nine-window privacy check passed. The 37-PDF extraction development check retained 1,833/1,839 entries.
+- Protocol and source freeze `054ec1d` were committed before selecting seventh-round papers. Detached worktree `.runs/blind7-candidate` runs the independent protocol with an anonymous free-credit gate. The official event schedule currently shows December 26 at 06:00 Taipei as the submission cutoff. The rules body still contains the older December 7 date.
+
 ## December 12 desktop audit workspace
 
 - The homepage opens on the manuscript intake with upload, paste and arXiv import. The audit scope appears before submission. The evaluation strip reports the sixth audit with its measured denominators.

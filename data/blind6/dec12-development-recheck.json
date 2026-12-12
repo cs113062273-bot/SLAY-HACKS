@@ -1,0 +1,340 @@
+{
+  "candidate": "054ec1df163cb01a425aa8f7a4ba6d9da17874df",
+  "control": "0fd0b96311239884720a8535326b715526a6ed91",
+  "scope": "Round 6 development replay with saved candidate records reconstructed into local scholarly-index responses. Candidate parses the original PDFs again. Histories of raw HTTP responses and live timing are unavailable.",
+  "total": 783,
+  "outcomesByReview": {
+    "real error": {
+      "id_mismatch": 1,
+      "metadata_error": 4
+    },
+    "false alarm": {
+      "unverifiable": 7,
+      "not_found": 5,
+      "verified_minor": 3,
+      "metadata_error": 4,
+      "verified": 5,
+      "id_mismatch": 2
+    },
+    "uncertain": {
+      "metadata_error": 1
+    }
+  },
+  "newFlagsFromControl": [],
+  "replayFlagsAbsentInLive": [
+    "cs.LG_2612.02448.pdf#45",
+    "plos_10_1371_journal_pone_0360927.pdf#55"
+  ],
+  "adjudicatedRows": [
+    {
+      "key": "astro-ph.SR_2612.02226.pdf#7",
+      "label": "false alarm",
+      "frozen": "fabricated",
+      "control": "fabricated",
+      "after": "unverifiable",
+      "issues": [
+        "No title is cited, and no record matched the authors, year, volume and page; check manually"
+      ]
+    },
+    {
+      "key": "astro-ph.SR_2612.02226.pdf#20",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "not_found",
+      "issues": [
+        "Semantic Scholar did not respond; re-run later to confirm",
+        "No matching work in Crossref, OpenAlex, Europe PMC"
+      ]
+    },
+    {
+      "key": "astro-ph.SR_2612.02226.pdf#33",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "unverifiable",
+      "issues": [
+        "No title is cited, and no record matched the authors, year, volume and page; check manually"
+      ]
+    },
+    {
+      "key": "astro-ph.IM_2612.00650.pdf#58",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "not_found",
+      "issues": [
+        "Semantic Scholar did not respond; re-run later to confirm",
+        "No matching work in DataCite, Crossref, INSPIRE-HEP, OpenAlex, Europe PMC"
+      ]
+    },
+    {
+      "key": "astro-ph.GA_2612.02341.pdf#1",
+      "label": "false alarm",
+      "frozen": "id_mismatch",
+      "control": "id_mismatch",
+      "after": "verified_minor",
+      "issues": []
+    },
+    {
+      "key": "astro-ph.GA_2612.02341.pdf#16",
+      "label": "false alarm",
+      "frozen": "id_mismatch",
+      "control": "id_mismatch",
+      "after": "verified_minor",
+      "issues": []
+    },
+    {
+      "key": "astro-ph.GA_2612.02341.pdf#22",
+      "label": "real error",
+      "frozen": "id_mismatch",
+      "control": "id_mismatch",
+      "after": "id_mismatch",
+      "issues": [
+        "doi:10.1111/j.1365-2966.2010.17144.x points to a different work: “Wide-field Global VLBI and MERLIN combined monitoring of supernova remnants in M82: Global VLBI and MERLIN monitoring of SNR in M82”"
+      ]
+    },
+    {
+      "key": "astro-ph.GA_2612.02341.pdf#32",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "unverifiable",
+      "issues": [
+        "No title is cited, and no record matched the authors, year, volume and page; check manually"
+      ]
+    },
+    {
+      "key": "astro-ph.GA_2612.02341.pdf#38",
+      "label": "false alarm",
+      "frozen": "id_mismatch",
+      "control": "not_found",
+      "after": "unverifiable",
+      "issues": [
+        "No title is cited, and no record matched the authors, year, volume and page; check manually"
+      ]
+    },
+    {
+      "key": "astro-ph.GA_2612.02341.pdf#47",
+      "label": "false alarm",
+      "frozen": "id_mismatch",
+      "control": "metadata_error",
+      "after": "unverifiable",
+      "issues": [
+        "No title is cited, and no record matched the authors, year, volume and page; check manually"
+      ]
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#11",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Closest real work has a different title: “The CrashProof Knowledge Centre (CrashProof Lab TU Delft)”"
+      ]
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#16",
+      "label": "real error",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Template / placeholder content: unfilled template text"
+      ]
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#28",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "verified",
+      "issues": []
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#40",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "unverifiable",
+      "issues": [
+        "Web resource: not indexed by scholarly databases; check manually"
+      ]
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#43",
+      "label": "real error",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Published in “Journal of Complexity”, not “J Complex 14:466- 489. TODO: DOI not printed in the PDF (article no. CM980487); add after a check”",
+        "Template / placeholder content: unfilled template text"
+      ]
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#48",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "verified",
+      "issues": []
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#52",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "unverifiable",
+      "issues": [
+        "Web resource: not indexed by scholarly databases; check manually"
+      ]
+    },
+    {
+      "key": "cs.CE_2612.00459.pdf#54",
+      "label": "real error",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Template / placeholder content: unfilled template text"
+      ]
+    },
+    {
+      "key": "cs.CG_2612.02301.pdf#9",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "not_found",
+      "issues": [
+        "Semantic Scholar did not respond; re-run later to confirm",
+        "No matching work in Crossref, OpenAlex, Europe PMC",
+        "Nearest record: “Distance measures for embedded graphs” (78% title similarity)"
+      ]
+    },
+    {
+      "key": "cs.CG_2612.02301.pdf#19",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "verified",
+      "issues": []
+    },
+    {
+      "key": "math.GT_2612.00396.pdf#46",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Closest real work has a different title: “2 9 Ja n 20 00 The Schläfli formula and Einstein manifolds”"
+      ]
+    },
+    {
+      "key": "math.GT_2612.00396.pdf#51",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Year 2022 does not match the published record (1979)"
+      ]
+    },
+    {
+      "key": "cond-mat.quant-gas_2611.39385.pdf#4",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "verified_minor",
+      "issues": []
+    },
+    {
+      "key": "physics.data-an_2611.34998.pdf#2",
+      "label": "false alarm",
+      "frozen": "id_mismatch",
+      "control": "id_mismatch",
+      "after": "id_mismatch",
+      "issues": [
+        "doi:10.1137/1.9781611974546 points to a different work: “Data Assimilation: Methods, Algorithms, and Applications”"
+      ]
+    },
+    {
+      "key": "physics.data-an_2611.34998.pdf#5",
+      "label": "false alarm",
+      "frozen": "id_mismatch",
+      "control": "id_mismatch",
+      "after": "id_mismatch",
+      "issues": [
+        "doi:10.2172/2998643 points to a different work: “PETSc/TAO Users Manual Revision 3.24”"
+      ]
+    },
+    {
+      "key": "physics.data-an_2611.34998.pdf#10",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "not_found",
+      "issues": [
+        "OpenAlex did not respond; re-run later to confirm",
+        "No matching work in Crossref, Semantic Scholar, Europe PMC"
+      ]
+    },
+    {
+      "key": "physics.data-an_2611.34998.pdf#28",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Title differs from the published title (cited “imperial”, cited “college”, cited “london”, cited “university”, cited “of”, cited “oxford”)"
+      ]
+    },
+    {
+      "key": "plos_10_1371_journal_pone_0360927.pdf#15",
+      "label": "real error",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Author list does not match the published work: Nebhinani not among its authors"
+      ]
+    },
+    {
+      "key": "plos_10_1371_journal_pone_0360927.pdf#27",
+      "label": "false alarm",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "verified",
+      "issues": []
+    },
+    {
+      "key": "plos_10_1371_journal_pone_0360927.pdf#28",
+      "label": "false alarm",
+      "frozen": "id_mismatch",
+      "control": "id_mismatch",
+      "after": "verified",
+      "issues": []
+    },
+    {
+      "key": "plos_10_1371_journal_pone_0360927.pdf#31",
+      "label": "false alarm",
+      "frozen": "not_found",
+      "control": "not_found",
+      "after": "not_found",
+      "issues": [
+        "doi:10.4172/2155-6105.100731 does not resolve to any record"
+      ]
+    },
+    {
+      "key": "plos_10_1371_journal_pone_0360927.pdf#56",
+      "label": "uncertain",
+      "frozen": "metadata_error",
+      "control": "metadata_error",
+      "after": "metadata_error",
+      "issues": [
+        "Incomplete author list: 1 of 2 authors omitted without “et al.”"
+      ]
+    }
+  ]
+}

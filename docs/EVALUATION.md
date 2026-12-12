@@ -203,6 +203,18 @@ The five confirmed alerts cover a mismatched DOI, a published author-name discre
 
 Median processing time was 80.8 seconds per PDF (range 27.7–281.5 seconds). Crossref, Semantic Scholar and OpenAlex returned 647, 348 and 189 HTTP 429 responses, respectively. These counters include retries and measure responses, with five unchecked references at the end of the run. The Node harness uses the browser verification core and registered settings. The sample requires a source bibliography or JATS reference list and contains only PDFs with text layers. [Provider and timing counters](../data/blind6/summary.json)
 
+### December 12 development replay
+
+The December candidate `054ec1d` reparsed the same 14 PDFs and checked 783 entries. The replay reconstructs index responses from the saved candidate records. It compares the sixth frozen verifier and the candidate under the same records, and cannot reconstruct every live lookup or its timing.
+
+| Sixth-round manual judgment | Count | December candidate |
+|---|---:|---|
+| Confirmed false alarm | 26 | 11 still flagged, 8 verified, 7 unconfirmed |
+| Confirmed real error | 5 | All 5 still flagged |
+| Unresolved flag | 1 | Still flagged |
+
+No additional entry was flagged against the replayed control. Two flags absent from the original live result appeared under both replayed verifiers. The main changes restore wrapped journal coordinates, handle publication metadata outside titles, preserve compound surnames and require stronger identifier evidence for title variants or index failures. These outcomes characterize a development set. From `app/`, run `npx tsx scripts/replay-blind6.ts <sixth-frozen-worktree> <new-output.json>` with the original PDFs under `data/pdfs/blind6/`. [Per-case summary](../data/blind6/dec12-development-recheck.json) · [Next independent protocol](../data/blind7/PROTOCOL.md)
+
 ## Earlier rounds
 
 ### Blind test: 14 new papers from 14 fields, code frozen
