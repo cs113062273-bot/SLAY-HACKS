@@ -1,0 +1,46 @@
+# Claim decomposition: protocol (committed before any run on the data below, December 12, 2026)
+
+## Question
+
+BibWarden splits a compound citing sentence into separate assertions (`claimParts`, a rule-based splitter) and checks each one, so that one supported half cannot carry an unsupported half. The [atomic study](ATOMIC_PROTOCOL.md) tested that on compounds joined with "; ", which the rules split by construction. This study asks whether a dependency parser or a small trained model splits real-looking compounds better, with varied connectors, and whether better splits change the end result.
+
+## Splitters
+
+| Arm | What | Runs in the browser today |
+|---|---|---|
+| heuristic | `claimParts` (app/src/core/claimParts.ts), shipped | yes |
+| dependency | `ml/split_dep.py`: spaCy `en_core_web_sm`; splits at clauses conjoined to the main verb, at semicolons and at "while/whereas" clauses, inside a that-clause with its frame kept; a subject-less second verb takes the main subject | no |
+| propositionizer | `ml/split_prop.py`: the Dense X Retrieval propositionizer (Flan-T5-large, 780M parameters), prompt and greedy decoding as on its model card | no |
+
+All three return two to four parts or nothing. The dependency rules were written by looking only at compounds built from SciFact **train** claims. A scispaCy biomedical parser was considered and not used, because installing it was not permitted in this environment.
+
+## Data
+
+- **Selection: SciFact dev.** The atomic study's controlled compounds (two claims about the same abstract, both supported / one contradicted / one about a neighbouring abstract, plus the twin of the last with both abstracts as evidence), rebuilt with one of five connectors chosen by a hash of the two claims: "A; b", "A, and b", "A, while b", "A, whereas b", "A and b". Plus 300 single SciFact dev claims.
+- **Confirmation, run once after the choice is committed: HealthVer dev.** The same construction (both supported / one refuted / one unrelated) and 300 single HealthVer dev claims.
+
+Neither set was used to write the two new splitters; the heuristic already saw the "; " SciFact compounds in the atomic study, which favours it on that connector. The shipped verifier was trained on SciFact train; dev is not used in training or threshold tuning.
+
+## Measures
+
+1. **Part recovery** on compounds: at least two parts; every part has at least 70% of its content words (lowercase tokens of three or more characters, minus a short stop list) in one gold claim; both gold claims receive a part. Reported by connector.
+2. **Split rate on single claims**: a cost. A single claim can hold two assertions, so this is a proxy for over-splitting, reported with the rows.
+3. **End to end** (atomic checking with each splitter's parts; the same retrieval, verifier, thresholds and `combineParts` rule): false Supported on compounds whose gold is not supported, and Supported retained on compounds whose gold is supported. The whole-sentence label is reported as the reference.
+4. Seconds per claim and whether the splitter can run in the browser.
+
+All arms use the corrected Python predictor (full-length check, as in the browser; see the aggregation study's note of December 12).
+
+## Decision rule (fixed now)
+
+On SciFact dev, an arm replaces the heuristic only if all three hold:
+- part recovery rises by at least 10 points;
+- split rate on single claims rises by no more than 5 points;
+- false Supported is no higher than the heuristic's, and Supported retained falls by no more than 2 points of the positives.
+
+If both arms qualify, the one with higher recovery is chosen; within 2 points, the dependency splitter (smaller and cheaper). The chosen arm and the heuristic are then run once on HealthVer dev and both are reported. The arm counts as confirmed only if the first and third conditions also hold there.
+
+A confirmed arm still needs a browser implementation that reproduces its splits before it can ship. If none fits the zero-budget and download constraints, the result is reported and the heuristic stays. If no arm qualifies, HealthVer is not run.
+
+## Script
+
+`ml/eval_decomposition.py --data scifact|healthver --out data/claim_v2/decomposition-<data>.json [--splitters heuristic,dependency]`
