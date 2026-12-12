@@ -40,3 +40,14 @@ Taking the best of several passages gives a weak passage more chances to look su
 ## Script
 
 `ml/eval_aggregation.py --split dev|test --out data/claim_v2/aggregation-<split>.json`. Python BM25 and PyTorch e5 stand in for the browser's implementations, as in the retrieval study.
+
+## Dev result and choice (committed before the test run)
+
+| Arm | Supported precision | Supported recall | Needs review on ACCURATE | Calls per claim | Meets rule |
+|---|---|---|---|---|---|
+| concat5 (browser) | 75.4% | 72.3% | 0.5% | 1 | baseline |
+| max_sent5 | 71.3% (−4.1) | 72.8% (+0.5) | 0.5% | 5 | no |
+| max_ctx5 | 73.8% (−1.6) | 78.0% (+5.8) | 0.0% | 5 | **yes** |
+| max_sent10 | 69.3% (−6.1) | 74.4% (+2.1) | 0.5% | 10 | no |
+
+Only max_ctx5 qualifies, so it is the chosen arm. Raw rows: [aggregation-dev.json](aggregation-dev.json). Test is run once with `--arms concat5,max_ctx5`.

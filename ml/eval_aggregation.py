@@ -6,6 +6,7 @@
   max_sent10  each of the top 10 sentences scored alone; same aggregation
 
 Usage: python eval_aggregation.py --split dev [--out ../data/claim_v2/aggregation-dev.json]
+       python eval_aggregation.py --split test --arms concat5,max_ctx5 --out ../data/claim_v2/aggregation-test.json
 """
 import argparse
 import json
@@ -46,7 +47,10 @@ def main():
     ap.add_argument("--split", default="dev")
     ap.add_argument("--out")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--arms", default=",".join(ARMS))
     a = ap.parse_args()
+    arms = a.arms.split(",")
+    assert set(arms) <= set(ARMS), arms
     data = load(a.split)[: a.limit]
     dense = Dense("intfloat/e5-small-v2", "cuda" if torch.cuda.is_available() else "cpu")
     predict = predictor()
@@ -58,12 +62,13 @@ def main():
         cand = np.argsort(-bm25_scores(claim, sents))[:PREFILTER].tolist()
         rank = fuse(claim, sents, dense, cand)
         ctx = lambda j: [k for k in (j - 1, j, j + 1) if 0 <= k < len(sents)]
-        out = {
-            "concat5": concat(predict, claim, sents, rank[:5]),
-            "max_sent5": best_of(predict, claim, sents, [[j] for j in rank[:5]]),
-            "max_ctx5": best_of(predict, claim, sents, [ctx(j) for j in rank[:5]]),
-            "max_sent10": best_of(predict, claim, sents, [[j] for j in rank[:10]]),
+        run = {
+            "concat5": lambda: concat(predict, claim, sents, rank[:5]),
+            "max_sent5": lambda: best_of(predict, claim, sents, [[j] for j in rank[:5]]),
+            "max_ctx5": lambda: best_of(predict, claim, sents, [ctx(j) for j in rank[:5]]),
+            "max_sent10": lambda: best_of(predict, claim, sents, [[j] for j in rank[:10]]),
         }
+        out = {arm: run[arm]() for arm in arms}
         row = {"id": x["id"], "gold_label": x["label"], "has_gold": bool(gold)}
         for arm, (probs, used, calls) in out.items():
             row[arm] = {"label": label(probs) if probs is not None else "unclear",
@@ -74,7 +79,7 @@ def main():
             print(n, flush=True)
     summary = {"split": a.split, "claims": len(rows), "claims_with_gold": sum(r["has_gold"] for r in rows), "arms": {}}
     acc = [r for r in rows if r["gold_label"] == "ACCURATE"]
-    for arm in ARMS:
+    for arm in arms:
         sup = [r for r in rows if r[arm]["label"] == "supported"]
         g = [r for r in rows if r["has_gold"]]
         summary["arms"][arm] = {

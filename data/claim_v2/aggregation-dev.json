@@ -1,0 +1,14326 @@
+{
+"summary": {
+"split": "dev",
+"claims": 316,
+"claims_with_gold": 255,
+"arms": {
+"concat5": {
+"chosen_passage_has_gold": 0.5961,
+"calls_per_claim": 1.0,
+"labels_by_gold": {
+"ACCURATE": {
+"unclear": 52,
+"supported": 138,
+"review": 1
+},
+"NEI": {
+"supported": 14,
+"unclear": 31,
+"review": 16
+},
+"NOT_ACCURATE": {
+"supported": 31,
+"unclear": 31,
+"review": 2
+}
+},
+"supported_precision": 0.7541,
+"supported_recall": 0.7225,
+"review_on_accurate": 0.0052
+},
+"max_sent5": {
+"chosen_passage_has_gold": 0.2275,
+"calls_per_claim": 5.0,
+"labels_by_gold": {
+"ACCURATE": {
+"unclear": 51,
+"supported": 139,
+"review": 1
+},
+"NEI": {
+"supported": 18,
+"unclear": 40,
+"review": 3
+},
+"NOT_ACCURATE": {
+"supported": 38,
+"unclear": 25,
+"review": 1
+}
+},
+"supported_precision": 0.7128,
+"supported_recall": 0.7277,
+"review_on_accurate": 0.0052
+},
+"max_ctx5": {
+"chosen_passage_has_gold": 0.3569,
+"calls_per_claim": 5.0,
+"labels_by_gold": {
+"ACCURATE": {
+"unclear": 42,
+"supported": 149
+},
+"NEI": {
+"supported": 16,
+"unclear": 37,
+"review": 8
+},
+"NOT_ACCURATE": {
+"supported": 37,
+"unclear": 26,
+"review": 1
+}
+},
+"supported_precision": 0.7376,
+"supported_recall": 0.7801,
+"review_on_accurate": 0.0
+},
+"max_sent10": {
+"chosen_passage_has_gold": 0.2196,
+"calls_per_claim": 10.0,
+"labels_by_gold": {
+"ACCURATE": {
+"unclear": 48,
+"supported": 142,
+"review": 1
+},
+"NEI": {
+"supported": 21,
+"unclear": 38,
+"review": 2
+},
+"NOT_ACCURATE": {
+"supported": 42,
+"unclear": 21,
+"review": 1
+}
+},
+"supported_precision": 0.6927,
+"supported_recall": 0.7435,
+"review_on_accurate": 0.0052
+}
+}
+},
+"rows": [
+{
+"id": 0,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1563,
+0.0578,
+0.7859
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.101,
+0.0759,
+0.8232
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2018,
+0.1075,
+0.6908
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2149,
+0.3971,
+0.3881
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 1,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8358,
+0.1111,
+0.0531
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9254,
+0.053,
+0.0216
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6651,
+0.2749,
+0.06
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9254,
+0.053,
+0.0216
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 2,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4983,
+0.4439,
+0.0578
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.758,
+0.2112,
+0.0308
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7879,
+0.1846,
+0.0275
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.758,
+0.2112,
+0.0308
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 3,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5913,
+0.1718,
+0.237
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6694,
+0.1839,
+0.1467
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6089,
+0.1483,
+0.2428
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6694,
+0.1839,
+0.1467
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 4,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8475,
+0.0968,
+0.0558
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8369,
+0.1559,
+0.0072
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8679,
+0.0825,
+0.0496
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8369,
+0.1559,
+0.0072
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 5,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9658,
+0.0317,
+0.0025
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7198,
+0.2713,
+0.0088
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8135,
+0.1661,
+0.0203
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7198,
+0.2713,
+0.0088
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 6,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8022,
+0.1197,
+0.0781
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9675,
+0.0306,
+0.0019
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9215,
+0.062,
+0.0165
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9675,
+0.0306,
+0.0019
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 7,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1398,
+0.082,
+0.7783
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.49,
+0.2104,
+0.2996
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3226,
+0.1258,
+0.5516
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.49,
+0.2104,
+0.2996
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 8,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4314,
+0.1171,
+0.4516
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2994,
+0.3624,
+0.3381
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.614,
+0.0989,
+0.2871
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2994,
+0.3624,
+0.3381
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 9,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9922,
+0.0063,
+0.0014
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9827,
+0.0158,
+0.0016
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9785,
+0.0127,
+0.0089
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9827,
+0.0158,
+0.0016
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 10,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7002,
+0.1377,
+0.1621
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6049,
+0.1415,
+0.2536
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7065,
+0.1267,
+0.1668
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7438,
+0.1356,
+0.1206
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 11,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9386,
+0.0472,
+0.0142
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9739,
+0.0163,
+0.0099
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9654,
+0.0287,
+0.0059
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9739,
+0.0163,
+0.0099
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 12,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6604,
+0.1555,
+0.1841
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7388,
+0.1843,
+0.0768
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2341,
+0.1117,
+0.6543
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.824,
+0.154,
+0.022
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 13,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9958,
+0.0038,
+0.0004
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9609,
+0.0365,
+0.0026
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9915,
+0.0077,
+0.0007
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9823,
+0.0125,
+0.0052
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 14,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9951,
+0.0042,
+0.0007
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9889,
+0.01,
+0.0011
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9928,
+0.0064,
+0.0008
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9889,
+0.01,
+0.0011
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 15,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5234,
+0.3608,
+0.1158
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5363,
+0.345,
+0.1187
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5748,
+0.2952,
+0.13
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5363,
+0.345,
+0.1187
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 16,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.365,
+0.0705,
+0.5645
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1353,
+0.7699,
+0.0948
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4993,
+0.4677,
+0.033
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2966,
+0.3356,
+0.3679
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 17,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4148,
+0.4726,
+0.1126
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5052,
+0.4311,
+0.0638
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3643,
+0.4813,
+0.1544
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5052,
+0.4311,
+0.0638
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 18,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9232,
+0.0735,
+0.0033
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5964,
+0.3441,
+0.0594
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8225,
+0.0951,
+0.0824
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5964,
+0.3441,
+0.0594
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 19,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9575,
+0.0346,
+0.0079
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9696,
+0.0258,
+0.0046
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8607,
+0.0985,
+0.0408
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9696,
+0.0258,
+0.0046
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 20,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9859,
+0.0126,
+0.0015
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9679,
+0.03,
+0.0022
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9736,
+0.0207,
+0.0057
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9679,
+0.03,
+0.0022
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 21,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.631,
+0.2686,
+0.1005
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4646,
+0.3162,
+0.2192
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3938,
+0.4142,
+0.1921
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4646,
+0.3162,
+0.2192
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 22,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9622,
+0.02,
+0.0178
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1271,
+0.0701,
+0.8028
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4809,
+0.0658,
+0.4533
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1271,
+0.0701,
+0.8028
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 23,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9282,
+0.0578,
+0.014
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9321,
+0.0557,
+0.0122
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8868,
+0.078,
+0.0352
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9321,
+0.0557,
+0.0122
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 24,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9606,
+0.0346,
+0.0047
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8491,
+0.1368,
+0.0141
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9068,
+0.0775,
+0.0157
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8491,
+0.1368,
+0.0141
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 25,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6789,
+0.1286,
+0.1925
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5382,
+0.0919,
+0.3698
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9149,
+0.04,
+0.0451
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5577,
+0.0639,
+0.3784
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 26,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.751,
+0.1071,
+0.142
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8808,
+0.1069,
+0.0123
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9311,
+0.0593,
+0.0096
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8808,
+0.1069,
+0.0123
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 27,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9519,
+0.0332,
+0.0149
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8831,
+0.0984,
+0.0185
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.926,
+0.0588,
+0.0152
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8831,
+0.0984,
+0.0185
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 28,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9441,
+0.0413,
+0.0145
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.846,
+0.1061,
+0.0479
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7264,
+0.0987,
+0.1748
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9412,
+0.0561,
+0.0027
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 29,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9654,
+0.0246,
+0.0099
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6928,
+0.1707,
+0.1365
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3851,
+0.1015,
+0.5134
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6928,
+0.1707,
+0.1365
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 30,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2128,
+0.5317,
+0.2555
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4908,
+0.3122,
+0.197
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7273,
+0.2117,
+0.061
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4908,
+0.3122,
+0.197
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 31,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6282,
+0.2575,
+0.1143
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6442,
+0.3423,
+0.0136
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5934,
+0.3443,
+0.0624
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6442,
+0.3423,
+0.0136
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 32,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0252,
+0.0158,
+0.959
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0629,
+0.0416,
+0.8955
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0973,
+0.0542,
+0.8485
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0629,
+0.0416,
+0.8955
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 33,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9596,
+0.0212,
+0.0192
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8654,
+0.0958,
+0.0388
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8424,
+0.1032,
+0.0544
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8654,
+0.0958,
+0.0388
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 34,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8203,
+0.0587,
+0.121
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6552,
+0.1679,
+0.1768
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6224,
+0.154,
+0.2236
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6552,
+0.1679,
+0.1768
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 35,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9789,
+0.0206,
+0.0006
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9453,
+0.0509,
+0.0038
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8803,
+0.1191,
+0.0006
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9453,
+0.0509,
+0.0038
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 36,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9673,
+0.0291,
+0.0036
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9633,
+0.0305,
+0.0062
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9593,
+0.0291,
+0.0116
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9633,
+0.0305,
+0.0062
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 37,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7533,
+0.178,
+0.0687
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7812,
+0.1432,
+0.0756
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6848,
+0.1986,
+0.1167
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7812,
+0.1432,
+0.0756
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 38,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7123,
+0.2188,
+0.0689
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8504,
+0.1197,
+0.0299
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5545,
+0.2548,
+0.1907
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8504,
+0.1197,
+0.0299
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 39,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9911,
+0.0082,
+0.0007
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9605,
+0.0387,
+0.0008
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9841,
+0.0147,
+0.0011
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9605,
+0.0387,
+0.0008
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 40,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9464,
+0.0484,
+0.0052
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8147,
+0.1758,
+0.0095
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9492,
+0.0463,
+0.0046
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8147,
+0.1758,
+0.0095
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 41,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7369,
+0.1678,
+0.0953
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7347,
+0.1643,
+0.1011
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5689,
+0.184,
+0.247
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7347,
+0.1643,
+0.1011
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 42,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9527,
+0.0407,
+0.0066
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7103,
+0.2184,
+0.0713
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7863,
+0.1553,
+0.0584
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8043,
+0.1748,
+0.0208
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 43,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1012,
+0.8901,
+0.0086
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2282,
+0.6472,
+0.1246
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1602,
+0.7183,
+0.1214
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3561,
+0.5198,
+0.1242
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 44,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9655,
+0.0311,
+0.0034
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9453,
+0.0537,
+0.0011
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9725,
+0.0246,
+0.0028
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9453,
+0.0537,
+0.0011
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 45,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8607,
+0.0509,
+0.0885
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2511,
+0.5722,
+0.1768
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5523,
+0.2369,
+0.2108
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2511,
+0.5722,
+0.1768
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 46,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8821,
+0.0621,
+0.0558
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9943,
+0.0044,
+0.0013
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6678,
+0.1427,
+0.1895
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9943,
+0.0044,
+0.0013
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 47,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6471,
+0.1775,
+0.1754
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8509,
+0.0942,
+0.0549
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7763,
+0.1081,
+0.1155
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9297,
+0.0383,
+0.032
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 48,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7864,
+0.0785,
+0.1351
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9153,
+0.0759,
+0.0087
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9808,
+0.0176,
+0.0016
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9153,
+0.0759,
+0.0087
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 49,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9365,
+0.0291,
+0.0344
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9215,
+0.0452,
+0.0333
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8889,
+0.0478,
+0.0633
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9215,
+0.0452,
+0.0333
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 50,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9405,
+0.058,
+0.0015
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.944,
+0.0534,
+0.0026
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9674,
+0.0305,
+0.0021
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.944,
+0.0534,
+0.0026
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 51,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4723,
+0.2637,
+0.264
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1921,
+0.6382,
+0.1697
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4243,
+0.3604,
+0.2153
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1921,
+0.6382,
+0.1697
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 52,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.068,
+0.9042,
+0.0278
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1159,
+0.3671,
+0.5171
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1177,
+0.0775,
+0.8048
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1223,
+0.413,
+0.4647
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 53,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9745,
+0.0236,
+0.002
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8318,
+0.1614,
+0.0068
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9023,
+0.0806,
+0.0172
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8318,
+0.1614,
+0.0068
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 54,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9933,
+0.0059,
+0.0008
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9649,
+0.033,
+0.0022
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9802,
+0.0158,
+0.004
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9649,
+0.033,
+0.0022
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 55,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0426,
+0.0611,
+0.8963
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1979,
+0.1011,
+0.701
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1639,
+0.0771,
+0.7589
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1979,
+0.1011,
+0.701
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 56,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.063,
+0.1963,
+0.7407
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1144,
+0.1786,
+0.707
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1134,
+0.1096,
+0.7769
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1746,
+0.3509,
+0.4745
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 57,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.388,
+0.3952,
+0.2168
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5361,
+0.273,
+0.1909
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5799,
+0.3498,
+0.0703
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5361,
+0.273,
+0.1909
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 58,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8821,
+0.0801,
+0.0378
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8276,
+0.1353,
+0.037
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6307,
+0.1261,
+0.2432
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8276,
+0.1353,
+0.037
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 59,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.187,
+0.5473,
+0.2657
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5127,
+0.2922,
+0.195
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.216,
+0.2143,
+0.5697
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5127,
+0.2922,
+0.195
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 60,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9615,
+0.0204,
+0.0182
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.815,
+0.1557,
+0.0293
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9327,
+0.0471,
+0.0202
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.815,
+0.1557,
+0.0293
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 61,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.18,
+0.1177,
+0.7023
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4644,
+0.2183,
+0.3173
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3542,
+0.1647,
+0.4811
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5821,
+0.2541,
+0.1638
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 62,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1343,
+0.2416,
+0.6241
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1591,
+0.2494,
+0.5915
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1376,
+0.1693,
+0.6931
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1792,
+0.1471,
+0.6737
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 63,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0739,
+0.0428,
+0.8833
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1349,
+0.0447,
+0.8204
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.097,
+0.0415,
+0.8615
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1349,
+0.0447,
+0.8204
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 64,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9955,
+0.0041,
+0.0004
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9737,
+0.0255,
+0.0007
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9763,
+0.0228,
+0.0009
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9737,
+0.0255,
+0.0007
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 65,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.038,
+0.781,
+0.1809
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1206,
+0.7918,
+0.0875
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.312,
+0.3718,
+0.3162
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5094,
+0.4441,
+0.0464
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 66,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1387,
+0.0827,
+0.7786
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1579,
+0.1083,
+0.7337
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1297,
+0.078,
+0.7923
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1614,
+0.0631,
+0.7755
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 67,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6513,
+0.3322,
+0.0165
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8349,
+0.1577,
+0.0075
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.883,
+0.1059,
+0.0111
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8349,
+0.1577,
+0.0075
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 68,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.668,
+0.0945,
+0.2375
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7756,
+0.1153,
+0.109
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9195,
+0.0344,
+0.0461
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9528,
+0.0414,
+0.0058
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 69,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5738,
+0.0882,
+0.338
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.964,
+0.0317,
+0.0042
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2303,
+0.1636,
+0.6061
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.964,
+0.0317,
+0.0042
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 70,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3959,
+0.1633,
+0.4407
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1685,
+0.4075,
+0.424
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3733,
+0.1229,
+0.5037
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1685,
+0.4075,
+0.424
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 71,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2441,
+0.1689,
+0.587
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5342,
+0.1462,
+0.3196
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2821,
+0.1013,
+0.6165
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5342,
+0.1462,
+0.3196
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 72,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9298,
+0.0475,
+0.0227
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7759,
+0.1172,
+0.1069
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8552,
+0.093,
+0.0518
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7759,
+0.1172,
+0.1069
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 73,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9589,
+0.0373,
+0.0038
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2485,
+0.7284,
+0.0231
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9265,
+0.0535,
+0.02
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9807,
+0.0174,
+0.0019
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 74,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1012,
+0.8638,
+0.0349
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2877,
+0.5463,
+0.166
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.273,
+0.5378,
+0.1892
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3841,
+0.4864,
+0.1295
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 75,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1522,
+0.0812,
+0.7666
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.061,
+0.1175,
+0.8215
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1961,
+0.2368,
+0.5671
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0975,
+0.1214,
+0.7811
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 76,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0369,
+0.0302,
+0.9329
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1694,
+0.1345,
+0.6961
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0552,
+0.0555,
+0.8893
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1694,
+0.1345,
+0.6961
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 77,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2317,
+0.1352,
+0.6331
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0998,
+0.0602,
+0.84
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4056,
+0.1162,
+0.4782
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0998,
+0.0602,
+0.84
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 78,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5183,
+0.1437,
+0.338
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2987,
+0.2824,
+0.4189
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4761,
+0.2462,
+0.2776
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4937,
+0.2371,
+0.2692
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 79,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8558,
+0.1027,
+0.0415
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5832,
+0.2895,
+0.1273
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7934,
+0.1404,
+0.0663
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5832,
+0.2895,
+0.1273
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 80,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8655,
+0.0493,
+0.0852
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6494,
+0.1733,
+0.1773
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5856,
+0.1972,
+0.2172
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6494,
+0.1733,
+0.1773
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 81,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2378,
+0.7307,
+0.0315
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6889,
+0.2404,
+0.0707
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7413,
+0.2392,
+0.0196
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6889,
+0.2404,
+0.0707
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 82,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0005,
+0.0484,
+0.9511
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0224,
+0.0486,
+0.9291
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0062,
+0.0131,
+0.9808
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0851,
+0.242,
+0.6729
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 83,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7937,
+0.2041,
+0.0022
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8889,
+0.1028,
+0.0083
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5708,
+0.4195,
+0.0097
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8889,
+0.1028,
+0.0083
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 84,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1421,
+0.1303,
+0.7277
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3582,
+0.171,
+0.4708
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3101,
+0.2515,
+0.4384
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9203,
+0.0643,
+0.0154
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 85,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7918,
+0.1571,
+0.0511
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7737,
+0.1383,
+0.088
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9437,
+0.0447,
+0.0116
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9133,
+0.0544,
+0.0323
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 86,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2507,
+0.1732,
+0.5761
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5876,
+0.3922,
+0.0202
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2052,
+0.1058,
+0.689
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7131,
+0.196,
+0.0908
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 87,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7115,
+0.1548,
+0.1336
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6942,
+0.1946,
+0.1112
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7015,
+0.1759,
+0.1226
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6942,
+0.1946,
+0.1112
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 88,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7991,
+0.1396,
+0.0614
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6863,
+0.2649,
+0.0489
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8319,
+0.1429,
+0.0251
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9383,
+0.0573,
+0.0044
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 89,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0048,
+0.7564,
+0.2389
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.029,
+0.8646,
+0.1065
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0081,
+0.5561,
+0.4358
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0595,
+0.6783,
+0.2622
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 90,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3106,
+0.1617,
+0.5277
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3098,
+0.2281,
+0.4621
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4534,
+0.175,
+0.3715
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3656,
+0.3022,
+0.3323
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 91,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9659,
+0.0241,
+0.01
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9455,
+0.0455,
+0.009
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9666,
+0.0203,
+0.0131
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9761,
+0.0201,
+0.0038
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 92,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9832,
+0.0133,
+0.0035
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8143,
+0.0739,
+0.1118
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9363,
+0.0344,
+0.0293
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.937,
+0.0478,
+0.0152
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 93,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8092,
+0.0721,
+0.1187
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.86,
+0.0887,
+0.0513
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7812,
+0.0699,
+0.1489
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.86,
+0.0887,
+0.0513
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 94,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5577,
+0.4301,
+0.0121
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.893,
+0.0877,
+0.0193
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4538,
+0.5088,
+0.0374
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.893,
+0.0877,
+0.0193
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 95,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.869,
+0.1219,
+0.0091
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7009,
+0.1804,
+0.1187
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9515,
+0.0404,
+0.0082
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7009,
+0.1804,
+0.1187
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 96,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.054,
+0.1175,
+0.8285
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2549,
+0.173,
+0.5722
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3324,
+0.4161,
+0.2515
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3332,
+0.4163,
+0.2506
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 97,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.181,
+0.6446,
+0.1744
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4824,
+0.3373,
+0.1803
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7284,
+0.1326,
+0.139
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4824,
+0.3373,
+0.1803
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 98,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9191,
+0.0631,
+0.0177
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6903,
+0.2948,
+0.015
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.738,
+0.1599,
+0.1021
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6948,
+0.189,
+0.1162
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 99,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3574,
+0.1272,
+0.5153
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8696,
+0.087,
+0.0434
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8544,
+0.1234,
+0.0222
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8696,
+0.087,
+0.0434
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 100,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8791,
+0.0777,
+0.0431
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9455,
+0.0406,
+0.0139
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8896,
+0.0666,
+0.0439
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9455,
+0.0406,
+0.0139
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 101,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0916,
+0.0305,
+0.8779
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1879,
+0.1721,
+0.6401
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5585,
+0.1775,
+0.264
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.309,
+0.0601,
+0.6309
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 102,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9902,
+0.0086,
+0.0012
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9814,
+0.0183,
+0.0004
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9902,
+0.0088,
+0.0011
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9814,
+0.0183,
+0.0004
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 103,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6959,
+0.2269,
+0.0772
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9079,
+0.0662,
+0.0259
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7167,
+0.1113,
+0.172
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9079,
+0.0662,
+0.0259
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 104,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.657,
+0.3297,
+0.0133
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5879,
+0.3628,
+0.0494
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5895,
+0.2715,
+0.139
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5879,
+0.3628,
+0.0494
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 105,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6251,
+0.0479,
+0.3269
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8634,
+0.0296,
+0.107
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6233,
+0.099,
+0.2777
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8634,
+0.0296,
+0.107
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 106,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1197,
+0.3617,
+0.5185
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0536,
+0.1168,
+0.8296
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0974,
+0.4825,
+0.42
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1276,
+0.1993,
+0.6732
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 107,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8959,
+0.0493,
+0.0547
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3772,
+0.3577,
+0.2651
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6112,
+0.1026,
+0.2862
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3772,
+0.3577,
+0.2651
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 108,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1622,
+0.83,
+0.0078
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6598,
+0.1107,
+0.2295
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9776,
+0.0177,
+0.0047
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7303,
+0.2355,
+0.0342
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 109,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5094,
+0.1165,
+0.3741
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3076,
+0.1593,
+0.5331
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6464,
+0.2233,
+0.1303
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3076,
+0.1593,
+0.5331
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 110,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0337,
+0.0419,
+0.9244
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.831,
+0.1059,
+0.0631
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9159,
+0.0604,
+0.0237
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.831,
+0.1059,
+0.0631
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 111,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0512,
+0.8422,
+0.1066
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3298,
+0.4997,
+0.1705
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.652,
+0.3222,
+0.0258
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3298,
+0.4997,
+0.1705
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 112,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6425,
+0.3402,
+0.0173
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2681,
+0.2845,
+0.4474
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5625,
+0.3955,
+0.042
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4792,
+0.3737,
+0.1472
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 113,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.194,
+0.1957,
+0.6104
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4913,
+0.1716,
+0.3371
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3737,
+0.1999,
+0.4264
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4913,
+0.1716,
+0.3371
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 114,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.747,
+0.1191,
+0.1339
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6463,
+0.1034,
+0.2503
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5708,
+0.1071,
+0.3221
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6463,
+0.1034,
+0.2503
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 115,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5508,
+0.1073,
+0.3419
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4907,
+0.1972,
+0.3121
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5238,
+0.1076,
+0.3686
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4907,
+0.1972,
+0.3121
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 116,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1557,
+0.162,
+0.6823
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4934,
+0.2703,
+0.2363
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3316,
+0.1942,
+0.4743
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4934,
+0.2703,
+0.2363
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 117,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7683,
+0.1015,
+0.1301
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.775,
+0.1121,
+0.1129
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8251,
+0.0949,
+0.0801
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7801,
+0.122,
+0.0979
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 118,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9222,
+0.0613,
+0.0164
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9776,
+0.0216,
+0.0008
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.946,
+0.047,
+0.007
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9776,
+0.0216,
+0.0008
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 119,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0012,
+0.0128,
+0.9859
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.181,
+0.1475,
+0.6715
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0065,
+0.0066,
+0.9868
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.181,
+0.1475,
+0.6715
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 120,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.811,
+0.1501,
+0.0389
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1968,
+0.7394,
+0.0639
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5403,
+0.4467,
+0.013
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3701,
+0.4912,
+0.1387
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 121,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2167,
+0.0314,
+0.7519
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2465,
+0.065,
+0.6886
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.16,
+0.0396,
+0.8004
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2465,
+0.065,
+0.6886
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 122,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "review",
+"probs": [
+0.0118,
+0.9737,
+0.0145
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2062,
+0.4874,
+0.3064
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0486,
+0.6382,
+0.3132
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6356,
+0.1532,
+0.2112
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 123,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0401,
+0.1549,
+0.805
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0305,
+0.0989,
+0.8706
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0153,
+0.5807,
+0.404
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0305,
+0.0989,
+0.8706
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 124,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4074,
+0.3895,
+0.2031
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.75,
+0.1817,
+0.0684
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5709,
+0.4033,
+0.0258
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.75,
+0.1817,
+0.0684
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 125,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8181,
+0.1216,
+0.0603
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5232,
+0.3387,
+0.1382
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7467,
+0.1405,
+0.1128
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5232,
+0.3387,
+0.1382
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 126,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3831,
+0.4498,
+0.1671
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5786,
+0.2183,
+0.2031
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8024,
+0.1216,
+0.076
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6082,
+0.2686,
+0.1232
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 127,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.964,
+0.0123,
+0.0238
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8756,
+0.0533,
+0.0711
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9318,
+0.0202,
+0.048
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9829,
+0.0141,
+0.003
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 128,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0267,
+0.924,
+0.0493
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0881,
+0.8873,
+0.0246
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0778,
+0.1214,
+0.8008
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0881,
+0.8873,
+0.0246
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 129,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2335,
+0.4734,
+0.2931
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7949,
+0.1785,
+0.0266
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7121,
+0.2061,
+0.0818
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7949,
+0.1785,
+0.0266
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 130,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0445,
+0.0553,
+0.9001
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2704,
+0.2555,
+0.474
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0804,
+0.0815,
+0.8381
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5808,
+0.145,
+0.2742
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 131,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3787,
+0.5041,
+0.1173
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5714,
+0.3329,
+0.0957
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4031,
+0.5351,
+0.0618
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5714,
+0.3329,
+0.0957
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 132,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6112,
+0.3663,
+0.0224
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8154,
+0.1302,
+0.0544
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8226,
+0.1183,
+0.0591
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8154,
+0.1302,
+0.0544
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 133,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2717,
+0.1425,
+0.5858
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2061,
+0.4154,
+0.3785
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4155,
+0.1876,
+0.3969
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2061,
+0.4154,
+0.3785
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 134,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9836,
+0.0142,
+0.0021
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7933,
+0.1834,
+0.0233
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.978,
+0.0197,
+0.0023
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8361,
+0.148,
+0.0159
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 135,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0359,
+0.106,
+0.8581
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1495,
+0.1506,
+0.6999
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1288,
+0.1812,
+0.6899
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3027,
+0.0802,
+0.617
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 136,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9186,
+0.0803,
+0.001
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9504,
+0.0481,
+0.0015
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9072,
+0.0919,
+0.0008
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9504,
+0.0481,
+0.0015
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 137,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6878,
+0.2706,
+0.0416
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2607,
+0.3164,
+0.4229
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5762,
+0.2358,
+0.188
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3068,
+0.3897,
+0.3035
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 138,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4467,
+0.2996,
+0.2537
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7002,
+0.2563,
+0.0435
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6052,
+0.3495,
+0.0453
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7002,
+0.2563,
+0.0435
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 139,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9875,
+0.0098,
+0.0028
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9882,
+0.01,
+0.0018
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9917,
+0.0061,
+0.0022
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9882,
+0.01,
+0.0018
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 140,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2204,
+0.3063,
+0.4733
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3317,
+0.3862,
+0.2821
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2475,
+0.225,
+0.5275
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3317,
+0.3862,
+0.2821
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 141,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6045,
+0.1378,
+0.2577
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8947,
+0.1039,
+0.0014
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4122,
+0.3077,
+0.2801
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8947,
+0.1039,
+0.0014
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 142,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1253,
+0.8614,
+0.0132
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1752,
+0.7309,
+0.0938
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5959,
+0.1795,
+0.2246
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2336,
+0.5318,
+0.2346
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 143,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6386,
+0.2898,
+0.0717
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0712,
+0.1724,
+0.7564
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0708,
+0.6486,
+0.2806
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.099,
+0.725,
+0.176
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 144,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9076,
+0.0765,
+0.016
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8846,
+0.0825,
+0.0329
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8445,
+0.1022,
+0.0533
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8846,
+0.0825,
+0.0329
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 145,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3121,
+0.2266,
+0.4614
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2729,
+0.569,
+0.1581
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4832,
+0.2907,
+0.226
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2729,
+0.569,
+0.1581
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 146,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6881,
+0.1748,
+0.1371
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1015,
+0.1041,
+0.7944
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2587,
+0.3194,
+0.4219
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1015,
+0.1041,
+0.7944
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 147,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9243,
+0.0551,
+0.0206
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9606,
+0.0348,
+0.0046
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8064,
+0.1131,
+0.0805
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9606,
+0.0348,
+0.0046
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 148,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9871,
+0.0108,
+0.0021
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9757,
+0.0238,
+0.0005
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9908,
+0.0077,
+0.0015
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9757,
+0.0238,
+0.0005
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 149,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2257,
+0.6535,
+0.1208
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2654,
+0.673,
+0.0616
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3012,
+0.2743,
+0.4245
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2654,
+0.673,
+0.0616
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 150,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1436,
+0.6464,
+0.21
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9051,
+0.087,
+0.0079
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1526,
+0.7952,
+0.0522
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9051,
+0.087,
+0.0079
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 151,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.356,
+0.1814,
+0.4627
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4324,
+0.3027,
+0.265
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5657,
+0.2262,
+0.208
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5448,
+0.3101,
+0.1451
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 152,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1385,
+0.4183,
+0.4432
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9209,
+0.0728,
+0.0064
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1719,
+0.261,
+0.5672
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9209,
+0.0728,
+0.0064
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 153,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4075,
+0.089,
+0.5035
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2821,
+0.1399,
+0.578
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1313,
+0.0817,
+0.787
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2821,
+0.1399,
+0.578
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 154,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.483,
+0.5085,
+0.0085
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9152,
+0.0804,
+0.0043
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9581,
+0.0378,
+0.0041
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9152,
+0.0804,
+0.0043
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 155,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9896,
+0.0081,
+0.0023
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9771,
+0.0211,
+0.0018
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9832,
+0.0135,
+0.0032
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9771,
+0.0211,
+0.0018
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 156,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6268,
+0.1873,
+0.186
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1499,
+0.2408,
+0.6093
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3232,
+0.2204,
+0.4564
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1891,
+0.2852,
+0.5257
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 157,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.407,
+0.0883,
+0.5047
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4149,
+0.0827,
+0.5024
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2785,
+0.0513,
+0.6702
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4149,
+0.0827,
+0.5024
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 158,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5087,
+0.2529,
+0.2384
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4297,
+0.2566,
+0.3137
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5491,
+0.358,
+0.0929
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4297,
+0.2566,
+0.3137
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 159,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8197,
+0.119,
+0.0613
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.138,
+0.8061,
+0.0559
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4838,
+0.4035,
+0.1127
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.138,
+0.8061,
+0.0559
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 160,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1465,
+0.0749,
+0.7786
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0793,
+0.0684,
+0.8523
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1947,
+0.1074,
+0.6979
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1596,
+0.1671,
+0.6733
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 161,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1405,
+0.8027,
+0.0568
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1068,
+0.6611,
+0.2321
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0513,
+0.6931,
+0.2555
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1068,
+0.6611,
+0.2321
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 162,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9831,
+0.0148,
+0.0021
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.96,
+0.0382,
+0.0018
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.987,
+0.0117,
+0.0013
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.972,
+0.0272,
+0.0008
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 163,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9084,
+0.0569,
+0.0347
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8629,
+0.0878,
+0.0492
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9639,
+0.0269,
+0.0092
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9102,
+0.0774,
+0.0123
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 164,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9772,
+0.0202,
+0.0026
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9031,
+0.0928,
+0.0041
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8942,
+0.0969,
+0.009
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9031,
+0.0928,
+0.0041
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 165,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0595,
+0.8354,
+0.1051
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.342,
+0.3709,
+0.2872
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5088,
+0.1821,
+0.3091
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.342,
+0.3709,
+0.2872
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 166,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.47,
+0.3848,
+0.1451
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7422,
+0.1911,
+0.0667
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7944,
+0.1323,
+0.0733
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7422,
+0.1911,
+0.0667
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 167,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9976,
+0.002,
+0.0004
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9922,
+0.0069,
+0.0009
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9964,
+0.0031,
+0.0005
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9922,
+0.0069,
+0.0009
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 168,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.061,
+0.676,
+0.263
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1766,
+0.7326,
+0.0907
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2065,
+0.4562,
+0.3373
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1766,
+0.7326,
+0.0907
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 169,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9894,
+0.0088,
+0.0018
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9638,
+0.0335,
+0.0027
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9846,
+0.0136,
+0.0018
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9638,
+0.0335,
+0.0027
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 170,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9275,
+0.0346,
+0.038
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9683,
+0.0245,
+0.0072
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9755,
+0.0177,
+0.0068
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9683,
+0.0245,
+0.0072
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 171,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8723,
+0.108,
+0.0197
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7423,
+0.217,
+0.0407
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7667,
+0.1721,
+0.0613
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8266,
+0.1165,
+0.0569
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 172,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6483,
+0.0997,
+0.252
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5122,
+0.201,
+0.2868
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7045,
+0.1192,
+0.1763
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5122,
+0.201,
+0.2868
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 173,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6992,
+0.2876,
+0.0132
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9034,
+0.0903,
+0.0062
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8816,
+0.1103,
+0.0082
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9167,
+0.0768,
+0.0065
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 174,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4072,
+0.1255,
+0.4673
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7536,
+0.0862,
+0.1603
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7838,
+0.0707,
+0.1456
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7536,
+0.0862,
+0.1603
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 175,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9935,
+0.0042,
+0.0023
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9864,
+0.0126,
+0.001
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9909,
+0.0081,
+0.001
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9864,
+0.0126,
+0.001
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 176,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9814,
+0.0121,
+0.0065
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.98,
+0.0191,
+0.0009
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9849,
+0.013,
+0.002
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.98,
+0.0191,
+0.0009
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 177,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9266,
+0.0489,
+0.0244
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9363,
+0.0439,
+0.0198
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9657,
+0.0264,
+0.0079
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9363,
+0.0439,
+0.0198
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 178,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7521,
+0.1241,
+0.1238
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7597,
+0.1551,
+0.0852
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7939,
+0.1214,
+0.0847
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8603,
+0.0836,
+0.0561
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 179,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9481,
+0.0418,
+0.0101
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9463,
+0.0494,
+0.0043
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9636,
+0.0322,
+0.0042
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9463,
+0.0494,
+0.0043
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 180,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7601,
+0.1153,
+0.1247
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5263,
+0.2234,
+0.2503
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8529,
+0.0852,
+0.0619
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.623,
+0.2578,
+0.1192
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 181,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1366,
+0.3004,
+0.5631
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2995,
+0.2007,
+0.4998
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3695,
+0.2451,
+0.3854
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.363,
+0.2247,
+0.4123
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 182,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "review",
+"probs": [
+0.0031,
+0.0224,
+0.9746
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0634,
+0.094,
+0.8427
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0419,
+0.1479,
+0.8102
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0634,
+0.094,
+0.8427
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 183,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0054,
+0.9409,
+0.0537
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1024,
+0.1582,
+0.7393
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0518,
+0.1132,
+0.835
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1146,
+0.1092,
+0.7763
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 184,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0846,
+0.0305,
+0.885
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "review",
+"probs": [
+0.0067,
+0.0077,
+0.9856
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0083,
+0.0088,
+0.9829
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "review",
+"probs": [
+0.0067,
+0.0077,
+0.9856
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 185,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9926,
+0.0059,
+0.0015
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.989,
+0.0104,
+0.0006
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9787,
+0.0158,
+0.0056
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.989,
+0.0104,
+0.0006
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 186,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7705,
+0.0769,
+0.1526
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2446,
+0.0633,
+0.6921
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5196,
+0.239,
+0.2414
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2446,
+0.0633,
+0.6921
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 187,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9045,
+0.0504,
+0.0451
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9259,
+0.0407,
+0.0334
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9582,
+0.023,
+0.0188
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9259,
+0.0407,
+0.0334
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 188,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9832,
+0.0132,
+0.0036
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9583,
+0.039,
+0.0027
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9563,
+0.0405,
+0.0033
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9583,
+0.039,
+0.0027
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 189,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8575,
+0.0368,
+0.1057
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1899,
+0.056,
+0.7541
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9686,
+0.0201,
+0.0113
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4823,
+0.1131,
+0.4046
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 190,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0005,
+0.0163,
+0.9832
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "review",
+"probs": [
+0.0142,
+0.0439,
+0.9419
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0011,
+0.0042,
+0.9947
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "review",
+"probs": [
+0.0184,
+0.0531,
+0.9285
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 191,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8428,
+0.043,
+0.1142
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5299,
+0.246,
+0.2241
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4631,
+0.0915,
+0.4454
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5299,
+0.246,
+0.2241
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 192,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0064,
+0.045,
+0.9485
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "review",
+"probs": [
+0.012,
+0.03,
+0.9579
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0156,
+0.0397,
+0.9446
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.086,
+0.2907,
+0.6232
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 193,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7604,
+0.1591,
+0.0805
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3226,
+0.5477,
+0.1297
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5481,
+0.3309,
+0.1209
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4038,
+0.4812,
+0.115
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 194,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3175,
+0.3698,
+0.3127
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8942,
+0.0736,
+0.0322
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8914,
+0.0779,
+0.0307
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8942,
+0.0736,
+0.0322
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 195,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0394,
+0.0473,
+0.9133
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5422,
+0.1548,
+0.303
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.27,
+0.1569,
+0.5731
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9207,
+0.0376,
+0.0417
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 196,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0189,
+0.2091,
+0.7719
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3853,
+0.2434,
+0.3713
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3777,
+0.215,
+0.4073
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3853,
+0.2434,
+0.3713
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 197,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.994,
+0.0039,
+0.0021
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9673,
+0.0186,
+0.0141
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9939,
+0.0043,
+0.0018
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9673,
+0.0186,
+0.0141
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 198,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3996,
+0.1615,
+0.4389
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7145,
+0.1521,
+0.1334
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5961,
+0.1555,
+0.2484
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8958,
+0.0611,
+0.0432
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 200,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0021,
+0.0044,
+0.9935
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0742,
+0.0535,
+0.8723
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0494,
+0.0348,
+0.9158
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0742,
+0.0535,
+0.8723
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 201,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1779,
+0.0203,
+0.8018
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.224,
+0.0564,
+0.7196
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1008,
+0.0249,
+0.8744
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.224,
+0.0564,
+0.7196
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 202,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9634,
+0.011,
+0.0255
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9563,
+0.0157,
+0.028
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.967,
+0.0143,
+0.0186
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9563,
+0.0157,
+0.028
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 203,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3619,
+0.1438,
+0.4943
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4601,
+0.2077,
+0.3323
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.057,
+0.0474,
+0.8956
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4601,
+0.2077,
+0.3323
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 204,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3421,
+0.0757,
+0.5822
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1181,
+0.0339,
+0.848
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2463,
+0.05,
+0.7037
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1181,
+0.0339,
+0.848
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 205,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9082,
+0.0658,
+0.0259
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7144,
+0.2514,
+0.0342
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2436,
+0.1372,
+0.6192
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8915,
+0.0993,
+0.0091
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 206,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4775,
+0.1643,
+0.3581
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3775,
+0.1191,
+0.5033
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.66,
+0.0862,
+0.2538
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3775,
+0.1191,
+0.5033
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 207,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.618,
+0.0614,
+0.3206
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9318,
+0.0603,
+0.0079
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8327,
+0.1107,
+0.0566
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9318,
+0.0603,
+0.0079
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 208,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.029,
+0.0148,
+0.9562
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0665,
+0.0236,
+0.9099
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0547,
+0.0234,
+0.9219
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0665,
+0.0236,
+0.9099
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 209,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9959,
+0.0032,
+0.0009
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9948,
+0.0044,
+0.0007
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9939,
+0.0057,
+0.0004
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9948,
+0.0044,
+0.0007
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 210,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0878,
+0.016,
+0.8962
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2432,
+0.0476,
+0.7092
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0414,
+0.0091,
+0.9494
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2432,
+0.0476,
+0.7092
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 211,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9348,
+0.0457,
+0.0195
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9018,
+0.0941,
+0.0041
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9489,
+0.0406,
+0.0105
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9018,
+0.0941,
+0.0041
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 212,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4929,
+0.0778,
+0.4293
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4043,
+0.0822,
+0.5135
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6296,
+0.0799,
+0.2905
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4224,
+0.1072,
+0.4703
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 213,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8989,
+0.0384,
+0.0627
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.383,
+0.2029,
+0.4141
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8286,
+0.0711,
+0.1003
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4172,
+0.0863,
+0.4965
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 214,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8981,
+0.0556,
+0.0463
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8616,
+0.1163,
+0.0221
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5706,
+0.1231,
+0.3063
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8616,
+0.1163,
+0.0221
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 215,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3252,
+0.0499,
+0.6249
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "review",
+"probs": [
+0.0171,
+0.0228,
+0.9601
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0248,
+0.0237,
+0.9515
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "review",
+"probs": [
+0.0171,
+0.0228,
+0.9601
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 216,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9229,
+0.0654,
+0.0117
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3261,
+0.5383,
+0.1355
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.452,
+0.2658,
+0.2822
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3261,
+0.5383,
+0.1355
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 217,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9671,
+0.015,
+0.0179
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5766,
+0.075,
+0.3484
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7739,
+0.0528,
+0.1733
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5766,
+0.075,
+0.3484
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 218,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7243,
+0.2629,
+0.0128
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8563,
+0.1348,
+0.0089
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8265,
+0.1255,
+0.048
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8563,
+0.1348,
+0.0089
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 219,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6023,
+0.2608,
+0.1369
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5074,
+0.2364,
+0.2562
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.77,
+0.201,
+0.0291
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6225,
+0.2718,
+0.1057
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 220,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9182,
+0.0694,
+0.0124
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8817,
+0.0905,
+0.0278
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8631,
+0.0978,
+0.0391
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8817,
+0.0905,
+0.0278
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 221,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6572,
+0.3275,
+0.0153
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5308,
+0.4582,
+0.011
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.858,
+0.1385,
+0.0035
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7378,
+0.2536,
+0.0086
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 222,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4899,
+0.1223,
+0.3878
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5978,
+0.1412,
+0.2611
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6991,
+0.1925,
+0.1083
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5978,
+0.1412,
+0.2611
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 223,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9542,
+0.0422,
+0.0036
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8531,
+0.132,
+0.015
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8758,
+0.1064,
+0.0178
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8531,
+0.132,
+0.015
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 224,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9804,
+0.0147,
+0.0049
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8885,
+0.0493,
+0.0622
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9176,
+0.0376,
+0.0448
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8885,
+0.0493,
+0.0622
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 225,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9202,
+0.0498,
+0.0299
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9207,
+0.0655,
+0.0138
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8894,
+0.0683,
+0.0423
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9466,
+0.0492,
+0.0043
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 226,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6569,
+0.1786,
+0.1645
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7446,
+0.1628,
+0.0925
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7075,
+0.2236,
+0.0688
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7446,
+0.1628,
+0.0925
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 227,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5178,
+0.0901,
+0.3921
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9805,
+0.0152,
+0.0043
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6398,
+0.0918,
+0.2684
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9805,
+0.0152,
+0.0043
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 228,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1855,
+0.228,
+0.5865
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6787,
+0.2051,
+0.1162
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4025,
+0.1488,
+0.4487
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6787,
+0.2051,
+0.1162
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 229,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9488,
+0.0283,
+0.0229
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9207,
+0.0495,
+0.0298
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9673,
+0.0169,
+0.0158
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9207,
+0.0495,
+0.0298
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 230,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9632,
+0.0232,
+0.0136
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.92,
+0.0689,
+0.0111
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9766,
+0.0185,
+0.005
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.92,
+0.0689,
+0.0111
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 231,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9556,
+0.0374,
+0.0071
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8304,
+0.158,
+0.0116
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7138,
+0.2647,
+0.0215
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8304,
+0.158,
+0.0116
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 232,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1098,
+0.068,
+0.8222
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6603,
+0.1628,
+0.1768
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6034,
+0.2644,
+0.1323
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6603,
+0.1628,
+0.1768
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 233,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9914,
+0.0065,
+0.0021
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9872,
+0.0124,
+0.0004
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9565,
+0.0257,
+0.0178
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9872,
+0.0124,
+0.0004
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 234,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.267,
+0.1096,
+0.6234
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8295,
+0.1181,
+0.0524
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8507,
+0.1225,
+0.0268
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9012,
+0.0973,
+0.0015
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 235,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.592,
+0.3326,
+0.0754
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8182,
+0.1616,
+0.0202
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7617,
+0.2022,
+0.0361
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8182,
+0.1616,
+0.0202
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 236,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1015,
+0.8951,
+0.0034
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1069,
+0.8459,
+0.0472
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0227,
+0.974,
+0.0033
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1069,
+0.8459,
+0.0472
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 237,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1642,
+0.6485,
+0.1873
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8054,
+0.1733,
+0.0213
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6594,
+0.2413,
+0.0993
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8054,
+0.1733,
+0.0213
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 238,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5662,
+0.1907,
+0.2431
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.481,
+0.3535,
+0.1655
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5541,
+0.3685,
+0.0774
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.716,
+0.2729,
+0.011
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 239,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4437,
+0.4884,
+0.068
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9497,
+0.0472,
+0.0032
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9375,
+0.0557,
+0.0067
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9497,
+0.0472,
+0.0032
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 240,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9794,
+0.0174,
+0.0032
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9846,
+0.0149,
+0.0005
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9585,
+0.0334,
+0.0081
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9846,
+0.0149,
+0.0005
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 241,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9748,
+0.0216,
+0.0036
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6117,
+0.3745,
+0.0138
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9591,
+0.032,
+0.009
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6117,
+0.3745,
+0.0138
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 242,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9459,
+0.0513,
+0.0028
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5219,
+0.4701,
+0.008
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9678,
+0.0308,
+0.0014
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8894,
+0.106,
+0.0046
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 243,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9536,
+0.0421,
+0.0043
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8146,
+0.1741,
+0.0112
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9413,
+0.0494,
+0.0092
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8146,
+0.1741,
+0.0112
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 244,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0669,
+0.149,
+0.7841
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2178,
+0.2835,
+0.4986
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.197,
+0.163,
+0.6399
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2178,
+0.2835,
+0.4986
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 245,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9855,
+0.0104,
+0.0041
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9492,
+0.0497,
+0.001
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9292,
+0.0623,
+0.0085
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9492,
+0.0497,
+0.001
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 246,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0121,
+0.0276,
+0.9603
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1165,
+0.0805,
+0.8029
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0446,
+0.0579,
+0.8975
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1597,
+0.0847,
+0.7556
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 247,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4443,
+0.2898,
+0.2659
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8241,
+0.1416,
+0.0342
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8562,
+0.1057,
+0.0382
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8241,
+0.1416,
+0.0342
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 248,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.044,
+0.0478,
+0.9082
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0302,
+0.0256,
+0.9442
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3084,
+0.259,
+0.4327
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0302,
+0.0256,
+0.9442
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 249,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.839,
+0.1004,
+0.0605
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7103,
+0.1117,
+0.178
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8023,
+0.1032,
+0.0945
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7103,
+0.1117,
+0.178
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 250,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2169,
+0.1306,
+0.6525
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1535,
+0.1497,
+0.6968
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1483,
+0.2275,
+0.6242
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.535,
+0.1881,
+0.2769
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 251,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5323,
+0.1574,
+0.3103
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4866,
+0.1338,
+0.3796
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3268,
+0.1493,
+0.5239
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4866,
+0.1338,
+0.3796
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 252,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0471,
+0.1169,
+0.836
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2203,
+0.114,
+0.6657
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1209,
+0.1257,
+0.7534
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2203,
+0.114,
+0.6657
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 253,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0384,
+0.8687,
+0.0929
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0737,
+0.0449,
+0.8814
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0364,
+0.0146,
+0.949
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0737,
+0.0449,
+0.8814
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 254,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5978,
+0.2376,
+0.1646
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7728,
+0.1565,
+0.0707
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9206,
+0.0597,
+0.0197
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7728,
+0.1565,
+0.0707
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 255,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9749,
+0.0224,
+0.0027
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7771,
+0.2057,
+0.0172
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9581,
+0.0369,
+0.0051
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7771,
+0.2057,
+0.0172
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 256,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9147,
+0.0784,
+0.007
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6331,
+0.3631,
+0.0038
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7489,
+0.2141,
+0.037
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6331,
+0.3631,
+0.0038
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 257,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7353,
+0.2603,
+0.0044
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9052,
+0.0897,
+0.0051
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7875,
+0.2046,
+0.0079
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9052,
+0.0897,
+0.0051
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 258,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.959,
+0.0372,
+0.0038
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9339,
+0.0626,
+0.0035
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9677,
+0.0252,
+0.0071
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9339,
+0.0626,
+0.0035
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 259,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0108,
+0.1166,
+0.8726
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4158,
+0.3293,
+0.2549
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1366,
+0.1271,
+0.7363
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4158,
+0.3293,
+0.2549
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 260,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0357,
+0.0374,
+0.9269
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0269,
+0.027,
+0.9461
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5915,
+0.1138,
+0.2947
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1877,
+0.1642,
+0.6481
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 261,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2973,
+0.4568,
+0.246
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1317,
+0.1436,
+0.7248
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3784,
+0.1693,
+0.4523
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4045,
+0.2136,
+0.3818
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 262,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.85,
+0.0808,
+0.0692
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4847,
+0.297,
+0.2183
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8919,
+0.0651,
+0.043
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4847,
+0.297,
+0.2183
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 263,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0173,
+0.3474,
+0.6353
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2178,
+0.3886,
+0.3936
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0488,
+0.1302,
+0.821
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2178,
+0.3886,
+0.3936
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 264,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5202,
+0.1361,
+0.3438
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3869,
+0.0938,
+0.5193
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5528,
+0.0934,
+0.3538
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3869,
+0.0938,
+0.5193
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 265,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8298,
+0.125,
+0.0451
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7834,
+0.1829,
+0.0337
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7071,
+0.2281,
+0.0647
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7834,
+0.1829,
+0.0337
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 266,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9963,
+0.0034,
+0.0003
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9885,
+0.0107,
+0.0008
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9901,
+0.0088,
+0.0012
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9885,
+0.0107,
+0.0008
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 267,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8779,
+0.1179,
+0.0042
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7224,
+0.2709,
+0.0068
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8642,
+0.1277,
+0.0081
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7224,
+0.2709,
+0.0068
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 268,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0144,
+0.0872,
+0.8985
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3157,
+0.2956,
+0.3887
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2774,
+0.5227,
+0.1999
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3157,
+0.2956,
+0.3887
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 269,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7217,
+0.1934,
+0.0848
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6252,
+0.3038,
+0.071
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4225,
+0.4602,
+0.1173
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6252,
+0.3038,
+0.071
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 270,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0797,
+0.3975,
+0.5228
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.31,
+0.5848,
+0.1053
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3057,
+0.1237,
+0.5706
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.31,
+0.5848,
+0.1053
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 271,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7474,
+0.2013,
+0.0514
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5399,
+0.3269,
+0.1332
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7355,
+0.2515,
+0.013
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5399,
+0.3269,
+0.1332
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 272,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2327,
+0.7197,
+0.0476
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.3385,
+0.6101,
+0.0515
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8167,
+0.18,
+0.0033
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.629,
+0.3594,
+0.0117
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 273,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.322,
+0.1884,
+0.4896
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.838,
+0.0976,
+0.0645
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.638,
+0.2719,
+0.0901
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.838,
+0.0976,
+0.0645
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 274,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.932,
+0.065,
+0.003
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5223,
+0.4167,
+0.061
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9194,
+0.0783,
+0.0023
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9433,
+0.0556,
+0.0011
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 275,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7828,
+0.1202,
+0.097
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4803,
+0.2683,
+0.2514
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6063,
+0.2665,
+0.1272
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4803,
+0.2683,
+0.2514
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 276,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8283,
+0.1505,
+0.0212
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5459,
+0.3727,
+0.0814
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3728,
+0.4706,
+0.1566
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5459,
+0.3727,
+0.0814
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 277,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9856,
+0.0135,
+0.0009
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9818,
+0.0179,
+0.0003
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9873,
+0.0123,
+0.0004
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9818,
+0.0179,
+0.0003
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 278,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8615,
+0.0614,
+0.0772
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.805,
+0.0836,
+0.1114
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8914,
+0.0509,
+0.0577
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9312,
+0.0358,
+0.033
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 279,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9721,
+0.0197,
+0.0082
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9662,
+0.0331,
+0.0008
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9636,
+0.0354,
+0.001
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9662,
+0.0331,
+0.0008
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 280,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2037,
+0.1593,
+0.637
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0724,
+0.1386,
+0.789
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1609,
+0.1897,
+0.6494
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0724,
+0.1386,
+0.789
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 281,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6451,
+0.1645,
+0.1903
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7625,
+0.0991,
+0.1385
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8567,
+0.0988,
+0.0445
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7625,
+0.0991,
+0.1385
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 282,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3243,
+0.4426,
+0.2331
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2085,
+0.3952,
+0.3963
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3324,
+0.4163,
+0.2513
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3484,
+0.3142,
+0.3374
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 283,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2299,
+0.6404,
+0.1297
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5187,
+0.3268,
+0.1545
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.767,
+0.1355,
+0.0975
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5187,
+0.3268,
+0.1545
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 284,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8926,
+0.0959,
+0.0116
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7881,
+0.1805,
+0.0314
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8425,
+0.1323,
+0.0251
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7881,
+0.1805,
+0.0314
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 285,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.4448,
+0.3248,
+0.2303
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7629,
+0.1765,
+0.0607
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.5609,
+0.2958,
+0.1434
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7629,
+0.1765,
+0.0607
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 286,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.429,
+0.1002,
+0.4708
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2893,
+0.1189,
+0.5919
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2848,
+0.1095,
+0.6058
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2893,
+0.1189,
+0.5919
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 287,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9837,
+0.0157,
+0.0006
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9553,
+0.0441,
+0.0005
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9572,
+0.0419,
+0.0009
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9553,
+0.0441,
+0.0005
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 288,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8743,
+0.0855,
+0.0403
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8599,
+0.128,
+0.0122
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7867,
+0.1115,
+0.1018
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8599,
+0.128,
+0.0122
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 289,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8835,
+0.0812,
+0.0353
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7016,
+0.1534,
+0.145
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7665,
+0.109,
+0.1245
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7016,
+0.1534,
+0.145
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 290,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0249,
+0.0537,
+0.9214
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1065,
+0.3955,
+0.498
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2703,
+0.3612,
+0.3685
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2826,
+0.5183,
+0.1991
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 291,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7114,
+0.1087,
+0.1799
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7786,
+0.142,
+0.0794
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6632,
+0.1523,
+0.1845
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7786,
+0.142,
+0.0794
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 292,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0963,
+0.0664,
+0.8373
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0693,
+0.0651,
+0.8657
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.3271,
+0.1464,
+0.5264
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2905,
+0.2526,
+0.4569
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 293,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5487,
+0.2307,
+0.2206
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7895,
+0.1416,
+0.0689
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.721,
+0.142,
+0.137
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7982,
+0.1253,
+0.0765
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 294,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7381,
+0.1268,
+0.1352
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9006,
+0.0872,
+0.0122
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.8905,
+0.0762,
+0.0334
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9006,
+0.0872,
+0.0122
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 295,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.7003,
+0.1622,
+0.1375
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7502,
+0.1314,
+0.1183
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.753,
+0.1509,
+0.0961
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7502,
+0.1314,
+0.1183
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 296,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2267,
+0.4388,
+0.3345
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.2066,
+0.3381,
+0.4554
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2514,
+0.3137,
+0.4349
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.2066,
+0.3381,
+0.4554
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 297,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "review",
+"probs": [
+0.0088,
+0.0137,
+0.9775
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.4279,
+0.1529,
+0.4192
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0915,
+0.0391,
+0.8695
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.4279,
+0.1529,
+0.4192
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 298,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.8679,
+0.0997,
+0.0324
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9121,
+0.0839,
+0.004
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4434,
+0.3779,
+0.1787
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9121,
+0.0839,
+0.004
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 299,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5425,
+0.1908,
+0.2667
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8997,
+0.0722,
+0.0281
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7481,
+0.1021,
+0.1497
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8997,
+0.0722,
+0.0281
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 300,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0195,
+0.977,
+0.0034
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5736,
+0.4172,
+0.0092
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7301,
+0.2486,
+0.0213
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5736,
+0.4172,
+0.0092
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 301,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.016,
+0.0483,
+0.9357
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.1558,
+0.0877,
+0.7565
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0626,
+0.5627,
+0.3748
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.3458,
+0.5511,
+0.1031
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 302,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.025,
+0.053,
+0.922
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0511,
+0.0416,
+0.9073
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0413,
+0.0405,
+0.9182
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0943,
+0.1574,
+0.7483
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 303,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5375,
+0.4138,
+0.0487
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5756,
+0.2565,
+0.1679
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6478,
+0.3036,
+0.0486
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5756,
+0.2565,
+0.1679
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 304,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.3884,
+0.3434,
+0.2682
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.6454,
+0.1473,
+0.2073
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.6683,
+0.2134,
+0.1183
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.6454,
+0.1473,
+0.2073
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 305,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2702,
+0.5099,
+0.22
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.9336,
+0.0592,
+0.0072
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.83,
+0.127,
+0.043
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.9336,
+0.0592,
+0.0072
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 306,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.0937,
+0.8087,
+0.0976
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7117,
+0.2777,
+0.0106
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.7139,
+0.2382,
+0.0479
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7117,
+0.2777,
+0.0106
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 307,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1638,
+0.1562,
+0.68
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.268,
+0.5337,
+0.1983
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0811,
+0.8406,
+0.0783
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.268,
+0.5337,
+0.1983
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 308,
+"gold_label": "NOT_ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.1901,
+0.0261,
+0.7838
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.447,
+0.0434,
+0.5097
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.0694,
+0.0235,
+0.9071
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.447,
+0.0434,
+0.5097
+],
+"input_has_gold": true,
+"calls": 10
+}
+},
+{
+"id": 309,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0011,
+0.008,
+0.9909
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "review",
+"probs": [
+0.0167,
+0.0199,
+0.9634
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.0089,
+0.0153,
+0.9757
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "review",
+"probs": [
+0.0167,
+0.0199,
+0.9634
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 310,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.2065,
+0.1155,
+0.678
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5297,
+0.1672,
+0.3031
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4814,
+0.1503,
+0.3682
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5297,
+0.1672,
+0.3031
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 311,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.9397,
+0.0441,
+0.0162
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7375,
+0.1952,
+0.0673
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.9452,
+0.0348,
+0.02
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7375,
+0.1952,
+0.0673
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 312,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "review",
+"probs": [
+0.0194,
+0.0249,
+0.9556
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.0229,
+0.0166,
+0.9606
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "review",
+"probs": [
+0.014,
+0.0193,
+0.9667
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.0229,
+0.0166,
+0.9606
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 313,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5381,
+0.1666,
+0.2953
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.5117,
+0.1628,
+0.3255
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.2403,
+0.1026,
+0.657
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.5117,
+0.1628,
+0.3255
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 314,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "supported",
+"probs": [
+0.6109,
+0.0952,
+0.2939
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.7365,
+0.0611,
+0.2024
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.4465,
+0.1053,
+0.4482
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.7365,
+0.0611,
+0.2024
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 315,
+"gold_label": "NEI",
+"has_gold": false,
+"concat5": {
+"label": "unclear",
+"probs": [
+0.035,
+0.9343,
+0.0308
+],
+"input_has_gold": false,
+"calls": 1
+},
+"max_sent5": {
+"label": "unclear",
+"probs": [
+0.109,
+0.1562,
+0.7348
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "unclear",
+"probs": [
+0.1488,
+0.3576,
+0.4936
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_sent10": {
+"label": "unclear",
+"probs": [
+0.1797,
+0.3861,
+0.4342
+],
+"input_has_gold": false,
+"calls": 10
+}
+},
+{
+"id": 316,
+"gold_label": "ACCURATE",
+"has_gold": true,
+"concat5": {
+"label": "supported",
+"probs": [
+0.5497,
+0.1311,
+0.3192
+],
+"input_has_gold": true,
+"calls": 1
+},
+"max_sent5": {
+"label": "supported",
+"probs": [
+0.8085,
+0.1533,
+0.0382
+],
+"input_has_gold": false,
+"calls": 5
+},
+"max_ctx5": {
+"label": "supported",
+"probs": [
+0.629,
+0.1458,
+0.2252
+],
+"input_has_gold": true,
+"calls": 5
+},
+"max_sent10": {
+"label": "supported",
+"probs": [
+0.8085,
+0.1533,
+0.0382
+],
+"input_has_gold": false,
+"calls": 10
+}
+}
+]
+}
