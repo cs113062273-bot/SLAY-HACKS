@@ -8,7 +8,7 @@ export const VERDICT: Record<Verdict | 'pending', { label: string; short: string
   id_mismatch: { label: 'Wrong identifier', short: 'Wrong ID', help: 'The DOI or arXiv ID resolves to a different work than the one cited.', color: 'var(--bad)' },
   fabricated: { label: 'Likely fabricated', short: 'Fabricated', help: 'No matching work in any scholarly index, or the entry contains template text.', color: 'var(--bad)' },
   not_found: { label: 'Not found', short: 'Not found', help: 'Could not be matched to any indexed record. Check it by hand.', color: 'var(--bad)' },
-  unverifiable: { label: 'Not indexed', short: 'Not indexed', help: 'A website, standard, report or other source that scholarly indexes do not cover.', color: 'var(--rule-2)' },
+  unverifiable: { label: 'Unconfirmed', short: 'Unconfirmed', help: 'The available records could not establish the identity of this reference. Review the original source.', color: 'var(--rule-2)' },
   retracted: { label: 'Retracted', short: 'Retracted', help: 'The cited work has a retraction notice.', color: 'var(--violet)' },
   unchecked: { label: 'Not checked', short: 'Not checked', help: 'The scholarly indexes needed to judge this reference did not respond. Nothing is wrong with it as far as we know; retry later.', color: 'var(--rule-2)' },
   pending: { label: 'Checking', short: 'Checking', help: '', color: 'var(--wash)' },
@@ -19,7 +19,7 @@ export const VERDICT_ORDER: (Verdict | 'pending')[] = ['fabricated', 'id_mismatc
 export const SUPPORT: Record<SupportLabel | 'none', { label: string; help: string }> = {
   supported: { label: 'Supported', help: 'The verifier found support for this claim in the cited passages.' },
   review: { label: 'Needs review', help: 'The cited passages do not clearly back this sentence. Read them before relying on the citation.' },
-  unclear: { label: 'Inconclusive', help: 'The evidence is mixed, so no verdict is shown. The passages below are the closest matches.' },
+  unclear: { label: 'Inconclusive', help: 'The retrieved passages give mixed evidence for this claim.' },
   mention: { label: 'Mention', help: 'The sentence names or gives the work as an example; it does not attribute a finding to it.' },
   none: { label: 'No source text', help: 'No abstract or open-access full text was available.' },
 };

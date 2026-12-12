@@ -149,13 +149,13 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       if (active < 3) run();
       else queue.push(run);
     });
-  for (const ri of refs) sources.set(ri, limited(() => getSource(results[ri]!, http)));
+  for (const ri of refs) sources.set(ri, limited(() => my === current() ? getSource(results[ri]!, http) : Promise.resolve(null)));
 
   await modelLoad;
   // process each reference's claims as soon as its source text arrives (a slow download never blocks the rest)
   const pending = new Map(refs.map((ri) => [ri, sources.get(ri)!.then((s) => ({ ri, s }), () => ({ ri, s: null as Source | null }))]));
   const order: { i: number; src: Source | null }[] = [];
-  while (pending.size) {
+  while (pending.size && my === current()) {
     const { ri, s } = await Promise.race(pending.values());
     pending.delete(ri);
     tasks.forEach((t, i) => t.refIndex === ri && order.push({ i, src: s }));

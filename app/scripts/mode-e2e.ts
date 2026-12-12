@@ -37,8 +37,8 @@ async function runMode(mode: 'quick' | 'full') {
   const modelReqs: string[] = [];
   page.on('request', (r) => /\/models\/|\.onnx|\.wasm/.test(r.url()) && modelReqs.push(r.url()));
   await page.goto(base);
-  await page.waitForSelector('.mode button');
-  await page.click(`.mode button:nth-child(${mode === 'full' ? 1 : 2})`);
+  await page.waitForSelector(`.mode input[value="${mode}"]`);
+  await page.click(`.mode input[value="${mode}"]`);
   if (mode === 'quick') await page.screenshot({ path: `${shots}/landing-modes.png` });
   const t0 = Date.now();
   await page.goto(`${base}#${sample}`);

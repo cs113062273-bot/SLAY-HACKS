@@ -131,7 +131,7 @@ Veracite is a static site. There is no Veracite server, account, database or req
 | `www.ebi.ac.uk` (Europe PMC) | reference title or DOI | biomedical records, open-access full text |
 | `inspirehep.net` (INSPIRE-HEP) | arXiv ID or title of a physics/astronomy reference | journal versions of preprints, collaboration author lists |
 | `api.github.com`, `huggingface.co` | repository / model ID from a cited URL | software and model references |
-| `arxiv.org` | arXiv ID | the sample papers, and full text of cited arXiv papers |
+| `arxiv.org` | arXiv ID | public PDF imports and full text of cited arXiv papers |
 
 - **Observed network boundary.** The production DOCX audit found zero non-GET requests and no matches for its five contiguous seven-word body windows in URLs or request bodies. Bibliographic metadata is expected to reach public indexes. This fixture-based observation is not a universal privacy proof.
 - **Free tiers only.** All indexes are used anonymously within their free limits. The optional OpenAlex and Semantic Scholar keys (Settings) are the user's own. They are stored in that browser's `localStorage` only and never leave it except to those two hosts. The repository and the built site contain no credentials.
@@ -141,7 +141,7 @@ Veracite is a static site. There is no Veracite server, account, database or req
 
 ## Speed and the two modes
 
-**Quick check** verifies the references only and never downloads the models. **Full audit** also checks claim support. References always stream into the report first, and claim results follow one by one. After a quick check, one click starts claim support on the same document.
+Start by uploading a file, pasting text or importing a public arXiv PDF. The **References** scope checks the bibliography first. **References + claims** also queues claim checks. After a reference audit, use **Check claim support** to compare the same manuscript with the source passages.
 
 Measured with `app/scripts/mode-e2e.ts` on the *Attention Is All You Need* sample: 40 references, 56 claim checks. Setup: headless Chrome 157, Intel i7-12700H laptop (no GPU used), production build served locally. Times include downloading the models from the local server, but not over the internet. On a 50 Mbit/s line the 136 MB model download adds about 22 s once.
 

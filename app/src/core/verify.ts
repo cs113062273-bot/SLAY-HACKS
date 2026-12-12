@@ -13,6 +13,7 @@ import {
   crossrefUpdates,
   dataciteDoi,
   doiRegistered,
+  europePmcByPmid,
   europePmcSearch,
   inspireByArxiv,
   inspireSearch,
@@ -294,7 +295,7 @@ export interface Alignment {
 }
 
 function firstLocator(pages?: string): string | undefined {
-  const locator = pages?.match(/^\s*([A-Z]{0,2})(\d+)([A-Z]?)\b/i);
+  const locator = pages?.match(/^\s*([A-Z]{0,6})(\d+)([A-Z]?)\b/i);
   return locator ? `${locator[1].toUpperCase()}${Number(locator[2])}${locator[3].toUpperCase()}` : undefined;
 }
 
@@ -479,6 +480,10 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
   const searchJobs: Promise<WorkRecord[] | null>[] = [];
   const nonScholarly = p.kind === 'web' || p.kind === 'software';
   if (use.has('crossref')) searchJobs.push(safe('crossref', () => crossrefBibliographic(http, p.clean.replace(/https?:\/\/\S+/g, ''), 5), failed, queried, until));
+  if (p.pmid && use.has('europepmc')) searchJobs.push(safe('europepmc', async () => {
+    const record = await europePmcByPmid(http, p.pmid!);
+    return record ? [record] : [];
+  }, failed, queried, until));
   let software: WorkRecord | null | undefined;
   const swJob = (async () => {
     for (const u of p.urls) {
@@ -583,10 +588,14 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
   let renamed: WorkRecord | undefined;
   let titlelessIdentifier: Alignment | undefined;
   const goodDoi = idRecs.some((o) => o.rec && o.id.startsWith('doi:') && align(p, o.rec).title >= 0.8);
-  for (const { id, rec } of idRecs) {
+  for (const resolved of idRecs) {
+    const { id } = resolved;
+    const arxiv = id.startsWith('arXiv:') ? id.slice(6).toLowerCase() : undefined;
+    const rec = resolved.rec ?? (arxiv ? aligned.find((a) => a.rec.arxivId?.toLowerCase().replace(/v\d+$/, '') === arxiv)?.rec : undefined);
     if (!rec) {
       if (goodDoi && id.startsWith('doi:')) continue;
-      if (id.startsWith('doi:') && (await safe('crossref', () => doiRegistered(http, id.slice(4)), new Set(), queried, until))) {
+      const registered = id.startsWith('doi:') ? await safe('crossref', () => doiRegistered(http, id.slice(4)), new Set(), queried, until) : null;
+      if (registered) {
         checks.push({ field: 'identifier', status: 'na', cited: id, note: 'registered DOI, but its metadata is not in Crossref or DataCite' });
         continue;
       }
@@ -602,6 +611,14 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       const glued = cut ? aligned.find((x) => x.title >= 0.9 && !!x.rec.doi && cut.startsWith(x.rec.doi.toLowerCase()) && cut.length > x.rec.doi.length && /^(?:[\d\s/().:-]{1,12}|\(?v\d+|\.?arxiv[:.].*)$/i.test(cut.slice(x.rec.doi.length))) : undefined;
       if (glued) {
         checks.push({ field: 'identifier', status: 'minor', cited: id, found: glued.rec.doi, note: 'characters after the DOI were run into it (page number or version?)' });
+        continue;
+      }
+      if (id.startsWith('doi:') && registered === null) {
+        checks.push({ field: 'identifier', status: 'na', cited: id, note: 'DOI registry did not respond' });
+        continue;
+      }
+      if (arxiv?.includes('/')) {
+        checks.push({ field: 'identifier', status: 'na', cited: id, note: 'Legacy arXiv identifier could not be confirmed by the available indexes' });
         continue;
       }
       if (!failed.has('crossref') || !failed.has('datacite')) idProblems.push(`${id} does not resolve to any record`);
@@ -631,14 +648,17 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     const rawJoined = fold(p.raw).replace(/ /g, '');
     const releaseInText = /^10\.(?:5281|6084)\//.test(id.slice(4)) && tokens(rec.title).length >= 3 && tokens(rec.title).every((t) => rawJoined.includes(t));
     const titleInText = (tokens(rec.title).length >= 3 && ` ${fold(p.clean)} `.includes(` ${fold(rec.title)} `) && aOk) || releaseInText;
+    const alternateTitle = !!rec.doi && aligned.some((other) => other.rec.source !== rec.source && other.rec.doi === rec.doi
+      && other.title >= 0.94 && other.authors.cited.length > 0 && other.authors.firstOk && !other.authors.unmatched.length && (other.yearDiff ?? 2) <= 1);
     if (titlelessCoordinateConflict(p, rec)) {
       idProblems.push(`${id} points to a different work: cited volume ${p.volume}, pages ${p.pages}. Registered volume ${rec.volume}, pages ${rec.pages}`);
       checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'Registered volume and first locator both differ' });
-    } else if (!tOk && !(p.title === undefined && aOk) && !titleInText) {
+    } else if (!tOk && !(p.title === undefined && aOk) && !titleInText && !alternateTitle) {
       idProblems.push(`${id} points to a different work: “${rec.title}”`);
       checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'identifier resolves to a different work' });
     } else {
-      checks.push({ field: 'identifier', status: 'match', cited: id, found: rec.doi ?? rec.arxivId });
+      checks.push({ field: 'identifier', status: 'match', cited: id, found: rec.doi ?? rec.arxivId,
+        note: !tOk && alternateTitle ? 'Another scholarly index confirms the cited title under this DOI' : undefined });
       if (titlelessIdentifierMatch(p, a)) {
         titlelessIdentifier ??= a;
       }
@@ -1235,7 +1255,7 @@ export function venueGeneralCheck(p: ParsedRef, recs: WorkRecord[]): 'match' | '
   if (p.kind === 'report' || p.kind === 'thesis' || /^(?:tech(?:nical|\.)?\s*rep(?:ort|\.)?|(?:ph\.?\s?d\.?|master'?s|doctoral)\s*(?:thesis|dissertation)|thesis|dissertation|manuscript|unpublished|white\s*paper)\b/i.test(p.venue.trim())) return 'unknown';
   // a publisher ("Cambridge University Press", "Springer") is not a venue that can be compared
   if (p.kind === 'book' || /\b(?:press|publish(?:ers?|ing)|springer|elsevier|wiley|routledge|crc|academic|verlag|sage|mit|university of [a-z]+)\b/i.test(p.venue) && !/journal|proceedings|transactions|conference/i.test(p.venue)) return 'unknown';
-  const names = recs.filter((r) => r.source !== 'datacite').flatMap((r) => [r.venue, ...r.venueAliases].filter((x) => !!x && fold(x) !== fold(r.title))).filter((x): x is string => !!x && !PREPRINT_RE.test(x) && !/^(?:front matter|unknown)$/i.test(x));
+  const names = recs.filter((r) => r.source !== 'datacite' && r.venueType !== 'repository').flatMap((r) => [r.venue, ...r.venueAliases].filter((x) => !!x && fold(x) !== fold(r.title))).filter((x): x is string => !!x && !PREPRINT_RE.test(x) && !/^(?:front matter|unknown)$/i.test(x));
   if (!names.length) return 'unknown';
   const rawF = ' ' + fold(p.raw) + ' ';
   if (names.some((n) => venueTokens(n).length >= 2 && rawF.includes(' ' + fold(n) + ' '))) return 'match';
@@ -1256,10 +1276,10 @@ export function venueGeneralCheck(p: ParsedRef, recs: WorkRecord[]): 'match' | '
   for (const r of recs) {
     const rt = fold(r.title ?? '');
     if (!pt || !rt.startsWith(pt + ' ')) continue;
-    const rest = rt.slice(pt.length).trim().split(' ');
-    const vw = venue.split(/\s+/);
-    if (vw.length > rest.length && fold(vw.slice(0, rest.length).join(' ')) === rest.join(' ')) {
-      venue = vw.slice(rest.length).join(' ');
+    const rest = rt.slice(pt.length).trim();
+    const cited = fold(venue);
+    if (cited.startsWith(rest + ' ')) {
+      venue = cited.slice(rest.length).trim();
       break;
     }
   }

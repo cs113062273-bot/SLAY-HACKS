@@ -19,7 +19,7 @@ function splitFullName(name: string): Person {
 }
 
 function stripTags(s?: string): string | undefined {
-  return s?.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  return s === undefined ? undefined : decodeEntities(s.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 }
 
 const TEX_SYMBOL: Record<string, string> = { rightarrow: '→', to: '→', leftarrow: '←', pm: '±', mp: '∓', times: '×', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', Delta: 'Δ', epsilon: 'ε', eta: 'η', theta: 'θ', kappa: 'κ', lambda: 'λ', Lambda: 'Λ', mu: 'μ', nu: 'ν', xi: 'ξ', Xi: 'Ξ', pi: 'π', rho: 'ρ', sigma: 'σ', Sigma: 'Σ', tau: 'τ', phi: 'φ', Phi: 'Φ', chi: 'χ', psi: 'ψ', omega: 'ω', Omega: 'Ω', ell: 'ℓ', infty: '∞', prime: '′' };
@@ -310,6 +310,14 @@ export async function europePmcSearch(http: Http, title: string, n = 5): Promise
   const q = `TITLE:"${title.replace(/["]/g, '').slice(0, 250)}"`;
   const j = await http.get(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${enc(q)}&format=json&resultType=core&pageSize=${n}`);
   return (j?.resultList?.result ?? []).map(fromEuropePmc);
+}
+
+/** A cited PMID can identify a title published in another language under the same DOI. */
+export async function europePmcByPmid(http: Http, pmid: string): Promise<WorkRecord | null> {
+  const query = enc(`EXT_ID:${pmid} AND SRC:MED`);
+  const j = await http.get(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${query}&format=json&resultType=core&pageSize=1`);
+  const record = j?.resultList?.result?.find((r: { id?: string; source?: string }) => r.id === pmid && r.source === 'MED');
+  return record ? fromEuropePmc(record) : null;
 }
 
 /** Europe PMC record by DOI (abstract + PMCID for open-access full text). */

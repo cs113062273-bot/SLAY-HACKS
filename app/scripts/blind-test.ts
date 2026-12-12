@@ -22,7 +22,7 @@ const B = process.env.BLIND_SET && process.env.BLIND_SET !== '1' ? `blind${proce
 const manifest = JSON.parse(readFileSync(`${root}${B}/manifest.json`, 'utf-8'));
 const commit = execSync('git rev-parse HEAD').toString().trim();
 const dirty = execSync('git status --porcelain -- src').toString().trim().length > 0;
-const strict = ['blind3', 'blind4', 'blind5', 'blind6'].includes(B); // pre-registered held-out sets: frozen, run once
+const strict = ['blind3', 'blind4', 'blind5', 'blind6', 'blind7'].includes(B); // pre-registered held-out sets: frozen, run once
 if (strict) {
   if (!manifest.selectionComplete) throw new Error(B + ' selection is incomplete; keep every selected PDF');
   if (dirty || manifest.freezeCommit !== commit) throw new Error(B + ' requires clean source at the manifest freeze commit');
