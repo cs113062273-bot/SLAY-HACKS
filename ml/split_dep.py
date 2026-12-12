@@ -1,4 +1,6 @@
-"""Dependency-parse claim splitter (spaCy en_core_web_sm), one arm of data/claim_v2/DECOMPOSITION_PROTOCOL.md.
+"""Dependency-parse claim splitter, arms of data/claim_v2/DECOMPOSITION_PROTOCOL.md and DECOMPOSITION_V2_PROTOCOL.md.
+The parser is spaCy en_core_web_sm by default; use("en_core_sci_md") switches to scispaCy's biomedical parser (GENIA,
+UD-style trees where a copular clause is headed by its predicate, "X is effective": head "effective" with "is" as cop).
 
 A sentence is split where the parser finds coordinated or contrasted clauses that each have a finite verb:
   - a verb conjoined to the main verb, or joined by a semicolon (parataxis), or an adverbial clause opened by
@@ -11,18 +13,30 @@ Developed on SciFact train claims only.
 import spacy
 
 _nlp = None
-SUBJ = {"nsubj", "nsubjpass", "expl", "csubj"}
+_model = "en_core_web_sm"
+SUBJ = {"nsubj", "nsubjpass", "nsubj:pass", "expl", "csubj"}
 CONTRAST = {"while", "whereas"}
+
+
+def use(model):
+    global _nlp, _model
+    _model, _nlp = model, None
 
 
 def nlp():
     global _nlp
     if _nlp is None:
-        _nlp = spacy.load("en_core_web_sm")
+        if _model.startswith("en_core_sci"):
+            # scispaCy 0.5.4 configs store booleans as strings, which spaCy 3.8 rejects; NER is not needed
+            _nlp = spacy.load(_model, exclude=["ner"], config={"components.tok2vec.model.embed.include_static_vectors": _model.endswith(("md", "lg"))})
+        else:
+            _nlp = spacy.load(_model)
     return _nlp
 
 
 def is_clause_verb(t):
+    if any(c.dep_ == "cop" for c in t.children):
+        return True
     return t.pos_ in {"VERB", "AUX"} and (t.tag_ not in {"VBG", "TO"} or any(c.dep_ == "aux" for c in t.children))
 
 
