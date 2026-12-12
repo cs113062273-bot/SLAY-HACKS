@@ -38,6 +38,21 @@ real      possible    cs.CE_2611.41158.pdf#29
    ! Year 2002 does not match the published record (1991)
    = The year may belong to another version or edition; compare with the source.
    review: Citing PDF p. 32 says 2002. Publisher registers the same author, title, volume and pages in 1991. https://doi.org/10.1109/18.61115
+real      confirmed   cond-mat.dis-nn_2611.38226.pdf#14
+   [14] W. M. Martinez, W. P. Pratt, and N. O. Chanet, Amplitude control of the spin-triplet supercurrent in S/F/S Josephson junctions, Phys. Rev. Lett. 116, 077001 (2016).
+   ! Author list does not match the published work: Chanet not among its authors
+   = Title, volume and page and year match the record; Chanet is cited where the record lists Birge.
+   review: The citing PDF names N. O. Chanet as the third author. APS names Norman O. Birge in the corresponding article with the same title, volume, locator and year. htt
+real      confirmed   physics.data-an_2611.37987.pdf#8
+   [8] G. Ashiotis, A. Deschildre, Z. Nawaz, J. Wright, and J. Kieffer, The fast azimuthal integration Python library: pyfai, Journal of Applied Crystallography 48, 510 (2015).
+   ! Incomplete author list: 2 of 7 authors omitted without “et al.”
+   = Title, volume and page and year match the registered record, which lists 7 authors; the reference names 5 without “et al.”
+   review: The citing PDF omits Karkoulis and Picca from the seven-author byline without an abbreviation. Title, journal, volume, page and year agree. https://doi.org/10.1
+real      possible    astro-ph.GA_2612.02341.pdf#22
+   Gómez, F. A., Helmi, A., Brown, A. G. A., & Li, Y.-S. 2010, Monthly Notices of the Royal Astronomical Society, 408, 935, doi: 10.1111/j.1365-2966.2010.17144.x
+   ! doi:10.1111/j.1365-2966.2010.17144.x points to a different work: “Wide-field Global VLBI and MERLIN combined monitoring of supernova remnants in M82: Global VLBI and MERLIN monitoring of SNR in M82”
+   = The identifier may have been broken across lines or belong to another version; open it to compare.
+   review: PDF p.14 cites Gómez, Helmi, Brown and Li, MNRAS 408, 935. The stated DOI resolves to an unrelated supernova-remnant study. The intended paper has DOI 10.1111/j
 real      confirmed   cs.CE_2612.00459.pdf#16
    Eggensperger K, Feurer M, Hutter F, et al (2013) Towards an empirical foundation for assessing Bayesian optimization of hyperparameters. In: NIPS Workshop on Bayesian Optimization 
    ! Template / placeholder content: unfilled template text
@@ -53,6 +68,11 @@ real      confirmed   cs.CE_2612.00459.pdf#54
    ! Template / placeholder content: unfilled template text
    = The reference contains unfinished text (unfilled template text).
    review: PDF p.25 prints unfinished editorial instructions following the Sobol' DOI. Elsevier confirms the visible translation journal, volume, issue and pages. https://
+real      confirmed   plos_10_1371_journal_pone_0360927.pdf#15
+   15. Nebhinani N, Singh P, Nebhinani M. Substance use disorders in children and adolescents. J Indian Assoc Child Adolesc Ment Health. 2022;18(2):128-36. https://doi.org/10.1177/097
+   ! Author list does not match the published work: Nebhinani not among its authors
+   = Title, volume and page, DOI and year match the record; Nebhinani is cited where the record lists Mamta.
+   review: PDF p.19. The PDF expands the third author's published mononym, Mamta, to Nebhinani M. The first-page byline confirms the discrepancy in the cited author name. 
 real      confirmed   math.AG_2612.17021.pdf#29
    [Gai17] Dennis Gaitsgory. “A “Strange” Functional Equation for Eisenstein Series and Miraculous Duality on the Moduli Stack of Bundles”. In: Annales scientifiques de l’École Normal
    ! doi:10.24033/asens.2641 points to a different work: “Algebraization Techniques and Rigid-Analytic Artin-Grothendieck Vanishing”
@@ -80,6 +100,6 @@ real      confirmed   plos_10_1371_journal_pone_0364468.pdf#12
    review: PDF p.11 cites Lwanga and Lemeshow's 1991 WHO sample-size manual with doi 10.4324/9781315771113-22. That DOI is the chapter Case-control studies in a 2014 Routl
 
 judgement            confirmed          possible       not_located no longer flagged     now unchecked
-false                        0                26                 2               186                26
-uncertain                    0                 2                 1                 2                 2
-real                        12                 4                 0                 2                 3
+false                        0                29                 3               196                12
+uncertain                    0                 3                 1                 3                 0
+real                        15                 5                 0                 1                 0

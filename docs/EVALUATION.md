@@ -20,11 +20,35 @@ Each flag is graded **confirmed error**, **possible issue** or **not located** (
 
 | Judgement | Confirmed | Possible | Not located | No longer flagged | Unchecked in replay |
 |---|---:|---:|---:|---:|---:|
-| Real error (21) | 12 | 4 | 0 | 2 | 3 |
-| False alarm (240) | 0 | 26 | 2 | 186 | 26 |
-| Uncertain (7) | 0 | 2 | 1 | 2 | 2 |
+| Real error (21) | 15 | 5 | 0 | 1 | 0 |
+| False alarm (240) | 0 | 29 | 3 | 196 | 12 |
+| Uncertain (7) | 0 | 3 | 1 | 3 | 0 |
 
-The tier rules were written and corrected on these flags. Four false alarms were confirmed before the last correction: a labelled dataset, a companion DOI, two interleaved references and an online-first year. So 12/12 confirmed precision is a development figure, not an estimate. The eighth audit scores confirmed-tier precision and recall on unseen papers, with the tier hidden during review.
+**Two views, reported separately:**
+
+| | All alerts (any tier) | Confirmed tier only |
+|---|---|---|
+| Real errors still alerted | 20/21 (95.2%) | 15/21 (71.4%) |
+| Known false alarms still alerted | 32/240 (13.3%), with 12 not rechecked | 0/240 |
+| Precision among these flags | 20/56 (35.7%) | 15/15 |
+
+- These are rates within a set made only of earlier flags, so they are not field rates per 100 references. They show what the current rules do to the errors and false alarms seen so far.
+- The independent targets in `data/blind8/PROTOCOL.md` are scored separately on unseen papers:
+  - all-alert false alarms ≤2% of verified references and precision ≥80%;
+  - confirmed-tier false alarms ≤1% and precision ≥80%.
+  Reclassifying a flag does not change the all-alert figures.
+
+**Replay gaps closed.** The first replay left 31 rows unchecked and 2 real errors no longer flagged. The audits ran in a browser, so their index responses were never recorded. The 31 rows and the 5 affected real errors were looked up again live (OpenAlex quota exhausted, other sources live):
+
+- Four of the five real errors came back with their original flags. Three are now confirmed and one is possible.
+- One real error is a known miss of the current rules. math.DS 2611.26566 #14 cites a 2016 journal article with its 2014 arXiv year. Semantic Scholar now dates that article's DOI record 2014, and the rules accept a year that matches any version of the same work. Tightening that would flag the many correct citations of a preprint year, so it is left as a miss.
+- Twelve false alarms remain unchecked, mostly astronomy and physics references that need OpenAlex. They will be rechecked after the eighth audit.
+
+**Rule corrections after the first replay:**
+- A dissertation's second listed name is usually its supervisor, so an author omission on a thesis is no longer confirmed. This moved one uncertain case (PLOS ONE 0360927 #56) from confirmed to possible.
+- Four false alarms were confirmed before the earlier corrections: a labelled dataset, a companion DOI, two interleaved references and an online-first year.
+
+The tier rules were written and corrected on these flags, so 15/15 confirmed precision is a development figure, not an estimate. The eighth audit scores confirmed-tier precision and recall on unseen papers, with the tier hidden during review.
 
 ## Seventh independent PDF audit (December 12, 2026 Taiwan time)
 

@@ -58,3 +58,16 @@ A citing sentence often makes two assertions ("X reduces A and increases B"). Th
   - Jaccard ≤ .6, seed 20261212, at most 150 rows per type.
 - **Outcomes:** (a) and (b) as above, for the combined rule and for downgrade-only, each against the whole-sentence arm.
 - **Shipping:** the combined rule replaces downgrade-only in the browser only if it passes both (a) and (b) on HealthVer. Otherwise the browser keeps downgrade-only.
+
+### Amendment 1 result (HealthVer dev, 600 rows, 114 split)
+
+| Arm | False Supported (gold not supported, n=300) | Supported retention (gold supported, n=300) |
+|---|---|---|
+| Whole sentence | 72 | 121 |
+| Downgrade only | 64: −2.7 points, 95% CI −4.7 to −1.0, McNemar p = .008 | 115: −2.0 points, CI −3.7 to −0.7 |
+| Downgrade + upgrade | 64: −2.7 points, CI −4.7 to −1.0, p = .008 | 117: −1.3 points, CI −3.3 to +0.3 |
+
+- The combined rule passes (a) and (b), so it replaces downgrade-only in the browser.
+- One gold-supported row went from Supported to Needs review, through a part that met the review threshold.
+- The effects are smaller than on SciFact because fewer HealthVer claims split (19% against 64%). Rows that are not split are identical in both arms.
+- The browser adds one guard that the harness does not have: it does not upgrade a sentence whose review label comes from the quantitative effect alignment. This can only keep a label lower.

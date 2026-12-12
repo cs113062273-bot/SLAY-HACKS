@@ -1606,72 +1606,64 @@
  {
   "key": "math.AG_2611.41585.pdf#29",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 8
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 3
  },
  {
   "key": "math.GT_2611.41471.pdf#6",
   "judgement": "uncertain",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 8
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 2
  },
  {
   "key": "math.GT_2611.41471.pdf#8",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 8
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
  },
  {
   "key": "math.GT_2611.41471.pdf#9",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 8
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 5
  },
  {
   "key": "cond-mat.dis-nn_2611.38226.pdf#14",
   "judgement": "real",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, volume and page and year match the record; Chanet is cited where the record lists Birge.",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Author list does not match the published work: Chanet not among its authors"
   ],
-  "misses": 9
+  "misses": 1
  },
  {
   "key": "physics.comp-ph_2611.41624.pdf#4",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 8
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 2
  },
  {
   "key": "physics.data-an_2611.37987.pdf#8",
   "judgement": "real",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, volume and page and year match the registered record, which lists 7 authors; the reference names 5 without “et al.”",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Incomplete author list: 2 of 7 authors omitted without “et al.”"
   ],
-  "misses": 8
+  "misses": 0
  },
  {
   "key": "astro-ph.SR_2612.02226.pdf#7",
@@ -1689,9 +1681,9 @@
   "verdict": "unchecked",
   "tier": "now unchecked",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
   ],
-  "misses": 8
+  "misses": 3
  },
  {
   "key": "astro-ph.SR_2612.02226.pdf#33",
@@ -1706,12 +1698,10 @@
  {
   "key": "astro-ph.IM_2612.00650.pdf#58",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 10
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
  },
  {
   "key": "astro-ph.GA_2612.02341.pdf#1",
@@ -1736,12 +1726,13 @@
  {
   "key": "astro-ph.GA_2612.02341.pdf#22",
   "judgement": "real",
-  "verdict": "unverifiable",
-  "tier": "no longer flagged",
+  "verdict": "id_mismatch",
+  "tier": "possible",
+  "basis": "The identifier may have been broken across lines or belong to another version; open it to compare.",
   "issues": [
-   "No title is cited, and no record matched the authors, year, volume and page; check manually"
+   "doi:10.1111/j.1365-2966.2010.17144.x points to a different work: “Wide-field Global VLBI and MERLIN combined monitoring of supernova remnants in M82: Global VLBI and MERLIN monitoring of SNR in M82”"
   ],
-  "misses": 8
+  "misses": 0
  },
  {
   "key": "astro-ph.GA_2612.02341.pdf#32",
@@ -1776,12 +1767,13 @@
  {
   "key": "cs.CE_2612.00459.pdf#11",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Closest real work has a different title: “The CrashProof Knowledge Centre (CrashProof Lab TU Delft)”"
   ],
-  "misses": 11
+  "misses": 4
  },
  {
   "key": "cs.CE_2612.00459.pdf#16",
@@ -1797,12 +1789,10 @@
  {
   "key": "cs.CE_2612.00459.pdf#28",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 14
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
  },
  {
   "key": "cs.CE_2612.00459.pdf#40",
@@ -1828,12 +1818,10 @@
  {
   "key": "cs.CE_2612.00459.pdf#48",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 8
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
  },
  {
   "key": "cs.CE_2612.00459.pdf#52",
@@ -1862,39 +1850,39 @@
   "verdict": "unchecked",
   "tier": "now unchecked",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
   ],
-  "misses": 8
+  "misses": 4
  },
  {
   "key": "cs.CG_2612.02301.pdf#19",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 11
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 0
  },
  {
   "key": "math.GT_2612.00396.pdf#46",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The title differs from the closest record; it may be another version or a different work.",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Closest real work has a different title: “2 9 Ja n 20 00 The Schläfli formula and Einstein manifolds”"
   ],
-  "misses": 8
+  "misses": 3
  },
  {
   "key": "math.GT_2612.00396.pdf#51",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The year may belong to another version or edition; compare with the source.",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Year 2022 does not match the published record (1979)"
   ],
-  "misses": 8
+  "misses": 2
  },
  {
   "key": "cond-mat.quant-gas_2611.39385.pdf#4",
@@ -1930,9 +1918,9 @@
   "verdict": "unchecked",
   "tier": "now unchecked",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
   ],
-  "misses": 7
+  "misses": 4
  },
  {
   "key": "physics.data-an_2611.34998.pdf#28",
@@ -1947,52 +1935,51 @@
  {
   "key": "plos_10_1371_journal_pone_0360927.pdf#15",
   "judgement": "real",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "metadata_error",
+  "tier": "confirmed",
+  "basis": "Title, volume and page, DOI and year match the record; Nebhinani is cited where the record lists Mamta.",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Author list does not match the published work: Nebhinani not among its authors"
   ],
-  "misses": 11
+  "misses": 1
  },
  {
   "key": "plos_10_1371_journal_pone_0360927.pdf#27",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 12
+  "verdict": "verified",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
  },
  {
   "key": "plos_10_1371_journal_pone_0360927.pdf#28",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
-  "issues": [
-   "No scholarly index responded; retry later"
-  ],
-  "misses": 12
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
+  "misses": 1
  },
  {
   "key": "plos_10_1371_journal_pone_0360927.pdf#31",
   "judgement": "false",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "not_found",
+  "tier": "not_located",
+  "basis": "No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.",
   "issues": [
-   "No scholarly index responded; retry later"
+   "doi:10.4172/2155-6105.100731 does not resolve to any record"
   ],
-  "misses": 11
+  "misses": 2
  },
  {
   "key": "plos_10_1371_journal_pone_0360927.pdf#56",
   "judgement": "uncertain",
-  "verdict": "unchecked",
-  "tier": "now unchecked",
+  "verdict": "metadata_error",
+  "tier": "possible",
+  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
   "issues": [
-   "No scholarly index responded; retry later"
+   "Incomplete author list: 1 of 2 authors omitted without “et al.”"
   ],
-  "misses": 11
+  "misses": 1
  },
  {
   "key": "astro-ph.SR_2612.17111.pdf#12",
@@ -2036,7 +2023,7 @@
   "issues": [
    "Semantic Scholar and OpenAlex did not respond, and the other indexes do not cover this kind of work; retry later"
   ],
-  "misses": 5
+  "misses": 4
  },
  {
   "key": "astro-ph.IM_2612.16208.pdf#21",

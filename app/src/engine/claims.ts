@@ -228,8 +228,8 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
           effectProbe = { opposite, support: check.probs[0] };
         }
       }
-      // atomic check: each assertion of a compound sentence is retrieved and verified on its own passages; a part
-      // that is not supported lowers a supported sentence (never the reverse), see combineParts
+      // atomic check: each assertion of a compound sentence is retrieved and verified on its own passages; a part that
+      // is not supported lowers a supported sentence, and parts that are all supported raise it (see combineParts)
       let parts: ClaimCheck['parts'];
       let atomic: ReturnType<typeof combineParts> | undefined;
       const split = claimParts(claim);
@@ -242,18 +242,20 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
         if (scored.every(Boolean)) {
           const ok = scored as { text: string; probs: number[]; evidence: ClaimCheck['evidence'] }[];
           parts = ok.map((x) => ({ text: x.text, support: x.probs[0], label: labelFromProbs(x.probs, citedWorks), evidence: x.evidence.slice(0, 2) }));
-          atomic = combineParts(label, ok, citedWorks);
+          atomic = combineParts(label, ok, citedWorks, !!bound);
         }
       }
-      const lowered = !effectProbe && atomic && atomic.label !== label ? atomic : undefined;
+      const changed = !effectProbe && atomic && atomic.label !== label ? atomic : undefined;
+      const final = effectProbe ? 'unclear' : changed ? changed.label : label;
       update(i, {
         status: 'done', evidence: used, probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, modelLabel,
-        label: effectProbe ? 'unclear' : lowered ? lowered.label : label, effectProbe, parts,
-        wholeLabel: lowered ? label : undefined,
+        label: final, effectProbe, parts,
+        wholeLabel: changed ? label : undefined,
         note: effectProbe ? 'The verifier scored the opposite effect higher on these same passages.'
-          : lowered ? `The sentence as a whole scores as supported, but one of its parts is not supported by the cited text: “${parts![lowered.weakest!].text}”`
+          : changed?.weakest !== undefined ? `The sentence as a whole scores as supported, but one of its parts is not supported by the cited text: “${parts![changed.weakest].text}”`
+          : changed ? 'Each part of this sentence is supported by its own passages in the cited text, although the sentence as a whole did not score as supported.'
           : bound ? 'The retrieved passages need review at the study or measurement level.' : undefined,
-        unrelated: !bound && label === 'review' && p[2] > p[1],
+        unrelated: !bound && final === 'review' && p[2] > p[1],
       });
     } catch (e) {
       console.error('Claim verification failed:', e);

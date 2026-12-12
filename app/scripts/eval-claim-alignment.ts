@@ -20,7 +20,8 @@ const mode = process.argv[2];
 const examples: Example[] = JSON.parse(readFileSync(0, 'utf8'));
 const results = examples.map(({ claim, passages, probs, original, alternate, prose, label, parts }) => {
   if (mode === 'parts') return claimParts(claim);
-  if (mode === 'combine') return combineParts(label!, parts ?? []);
+  // 'combine': downgrade only (the pre-registered rule); 'combine-up': downgrade and upgrade (Amendment 1)
+  if (mode === 'combine' || mode === 'combine-up') return combineParts(label!, parts ?? [], 1, false, mode === 'combine-up');
   if (mode === 'probe') return oppositeEffect(claim) ?? null;
   if (mode === 'main-probe') return mainClauseOppositeEffect(claim) ?? null;
   if (mode === 'probe-replay') {

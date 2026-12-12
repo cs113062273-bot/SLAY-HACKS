@@ -44,6 +44,23 @@ The newer prose comparison also retains hazard ratios, odds ratios and risk rati
 python ml/eval_atomic.py data/claim_v2/atomic_controls.json .runs/atomic-controls.json --controlled
 ```
 
+## Atomic check of compound sentences (December 12)
+
+A citing sentence that makes two assertions is split into clauses (`app/src/core/claimParts.ts`). Every part must have its own subject and finite verb, or the sentence stays whole. On 2,757 Citation-Integrity and SciFact claims it splits 34, and every split was read by hand. Each part is retrieved and verified on its own passages. A part that is not supported lowers a supported sentence. A sentence whose parts are all supported on their own passages is raised to Supported, except over a quantitative mismatch. The report lists each part with its label, score and closest passage. The rule, data and outcomes were committed before any run: [protocol](../data/claim_v2/ATOMIC_PROTOCOL.md).
+
+| Set | Arm | False Supported | Supported retention |
+|---|---|---|---|
+| SciFact dev compounds (240, 154 split) | whole sentence | 24/124 | 63/116 |
+| | downgrade only (pre-registered) | 11/124 (CI −16.1 to −5.6 points) | 53/116 (−8.6 points, over the 5-point limit) |
+| HealthVer dev compounds (600, 114 split) | whole sentence | 72/300 | 121/300 |
+| | downgrade + upgrade (Amendment 1, shipped) | 64/300 (CI −4.7 to −1.0 points, p = .008) | 117/300 (CI −3.3 to +0.3 points) |
+
+- The compounds are constructed: two annotated claims joined by a semicolon. The same sentence is scored against one source (its second part unsupported) and against both sources (fully supported).
+- The downgrade-only rule failed its retention limit on SciFact. The combined rule was then pre-specified and passed both outcomes on HealthVer, which the shipped model never saw.
+- On 242 author-written citing sentences only 4 split, and no label changed. Most real citing sentences are single assertions, or compounds the splitter declines to cut.
+- Retrieval in the harness is BM25. The browser adds dense retrieval.
+- [SciFact rows](../data/claim_v2/atomic-parts-controlled.json) · [HealthVer rows](../data/claim_v2/atomic-parts-healthver.json) · [Natural rows](../data/claim_v2/atomic-parts-natural.json)
+
 ## Citation-Integrity external baselines
 
 The [published label mapping](https://academic.oup.com/bioinformatics/article/40/7/btae420/7699794) assigns ETIQUETTE to Not accurate and IRRELEVANT to NEI. The dev loader recovered 37 ETIQUETTE records previously counted as NEI. The resulting dev set has 191 Accurate, 101 Not accurate and 24 NEI. The historical shipped weights were trained under the old mapping. This comparison assesses ranking from existing support probabilities and uses the same cached top-five passages for each model, with each model's own tokenization. Veracite used this set for development. The CI test split was excluded from this work.

@@ -102,6 +102,51 @@ def controlled_rows(cap=150):
     return out
 
 
+def healthver_rows(cap=150):
+    """Amendment 1: the same construction on HealthVer dev (not used to train the shipped model)."""
+    import csv
+    data = list(csv.DictReader(open(ROOT / "data" / "healthver" / "healthver_dev.csv", encoding="utf-8")))
+    support, refute = defaultdict(list), defaultdict(list)
+    for r in data:
+        (support if r["label"] == "Supports" else refute if r["label"] == "Refutes" else defaultdict(list))[r["evidence"]].append(r["claim"].strip())
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    evs = sorted(support)
+    m = TfidfVectorizer(stop_words="english", sublinear_tf=True).fit_transform(evs)
+    sim = (m @ m.T).toarray()
+    np.fill_diagonal(sim, -1)
+    nearest = {e: evs[int(sim[i].argmax())] for i, e in enumerate(evs)}
+    rows = []
+    for e in evs:
+        a = support[e]
+        for x, y in zip(a, a[1:]):
+            if jaccard(x, y) <= 0.6:
+                rows.append({"type": "both_supported", "gold": "supported", "doc": e, "parts_gold": [x, y], "claim": join(x, y)})
+        for c in refute.get(e, []):
+            if jaccard(a[0], c) <= 0.6:
+                rows.append({"type": "one_refuted", "gold": "not_supported", "doc": e, "parts_gold": [a[0], c], "claim": join(a[0], c)})
+        other = support[nearest[e]][0]
+        if nearest[e] != e and jaccard(a[0], other) <= 0.6:
+            pair = {"doc": e, "other_doc": nearest[e], "parts_gold": [a[0], other], "claim": join(a[0], other)}
+            rows.append({"type": "one_unrelated", "gold": "not_supported", **pair})
+    rng = random.Random(20261212)
+    out = []
+    for t in ["both_supported", "one_refuted", "one_unrelated"]:
+        group = [r for r in rows if r["type"] == t]
+        rng.shuffle(group)
+        group = group[:cap]
+        for i, r in enumerate(group):
+            if i % 2 == 1:
+                r["parts_gold"] = r["parts_gold"][::-1]
+                r["claim"] = join(*r["parts_gold"])
+            r["passages"] = [r["doc"]]
+            if t == "one_unrelated":
+                out.append({**r, "type": "both_sources", "gold": "supported", "passages": [r["doc"], r["other_doc"]]})
+        out += group
+    for r, sents in zip(out, app("sentences", out), strict=True):
+        r["passages"] = sents
+    return out
+
+
 def verify_texts(predict, items):
     """items: [{claim, passages}] -> probs (None when nothing fits the input limit), as in the browser."""
     ranks = app("rank", items)
@@ -168,8 +213,8 @@ def summarize(rows, results, gold_key="gold"):
     return s
 
 
-def controlled(output):
-    rows = controlled_rows()
+def controlled(output, data="scifact"):
+    rows = controlled_rows() if data == "scifact" else healthver_rows()
     results = run_arms(rows)
     summary = summarize(rows, results)
     neg = [(r, x) for r, x in zip(rows, results) if r["gold"] == "not_supported"]
@@ -189,7 +234,10 @@ def controlled(output):
     }
     fs_up = [x["upgrade"] == "supported" for _, x in neg]
     ret_up = [x["upgrade"] == "supported" for _, x in pos]
-    summary["exploratory_upgrade"] = {"false_supported": f"{sum(fs_up)}/{len(fs_up)}", "retention": f"{sum(ret_up)}/{len(ret_up)}"}
+    summary["exploratory_upgrade" if data == "scifact" else "combined"] = {
+        "false_supported": f"{sum(fs_up)}/{len(fs_up)}", "false_supported_diff_ci95": bootstrap_diff(fs_whole, fs_up),
+        "false_supported_mcnemar_p": mcnemar_exact(sum(a and not b for a, b in zip(fs_whole, fs_up)), sum(b and not a for a, b in zip(fs_whole, fs_up))),
+        "retention": f"{sum(ret_up)}/{len(ret_up)}", "retention_diff_ci95": bootstrap_diff(ret_whole, ret_up)}
     out = [{k: r[k] for k in ["type", "gold", "claim", "parts_gold", "doc"]} | x for r, x in zip(rows, results)]
     Path(output).write_text(json.dumps({"summary": summary, "rows": out}, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=1))
@@ -219,16 +267,18 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("controlled")
     c.add_argument("output")
+    c.add_argument("--data", choices=["scifact", "healthver"], default="scifact")
     n = sub.add_parser("natural")
     n.add_argument("workbook")
     n.add_argument("output")
     c2 = sub.add_parser("build")
     c2.add_argument("output")
+    c2.add_argument("--data", choices=["scifact", "healthver"], default="scifact")
     a = ap.parse_args()
     if a.cmd == "controlled":
-        controlled(a.output)
+        controlled(a.output, a.data)
     elif a.cmd == "build":
-        rows = controlled_rows()
+        rows = controlled_rows() if a.data == "scifact" else healthver_rows()
         splits = app("parts", rows)
         print(Counter(r["type"] for r in rows), "split:", Counter(r["type"] for r, s in zip(rows, splits) if s))
         Path(a.output).write_text(json.dumps([{**r, "split": s} for r, s in zip(rows, splits)], indent=1), encoding="utf-8")

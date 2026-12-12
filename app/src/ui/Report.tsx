@@ -766,7 +766,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
               );
             })}
           </ul>
-          {c.wholeLabel && <p className="parts-note">As a whole the sentence scored {SUPPORT[c.wholeLabel].label.toLowerCase()}; the label above follows its weakest part.</p>}
+          {c.wholeLabel && <p className="parts-note">As a whole the sentence scored {SUPPORT[c.wholeLabel].label.toLowerCase()}; the label above follows {c.label === 'supported' ? 'its parts, each supported on its own passages' : 'its weakest part'}.</p>}
           {!c.wholeLabel && c.parts.some((part) => part.support < 0.5) && c.parts.some((part) => part.support >= 0.5) && <p className="parts-note">The cited text supports only some parts of this sentence. Check the open parts in the source.</p>}
         </section>
       )}
