@@ -16,6 +16,8 @@ export interface Line {
   size: number;
   bold?: boolean;
   col?: number;
+  /** the text with numeric superscripts marked ⟦…⟧ (only when the line has any) */
+  supText?: string;
 }
 
 export interface Citance {
@@ -347,7 +349,9 @@ export function splitEntries(lines: Line[]): string[] {
       if (m && (expect === 0 || n === expect + 1 || (n > expect && n <= expect + 3))) {
         if (cur) push();
         expect = n;
-        if (glued) text = text.replace(re, '');
+        // keep the printed number as a plain label ("12 H. Fraenkel…"): the parser records it, so superscript citations
+        // in the text can be resolved
+        if (glued) text = text.replace(re, `${n} `);
       }
       cur = join(cur, text.trim());
     }
@@ -611,35 +615,66 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
   const rawReferences = keepReferenceLike(trimLastEntry(splitEntries(refLines).map(stripBackrefs).map(cleanRefString)));
   const references = rawReferences.map(parseReference);
   const refPages = locatePages(refLines, rawReferences);
-  // body text: join lines, fix hyphenation
-  let body = '';
-  const pageStarts: { offset: number; page: number }[] = [];
   const bodySize = median(bodyLines.map((l) => l.size));
-  for (const l of bodyLines) {
-    if (l.size < bodySize * 0.9) continue; // footnotes, captions in small type (8–9 pt in a 10 pt body)
-    const t0 = l.text.trim();
-    // section headings end the current sentence and are not part of any claim
-    if (t0.length < 90 && (l.size > bodySize * 1.12 || (l.bold && /^(?:\d+(?:\.\d+)*|[A-Z]|[IVX]+)\.?\s+\p{Lu}/u.test(t0))) && !/[.,;:]$/.test(t0)) {
-      if (body && !/[.!?]$/.test(body)) body += '.';
-      continue;
+  // body text: join lines, fix hyphenation. With `sup`, numeric superscripts become bracket markers ("growth³⁻⁵" →
+  // "growth [3–5]") so that papers citing with superscripts get claim checks too.
+  const readBody = (sup: boolean) => {
+    let body = '';
+    const pageStarts: { offset: number; page: number }[] = [];
+    for (const l of bodyLines) {
+      if (l.size < bodySize * 0.9) continue; // footnotes, captions in small type (8–9 pt in a 10 pt body)
+      const t0 = (sup && l.supText ? l.supText.replace(/⟦([^⟧]*)⟧/g, ' [$1]') : l.text).trim();
+      // section headings end the current sentence and are not part of any claim
+      if (t0.length < 90 && (l.size > bodySize * 1.12 || (l.bold && /^(?:\d+(?:\.\d+)*|[A-Z]|[IVX]+)\.?\s+\p{Lu}/u.test(t0))) && !/[.,;:]$/.test(t0)) {
+        if (body && !/[.!?]$/.test(body)) body += '.';
+        continue;
+      }
+      const t = t0.replace(/\s+/g, ' ');
+      if (!t) continue;
+      const joined = body.endsWith('-') && /^\p{Ll}/u.test(t);
+      const offset = joined ? body.length - 1 : body.length + Number(body.length > 0);
+      if (pageStarts.at(-1)?.page !== l.page) pageStarts.push({ offset, page: l.page });
+      body = (joined ? body.slice(0, -1) : body ? body + ' ' : '') + t;
     }
-    const t = t0.replace(/\s+/g, ' ');
-    if (!t) continue;
-    const joined = body.endsWith('-') && /^\p{Ll}/u.test(t);
-    const offset = joined ? body.length - 1 : body.length + Number(body.length > 0);
-    if (pageStarts.at(-1)?.page !== l.page) pageStarts.push({ offset, page: l.page });
-    body = (joined ? body.slice(0, -1) : body ? body + ' ' : '') + t;
+    const sentences = splitSentences(body);
+    let from = 0;
+    let pageIndex = 0;
+    const sentencePages = sentences.map((sentence) => {
+      const start = body.indexOf(sentence, from);
+      from = start + sentence.length;
+      while (pageStarts[pageIndex + 1]?.offset <= start) pageIndex++;
+      return pageStarts[pageIndex].page;
+    });
+    return { body, sentences, sentencePages, ...findCitations(sentences, references) };
+  };
+  let read = readBody(false);
+  // superscript citations: only when the body has (almost) no other citations and the superscripts read as a
+  // numbered citation sequence (at least five numbers, first cited in rising order, reaching half the list); a paper
+  // with bracket or author-year citations is read exactly as before. A list without printed labels is numbered in order.
+  const supLines = bodyLines.filter((l) => l.supText && l.size >= bodySize * 0.9);
+  if (read.citances.length < 3 && supLines.length && references.length >= 5) {
+    const seq = supLines.flatMap((l) => [...l.supText!.matchAll(/⟦([^⟧]*)⟧/g)].flatMap((m) => expandNumeric(m[1])));
+    const seen = new Set<number>();
+    let max = 0;
+    let rising = 0;
+    for (const n of seq) {
+      if (seen.has(n)) continue;
+      if (n <= max + 3) rising++;
+      seen.add(n);
+      max = Math.max(max, n);
+    }
+    const unlabeled = references.every((r) => !r.label);
+    const numbered = references.filter((r) => r.label && /^\d+$/.test(r.label)).length > references.length * 0.5;
+    // (positional numbering needs the counts to agree; printed labels resolve exactly, so a missed entry costs one marker)
+    const fits = unlabeled ? max <= references.length : max <= references.length * 1.2 + 2;
+    if ((numbered || unlabeled) && seen.size >= 5 && rising >= seen.size * 0.8 && fits && max >= references.length * 0.5) {
+      if (unlabeled) references.forEach((r, i) => (r.label = String(i + 1)));
+      const withSup = readBody(true);
+      if (withSup.citances.length >= 3) read = withSup;
+      else if (unlabeled) references.forEach((r) => delete r.label);
+    }
   }
-  const sentences = splitSentences(body);
-  let from = 0;
-  let pageIndex = 0;
-  const sentencePages = sentences.map((sentence) => {
-    const start = body.indexOf(sentence, from);
-    from = start + sentence.length;
-    while (pageStarts[pageIndex + 1]?.offset <= start) pageIndex++;
-    return pageStarts[pageIndex].page;
-  });
-  const { citances, style } = findCitations(sentences, references);
+  const { body, sentences, sentencePages, citances, style } = read;
   // the largest line on page 1, joined with the lines of the same size right below it (titles often wrap)
   const p1 = lines.filter((l) => l.page === 1);
   const top = [...p1].sort((a, b) => b.size - a.size)[0];

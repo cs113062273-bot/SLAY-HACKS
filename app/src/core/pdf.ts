@@ -86,17 +86,42 @@ export async function pdfToLines(pdfjs: PdfJs, data: ArrayBuffer | Uint8Array, o
       }
       for (const part of parts) {
         let text = '';
+        // the same text with numeric superscripts marked ⟦…⟧: candidate citation markers ("growth³⁻⁵"), used only
+        // when the paper cites with superscripts (see buildDoc)
+        let supText = '';
+        let sups = 0;
         let lastEnd = -Infinity;
         const sizes: number[] = [];
+        const main0 = part.reduce((m, it) => (it.str.length > m.str.length ? it : m), part[0]);
         for (const it of part) {
           const gap = it.x - lastEnd;
-          if (text && gap > it.size * 0.15 && !text.endsWith(' ') && !it.str.startsWith(' ')) text += ' ';
+          if (text && gap > it.size * 0.15 && !text.endsWith(' ') && !it.str.startsWith(' ')) {
+            text += ' ';
+            supText += ' ';
+          }
+          // smaller, raised digits right after a word (not after a digit, a single letter or a unit: 10⁵, x², cm³)
+          const raised = it !== main0 && it.size <= main0.size * 0.82 && main0.y - it.y > main0.size * 0.15;
+          const before = text.trimEnd();
+          const sup = raised && /^\s*\d{1,3}(?:\s*[-–,]\s*\d{1,3})*[,\s]*$/.test(it.str)
+            && /[\p{L})\].,;:'’”]$/u.test(before) && !/\d$/.test(before)
+            && !/(?:^|[^\p{L}])(?:\p{L}|cm|mm|km|kg|mg|ms|nm|μm|Hz|eV)$/u.test(before)
+            // affiliation marks in the author list on page 1 ("Ron Acda,¹ Alfia Parvez,¹ and …")
+            && !(p === 1 && /(?:^|\s)\p{Lu}[\p{L}'’.-]*[*∗†‡]*,?$/u.test(before) && !/(?:^|\s)(?!and\b|de\b|van\b|von\b|der\b)\p{Ll}/u.test(before));
+          if (sup) {
+            supText += `⟦${it.str.trim().replace(/,$/, '')}⟧`;
+            sups++;
+          } else supText += it.str;
           text += it.str;
           lastEnd = it.x + it.w;
           sizes.push(it.size);
         }
+        // superscript runs split over several items ("3" "," "5") become one marker
+        // superscript runs split over several items ("3" "," "5") become one marker; a superscript touching the next
+        // letter is a prefix, not a citation (isotopes: ¹⁷¹Yb)
+        if (sups) supText = supText.replace(/⟧\s*,?\s*⟦/g, ',').replace(/⟦([^⟧]*)⟧(?=\p{L})/gu, '$1').replace(/\s+/g, ' ').trim();
         // accents that arrive inside a string ("W¨olk", "Mart´ınez") are composed with the next letter
         text = text.replace(/(\p{L})\s?([¨´`ˇ˜˚¸˘˝¯˙])\s?(\p{L})/gu, (_, a: string, m: string, b: string) => a + compose(m, b));
+        if (sups) supText = supText.replace(/(\p{L})\s?([¨´`ˇ˜˚¸˘˝¯˙])\s?(\p{L})/gu, (_, a: string, m: string, b: string) => a + compose(m, b));
         text = text.replace(/\s+/g, ' ').trim();
         if (!text) continue;
         const main = part.reduce((m, it) => (it.str.length > m.str.length ? it : m), part[0]);
@@ -108,6 +133,7 @@ export async function pdfToLines(pdfjs: PdfJs, data: ArrayBuffer | Uint8Array, o
           w: lastEnd - part[0].x,
           size: main.size,
           bold: /bold|black|heavy|semibold|\.B\b|-B\b|CMBX/i.test(main.font),
+          ...(sups ? { supText } : {}),
         });
       }
     }

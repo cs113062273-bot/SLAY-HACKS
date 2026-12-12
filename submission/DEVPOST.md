@@ -105,7 +105,7 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 - Claim support is weakest on subtle misrepresentation ("not substantiated"), a class where GPT-4 also fails. That is why the interface never states that verdict.
 - The seventh frozen audit recorded 5.4% false alarms (39 of 717 extracted references), above the 2% target. Most were reading errors in PDF layout, author boundaries and publication-version dates. Fixes made after an audit are measured only on development data until a new frozen audit runs.
 - Separately numbered supplementary bibliographies are not included in the main-bibliography audit.
-- Papers that cite with superscript numbers (common in AIP physics journals) get reference checks but no claim checks.
+- Superscript citation numbers (AIP, ACS, Nature styles) are read from the PDF's type size and position, but only when the paper uses no other citation style and the numbers form a citation sequence. On development PDFs this gave 5 superscript-citing papers claim checks (25–50 citing sentences each, up from none) and changed no other paper; it has not yet been tested on independent papers.
 - Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable*, and is reported that way.
 - Audits use live public indexes. Free-tier rate limits slow long bibliographies, and a reference whose indexes did not answer is reported as unchecked.
 - Training uses SciFact as auxiliary data. SciFact lists CC BY 4.0 for its annotations and ODC-By 1.0 for corpus abstracts. [Upstream license](https://github.com/allenai/scifact/blob/master/LICENSE.md)

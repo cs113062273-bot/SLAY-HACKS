@@ -7,7 +7,7 @@ import type { Http } from '../src/core/http';
 import { venueGeneralCheck, verifyReference, type VerifyContext } from '../src/core/verify';
 import type { WorkRecord } from '../src/core/types';
 import { claimParts, partsForMarker } from '../src/core/claimParts';
-import { normalizeClaim } from '../src/core/doc';
+import { buildDoc, normalizeClaim, type Line } from '../src/core/doc';
 import { sourceIdentity } from '../src/core/sourceIdentity';
 import type { RefResult } from '../src/core/types';
 
@@ -178,4 +178,18 @@ assert.deepEqual(claimParts('Instances of diabetes have increased and it is expe
   assert.equal(sourceIdentity('To Believe or Not to Believe Your LLM Yasin Abbasi Yadkori, Ilja Kuzborskij Google DeepMind', ref).status, 'confirmed');
   assert.equal(sourceIdentity('Attention Is All You Need Ashish Vaswani Google Brain', ref).status, 'unconfirmed');
 }
-console.log(JSON.stringify({ passed: true, claimPartAssertions: 15, sourceIdentityAssertions: 3, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
+{
+  // superscript citations (AIP/ACS/Nature style): read only when the body has no other citations and they form a sequence
+  const L = (text: string, y: number, extra: Partial<Line> = {}): Line => ({ text, page: 2, x: 50, y, w: 400, size: 10, ...extra });
+  const body = ['Crowding alters chemical equilibria and transport.⟦1–3⟧ Models need many reaction channels.⟦4,5⟧',
+    'Lattice models represent diffusion as hops between neighbouring subvolumes.⟦6⟧ Occupancy changes equilibria.⟦7⟧',
+    'Whole-cell models include ribosomes explicitly.⟦8⟧ Their energy scales as r².'];
+  const refs = Array.from({ length: 8 }, (_, k) => L(`${k + 1}A. Author${k}, B. Writer, J. Chem. Phys. ${100 + k}, ${k + 1}0${k} (201${k}).`, 400 + 12 * k, { size: 8 }));
+  const lines = [...body.map((t, k) => L(t.replace(/⟦[^⟧]*⟧/g, (m) => m.slice(1, -1).replace(/,/g, '')), 100 + 12 * k, { supText: t })), L('REFERENCES', 380, { bold: true }), ...refs];
+  const d = buildDoc(lines, new Map([[2, 600]]));
+  assert.equal(d.references.length, 8);
+  assert.deepEqual(d.citances.find((c) => c.marker === '[1–3]')?.refIndices, [0, 1, 2]);
+  assert.ok(!d.citances.some((c) => /r²|r2/.test(c.marker)));
+  assert.equal(d.citances.length, 5);
+}
+console.log(JSON.stringify({ passed: true, claimPartAssertions: 15, sourceIdentityAssertions: 3, superscriptCitationAssertions: 4, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
