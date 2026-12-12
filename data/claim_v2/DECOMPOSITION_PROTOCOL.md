@@ -44,3 +44,17 @@ A confirmed arm still needs a browser implementation that reproduces its splits 
 ## Script
 
 `ml/eval_decomposition.py --data scifact|healthver --out data/claim_v2/decomposition-<data>.json [--splitters heuristic,dependency]`
+
+## SciFact dev result and choice (committed before the HealthVer run)
+
+240 compounds (124 not supported, 116 supported) and 300 single claims. Whole-sentence checking: 13 false Supported, 55 retained.
+
+| Arm | Part recovery | Exactly two parts | Single claims split | False Supported | Supported retained | Seconds per claim | Meets rule |
+|---|---:|---:|---:|---:|---:|---:|---|
+| heuristic | 39.2% | 39.2% | 0.0% | 10 | 49 | 0.002 | baseline |
+| dependency | 63.3% (+24.2) | 62.5% | 2.3% (+2.3) | 9 | 47 (−1.7 points) | 0.05 | **yes** |
+| propositionizer | 95.0% (+55.8) | 59.6% | 28.7% (+28.7) | 1 | 43 (−5.2 points) | 0.50 (GPU) | no: splits single claims |
+
+Recovery by connector (heuristic / dependency / propositionizer): "; " 75 / 88 / 88%; ", and" 3 / 88 / 100%; " and" 7 / 17 / 93%; ", while" 59 / 56 / 94%; ", whereas" 77 / 70 / 100%.
+
+The dependency splitter is chosen. The propositionizer recovers nearly every compound and cuts false Supported to 1, but it also splits 29% of single claims (it decomposes relative clauses into separate propositions) and loses more supported compounds, so it fails the over-splitting condition. Raw rows: [decomposition-scifact.json](decomposition-scifact.json). HealthVer dev is run once with `--splitters heuristic,dependency`.
