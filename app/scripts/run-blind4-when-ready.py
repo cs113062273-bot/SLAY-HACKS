@@ -51,7 +51,7 @@ while time.time() < deadline:
         output.write(json.dumps({'at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'status': status, 'headers': headers}) + '\n')
     remaining = float(headers.get('x-ratelimit-remaining-usd', '0'))
     prepaid = float(headers.get('x-ratelimit-prepaid-remaining-usd', '0'))
-    minimum_free = .08 if SET == '7' else .09
+    minimum_free = .0795 if SET == '7' else .09
     if status == 200 and prepaid == 0 and (remaining > 0 if SET == '4' else remaining >= minimum_free):
         ready = True
         break
