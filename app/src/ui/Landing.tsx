@@ -139,7 +139,7 @@ export function Landing() {
                 <input id="arxiv-input" name="arxiv" autoComplete="off" spellCheck={false} placeholder="e.g. 1706.03762" value={arxiv}
                   aria-invalid={!!inputError || undefined} aria-describedby={inputError ? 'input-error' : undefined}
                   onChange={(event) => { setArxiv(event.target.value); setInputError(''); if (phase === 'error') reset(); }} required />
-                <p>Veracite fetches the public PDF from arXiv.</p>
+                <p>BibWarden fetches the public PDF from arXiv.</p>
                 <div className="input-actions"><button type="submit" className="btn primary" disabled={!arxiv.trim()}>Fetch &amp; audit <span aria-hidden="true">↗</span></button></div>
               </form>
               {inputError && <p className="input-error" id="input-error" role="alert">{inputError}</p>}

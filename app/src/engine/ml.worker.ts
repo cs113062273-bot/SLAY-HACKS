@@ -2,7 +2,7 @@
 /**
  * In-browser ML worker (transformers.js, ONNX Runtime Web).
  * - embedder: e5-small-v2 sentence embeddings for evidence retrieval
- * - verifier: Veracite claim/evidence cross-encoder → [ACCURATE, NOT_ACCURATE, NEI]
+ * - verifier: BibWarden claim/evidence cross-encoder → [ACCURATE, NOT_ACCURATE, NEI]
  * Both are served with the site (public/models); nothing is fetched from a model hub.
  * Runs on WebGPU when available and falls back to WASM automatically if WebGPU fails at any point.
  */

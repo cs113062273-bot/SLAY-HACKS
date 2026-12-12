@@ -25,3 +25,25 @@ data/mnli/
 data/blind3/run.lock
 ml/ext/multivers_ci/
 data/healthver/
+
+# owner's private notes, review drafts and demo material (not part of the submission)
+skill/
+demo-video/
+review.txt
+
+# scratch output of development rechecks and runs; the evidence is the committed
+# results, reviews, summaries and recheck reports (add a scratch file with -f if it becomes evidence)
+data/**/*.err
+data/**/*.out
+data/**/run.lock
+data/**/recheck-*-progress.json
+data/blind*/recheck-latency*.txt
+data/blind*/recheck-freeze.txt
+data/blind*/recheck-systemic1*
+data/blind/recheck.txt
+data/blind7/recheck-dec12*
+data/blind2/recheck-progress.json
+data/stress/results-latency-*
+data/stress/results-frozen-b.*
+data/local-e2e-freeze.json
+data/reg_hallmark_postblind3.txt

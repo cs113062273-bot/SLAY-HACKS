@@ -13,7 +13,7 @@ export function Brand() {
   return (
     <div className="brand">
       <BrandMark />
-      Veracite
+      BibWarden
     </div>
   );
 }

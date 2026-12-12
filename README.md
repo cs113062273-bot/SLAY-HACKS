@@ -1,4 +1,4 @@
-# Veracite
+# BibWarden
 
 **Citation integrity audit that runs in your browser.** Upload a manuscript, paste references or import an arXiv PDF. Compare cited details with the published record, check claims against source passages and approve specific bibliography corrections.
 
@@ -23,7 +23,7 @@ Large language models invent references, and the invented ones survive review:
 
 Existing checkers test whether a title exists. On a public benchmark of 104 manually verified references, the five checkers evaluated in that study falsely flag 20 to 53 of the 71 genuine references (Badalova & Mayr, arXiv:2607.22693). None of them checks whether the cited work says what the citing sentence claims.
 
-## What Veracite does
+## What BibWarden does
 
 1. **Reads the document.** It parses two-column PDFs, isolates the reference list and links numeric or author–year citations to identifiable bibliography entries. It also accepts DOCX, BibTeX, plain text and arXiv IDs.
 2. **Resolves each reference** against Crossref, DataCite, Semantic Scholar, OpenAlex and Europe PMC (and INSPIRE-HEP for physics and astronomy), plus GitHub and Hugging Face for software and models. Lookups are tiered: identifiers and Crossref first, and rate-limited indexes only when needed.
@@ -57,24 +57,24 @@ Badalova & Mayr (2026), Zenodo [10.5281/zenodo.21457492](https://doi.org/10.5281
 | Hallucinator | .879 | .606 | .509 | .644 |
 | HalRef | .727 | .254 | .312 | .436 |
 | RefChecker | .970 | .493 | .471 | .634 |
-| **Veracite** | **1.000** | **.972** | **.943** | **.971** |
+| **BibWarden** | **1.000** | **.972** | **.943** | **.971** |
 
 Reproduce: `cd app && npx tsx scripts/bench-refs.ts`. The two remaining false positives are a workshop poster that no index covers and one entry whose cited co-authors do not match the paper. This set was used during development, so the held-out result below is the fairer test.
 
 ### Historical held-out result: HALLMARK v1.2 `test_public` (scored once)
 
-HALLMARK (Reizinger et al., arXiv:2607.18360) has 825 test citations: 526 hallucinated across 14 types, and 299 valid. Veracite was developed on a stratified sample of `dev_public` and run on `test_public` once. Published results on the same split:
+HALLMARK (Reizinger et al., arXiv:2607.18360) has 825 test citations: 526 hallucinated across 14 types, and 299 valid. BibWarden was developed on a stratified sample of `dev_public` and run on `test_public` once. Published results on the same split:
 
 | System | Paid LLM | Detection rate | FPR | F1 |
 |---|---|---|---|---|
 | Cascade: bibtex-updater + Claude Sonnet 4.6 agent | yes | .990 | .033 | **.986** |
-| **Veracite** (in-browser, free indexes, no LLM) | no | .949 | .054 | **.959** |
+| **BibWarden** (in-browser, free indexes, no LLM) | no | .949 | .054 | **.959** |
 | Claude Sonnet 4.6 | yes | .919 | .158 | .916 |
 | Claude Opus 4.7 | yes | .895 | .184 | .895 |
 | bibtex-updater | no | .835 | .074 | .890 |
 | GPT-5.4 | yes | .774 | .221 | .815 |
 
-Among these evaluated systems, the historical Veracite run has the highest F1 without a paid LLM and exceeds each standalone LLM result. One paid agentic cascade scores higher. During this run, OpenAlex's free daily allowance was exhausted, so Veracite ran with one index fewer than usual.
+Among these evaluated systems, the historical BibWarden run has the highest F1 without a paid LLM and exceeds each standalone LLM result. One paid agentic cascade scores higher. During this run, OpenAlex's free daily allowance was exhausted, so BibWarden ran with one index fewer than usual.
 
 Per type: perfect on fabricated DOIs, future dates, hybrid fabrications, merged citations, placeholder authors, plausible fabrications and preprint-as-published. Weakest on nonexistent venues (26/37) and near-miss titles (34/40). Historical output: `data/hm_test.txt`. Later commits change the core, so running the test on the latest source would be a new experiment. Current regression uses `cd app && npx tsx scripts/bench-hallmark.ts --split dev_public --per-type 15 --valid 100`.
 
@@ -112,12 +112,12 @@ On 250 natural journal citations with abstract evidence, the main-predicate gate
 ## Responsible use
 
 - **Private by design.** Documents never leave the device. Only reference strings are sent to public scholarly indexes. Models run in the browser.
-- **Evidence, not verdicts.** Every flag shows the record it was compared with, the fields that differ and the sources consulted. "Not indexed" (websites, standards, software) is kept separate from "fabricated" to avoid accusing authors of what an index simply doesn't cover. When a major index doesn't respond, Veracite says so rather than calling a reference fabricated.
+- **Evidence, not verdicts.** Every flag shows the record it was compared with, the fields that differ and the sources consulted. "Not indexed" (websites, standards, software) is kept separate from "fabricated" to avoid accusing authors of what an index simply doesn't cover. When a major index doesn't respond, BibWarden says so rather than calling a reference fabricated.
 - **Honest about coverage.** Claim checks label whether they used the abstract or the full text. A claim the abstract doesn't support may still be supported in the full paper, and the interface says so.
 
 ## Network, privacy and cost
 
-Veracite is a static site. There is no Veracite server, account, database or required API key. `app/scripts/privacy-audit.ts` observes browser requests; the completed production check used a three-reference DOCX with two claim tasks (details in `submission/VALIDATION.md`).
+BibWarden is a static site. There is no BibWarden server, account, database or required API key. `app/scripts/privacy-audit.ts` observes browser requests; the completed production check used a three-reference DOCX with two claim tasks (details in `submission/VALIDATION.md`).
 
 | Host | What is sent | Why |
 |---|---|---|
@@ -161,7 +161,7 @@ npm run build      # static site in app/dist, deployable to any static host
 
 Deep links: `#sample-planted`, `#sample-neurips`, `#sample-attention`, `#arxiv-<id>`.
 
-Optional free API keys for OpenAlex and Semantic Scholar (Settings) make large reference lists faster. Veracite works without them.
+Optional free API keys for OpenAlex and Semantic Scholar (Settings) make large reference lists faster. BibWarden works without them.
 
 ### Training the claim verifier (optional)
 

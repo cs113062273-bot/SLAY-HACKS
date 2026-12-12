@@ -1,4 +1,4 @@
-# Veracite evaluation on real papers
+# BibWarden evaluation on real papers
 
 The public benchmarks in the README supply clean reference strings and were used, at least in part, during development. This page records what happens on real PDFs that nobody had looked at. Each round selects 14 new papers by a rule committed before any paper is opened, runs once at a frozen commit, and has every flag judged by hand against the citing PDF and the primary record. Frozen outputs are never edited. Later fixes are measured separately and labelled as development results.
 

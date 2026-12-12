@@ -30,7 +30,7 @@ const state = { ...getState(), doc, results: [result(0, 'metadata_error'), null,
 const unchanged = correctedBibtex({ ...state, results: [] });
 assert.equal(unchanged, original);
 const exported = correctedBibtex({ ...state, approvedFields: { 0: { year: '1991' }, 2: { year: '1991' } } });
-assert.equal(exported, original.replace('year = "2002"', 'year = {1991}').replace('@article{withdrawnKey', '% Veracite: RETRACTED. Retained for manual replacement.\n@article{withdrawnKey'));
+assert.equal(exported, original.replace('year = "2002"', 'year = {1991}').replace('@article{withdrawnKey', '% BibWarden: RETRACTED. Retained for manual replacement.\n@article{withdrawnKey'));
 assert.deepEqual(parseBibtex(exported).map((e) => e.key), ['keepKey', 'pendingKey', 'withdrawnKey']);
 const report = JSON.parse(jsonReport({ ...state, replayed: 'sample' }));
 assert.equal(report.audit.indexResponses, 'replay');

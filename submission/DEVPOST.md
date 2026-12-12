@@ -1,11 +1,11 @@
-# Veracite: Devpost submission text
+# BibWarden: Devpost submission text
 
 Paste each section into the matching Devpost field.
 
 ---
 
 ## Project name
-Veracite
+BibWarden
 
 ## Tagline (≤ 200 characters)
 A free citation-integrity audit that runs in your browser. It catches fabricated and misattributed references and checks whether each cited work supports the claim, showing the evidence each time.
@@ -28,7 +28,7 @@ We wanted a tool a supervisor, reviewer or student could open in a browser tab b
 
 ## What it does
 
-Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). Veracite:
+Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden:
 
 1. **Reads the document.** It parses two-column PDFs, finds the reference list and links every in-text citation, numeric or author–year, to its entry.
 2. **Checks every reference against the scholarly record**: Crossref, OpenAlex, Semantic Scholar, DataCite and Europe PMC (INSPIRE-HEP for physics), plus GitHub and Hugging Face for software and models.
@@ -51,13 +51,13 @@ There are two scopes: **References** and **References + claims**. Results stream
 
 ## Results (all reproducible from the repository)
 
-| Benchmark | Veracite | Best comparison |
+| Benchmark | BibWarden | Best comparison |
 |---|---|---|
 | 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | Hallucinator F1 .644 (28 of 71 flagged) |
 | HALLMARK v1.2 test, 825 citations, historical held-out run | **F1 .959**, no LLM | Claude Sonnet 4.6 alone .916; paid agent cascade .986 |
 | Claim review workflow, local browser test | 5 of 5 passages linked to their starting PDF pages, with the same evidence in the JSON export | *Attention Is All You Need*, citation [34], in the recorded index snapshot |
 | Claim effect direction, 2,020 held-out assertions | Supported precision 76.8%, with 331 of 335 baseline Supported entailments retained when replaying the shipped main-clause rule on saved scores | 69.5% from the same model and same expert-selected passages before the probe. Claims were constructed from human-annotated study prompts. |
-| Manuscript review with 50 references | Both scripted routes made the same publisher-confirmed correction and preserved all 50 entries. Veracite took 8 actions, the record-by-record route took 52 | Original ResNet manuscript with recorded lookups and a checked software citation |
+| Manuscript review with 50 references | Both scripted routes made the same publisher-confirmed correction and preserved all 50 entries. BibWarden took 8 actions, the record-by-record route took 52 | Original ResNet manuscript with recorded lookups and a checked software citation |
 | Seventh frozen PDF audit, 14 previously unseen papers | 717/727 bibliography entries recovered, 626/717 verified, 5 real errors and 39 false alarms (5.4% of extracted references); 0/42 sampled misses | Prospective run at a frozen commit, every flag reviewed by hand |
 
 Seven frozen audits, each on 14 newly selected PDFs, track how the full pipeline behaves on papers nobody has looked at:
