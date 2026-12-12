@@ -3,9 +3,9 @@ import type { AlertTier, FieldCheck, RefResult, Verdict } from '../core/types';
 import { titleSim } from '../core/text';
 import { compareClaimEffects, type ClaimFrame } from '../core/claimAlignment';
 import { hasClaimSource } from '../engine/claimConfig';
-import { planClaimChecks } from '../engine/claimPlan';
+import { MAX_TASKS, planClaimChecks } from '../engine/claimPlan';
 import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verify';
-import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, reset, retryUnchecked, runClaimAudit, useSession, type ClaimCheck } from '../engine/session';
+import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, removeSourcePdf, reset, retryUnchecked, runClaimAudit, SourceIdentityError, useSession, type ClaimCheck, type SourceIdentity } from '../engine/session';
 import { Brand } from './Brand';
 import { Tabs } from './Tabs';
 import { bibliographyCorrection, correctedBibtex, download, jsonReport, markdownReport } from './exporters';
@@ -218,9 +218,8 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Filter; setFilter: 
   const modelProgress = useSession((s) => s.modelProgress);
   const mode = useSession((s) => s.mode);
   const reviewed = useSession((s) => s.reviewed);
-  const hasRemainingClaims = useMemo(() =>
-    claimSelection === 'single' && (claimPhase === 'done' || claimPhase === 'unavailable')
-    && planClaimChecks(doc.citances, results, undefined, claims).tasks.length > 0,
+  const remainingClaims = useMemo(() =>
+    claimSelection && (claimPhase === 'done' || claimPhase === 'unavailable') ? planClaimChecks(doc.citances, results, undefined, claims).remaining : 0,
   [claimSelection, claimPhase, doc.citances, results, claims]);
   const rs = results.filter((r): r is RefResult => !!r);
   const counts = new Map<Verdict, number>();
@@ -299,8 +298,13 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Filter; setFilter: 
             <small>136 MB model download on first use</small>
           </div>
         )}
-        {hasRemainingClaims && (
-          <button className="btn" disabled={phase !== 'done'} onClick={() => runClaimAudit()}>Check remaining claims</button>
+        {remainingClaims > 0 && (
+          <div className="claim-offer">
+            <p><b className="num">{remainingClaims}</b> citing {remainingClaims === 1 ? 'sentence has' : 'sentences have'} not been checked yet</p>
+            <button className="btn" disabled={phase !== 'done'} onClick={() => runClaimAudit()}>
+              {remainingClaims > MAX_TASKS ? `Check the next ${MAX_TASKS}` : 'Check the rest'}
+            </button>
+          </div>
         )}
         {claimPhase === 'loading-model' && (
           <>
@@ -408,27 +412,48 @@ function OwnSource({ i, onToast }: { i: number; onToast: (m: string) => void }) 
   const phase = useSession((s) => s.phase);
   const claimPhase = useSession((s) => s.claimPhase);
   const [busy, setBusy] = useState(false);
+  const [doubt, setDoubt] = useState<{ file: File; identity: SourceIdentity } | null>(null);
   const input = useRef<HTMLInputElement>(null);
   const ready = phase === 'done' && claimPhase !== 'loading-model' && claimPhase !== 'running' && !busy;
-  async function pick(file: File | undefined) {
+  async function pick(file: File | undefined, approved = false) {
     if (!file) return;
     setBusy(true);
+    setDoubt(null);
     try {
-      const n = await attachSourcePdf(i, file);
-      onToast(`Checked against ${n} passages from ${file.name}`);
+      const { passages, identity } = await attachSourcePdf(i, file, approved);
+      onToast(`Checked against ${passages} passages from ${file.name}${identity.status === 'unconfirmed' ? ' (not confirmed as the cited work)' : ''}`);
     } catch (e) {
-      onToast((e as Error).message);
+      if (e instanceof SourceIdentityError) setDoubt({ file, identity: e.identity });
+      else onToast((e as Error).message);
     } finally {
       setBusy(false);
       if (input.current) input.current.value = '';
     }
   }
+  const id = own?.identity;
   return (
     <div className="own-source">
-      <p>{own ? <>Claims are checked against <b>{own.name}</b> ({own.sentences.length} passages). The file stays on this device.</>
-        : 'Only the abstract or open full text is checked. If you have the cited paper, check its claims against your copy. The file stays on this device.'}</p>
+      {doubt ? (
+        <div className="callout warn" role="alert">
+          <b>{doubt.file.name} does not look like the cited work.</b> Its first pages show no matching DOI or arXiv ID, and not enough of the title and first author{doubt.identity.matched.length ? ` (found: ${doubt.identity.matched.join(', ')})` : ''}.
+          Claims checked against the wrong paper are meaningless.
+          <div className="own-actions">
+            <button className="btn" onClick={() => pick(doubt.file, true)}>Use it anyway, marked unconfirmed</button>
+            <button className="btn ghost" onClick={() => setDoubt(null)}>Cancel</button>
+          </div>
+        </div>
+      ) : (
+        <p>{own ? <>Claims are checked against <b>{own.name}</b> ({own.sentences.length} passages).{' '}
+          {id?.status === 'unconfirmed' ? <span className="identity-bad">Not confirmed as the cited work (you approved it).</span>
+            : <span className="identity-ok">{id?.status === 'confirmed' ? 'Identified' : 'Probably the cited work'}: {id?.matched.join(', ')}.</span>}{' '}
+          The file stays on this device.</>
+          : 'Only the abstract or open full text is checked. If you have the cited paper, check its claims against your copy. The file stays on this device.'}</p>
+      )}
       <input ref={input} type="file" accept="application/pdf,.pdf" hidden onChange={(e) => pick(e.target.files?.[0])} />
-      <button className="btn" disabled={!ready} onClick={() => input.current?.click()}>{busy ? 'Reading PDF…' : own ? 'Use another PDF' : 'Check against my PDF'}</button>
+      <div className="own-actions">
+        <button className="btn" disabled={!ready} onClick={() => input.current?.click()}>{busy ? 'Reading PDF…' : own ? 'Use another PDF' : 'Check against my PDF'}</button>
+        {own && <button className="btn ghost" disabled={!ready} onClick={() => removeSourcePdf(i)}>Remove my PDF</button>}
+      </div>
     </div>
   );
 }
@@ -705,21 +730,29 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
   const r = useSession((s) => s.results[c.refIndex]);
   const ci = doc.citances[c.citanceId];
   const manuscriptPage = doc.sentencePages?.[ci.sentenceIndex];
-  const sourceUrl = c.sourceUrl && /^https?:\/\//i.test(c.sourceUrl) ? c.sourceUrl : undefined;
+  const sourceUrl = c.sourceUrl && /^(?:https?:\/\/|blob:)/i.test(c.sourceUrl) ? c.sourceUrl : undefined;
   const lab = c.label ?? (c.status === 'no_source' ? 'none' : null);
+  const refLabel = (ri: number) => `[${shortLabel(doc.references[ri].label, ri)}]`;
   const alignment = c.status === 'done' ? compareClaimEffects(ci.claim, c.evidence).filter(({ observations }) => observations.length) : [];
   return (
     <>
       <div className="dhead">
         <span className="ref-no">claim → [{shortLabel(doc.references[c.refIndex].label, c.refIndex)}]</span>
         {lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : c.status === 'done' ? <span className="chip s-none">Evidence only</span> : <span className="skeleton" />}
-        {c.probs && <span className="conf">Original model scores <Gauge probs={c.probs} /></span>}
+        {c.probs && <span className="conf">{c.basis === 'parts' ? 'Model scores for the whole text (not the basis of this label)' : c.scope ? 'Model scores for the cited part' : 'Model scores'} <Gauge probs={c.probs} /></span>}
+        {c.basis === 'parts' && <span className="basis">Label from its parts</span>}
       </div>
       <div className="section-h claim-manuscript">
         <h2 className="detail-title">Manuscript claim</h2>
         <ManuscriptPage page={manuscriptPage} />
       </div>
       <p className="citetext">{highlight(ci.sentence, ci.marker)}</p>
+      {c.sourceKind === 'your PDF' && c.sourceIdentity === 'unconfirmed' && (
+        <div className="callout warn">Checked against your PDF, which was not confirmed as the cited work. Treat this result with caution.</div>
+      )}
+      {c.scope && (
+        <p className="claim-scope"><span>{c.scope.attribution === 'shared' ? 'Checked for this citation (could also belong to another citation in the sentence):' : 'Checked for this citation:'}</span> <span className="cite">{c.scope.text}</span></p>
+      )}
       {(lab || c.note) && (
         <div className={`callout ${lab === 'supported' ? 'ok' : lab === 'review' ? 'warn' : 'muted'}`}>
           {c.note ?? (lab && SUPPORT[lab].help)}
@@ -748,14 +781,22 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
           </div>
           <ul>
             {c.parts.map((part, k) => {
+              const checked = part.status === undefined || part.status === 'done';
               const pl = part.label ?? (part.support >= 0.5 ? 'supported' : 'unclear');
               return (
-                <li key={k} className={pl === 'supported' ? 'part-supported' : 'part-open'}>
+                <li key={k} className={!checked ? 'part-failed' : pl === 'supported' ? 'part-supported' : 'part-open'}>
                   <div className="part-head">
                     <span className="cite">{part.text}</span>
-                    <span className={`chip s-${pl}`}>{SUPPORT[pl].label}</span>
-                    <span className="part-score num" title="Verifier support for this part">{Math.round(part.support * 100)}%</span>
+                    {checked ? <span className={`chip s-${pl}`}>{SUPPORT[pl].label}</span> : <span className="chip s-none">{part.status === 'too long' ? 'Too long to check' : 'Not checked'}</span>}
+                    {checked && <span className="part-score num" title="Verifier support for this part">{Math.round(part.support * 100)}%</span>}
                   </div>
+                  {(part.bound || part.opposite !== undefined || part.shared) && (
+                    <p className="part-flags">{[
+                      part.bound && 'Its numbers differ from the passages',
+                      part.opposite !== undefined && `The opposite effect scores ${Math.round(part.opposite * 100)}% on the same passages`,
+                      part.shared && 'May belong to another citation in this sentence',
+                    ].filter(Boolean).join(' · ')}</p>
+                  )}
                   {part.evidence?.[0] && (
                     <p className="part-ev">
                       <span className="cite">{markShared(part.evidence[0].text, part.text)}</span>
@@ -766,8 +807,21 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
               );
             })}
           </ul>
-          {c.wholeLabel && <p className="parts-note">As a whole the sentence scored {SUPPORT[c.wholeLabel].label.toLowerCase()}; the label above follows {c.label === 'supported' ? 'its parts, each supported on its own passages' : 'its weakest part'}.</p>}
-          {!c.wholeLabel && c.parts.some((part) => part.support < 0.5) && c.parts.some((part) => part.support >= 0.5) && <p className="parts-note">The cited text supports only some parts of this sentence. Check the open parts in the source.</p>}
+          {c.wholeLabel && <p className="parts-note">As a whole the text scored {SUPPORT[c.wholeLabel].label.toLowerCase()}; the label above follows {c.label === 'supported' ? 'its parts, each supported on its own passages' : 'its weakest part'}.</p>}
+          {!c.wholeLabel && c.basis !== 'parts' && c.parts.some((part) => part.status !== 'too long' && part.status !== 'failed' && part.label !== 'supported') && c.parts.some((part) => part.label === 'supported') && <p className="parts-note">The cited text supports only some parts of this sentence. Check the open parts in the source.</p>}
+        </section>
+      )}
+      {c.joint && (
+        <section className="claim-joint" aria-label="Joint support">
+          <div className="section-h">
+            <h3>Cited works together</h3>
+            <small>{c.joint.refs.map(refLabel).join(' + ')} verified on their passages combined</small>
+          </div>
+          <p><span className={`chip s-${c.joint.label}`}>{SUPPORT[c.joint.label].label}</span> <span className="num">{Math.round(c.joint.support * 100)}%</span>
+            {c.joint.label === 'supported' ? ' No single source supports this sentence, but the cited works do together.' : ' The cited works do not support this sentence together either.'}</p>
+          <ol className="ev">
+            {c.joint.evidence.map((e, k) => <li key={k}><span className="cite">{markShared(e.text, ci.claim)}</span><small>{refLabel(e.ref)}{e.page ? ` · page ${e.page}` : ''}</small></li>)}
+          </ol>
         </section>
       )}
       {c.evidence.length > 0 && (
@@ -779,7 +833,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
           <ol className="ev">
             {c.evidence.map((e, k) => (
               <li key={k} id={`passage-${i}-${k + 1}`} className={k === 0 ? 'top' : ''}>
-                <span className="cite">{markShared(e.text, ci.claim)}</span>
+                <span className="cite">{markShared(e.text, c.scope?.text ?? ci.claim)}</span>
                 {e.page && sourceUrl && <a href={`${sourceUrl}#page=${e.page}`} target="_blank" rel="noreferrer">Page {e.page} ↗</a>}
               </li>
             ))}

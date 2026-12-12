@@ -145,25 +145,36 @@ export function claimParts(claim: string): string[] {
 const WORDS = /[a-z][a-z-]{3,}/g;
 const wordSet = (s: string) => new Set(s.toLowerCase().match(WORDS) ?? []);
 
-/** The parts of a compound sentence that one citation marker covers, when the sentence carries other citations too
+/** A citation marker's exact place in its sentence. */
+export interface Mark { at: number; len: number }
+
+/** The parts of a compound sentence that one citation covers, when the sentence carries other citations too
  * ("A does X [1], while B does Y [2]"). Each part goes to the marker whose stretch of the sentence shares most of its
- * words: the text before each marker, or after it for narrative citations ("Smith (2020) showed X"). A part that
- * belongs to another marker is not checked against this marker's source. */
-export function partsForMarker(parts: string[], sentence: string, marker: string, others: string[]): string[] {
-  if (parts.length < 2 || !others.length) return parts;
-  const marks = [...new Set([marker, ...others])].map((m) => ({ m, at: sentence.indexOf(m) })).filter((x) => x.at >= 0).sort((a, b) => a.at - b.at);
-  const own = marks.findIndex((x) => x.m === marker);
-  if (marks.length < 2 || own < 0) return parts;
+ * words: the text before each marker, or after it for narrative citations ("Smith (2020) showed X"). `own` lists every
+ * occurrence of the citation in the sentence, `others` the markers of other works, both at their exact offsets.
+ * A part that belongs only to another marker is not checked against this citation's source; a part that ties between
+ * markers is kept and marked `shared` (attribution uncertain or joint). */
+export function partsForMarker(parts: string[], sentence: string, own: Mark[], others: Mark[]): { text: string; shared: boolean }[] {
+  const all = parts.map((text) => ({ text, shared: false }));
+  if (parts.length < 2 || !others.length || !own.length) return all;
+  const marks = [...own.map((m) => ({ ...m, own: true })), ...others.map((m) => ({ ...m, own: false }))]
+    .filter((m) => m.at >= 0 && m.at < sentence.length).sort((a, b) => a.at - b.at);
+  if (!marks.some((m) => m.own) || marks.every((m) => m.own)) return all;
   const narrative = wordSet(sentence.slice(0, marks[0].at)).size < 2;
   const stretch = marks.map((x, k) => wordSet(narrative
-    ? sentence.slice(x.at + x.m.length, k + 1 < marks.length ? marks[k + 1].at : undefined)
-    : sentence.slice(k ? marks[k - 1].at + marks[k - 1].m.length : 0, x.at)));
+    ? sentence.slice(x.at + x.len, k + 1 < marks.length ? marks[k + 1].at : undefined)
+    : sentence.slice(k ? marks[k - 1].at + marks[k - 1].len : 0, x.at)));
   const sets = parts.map(wordSet);
   const common = sets.reduce((a, b) => new Set([...a].filter((t) => b.has(t))));
-  return parts.filter((_, k) => {
-    const own_ = [...sets[k]].filter((t) => !common.has(t));
-    const score = stretch.map((s) => own_.filter((t) => s.has(t)).length);
+  const out: { text: string; shared: boolean }[] = [];
+  parts.forEach((text, k) => {
+    const words = [...sets[k]].filter((t) => !common.has(t));
+    const score = stretch.map((st) => words.filter((t) => st.has(t)).length);
     const best = Math.max(...score);
-    return best === 0 || score[own] === best;
+    const mine = Math.max(...score.filter((_, j) => marks[j].own));
+    const theirs = Math.max(...score.filter((_, j) => !marks[j].own));
+    if (best === 0) out.push({ text, shared: true });
+    else if (mine === best) out.push({ text, shared: theirs === best });
   });
+  return out;
 }

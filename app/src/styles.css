@@ -1179,3 +1179,17 @@ a:hover {
 .linkbtn[aria-pressed='true'] {
   font-weight: 600;
 }
+
+/* claim attribution, part status, joint support, source identity */
+.claim-scope { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--accent, var(--ink-3)); background: var(--wash); border-radius: 0 6px 6px 0; font-size: var(--t-sm); }
+.claim-scope > span:first-child { display: block; color: var(--ink-3); font-size: var(--t-xs, 12px); margin-bottom: 2px; }
+.dhead .basis { font-size: var(--t-xs, 12px); color: var(--ink-3); border: 1px solid var(--rule); border-radius: 999px; padding: 1px 8px; }
+.claim-parts li.part-failed { opacity: .8; border-left-color: var(--rule-2); }
+.part-flags { margin: 4px 0 0; font-size: var(--t-xs, 12px); color: var(--warn); }
+.claim-joint { margin: 18px 0; }
+.claim-joint .ev small { margin-left: 8px; color: var(--ink-3); white-space: nowrap; }
+.own-source { flex-wrap: wrap; }
+.own-actions { display: flex; gap: 8px; margin-top: 8px; }
+.own-source > .own-actions { margin-top: 0; }
+.identity-ok { color: var(--ok); }
+.identity-bad { color: var(--bad); font-weight: 600; }

@@ -3,6 +3,10 @@ import { compareClaimEffects } from '../core/claimAlignment';
 import type { FieldCheck, RefResult } from '../core/types';
 import type { ClaimCheck, State } from '../engine/session';
 import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, alertTier, isProblem } from './labels';
+import { planClaimChecks } from '../engine/claimPlan';
+
+/** links that work outside this browser session (a local PDF's blob URL does not) */
+const publicUrl = (url?: string) => (url && /^https?:\/\//i.test(url) ? url : undefined);
 
 export function download(name: string, text: string, type = 'text/plain') {
   const url = URL.createObjectURL(new Blob([text], { type }));
@@ -48,15 +52,23 @@ export function markdownReport(s: State): string {
     for (const c of done) {
       const ci = doc.citances[c.citanceId];
       const page = doc.sentencePages?.[ci.sentenceIndex];
-      const source = c.sourceUrl ? `[${c.sourceKind}](<${c.sourceUrl}>)` : c.sourceKind;
+      const url = publicUrl(c.sourceUrl);
+      const source = url ? `[${c.sourceKind}](<${url}>)` : c.sourceKind === 'your PDF' ? `your PDF${c.sourceIdentity === 'unconfirmed' ? ', not confirmed as the cited work' : ''}` : c.sourceKind;
       lines.push(`- **${SUPPORT.review.label}** (ref ${c.refIndex + 1}${page ? `, manuscript page ${page}` : ''}, ${source})`, `  > ${ci.sentence}`);
-      for (const e of c.evidence) {
-        const location = e.page && c.sourceUrl ? ` ([source page ${e.page}](<${c.sourceUrl}#page=${e.page}>))` : '';
-        lines.push(`  - “${e.text}”${location}`);
+      if (c.scope) lines.push(`  - Checked for this citation: “${c.scope.text}”${c.scope.attribution === 'shared' ? ' (may also belong to another citation in the sentence)' : ''}`);
+      if (c.basis === 'parts') lines.push('  - Label from the parts of the sentence, each checked on its own passages');
+      const at = (pg?: number) => (pg ? (url ? ` ([source page ${pg}](<${url}#page=${pg}>))` : ` (source page ${pg})`) : '');
+      for (const e of c.evidence) lines.push(`  - “${e.text}”${at(e.page)}`);
+      for (const x of c.parts ?? []) {
+        const state = x.status && x.status !== 'done' ? (x.status === 'too long' ? 'too long to check' : 'not checked') : `${x.label ? SUPPORT[x.label].label.toLowerCase() : ''} ${Math.round(x.support * 100)}%`;
+        lines.push(`  - Part: “${x.text}”: ${state}${x.bound ? '; numbers differ from the passages' : ''}${x.opposite !== undefined ? `; opposite effect ${Math.round(x.opposite * 100)}%` : ''}`);
+        for (const e of x.evidence ?? []) lines.push(`    - “${e.text}”${at(e.page)}`);
       }
-      if (c.parts) lines.push(`  - Parts: ${c.parts.map((x) => `“${x.text}” ${x.label ? SUPPORT[x.label].label.toLowerCase() + ', ' : ''}${Math.round(x.support * 100)}%`).join('; ')}`);
+      if (c.joint) lines.push(`  - Cited works together (refs ${c.joint.refs.map((r) => r + 1).join(', ')}): ${SUPPORT[c.joint.label].label.toLowerCase()} ${Math.round(c.joint.support * 100)}%`);
     }
   }
+  const unchecked = s.doc ? planClaimChecks(s.doc.citances, s.results, undefined, s.claims).remaining : 0;
+  if (unchecked) lines.push('', `${unchecked} citing sentence checks were not run in this audit.`);
   return lines.join('\n');
 }
 
@@ -71,6 +83,7 @@ export function jsonReport(s: State): string {
         referencePhase: s.phase, claimPhase: s.claimPhase,
         eligibleClaimChecks: s.eligibleClaims, scheduledClaimChecks: s.claims.length,
         incompleteClaimChecks: s.claims.filter((c) => c.status === 'queued' || c.status === 'running').length,
+        uncheckedClaimChecks: s.doc ? planClaimChecks(s.doc.citances, s.results, undefined, s.claims).remaining : 0,
         sources: s.sourceStatus, startedAt: s.startedAt, referenceFinishedAt: s.finishedAt,
       },
       references: (s.doc?.references ?? []).map((p, i) => {
@@ -85,14 +98,19 @@ export function jsonReport(s: State): string {
       claims: s.claims.map((c: ClaimCheck) => {
         const ci = s.doc!.citances[c.citanceId];
         return {
-          claim: ci.claim, reference: c.refIndex + 1, status: c.status, label: c.label, probs: c.probs,
-          manuscriptPage: s.doc!.sentencePages?.[ci.sentenceIndex], source: c.sourceKind, sourceUrl: c.sourceUrl,
+          claim: ci.claim, marker: ci.marker, markerOffset: ci.offset, reference: c.refIndex + 1, status: c.status, label: c.label, basis: c.basis, probs: c.probs,
+          scope: c.scope,
+          manuscriptPage: s.doc!.sentencePages?.[ci.sentenceIndex], source: c.sourceKind, sourceUrl: publicUrl(c.sourceUrl), sourceIdentity: c.sourceIdentity,
           evidence: c.evidence.map((e) => e.text), evidencePages: c.evidence.map((e) => e.page ?? null),
           alignment: c.status === 'done' && c.evidence.length ? compareClaimEffects(ci.claim, c.evidence) : undefined,
           modelLabel: c.modelLabel,
           effectProbe: c.effectProbe,
-          parts: c.parts?.map((x) => ({ text: x.text, support: x.support, label: x.label, evidence: x.evidence?.map((e) => e.text) })),
+          parts: c.parts?.map((x) => ({
+            text: x.text, status: x.status ?? 'done', label: x.label, support: x.support, probs: x.probs, quantityMismatch: x.bound, oppositeEffect: x.opposite, sharedAttribution: x.shared,
+            evidence: x.evidence?.map((e) => ({ text: e.text, page: e.page ?? null })),
+          })),
           wholeLabel: c.wholeLabel,
+          joint: c.joint && { ...c.joint, refs: c.joint.refs.map((r) => r + 1), evidence: c.joint.evidence.map((e) => ({ text: e.text, page: e.page ?? null, reference: e.ref + 1 })) },
         };
       }),
     },

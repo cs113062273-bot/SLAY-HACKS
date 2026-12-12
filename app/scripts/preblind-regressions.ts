@@ -7,6 +7,9 @@ import type { Http } from '../src/core/http';
 import { venueGeneralCheck, verifyReference, type VerifyContext } from '../src/core/verify';
 import type { WorkRecord } from '../src/core/types';
 import { claimParts, partsForMarker } from '../src/core/claimParts';
+import { normalizeClaim } from '../src/core/doc';
+import { sourceIdentity } from '../src/core/sourceIdentity';
+import type { RefResult } from '../src/core/types';
 
 // Reference algorithm from 497cb22, before the exact-span fast path.
 function frozenFuzzy(needle: string, haystack: string) {
@@ -153,12 +156,26 @@ assert.deepEqual(claimParts('Instances of diabetes have increased and it is expe
   const s = 'For example, semantic entropy has been proposed to quantify aleatoric uncertainty by clustering generated outputs into semantic equivalence classes [1], while mutual information computed via iterative prompting has been used to lower-bound certain forms of epistemic uncertainty [2].';
   const parts = claimParts(s.replace(/ \[\d\]/g, ''));
   assert.equal(parts.length, 2);
-  assert.deepEqual(partsForMarker(parts, s, '[2]', ['[1]']), [parts[1]]);
-  assert.deepEqual(partsForMarker(parts, s, '[1]', ['[2]']), [parts[0]]);
-  assert.deepEqual(partsForMarker(parts, s, '[1]', []), parts);
+  const at = (m: string, t = s) => ({ at: t.indexOf(m), len: m.length });
+  assert.deepEqual(partsForMarker(parts, s, [at('[2]')], [at('[1]')]), [{ text: parts[1], shared: false }]);
+  assert.deepEqual(partsForMarker(parts, s, [at('[1]')], [at('[2]')]), [{ text: parts[0], shared: false }]);
+  assert.equal(partsForMarker(parts, s, [at('[1]')], []).length, 2);
   const n = 'Smith et al. (2020) showed that exercise lowers blood pressure, while Jones (2021) found that diet reduces weight.';
   const np = claimParts(n.replace(/ \(\d{4}\)/g, ''));
   assert.equal(np.length, 2);
-  assert.deepEqual(partsForMarker(np, n, 'Jones (2021)', ['Smith et al. (2020)']), [np[1]]);
+  assert.deepEqual(partsForMarker(np, n, [at('Jones (2021)', n)], [at('Smith et al. (2020)', n)]).map((x) => x.text), [np[1]]);
+  // a marker repeated in one sentence: the exact offset, not the first occurrence, decides
+  const r = 'Exercise reduced systolic blood pressure by 5 mmHg [1], while diastolic pressure was unchanged in older adults [2], as reviewed previously [1].';
+  const rp = claimParts(normalizeClaim(r));
+  assert.equal(rp.length, 2);
+  const first = { at: r.indexOf('[1]'), len: 3 }, last = { at: r.lastIndexOf('[1]'), len: 3 };
+  assert.deepEqual(partsForMarker(rp, r, [first, last], [at('[2]', r)]).map((x) => x.text), [rp[0]]);
+  assert.deepEqual(partsForMarker(rp, r, [at('[2]', r)], [first, last]).map((x) => x.text), [rp[1]]);
 }
-console.log(JSON.stringify({ passed: true, claimPartAssertions: 12, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
+{
+  const ref = { parsed: parseReference('Yasin Abbasi Yadkori, Ilja Kuzborskij, András György, and Csaba Szepesvári. To believe or not to believe your llm. arXiv:2406.02543, 2024.') } as RefResult;
+  assert.equal(sourceIdentity('arXiv:2406.02543v3 [cs.LG] 17 Jul 2024 Some other heading', ref).status, 'confirmed');
+  assert.equal(sourceIdentity('To Believe or Not to Believe Your LLM Yasin Abbasi Yadkori, Ilja Kuzborskij Google DeepMind', ref).status, 'confirmed');
+  assert.equal(sourceIdentity('Attention Is All You Need Ashish Vaswani Google Brain', ref).status, 'unconfirmed');
+}
+console.log(JSON.stringify({ passed: true, claimPartAssertions: 15, sourceIdentityAssertions: 3, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));

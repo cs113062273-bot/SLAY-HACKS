@@ -2,6 +2,7 @@ import { useSyncExternalStore } from 'react';
 import type { Doc } from '../core/doc';
 import { Http, MemoryCache, type Cache, type HttpEvent } from '../core/http';
 import type { RefResult, SourceName } from '../core/types';
+import { sourceIdentity } from '../core/sourceIdentity';
 import { verifyReference } from '../core/verify';
 import { IdbCache } from './idbCache';
 import { docFromBibtex, docFromDocx, docFromPdf, docFromText, fetchArxivPdf, parseArxivInput } from './inputs';
@@ -15,6 +16,28 @@ export interface Evidence {
   page?: number;
 }
 
+export interface ClaimPart {
+  text: string;
+  support: number;
+  label?: SupportLabel;
+  probs?: number[];
+  evidence?: Evidence[];
+  /** 'failed': the verifier errored on this part; 'too long': the part and its passages exceed the input limit */
+  status?: 'done' | 'failed' | 'too long';
+  /** the quantities in the part disagree with its passages (effect alignment) */
+  bound?: boolean;
+  /** support for the opposite effect on the same passages, when it is ambiguous */
+  opposite?: number;
+  /** this part ties between this citation and another marker in the sentence */
+  shared?: boolean;
+}
+
+export interface SourceIdentity {
+  status: 'confirmed' | 'likely' | 'unconfirmed';
+  /** what matched on the PDF's first pages */
+  matched: string[];
+}
+
 export interface ClaimCheck {
   citanceId: number;
   refIndex: number;
@@ -23,9 +46,18 @@ export interface ClaimCheck {
   modelLabel?: SupportLabel;
   effectProbe?: { opposite: string; support: number };
   /** the separate assertions of a compound sentence, each retrieved and verified on its own passages */
-  parts?: { text: string; support: number; label?: SupportLabel; evidence?: Evidence[] }[];
-  /** the label before the parts were checked, when a part lowered it */
+  parts?: ClaimPart[];
+  /** the label of the whole sentence (or scope) before the parts were checked, when the parts changed it */
   wholeLabel?: SupportLabel;
+  /** what was checked against this source, when narrower than the sentence: in a sentence citing several works, the
+   * part(s) this citation covers ('part', 'parts'), or a part that ties between markers ('shared') */
+  scope?: { text: string; attribution: 'part' | 'parts' | 'shared' };
+  /** what the final label rests on: the sentence (or scope) as a whole, its parts, or the opposite-effect probe */
+  basis?: 'whole' | 'parts' | 'effect';
+  /** a sentence citing several works for one claim, verified on their passages together */
+  joint?: { label: SupportLabel; support: number; refs: number[]; evidence: (Evidence & { ref: number })[] };
+  /** for 'your PDF': does the file look like the cited work (DOI, title, first author, year on its first pages)? */
+  sourceIdentity?: SourceIdentity['status'];
   probs?: Record<string, number>;
   evidence: Evidence[];
   sourceKind?: 'abstract' | 'full text' | 'your PDF';
@@ -52,6 +84,16 @@ export function saveMode(m: Mode) {
   }
 }
 
+/** The reader's own PDF of a cited work: text extracted in this browser, never uploaded or cached. */
+export interface UserSource {
+  name: string;
+  sentences: string[];
+  pages: number[];
+  /** blob URL of the local file, for page links (revoked when the source is removed or the audit ends) */
+  url?: string;
+  identity: SourceIdentity;
+}
+
 export interface State {
   mode: Mode;
   phase: 'idle' | 'reading' | 'checking' | 'done' | 'error';
@@ -67,7 +109,7 @@ export interface State {
   reviewed: Record<number, boolean>;
   approvedFields: Record<number, Record<string, string>>;
   /** the reader's own PDF of a cited work, by reference index: text extracted locally, never uploaded or cached */
-  userSources: Record<number, { name: string; sentences: string[]; pages: number[] }>;
+  userSources: Record<number, UserSource>;
   claimPhase: 'idle' | 'loading-model' | 'running' | 'done' | 'unavailable';
   modelProgress: number;
   error?: string;
@@ -190,6 +232,7 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
   const my = ++runId;
   claimCtx = null;
   releaseManuscriptUrl();
+  releaseUserSources(state.userSources);
   set({ ...initial, mode, phase: 'reading', inputName: input.kind === 'file' ? input.file.name : input.kind === 'arxiv' ? `arXiv:${input.id}` : input.kind === 'sample' ? input.name : (input.name ?? 'Pasted text'), startedAt: Date.now() });
   if (input.kind === 'sample') set({ focusReference: input.focusReference });
   try {
@@ -301,7 +344,6 @@ export async function runClaimAudit(selected?: { refIndex: number; citanceId?: n
   const ctx = claimCtx;
   const s = getState();
   if (!ctx || ctx.my !== runId || !s.doc || s.phase !== 'done' || s.claimPhase === 'running' || s.claimPhase === 'loading-model') return;
-  if (!selected && s.claimSelection === 'batch') return;
   if (selected?.citanceId !== undefined && s.claims.some((c) => c.citanceId === selected.citanceId && c.refIndex === selected.refIndex)) return;
   set({ mode: selected ? s.mode : 'full', claimSelection: selected ? s.claimSelection ?? 'single' : 'batch', claimPhase: 'loading-model' });
   const mod = await ctx.mod;
@@ -313,22 +355,60 @@ export async function runClaimAudit(selected?: { refIndex: number; citanceId?: n
   await mod.runClaimChecks(ctx.my, () => runId, getState, set, ctx.http, selected);
 }
 
+/** Thrown when a source PDF does not look like the cited work; the reader may approve it explicitly. */
+export class SourceIdentityError extends Error {
+  constructor(public identity: SourceIdentity) {
+    super('This PDF does not look like the cited work.');
+  }
+}
+
+function releaseUserSources(sources: Record<number, UserSource>) {
+  for (const u of Object.values(sources)) if (u.url?.startsWith('blob:')) URL.revokeObjectURL(u.url);
+}
+
 /**
  * Check one reference's claims against the reader's own copy of the cited work. The PDF is read in this browser;
- * its text is neither uploaded nor stored. Returns the number of passages read.
+ * its text is neither uploaded nor stored. Its first pages must show the cited work (DOI or arXiv ID, or its title and
+ * first author); otherwise a SourceIdentityError is thrown unless `approved`, and its claims are marked unconfirmed.
+ * Returns the number of passages read.
  */
-export async function attachSourcePdf(refIndex: number, file: File): Promise<number> {
+export async function attachSourcePdf(refIndex: number, file: File, approved = false): Promise<{ passages: number; identity: SourceIdentity }> {
   const s = getState();
+  const my = runId;
   if (!s.doc || s.phase !== 'done' || s.claimPhase === 'running' || s.claimPhase === 'loading-model') throw new Error('Wait until the current checks finish.');
   const d = await docFromPdf(await file.arrayBuffer());
+  // the reader may have started another audit while this file was read
+  if (my !== runId || getState().doc !== s.doc) throw new Error('A new audit started; the PDF was not attached.');
   const keep = d.sentences.flatMap((x, i) => (x.length > 30 && x.length < 600 ? [i] : []));
   if (keep.length < 5) throw new Error('No readable text was found in this PDF.');
-  set((st) => ({
-    userSources: { ...st.userSources, [refIndex]: { name: file.name, sentences: keep.map((i) => d.sentences[i]), pages: keep.map((i) => d.sentencePages?.[i] ?? 0) } },
-    claims: st.claims.filter((c) => c.refIndex !== refIndex),
-  }));
+  const r = getState().results[refIndex];
+  const firstPages = d.frontText ?? d.sentences.filter((_, i) => (d.sentencePages?.[i] ?? 1) <= 2).join(' ');
+  const identity = r ? sourceIdentity(firstPages, r) : { status: 'unconfirmed' as const, matched: [] };
+  if (identity.status === 'unconfirmed' && !approved) throw new SourceIdentityError(identity);
+  const url = URL.createObjectURL(file);
+  set((st) => {
+    const old = st.userSources[refIndex];
+    if (old) releaseUserSources({ 0: old });
+    return {
+      userSources: { ...st.userSources, [refIndex]: { name: file.name, sentences: keep.map((i) => d.sentences[i]), pages: keep.map((i) => d.sentencePages?.[i] ?? 0), url, identity } },
+      claims: st.claims.filter((c) => c.refIndex !== refIndex),
+    };
+  });
   await runClaimAudit({ refIndex });
-  return keep.length;
+  return { passages: keep.length, identity };
+}
+
+/** Stop using the reader's PDF for a reference; its claims return to the abstract or open full text. */
+export async function removeSourcePdf(refIndex: number) {
+  const s = getState();
+  if (!s.userSources[refIndex] || s.claimPhase === 'running' || s.claimPhase === 'loading-model') return;
+  releaseUserSources({ 0: s.userSources[refIndex] });
+  set((st) => {
+    const userSources = { ...st.userSources };
+    delete userSources[refIndex];
+    return { userSources, claims: st.claims.filter((c) => c.refIndex !== refIndex) };
+  });
+  await runClaimAudit({ refIndex });
 }
 
 /** Re-run references that could not be checked (index outage or rate limit). */
@@ -358,6 +438,7 @@ export function reset() {
   claimCtx = null;
   activeCache = cache;
   releaseManuscriptUrl();
+  releaseUserSources(state.userSources);
   if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   set(initial);
 }

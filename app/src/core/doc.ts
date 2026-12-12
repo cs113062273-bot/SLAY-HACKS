@@ -25,6 +25,8 @@ export interface Citance {
   /** the claim with citation markers removed (normalized for verification) */
   claim: string;
   marker: string;
+  /** character offset of this marker occurrence in `sentence` */
+  offset?: number;
   refIndices: number[];
   /** index into Doc.sentences */
   sentenceIndex: number;
@@ -34,6 +36,8 @@ export interface Citance {
 
 export interface Doc {
   title?: string;
+  /** raw text of the first two pages (PDF input only) */
+  frontText?: string;
   sentences: string[];
   /** Physical PDF page on which each body sentence starts (PDF input only). */
   sentencePages?: number[];
@@ -482,13 +486,13 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
   let nNum = 0;
   let nAY = 0;
   sentences.forEach((s, si) => {
-    const found: { marker: string; idx: number[] }[] = [];
+    const found: { marker: string; idx: number[]; at: number }[] = [];
     if (numericLabels) {
       for (const m of s.matchAll(/\[(\d{1,4}(?:\s*[-–,;]\s*\d{1,4})*)\]/g)) {
         const nums = expandNumeric(m[1]);
         const idx = nums.map((n) => labelToIdx.get(String(n))).filter((x): x is number => x !== undefined);
         if (idx.length) {
-          found.push({ marker: m[0], idx });
+          found.push({ marker: m[0], idx, at: m.index ?? s.indexOf(m[0]) });
           nNum++;
         }
       }
@@ -510,7 +514,7 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
           }
         }
         if (idx.length) {
-          found.push({ marker: m[0], idx });
+          found.push({ marker: m[0], idx, at: m.index ?? s.indexOf(m[0]) });
           nAY++;
         }
       }
@@ -518,14 +522,14 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
       for (const m of s.matchAll(/(\p{Lu}[\p{L}'’-]+)(?:\s+(?:et al\.?|and\s+\p{Lu}[\p{L}'’-]+|&\s+\p{Lu}[\p{L}'’-]+))?\s*\(((?:1[89]|20)\d\d[a-z]?)\)/gu)) {
         const i = lookupAY(m[1], m[2]);
         if (i !== undefined) {
-          found.push({ marker: m[0], idx: [i] });
+          found.push({ marker: m[0], idx: [i], at: m.index ?? s.indexOf(m[0]) });
           nAY++;
         }
       }
     }
     for (const f of found) {
       const idx = [...new Set(f.idx)];
-      citances.push({ id: id++, sentence: s, claim: normalizeClaim(s), marker: f.marker, refIndices: idx, sentenceIndex: si, kind: citeKind(s, f.marker, idx.map((i) => refs[i]?.title ?? '')) });
+      citances.push({ id: id++, sentence: s, claim: normalizeClaim(s), marker: f.marker, offset: f.at, refIndices: idx, sentenceIndex: si, kind: citeKind(s, f.marker, idx.map((i) => refs[i]?.title ?? ''), f.at) });
     }
   });
   return { citances, style: nNum > nAY ? 'numeric' : nAY ? 'author-year' : 'unknown' };
@@ -534,8 +538,8 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
 const MENTION_CUE = /(?:such as|e\.g\.,?|for example,?|see(?: also)?|cf\.|including|like|i\.e\.,?|namely|via|using|with|and|or)\s*$/i;
 
 /** Does the marker merely name or exemplify the cited work (rather than attribute a claim to it)? */
-export function citeKind(sentence: string, marker: string, titles: string[]): 'claim' | 'mention' {
-  const k = sentence.indexOf(marker);
+export function citeKind(sentence: string, marker: string, titles: string[], at?: number): 'claim' | 'mention' {
+  const k = at ?? sentence.indexOf(marker);
   if (k < 0) return 'claim';
   const before = sentence.slice(Math.max(0, k - 80), k).trim();
   const after = sentence.slice(k + marker.length, k + marker.length + 12);
@@ -649,7 +653,9 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
     }
   }
   title = title?.replace(/[\s∗*†‡§¶]+$/u, '');
-  return { title, sentences, sentencePages, references, rawReferences, refPages, citances, style, stats: { pages: nPages, words: body.split(/\s+/).length } };
+  // the first two pages as printed, margins included (title, authors, DOI, arXiv stamp): used to identify a source PDF
+  const frontText = linesIn.filter((l) => l.page <= 2).map((l) => l.text).join(' ');
+  return { title, sentences, sentencePages, references, rawReferences, refPages, citances, style, frontText, stats: { pages: nPages, words: body.split(/\s+/).length } };
 }
 
 /** The page each entry starts on: find its opening words in the reference lines, in order. */
