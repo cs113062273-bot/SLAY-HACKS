@@ -51,3 +51,16 @@ Taking the best of several passages gives a weak passage more chances to look su
 | max_sent10 | 69.3% (−6.1) | 74.4% (+2.1) | 0.5% | 10 | no |
 
 Only max_ctx5 qualifies, so it is the chosen arm. Raw rows: [aggregation-dev.json](aggregation-dev.json). Test is run once with `--arms concat5,max_ctx5`.
+
+## Correction: the choice above was made on a faulty baseline (December 12, 23:50)
+
+The test run crashed on its first claims with a tokenizer error and wrote nothing. The error showed that the Python predictor truncated over-long inputs to 512 tokens, where the browser drops whole passages until the pair fits; the length check never fired. The predictor was fixed (`427806e`) and dev was rerun with all four arms, unchanged otherwise:
+
+| Arm | Supported precision | Supported recall | Needs review on ACCURATE | Calls per claim | Meets rule |
+|---|---|---|---|---|---|
+| concat5 (browser) | 75.5% | 72.8% | 0.5% | 1.04 | baseline |
+| max_sent5 | 71.3% (−4.3) | 72.8% (+0.0) | 0.5% | 5 | no |
+| max_ctx5 | 73.6% (−1.9) | 77.5% (**+4.7**) | 0.0% | 5 | **no**: recall gain below 5 points |
+| max_sent10 | 69.6% (−5.9) | 74.4% (+1.6) | 0.5% | 10 | no |
+
+The fix moved one ACCURATE claim to Supported under concat5 and one away from Supported under max_ctx5, so the recall gain fell from 5.8 to 4.7 points. The rule is applied as written: no arm qualifies, test is not run, and the browser is unchanged. Both runs are kept: [before the fix](aggregation-dev.json), [after](aggregation-dev-fixed.json). Scoring each passage with its neighbours is the closest candidate; it would need a new pre-registration on fresh data, not a second look at this one.
