@@ -76,6 +76,19 @@ Does the verifier miss support because retrieval picks the wrong passages? Five 
 
 No variant qualified, so the browser method stays and the test split was not used. Reading more text does put the gold sentence in front of the verifier more often (59.6% → 72.6%), but Supported recall falls and Needs review on accurate claims rises. The 512-token verifier handles longer, mixed passages worse, so a larger K is not an improvement. The BM25 prefilter keeps the gold sentence in its top 40 for 83.5% of claims, and removing the prefilter does not help. The remaining gap is in the verifier's reading of the retrieved text more than in retrieval. Python BM25 and PyTorch e5 stand in for the browser's implementations, so absolute numbers can differ slightly from the app's.
 
+## Scoring passages separately (December 12)
+
+Document-level checkers such as SummaC and MiniCheck score each passage alone and aggregate, where the browser joins its top five sentences into one 512-token input. Three aggregation arms were compared with the browser on Citation-Integrity dev under a [pre-registered rule](../data/claim_v2/AGGREGATION_PROTOCOL.md): Supported recall +5 points or more, precision −2 points at most, Needs review on accurate claims +1 point at most.
+
+| Arm | Supported precision | Supported recall (ACCURATE) | Needs review on ACCURATE | Verifier calls |
+|---|---:|---:|---:|---:|
+| **browser** (top 5 joined) | 75.5% | 72.8% | 0.5% | 1 |
+| each of the top 5 sentences, best one | 71.3% | 72.8% | 0.5% | 5 |
+| each of the top 5 with its neighbours, best one | 73.6% | 77.5% | 0.0% | 5 |
+| each of the top 10 sentences, best one | 69.6% | 74.4% | 0.5% | 10 |
+
+No arm qualified, so the test split was not used and the browser is unchanged. Sentences with their neighbours came closest (+4.7 recall points for −1.9 precision). A first run had chosen that arm at +5.8; it used a Python predictor that truncated long inputs instead of dropping passages as the browser does. The bug surfaced when the test run crashed before writing anything; after the fix, dev was rerun and the arm fell below the threshold. Both runs are published.
+
 ## Citation-Integrity external baselines
 
 The [published label mapping](https://academic.oup.com/bioinformatics/article/40/7/btae420/7699794) assigns ETIQUETTE to Not accurate and IRRELEVANT to NEI. The dev loader recovered 37 ETIQUETTE records previously counted as NEI. The resulting dev set has 191 Accurate, 101 Not accurate and 24 NEI. The historical shipped weights were trained under the old mapping. This comparison assesses ranking from existing support probabilities and uses the same cached top-five passages for each model, with each model's own tokenization. BibWarden used this set for development. The CI test split was excluded from this work.
