@@ -35,3 +35,26 @@ A citing sentence often makes two assertions ("X reduces A and increases B"). Th
 - The controlled compounds are constructed, not written by authors. Retrieval here is BM25 only.
 - Abstract passages are short, so retrieval differs from full text.
 - SciFact claims are already short and atomic, so the split is easier than on real citing sentences. The natural set is the realistic check, and it is small.
+
+## Result on the pre-registered sets (December 12, run after the protocol commit `476302c`)
+
+- **Controlled (SciFact dev, 240 rows, 154 split):**
+  - (a) passed. False Supported fell from 24/124 to 11/124: −10.5 points, paired bootstrap 95% CI −16.1 to −5.6, McNemar exact p = .0002.
+  - (b) failed. Supported retention fell from 63/116 to 53/116: −8.6 points, CI −13.8 to −4.3, beyond the 5-point limit.
+  - Every lowered supported row became Inconclusive. None became Needs review.
+  - On gold not-supported rows, Needs review rose from 48 to 58.
+  - Exploratory upgrade variant: 12/124 false Supported, 60/116 retention.
+- **Natural citations (242 rows):** 4 sentences split and no label changed (supported precision 28/35 in both arms).
+- **Decision under the protocol's failure clause:** the downgrade rule stays in the browser, with the failure of (b) stated in the evaluation docs. The reason is that its cost is a Supported → Inconclusive change, not a new review alert. This choice was made after seeing the results.
+
+## Amendment 1: replication of the combined rule on HealthVer dev (written before any HealthVer run)
+
+- **Rule:** downgrade as above, plus upgrade. A sentence that is not Supported as a whole becomes Supported when every part is Supported on its own passages: P(accurate) ≥ .5 and the largest of the three scores. This is the exploratory variant above, now pre-specified.
+- **Data:** HealthVer dev (`data/healthver/healthver_dev.csv`), which was not used to train the shipped model, with the same construction as the SciFact set. Evidence snippets play the role of abstracts:
+  - `one_unrelated`: A is supported by evidence e. B is supported by the most similar other evidence e′, which is a different text. Passages are e.
+  - `both_sources`: the same sentence with passages e + e′.
+  - `one_refuted`: a supported and a refuting claim on the same evidence.
+  - `both_supported`: two supported claims on the same evidence.
+  - Jaccard ≤ .6, seed 20261212, at most 150 rows per type.
+- **Outcomes:** (a) and (b) as above, for the combined rule and for downgrade-only, each against the whole-sentence arm.
+- **Shipping:** the combined rule replaces downgrade-only in the browser only if it passes both (a) and (b) on HealthVer. Otherwise the browser keeps downgrade-only.

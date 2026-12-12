@@ -1,0 +1,3759 @@
+{
+ "summary": {
+  "rows": 242,
+  "split": 4,
+  "by_type": {
+   "unsupported": {
+    "n": 107,
+    "split": 2,
+    "whole": {
+     "unclear": 29,
+     "review": 73,
+     "supported": 5
+    },
+    "atomic": {
+     "unclear": 29,
+     "review": 73,
+     "supported": 5
+    },
+    "upgrade": {
+     "unclear": 29,
+     "review": 73,
+     "supported": 5
+    }
+   },
+   "partial": {
+    "n": 14,
+    "split": 1,
+    "whole": {
+     "unclear": 8,
+     "review": 4,
+     "supported": 2
+    },
+    "atomic": {
+     "unclear": 8,
+     "review": 4,
+     "supported": 2
+    },
+    "upgrade": {
+     "unclear": 8,
+     "review": 4,
+     "supported": 2
+    }
+   },
+   "supported": {
+    "n": 121,
+    "split": 1,
+    "whole": {
+     "unclear": 60,
+     "review": 33,
+     "supported": 28
+    },
+    "atomic": {
+     "unclear": 60,
+     "review": 33,
+     "supported": 28
+    },
+    "upgrade": {
+     "unclear": 60,
+     "review": 33,
+     "supported": 28
+    }
+   }
+  },
+  "supported_precision": {
+   "whole": "28/35",
+   "atomic": "28/35",
+   "upgrade": "28/35"
+  },
+  "changed": []
+ },
+ "rows": [
+  {
+   "row": 2,
+   "gold": "unsupported",
+   "claim": "Others have aimed to reduce irreversibility or optimize energy-consumed devices.",
+   "whole": "unclear",
+   "probs": [
+    0.06864839047193527,
+    0.04764071851968765,
+    0.8837109208106995
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 3,
+   "gold": "unsupported",
+   "claim": "Some researchers have also studied various heat exchange devices and have tried to enhance their efficiency.",
+   "whole": "review",
+   "probs": [
+    0.0029953259509056807,
+    0.004495998378843069,
+    0.9925087094306946
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 4,
+   "gold": "unsupported",
+   "claim": "The relative content of total flavonoids in the petroleum ether phase is the smallest, only (5.70 10.19) mg/g, the relative content of total phenolic acid in the water phase is the smallest, which is (4.07 10.94) mg/g.",
+   "whole": "review",
+   "probs": [
+    0.011967764236032963,
+    0.8353469371795654,
+    0.15268535912036896
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 5,
+   "gold": "unsupported",
+   "claim": "Research has shown that remimazolam tosylate exhibited a time-dependent half-life independent of infusion time compared with dexmedetomidine and propofol and had a shorter awakening time than propofol in gastroscopic practices.",
+   "whole": "review",
+   "probs": [
+    0.002638284582644701,
+    0.016156736761331558,
+    0.9812049865722656
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 6,
+   "gold": "unsupported",
+   "claim": "if the efficiency of the routing algorithm is relatively low, the short Manhattan distance needs to be detoured to reach it, and the transmission delay will increase.",
+   "whole": "review",
+   "probs": [
+    0.00029492247267626226,
+    0.0013730881037190557,
+    0.9983319640159607
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 7,
+   "gold": "unsupported",
+   "claim": "RT represents the recommended trust value of subjective node to objective node in time, while and, respectively, represent the total number of successful and failed communications of measured by the recommended trust measure in time.",
+   "whole": "unclear",
+   "probs": [
+    0.0950765386223793,
+    0.2140725553035736,
+    0.6908509731292725
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 8,
+   "gold": "unsupported",
+   "claim": "Add term definitions, sources, authors, related literature, and reference sources for term translation, enrich term entries, and improve the quality of terms and term translation.",
+   "whole": "review",
+   "probs": [
+    0.0058049894869327545,
+    0.004530657082796097,
+    0.9896643757820129
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 9,
+   "gold": "unsupported",
+   "claim": "Correlation between English Translation Ability and Students\u2019 Performance",
+   "whole": "review",
+   "probs": [
+    0.0007151791360229254,
+    0.003755424404516816,
+    0.9955293536186218
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 10,
+   "gold": "unsupported",
+   "claim": "There is an extremely significant positive correlation between students\u2019 behavioral participation, cognitive participation, emotional participation, and their variables and translation performance in high school translation classrooms.",
+   "whole": "review",
+   "probs": [
+    0.008709808811545372,
+    0.027128135785460472,
+    0.9641620516777039
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 11,
+   "gold": "unsupported",
+   "claim": "There is a significant positive correlation between the variables of behavioral participation and translation performance.",
+   "whole": "review",
+   "probs": [
+    0.00012887472985312343,
+    0.005200290121138096,
+    0.9946708083152771
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 12,
+   "gold": "unsupported",
+   "claim": "Meng, Champion et al. proposed a hybrid artificial bee colony algorithm.",
+   "whole": "unclear",
+   "probs": [
+    0.059499725699424744,
+    0.023632772266864777,
+    0.9168674945831299
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 13,
+   "gold": "unsupported",
+   "claim": "In addition, university-enterprise cooperation provides the possibility to provide a practical teaching platform, helps universities improve the talent training system combining theory with practice, have targeted training for high-level talents needed by local enterprises, and exchange needed goods.",
+   "whole": "review",
+   "probs": [
+    0.0025211498141288757,
+    0.0040028830990195274,
+    0.9934759736061096
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 14,
+   "gold": "unsupported",
+   "claim": "We introduce regularization to reduce the degree of overfitting. is the regularization term of parametric, which is used to reduce the parameter space and avoid overfitting.",
+   "whole": "unclear",
+   "probs": [
+    0.2938534915447235,
+    0.09076030552387238,
+    0.6153861880302429
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 15,
+   "gold": "unsupported",
+   "claim": "Since 2D pose estimation of the 3D pose has deep uncertainty, according to the literature",
+   "whole": "unclear",
+   "probs": [
+    0.02497842162847519,
+    0.2912570834159851,
+    0.6837645173072815
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 16,
+   "gold": "unsupported",
+   "claim": "Global warming caused by excessive carbon dioxide pollution may be the most serious environmental problem.",
+   "whole": "review",
+   "probs": [
+    6.757773371646181e-05,
+    0.0010218560928478837,
+    0.9989105463027954
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 17,
+   "gold": "unsupported",
+   "claim": "Based on the investigation of basic ecological environment data and the establishment of a massive spatial database, WebGIS technology is seamlessly integrated with traditional mls/oa, and the integrated \u201c3S\u201d technology is used to realize the management of massive ecological environment resource data in the planning area.",
+   "whole": "review",
+   "probs": [
+    0.011368872597813606,
+    0.010345298796892166,
+    0.9782857894897461
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 18,
+   "gold": "unsupported",
+   "claim": "Firstly, weight vector w of the i th hidden layer node and input node and parameters of excitation function are generated randomly.",
+   "whole": "review",
+   "probs": [
+    0.00022049980179872364,
+    0.0020200253929942846,
+    0.9977594614028931
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 19,
+   "gold": "unsupported",
+   "claim": "The other branches of evolutionary algorithms are the evolutionary strategies proposed by Rechenberg and Schwefel in 1971 and 1975.",
+   "whole": "review",
+   "probs": [
+    0.0002567926421761513,
+    0.002191203413531184,
+    0.9975519776344299
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 20,
+   "gold": "unsupported",
+   "claim": "the evolutionary programming proposed by Fogel et al. in 1966",
+   "whole": "unclear",
+   "probs": [
+    0.22359544038772583,
+    0.46993544697761536,
+    0.3064691424369812
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 21,
+   "gold": "unsupported",
+   "claim": "This paper will introduce an identifiable technology device with advanced technology.",
+   "whole": "review",
+   "probs": [
+    0.0004957080818712711,
+    0.0032562746200710535,
+    0.9962480664253235
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 22,
+   "gold": "unsupported",
+   "claim": "During the discussion of the scheme, all parties put forward their own opinions and have further experience and understanding of the evaluation objectives and system objectives. In daily work, they can better work according to the original objectives.",
+   "whole": "review",
+   "probs": [
+    0.01989845186471939,
+    0.0325000025331974,
+    0.9476016163825989
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 23,
+   "gold": "unsupported",
+   "claim": "based on the perspective of urban planning and construction, the city constrained by the natural environment is integrated with nature to design urban planning such as water-appropriate and mountain-appropriate buildings, green buildings, and flood adaptation models to improve the development resilience of that city.",
+   "whole": "unclear",
+   "probs": [
+    0.026829924434423447,
+    0.045184094458818436,
+    0.9279859662055969
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 24,
+   "gold": "unsupported",
+   "claim": "The problem of difficulty in arranging classes and summarizing grades under the state of high-level management is given.",
+   "whole": "review",
+   "probs": [
+    0.0019704194273799658,
+    0.0019970450084656477,
+    0.9960325360298157
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 25,
+   "gold": "unsupported",
+   "claim": "In recent years, researches on nursing-sensitive quality indicators have appeared one after another in my country, but the application of indicators is single, and most of them are based on the three-level quality control of nursing department-department-department and head nurse.",
+   "whole": "unclear",
+   "probs": [
+    0.049768488854169846,
+    0.035669077187776566,
+    0.9145624041557312
+   ],
+   "split": [
+    "In recent years, researches on nursing-sensitive quality indicators have appeared one after another in my country.",
+    "In recent years, the application of indicators is single, and most of them are based on the three-level quality control of nursing department-department-department and head nurse."
+   ],
+   "part_probs": [
+    [
+     0.033567897975444794,
+     0.015171119943261147,
+     0.9512609243392944
+    ],
+    [
+     6.494089029729366e-05,
+     0.0008657993748784065,
+     0.9990692734718323
+    ]
+   ],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 26,
+   "gold": "unsupported",
+   "claim": "Sound perception refers to the internal processing of the received sound through the brain and finally converts it into semantics that humans can understand.",
+   "whole": "review",
+   "probs": [
+    0.00044744950719177723,
+    0.011600440368056297,
+    0.9879520535469055
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 27,
+   "gold": "unsupported",
+   "claim": "SAPR/3 system (SAP\u2019s flagship product) is a standard enterprise ERP application system product. Its main function modules include SD (sales and distribution), MM (material management), PP (production planning), PM (factory maintenance), HR (human resources), and FICO (finance and cost) [citaton 7].",
+   "whole": "review",
+   "probs": [
+    0.0002778095658868551,
+    0.001150646130554378,
+    0.998571515083313
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 28,
+   "gold": "unsupported",
+   "claim": "The second method is based on the traditional cartoon rendering algorithm, which controls the ink texture mapping by designing a specific lighting function to achieve the ink style rendering effect, which is simple, realistic, and has good real-time performance.",
+   "whole": "unclear",
+   "probs": [
+    0.020190466195344925,
+    0.5674380660057068,
+    0.4123714864253998
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 29,
+   "gold": "unsupported",
+   "claim": "Long et al. put forward DenseNet classification model, in which multiple blocks are stacked in the network, and each convolution layer in each block has a part of feature map that propagates to the next convolution layer, so that the characteristic information of the image can flow better in the network.",
+   "whole": "review",
+   "probs": [
+    0.01866941712796688,
+    0.28425663709640503,
+    0.6970739364624023
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 30,
+   "gold": "unsupported",
+   "claim": "Before starting any of the pre-processing heavy lifting, all texts are converted to lowercase and any Uniform Resource Locators (URLs) are removed. In Python, a simple RegEx expression can handle this task easily [citation].",
+   "whole": "review",
+   "probs": [
+    0.0011600214056670666,
+    0.002117984462529421,
+    0.9967220425605774
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 31,
+   "gold": "unsupported",
+   "claim": "Module to integrate the vector resulting from the first module and weight resulting from the second module. [citation], which is responsible for the classification of the news article.",
+   "whole": "review",
+   "probs": [
+    0.0012989555252715945,
+    0.005805603228509426,
+    0.9928954243659973
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 32,
+   "gold": "unsupported",
+   "claim": "Before starting any of the pre-processing heavy lifting, all texts are converted to lowercase and any Uniform Resource Locators (URLs) are removed. In Python, a simple RegEx expression can handle this task easily [citation].",
+   "whole": "review",
+   "probs": [
+    0.00023612804943695664,
+    0.0008144673192873597,
+    0.9989494681358337
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 33,
+   "gold": "unsupported",
+   "claim": "Dyslexia impacts children's specific number and leads to much poorer learning and reading abilities since reading skills are essential to school success and later to employment [citation].",
+   "whole": "review",
+   "probs": [
+    0.003194676246494055,
+    0.02590162865817547,
+    0.9709036946296692
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 34,
+   "gold": "unsupported",
+   "claim": "Dyslexic students in schools face trouble with learning and reading abilities and poor achievement levels in many social life areas [citation].",
+   "whole": "review",
+   "probs": [
+    0.0002161090960726142,
+    0.0013555224286392331,
+    0.9984283447265625
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 35,
+   "gold": "unsupported",
+   "claim": "Direct support from the teachers for dyslexic students is limited [citation].",
+   "whole": "review",
+   "probs": [
+    0.0002379191864747554,
+    0.0023252698592841625,
+    0.9974368214607239
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 36,
+   "gold": "unsupported",
+   "claim": "AI-based E-learning has become a crucial platform for dyslexic students' to enhance their abilities and comprehension, and the internet has become a popular instructional tool for education [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.0250649843364954,
+    0.02608492597937584,
+    0.9488500952720642
+   ],
+   "split": [
+    "AI-based E-learning has become a crucial platform for dyslexic students' to enhance their abilities and comprehension.",
+    "The internet has become a popular instructional tool for education [citation]."
+   ],
+   "part_probs": [
+    [
+     0.0014586003962904215,
+     0.017622830346226692,
+     0.9809185862541199
+    ],
+    [
+     0.0007319918368011713,
+     0.004344183951616287,
+     0.9949238896369934
+    ]
+   ],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 37,
+   "gold": "unsupported",
+   "claim": "The currently available E-learning resources are commonly developed based on satisfying the regular students' capabilities and needs [citation].",
+   "whole": "review",
+   "probs": [
+    7.092896703397855e-05,
+    0.000786643591709435,
+    0.9991424083709717
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 38,
+   "gold": "unsupported",
+   "claim": "The first step is to interpret the adaptation information based on cutting-edge dyslexia hypotheses [citation].",
+   "whole": "review",
+   "probs": [
+    0.015278932638466358,
+    0.018853282555937767,
+    0.9658677577972412
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 39,
+   "gold": "unsupported",
+   "claim": "They analyzed the productivity of reading skills in 42 students in higher education, 16 of whom had developed dyslexia, and 26 usually had lecture growth [citation].",
+   "whole": "review",
+   "probs": [
+    0.0007885803934186697,
+    0.0011113599175587296,
+    0.9981001019477844
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 40,
+   "gold": "unsupported",
+   "claim": "Xiang et al. analyzed teachers' attitudes to dyslexia and their impact on teacher standards and students' academic success with dyslexia compared with students without learning impairments.",
+   "whole": "unclear",
+   "probs": [
+    0.047363217920064926,
+    0.1319059580564499,
+    0.8207308650016785
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 41,
+   "gold": "unsupported",
+   "claim": "Recent developments in science and technology have significant impact on human health and life.",
+   "whole": "review",
+   "probs": [
+    0.0007746433839201927,
+    0.0020687980577349663,
+    0.9971565008163452
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 42,
+   "gold": "unsupported",
+   "claim": "Recent developments in science and technology have significant impact on human health and life.",
+   "whole": "review",
+   "probs": [
+    0.0005456235958263278,
+    0.0014407882699742913,
+    0.9980136156082153
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 43,
+   "gold": "unsupported",
+   "claim": "Coordination chemistry has a great latent capacity to provide varieties of compounds that have multiple mechanisms associated with DNA binding, redox reactivity, and different geometries, some of which are specific to metals.",
+   "whole": "review",
+   "probs": [
+    0.0005401200614869595,
+    0.04781617596745491,
+    0.951643705368042
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 44,
+   "gold": "unsupported",
+   "claim": "Due to their cationic characteristics, a wide spectrum of ligands, a broad range of structural geometries and electronic properties as well as kinetic properties and mechanisms of drug action, metal complexes have been widely studied and potentially used in gene regulation, probing of DNA specific structures and interactions, and the design of therapeutic agents.",
+   "whole": "review",
+   "probs": [
+    0.001019108109176159,
+    0.0022073392756283283,
+    0.9967735409736633
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 45,
+   "gold": "unsupported",
+   "claim": "Due to their cationic characteristics, a wide spectrum of ligands, a broad range of structural geometries and electronic properties as well as kinetic properties and mechanisms of drug action, metal complexes have been widely studied and potentially used in gene regulation, probing of DNA specific structures and interactions, and the design of therapeutic agents.",
+   "whole": "review",
+   "probs": [
+    0.00607882346957922,
+    0.008730354718863964,
+    0.9851908087730408
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 46,
+   "gold": "unsupported",
+   "claim": "Plant taxonomists may now use molecular techniques to explore plant groupings thanks to advances in molecular technology [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.1987512707710266,
+    0.3459148705005646,
+    0.455333948135376
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 47,
+   "gold": "unsupported",
+   "claim": "Plant taxonomists may now use molecular techniques to explore plant groupings thanks to advances in molecular technology [citation].",
+   "whole": "review",
+   "probs": [
+    0.00025357576669193804,
+    0.0012939240550622344,
+    0.9984525442123413
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 48,
+   "gold": "unsupported",
+   "claim": "Bees, flies, and honeybees [citation] pollinate some Rindera members.",
+   "whole": "supported",
+   "probs": [
+    0.7482643127441406,
+    0.13640716671943665,
+    0.11532856523990631
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 49,
+   "gold": "unsupported",
+   "claim": "Shared alleles are related to self-pollination in Rindera [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.4539910852909088,
+    0.5429598689079285,
+    0.0030490607023239136
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 50,
+   "gold": "unsupported",
+   "claim": "Changes in environment often lead to variation in genetic diversity levels among populations, and under adverse circumstances, populations with little variability are generally deemed less adapted [citation].",
+   "whole": "review",
+   "probs": [
+    0.00019097594486083835,
+    0.0012117951409891248,
+    0.9985972046852112
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 51,
+   "gold": "unsupported",
+   "claim": "Changes in environment often lead to variation in genetic diversity levels among populations, and under adverse circumstances, populations with little variability are generally deemed less adapted [citation].",
+   "whole": "review",
+   "probs": [
+    0.002875428181141615,
+    0.007467417512089014,
+    0.9896571040153503
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 52,
+   "gold": "unsupported",
+   "claim": "In fragmented populations, this is very important because it is more vulnerable because of allelic richness loss and increased population differentiation via genetic drift and inbreeding depression [citation].",
+   "whole": "review",
+   "probs": [
+    0.00020876567577943206,
+    0.002590755233541131,
+    0.9972004890441895
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 53,
+   "gold": "unsupported",
+   "claim": "In fragmented populations, this is very important because it is more vulnerable because of allelic richness loss and increased population differentiation via genetic drift and inbreeding depression [citation].",
+   "whole": "review",
+   "probs": [
+    0.00024193500576075166,
+    0.0012447424232959747,
+    0.9985132813453674
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 54,
+   "gold": "unsupported",
+   "claim": "Randomly amplified polymorphic DNA (RAPD), amplified fragment length polymorphism (AFLP), simple sequence repeat (SSR), inter simple sequence repeat (ISSR), and inter-retrotransposon amplified polymorphism (IRAP) have all been used to measure genetic variation and relationships in cultivars and landraces in recent years [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.030347807332873344,
+    0.042422834783792496,
+    0.9272294044494629
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 55,
+   "gold": "unsupported",
+   "claim": "A species' genetic variety is critical to its survival [citation].",
+   "whole": "review",
+   "probs": [
+    0.0027370075695216656,
+    0.07859143614768982,
+    0.9186716079711914
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 56,
+   "gold": "unsupported",
+   "claim": "In the past four decades, researchers have developed several molecular marker techniques, including inter-simple sequence repeat (ISSR) [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.0609968900680542,
+    0.30933788418769836,
+    0.6296652555465698
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 57,
+   "gold": "unsupported",
+   "claim": "Numerous ethno pharmacological uses include antibacterial, anti-inflammatory, anthelmintic,analgesic, and diuretic properties, as well as the treatment of digestive, respiratory, urogenital, cardiovascular, and blood diseases [citation].",
+   "whole": "review",
+   "probs": [
+    0.001526862382888794,
+    0.0036343855317682028,
+    0.9948387742042542
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 58,
+   "gold": "unsupported",
+   "claim": "As a result, it is now common practice to use multiple data sets (preferably both molecular and non-molecular) for phylogenetic inference [citation].",
+   "whole": "review",
+   "probs": [
+    0.0011701828334480524,
+    0.005841054487973452,
+    0.9929887652397156
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 59,
+   "gold": "unsupported",
+   "claim": "As a result, it is now common practice to use multiple data sets (preferably both molecular and non-molecular) for phylogenetic inference [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.02066880278289318,
+    0.4249260127544403,
+    0.554405152797699
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 60,
+   "gold": "unsupported",
+   "claim": "For the being now, the metal-based complexes that formed by the connection of metal ions with the organic ligands via the coordination bonds have been widely explored as anticancer reagents with cisplatin, carboplatin, and oxaliplatin as the representatives, but these complexes usually suffer from several shortcomings, such as drug resistance and high toxicity.",
+   "whole": "review",
+   "probs": [
+    0.0069185239262878895,
+    0.010463899932801723,
+    0.9826175570487976
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 61,
+   "gold": "unsupported",
+   "claim": "Coordination polymers (CPs) are an emerging class of periodic crystalline solid-state materials constructed from metal ions or polynuclear metal\u2013oxygen clusters and multidentate organic ligands.",
+   "whole": "review",
+   "probs": [
+    0.00830757338553667,
+    0.5018316507339478,
+    0.48986080288887024
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 62,
+   "gold": "unsupported",
+   "claim": "Coordination polymers (CPs) are an emerging class of periodic crystalline solid-state materials constructed from metal ions or polynuclear metal\u2013oxygen clusters and multidentate organic ligands.",
+   "whole": "review",
+   "probs": [
+    0.00029475061455741525,
+    0.029049891978502274,
+    0.9706553220748901
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 63,
+   "gold": "unsupported",
+   "claim": "A professional team with theoretical knowledge and practical skills in education management.",
+   "whole": "review",
+   "probs": [
+    0.00011711090337485075,
+    0.0006427551270462573,
+    0.9992401599884033
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 64,
+   "gold": "unsupported",
+   "claim": "Besides, the SIMPLE scheme was utilized to perform the pressure\u2013velocity coupling. The convergence metric was set to 10^\u20136.",
+   "whole": "review",
+   "probs": [
+    0.00015296193305402994,
+    0.0014339154586195946,
+    0.9984130859375
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 65,
+   "gold": "unsupported",
+   "claim": "Besides, the SIMPLE scheme was utilized to perform the pressure\u2013velocity coupling. The convergence metric was set to 10^\u20136.",
+   "whole": "review",
+   "probs": [
+    0.0008059722604230046,
+    0.011101149022579193,
+    0.988092839717865
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 66,
+   "gold": "unsupported",
+   "claim": "Besides, the SIMPLE scheme was utilized to perform the pressure\u2013velocity coupling. The convergence metric was set to 10^\u20136.",
+   "whole": "review",
+   "probs": [
+    0.00036337217898108065,
+    0.0020482870750129223,
+    0.9975883960723877
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 67,
+   "gold": "unsupported",
+   "claim": "Fourth is that the students\u2019 study is arranged by themselves, which greatly improves the efficiency of learning.",
+   "whole": "review",
+   "probs": [
+    0.00012379382678773254,
+    0.0007580117089673877,
+    0.9991181492805481
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 68,
+   "gold": "unsupported",
+   "claim": "In the most recent two decades, a few quantitative strategies have been produced for the confirmation choice.",
+   "whole": "unclear",
+   "probs": [
+    0.0607793964445591,
+    0.9293705224990845,
+    0.00985008291900158
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 69,
+   "gold": "unsupported",
+   "claim": "The individual finance score models are created to sort candidates as either acknowledged or rejected concerning the candidates\u2019 attributes, for example, age, pay, and conjugal condition.",
+   "whole": "review",
+   "probs": [
+    0.0006893164245411754,
+    0.013632562942802906,
+    0.9856781363487244
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 70,
+   "gold": "unsupported",
+   "claim": "The individual finance score models are created to sort candidates as either acknowledged or rejected concerning the candidates\u2019 attributes, for example, age, pay, and conjugal condition.",
+   "whole": "review",
+   "probs": [
+    0.0013629792956635356,
+    0.01665889285504818,
+    0.9819781184196472
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 71,
+   "gold": "unsupported",
+   "claim": "The advantages of individual finance score include diminishing the investigation cost individual back score, empowering quicker choices, nearer checking of existing records and organizing the accumulations of individual back score.",
+   "whole": "review",
+   "probs": [
+    0.017542188987135887,
+    0.47214022278785706,
+    0.5103176236152649
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 72,
+   "gold": "unsupported",
+   "claim": "To effectively assemble individual finance score models, this study attempted three bolster vector machine-based procedures, for example, utilizing lattice pursuit to advance model parameters, utilizing network inquiry to streamline display parameters and utilizing F-measure figuring to choose input components, and utilizing GA to at the same time enhance show parameters and information highlights.",
+   "whole": "review",
+   "probs": [
+    0.0010662175482138991,
+    0.0026599785778671503,
+    0.9962737560272217
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 73,
+   "gold": "unsupported",
+   "claim": "Other than the framework algorithm, other streamlining instruments, for example, GA, which is received in this study, can likewise be connected to upgrade the element subset and model parameter.",
+   "whole": "review",
+   "probs": [
+    0.00024641267373226583,
+    0.0009922621538862586,
+    0.9987612962722778
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 74,
+   "gold": "unsupported",
+   "claim": "This method is mainly based on the degradation of phosphorylated DNA by \u03bb exonuclease and the amplification of the electrochemical signals by streptavidin-gold nanoparticle complexes (SA-AuNPs) and alkaline phosphatase (ALP).",
+   "whole": "review",
+   "probs": [
+    0.00016411168326158077,
+    0.0049834358505904675,
+    0.9948524832725525
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 75,
+   "gold": "unsupported",
+   "claim": "This shows that the sensor has high selectivity for PNK.",
+   "whole": "review",
+   "probs": [
+    0.017341388389468193,
+    0.07378335297107697,
+    0.9088752865791321
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 77,
+   "gold": "unsupported",
+   "claim": "The degree of electrochemical signal reduction correlated with the active concentration of PNK.",
+   "whole": "review",
+   "probs": [
+    0.00021688133710995317,
+    0.0012823528377339244,
+    0.9985008239746094
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 78,
+   "gold": "unsupported",
+   "claim": "Some papers were investigated different stuffs to extend the productivity of unit [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.2365403175354004,
+    0.12180551886558533,
+    0.6416541934013367
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 79,
+   "gold": "unsupported",
+   "claim": "Some papers were investigated different stuffs to extend the productivity of unit [citation].",
+   "whole": "supported",
+   "probs": [
+    0.6155038475990295,
+    0.10430075973272324,
+    0.2801953852176666
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 80,
+   "gold": "unsupported",
+   "claim": "The nanoliquids are a mixture of typical fluids with nano-powders illustrating great range of heat transfer [citation].",
+   "whole": "review",
+   "probs": [
+    0.0033133102115243673,
+    0.005383498966693878,
+    0.9913032054901123
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 81,
+   "gold": "unsupported",
+   "claim": "The nanoliquids are a mixture of typical fluids with nano-powders illustrating great range of heat transfer [citation].",
+   "whole": "review",
+   "probs": [
+    0.018833942711353302,
+    0.7589516639709473,
+    0.22221438586711884
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 82,
+   "gold": "unsupported",
+   "claim": "We know that oxytocin is released when listening to music, and importantly, oxytocin is increased when participating in several forms of group singing, including improvisation [citation].",
+   "whole": "unclear",
+   "probs": [
+    0.0300544872879982,
+    0.16604717075824738,
+    0.8038983941078186
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 83,
+   "gold": "unsupported",
+   "claim": "A review characterizing the possible mechanism of action for extracellular loop peptides is found in the literature by Beyer et al. [citation].",
+   "whole": "supported",
+   "probs": [
+    0.6668781042098999,
+    0.15605667233467102,
+    0.1770651936531067
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 84,
+   "gold": "unsupported",
+   "claim": "Other investigations of Peptide5 in preclinical models have included elucidation of its salutary effects on retinal pigment epithelial cell barrier function, diabetic retinopathy, and chronic kidney disease.",
+   "whole": "review",
+   "probs": [
+    0.0012259428622201085,
+    0.007011839188635349,
+    0.9917621612548828
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 85,
+   "gold": "unsupported",
+   "claim": "Other investigations of Peptide5 in preclinical models have included elucidation of its salutary effects on retinal pigment epithelial cell barrier function, diabetic retinopathy, and chronic kidney disease.",
+   "whole": "review",
+   "probs": [
+    6.660589133389294e-05,
+    0.0009658359922468662,
+    0.9989675283432007
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 86,
+   "gold": "unsupported",
+   "claim": "Most often, an anal sphincter tear is usually identified after delivery and surgically repaired.",
+   "whole": "review",
+   "probs": [
+    0.009168311953544617,
+    0.9851192831993103,
+    0.005712364334613085
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 87,
+   "gold": "unsupported",
+   "claim": "The classical clinical situation of acute anal sphincter injury is well illustrated by childbirth trauma, which still occurs in 11% of vaginal deliveries and can extend up to the IAS and sometimes the rectum (starting from posterior wall of vagina).",
+   "whole": "review",
+   "probs": [
+    0.00403272220864892,
+    0.0838702917098999,
+    0.9120969772338867
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 88,
+   "gold": "unsupported",
+   "claim": "In the case of extending traumatism to the level of rectal wall, dedicated stem cells of the anal canal transition zone, positive for cytokeratin 17, participate in the healing process of the mucosa of the rectum and the anal canal.",
+   "whole": "review",
+   "probs": [
+    0.0018682776717469096,
+    0.0377010703086853,
+    0.9604306817054749
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 89,
+   "gold": "partial",
+   "claim": "T-cell subpopulations in granuloma annulare were predominantly identified as helper/inducer cells, and the number of 5100 positive dendritic cells within the epidermis and dermis was increased in granuloma annulare.",
+   "whole": "unclear",
+   "probs": [
+    0.023086024448275566,
+    0.17602108418941498,
+    0.8008928894996643
+   ],
+   "split": [
+    "T-cell subpopulations in granuloma annulare were predominantly identified as helper/inducer cells.",
+    "The number of 5100 positive dendritic cells within the epidermis and dermis was increased in granuloma annulare."
+   ],
+   "part_probs": [
+    [
+     0.02982148714363575,
+     0.9478034973144531,
+     0.022374989464879036
+    ],
+    [
+     0.08902915567159653,
+     0.8618249297142029,
+     0.04914596676826477
+    ]
+   ],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 90,
+   "gold": "partial",
+   "claim": "In early studies, anti-Scl-70 was identified in 20% of scleroderma sera, but, with the use of a more stable antigen, other studies reported the frequency ofthis antibody to be 75% in this disease.",
+   "whole": "unclear",
+   "probs": [
+    0.3254340887069702,
+    0.16352401673793793,
+    0.5110419392585754
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 91,
+   "gold": "partial",
+   "claim": "Indeed, numerous growth factors and cytokines have been reported to be synthesized by epidermal cells. These include TGF-\u03b1, a-FGF, b-FGF, PDGF, TGF-\u00df, amphiregulin, HB-EGF, NGF, TNF-ct, ILla, IL-l\u00df, IL-6, IL-8, GM-CSF, G-CSF, and MCSF.",
+   "whole": "review",
+   "probs": [
+    0.0005021172692067921,
+    0.0020399712957441807,
+    0.9974579215049744
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 92,
+   "gold": "partial",
+   "claim": "The relative topography of the origins of the renal aa. from the aorta was found to be variable, thus confirming earlier observations from angiographic studies in which the right a. arose more proximally in 65% of cases.",
+   "whole": "supported",
+   "probs": [
+    0.8506806492805481,
+    0.10062530636787415,
+    0.048693977296352386
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 96,
+   "gold": "partial",
+   "claim": "At very high crystallinities (very low melt permeabilities), gas-generated overpressures can fracture and brecciate the solidifying mush.",
+   "whole": "unclear",
+   "probs": [
+    0.3752957880496979,
+    0.3305971324443817,
+    0.294107049703598
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 97,
+   "gold": "unsupported",
+   "claim": "For example, a recent study exploring the mechanisms of liver regeneration showed that IL-4 receptor signaling in hepatocytes is required for proliferation after injury, with eosinophils delivering the IL-4.",
+   "whole": "supported",
+   "probs": [
+    0.9650294184684753,
+    0.027271917089819908,
+    0.00769865233451128
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 98,
+   "gold": "unsupported",
+   "claim": "Characterization of the microglia transcriptome, in conjunction with parallel whole brain cortical gene expression profiling, also enabled evaluation of the relative expression levels of genes associated with AD, PD, multiple sclerosis (MS) and Scz risk alleles.",
+   "whole": "review",
+   "probs": [
+    0.00022570470173377544,
+    0.0006035731639713049,
+    0.9991707801818848
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 99,
+   "gold": "supported",
+   "claim": "Tensile properties of our steel compared with those of other existing high strength metallic materials. These include nanobainite steel.",
+   "whole": "unclear",
+   "probs": [
+    0.46759721636772156,
+    0.2711225748062134,
+    0.2612801492214203
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 100,
+   "gold": "unsupported",
+   "claim": "We reconstituted FUS compartments in vitro at physiological concentration using low salt (70 mM) buffer conditions and tested the effect of ATP around its physiological concentration range of 2 to 8 mM, complexed with Mg2+ ions (ATP-Mg).",
+   "whole": "unclear",
+   "probs": [
+    0.1397048979997635,
+    0.23926568031311035,
+    0.6210293769836426
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 102,
+   "gold": "unsupported",
+   "claim": "Agro-industries, farms, and civil society should develop a worldwide strategy for sustainable food systems to drive healthier, low-meat diets and reduce food waste.",
+   "whole": "review",
+   "probs": [
+    0.018278155475854874,
+    0.03139575570821762,
+    0.9503260850906372
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 103,
+   "gold": "partial",
+   "claim": "Pitt-Hopkins syndrome (PHS) is characterized by abnormal craniofacial and neural development, severe mental retardation, and motor dysfunction and is caused by haplo-insufficiency of 7CF4,which encodes the E2-2 transcription factor\u2014a central regulator of pDC development.",
+   "whole": "review",
+   "probs": [
+    0.00010907842079177499,
+    0.0005238495650701225,
+    0.9993670582771301
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 104,
+   "gold": "partial",
+   "claim": "This collection included 84% of the high-confidence TFs described by Vaquerizas et al.",
+   "whole": "unclear",
+   "probs": [
+    0.023504987359046936,
+    0.8911173343658447,
+    0.08537773787975311
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 105,
+   "gold": "unsupported",
+   "claim": "Polymeric photonics is a growing field and attractive for economy and scalability.",
+   "whole": "unclear",
+   "probs": [
+    0.05848361551761627,
+    0.3786620497703552,
+    0.5628543496131897
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 106,
+   "gold": "partial",
+   "claim": "In the MDV, 1000 km to the north and 1.8 km lower in elevation, cyanobacteria inhabit rocky soils, lake ice, and ice-covered hypersaline lakes in areas that rarely touch the melting point.",
+   "whole": "review",
+   "probs": [
+    0.0018442084547132254,
+    0.00559604587033391,
+    0.9925597906112671
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 107,
+   "gold": "supported",
+   "claim": "We propose the use of fast ion shuttling through the junction, similar to the work presented by Bowler et al. and Walther et al..",
+   "whole": "unclear",
+   "probs": [
+    0.03965289518237114,
+    0.04378334805369377,
+    0.9165637493133545
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 108,
+   "gold": "unsupported",
+   "claim": "A notable assembly technique to address this analogy is the DNA-driven self-assembly of NPs.",
+   "whole": "unclear",
+   "probs": [
+    0.02973756566643715,
+    0.8658596277236938,
+    0.10440284013748169
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 109,
+   "gold": "unsupported",
+   "claim": "Initial particle picking to generate template images was performed using EMAN2.",
+   "whole": "review",
+   "probs": [
+    0.0038849813863635063,
+    0.9944912195205688,
+    0.0016238430980592966
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 110,
+   "gold": "unsupported",
+   "claim": "Moving from breeding grounds in the Northern Hemisphere to wintering grounds in the Southern Hemisphere obviously enables the exploitation of surplus seasonal resources with a clear dynamic link between breeding and wintering resources.",
+   "whole": "review",
+   "probs": [
+    0.009902757592499256,
+    0.36105042695999146,
+    0.6290467977523804
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 112,
+   "gold": "partial",
+   "claim": "We used new nucleic acid amplification technologies, such as isothermal amplification and digital PCR, to lower device complexity.",
+   "whole": "unclear",
+   "probs": [
+    0.020587395876646042,
+    0.04621781408786774,
+    0.9331947565078735
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 113,
+   "gold": "unsupported",
+   "claim": "In blade coating, the film directly crystallizes from the precursor solution without going through the intermediate phase.",
+   "whole": "review",
+   "probs": [
+    0.006516773719340563,
+    0.9893661737442017,
+    0.004117152653634548
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 114,
+   "gold": "supported",
+   "claim": "Eight selected hits from LC-MS/MS were cloned into a pTARGET vector (Promega), followed by a porcine teschovirus-1 2A skip peptide (ATNFSLLKQAGDVEENPGP) and by the fluorescent protein mCardinal to assess transfection efficiency.",
+   "whole": "review",
+   "probs": [
+    0.00040908149094320834,
+    0.003991041332483292,
+    0.9955998659133911
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 115,
+   "gold": "unsupported",
+   "claim": "Unchecked climate change could reverse terrestrial carbon sinks by midcentury and erode the long-term climate benefits of NCS.",
+   "whole": "review",
+   "probs": [
+    0.00833011046051979,
+    0.5711892247200012,
+    0.4204806387424469
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 116,
+   "gold": "supported",
+   "claim": "For PBE0, convergence is accelerated by the method of ref..",
+   "whole": "review",
+   "probs": [
+    0.006412327755242586,
+    0.9797990322113037,
+    0.013788565061986446
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 117,
+   "gold": "unsupported",
+   "claim": "The DNA sequences encoding FG domains of nucleoporins, or G/S-Y-G/S domains of certain RNA-binding proteins, when translocated onto sequences encoding any of various gene-specific DNA binding domains, form oncogenic fusion proteins.",
+   "whole": "unclear",
+   "probs": [
+    0.487142413854599,
+    0.2873605489730835,
+    0.22549700736999512
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 118,
+   "gold": "unsupported",
+   "claim": "In the general case of nonmetallic and electrically insulating solids, this limitation arises from kinetic theory and the Newton\u2212Laplace equation, which imply that thermal conductivity (k) will increase with a material\u2019s elastic modulus (E) according to the approximation k \u2248 (E/\u03c1)1/2(CV \u2113/3), where CV is the volumetric heat capacity, \u2113 is the average mean free path of phonons, and \u03c1 is the density.",
+   "whole": "unclear",
+   "probs": [
+    0.19435670971870422,
+    0.30156731605529785,
+    0.5040759444236755
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 119,
+   "gold": "supported",
+   "claim": "The PBE-D3 method was used to correct van der Waals interaction of water\u2013water and water\u2013Cu.",
+   "whole": "unclear",
+   "probs": [
+    0.11378634721040726,
+    0.5602407455444336,
+    0.32597291469573975
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 120,
+   "gold": "unsupported",
+   "claim": "Conjugated polymers can be mechanically flexible, stretchable, and solution-processable at low temperatures, making them amenable to the low-cost production of flexible and stretchable electronics using roll-to-roll manufacture.",
+   "whole": "unclear",
+   "probs": [
+    0.036857929080724716,
+    0.8684221506118774,
+    0.09471987932920456
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 121,
+   "gold": "unsupported",
+   "claim": "Our recommendations support conservation policymaking for both biodiversity and ecosystem services. The case of Ecosystem Function Conservation Areas (EFCAs) in China is telling.",
+   "whole": "review",
+   "probs": [
+    0.013761301524937153,
+    0.024157747626304626,
+    0.9620809555053711
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 122,
+   "gold": "supported",
+   "claim": "A 7-nA 30-kV gallium ion beam was used to remove 2-nm of material in the z axis after each SEM image to generate a 4- or 8-nm isotropic voxel image stack by an InLens detector (Zeiss electron microscope) in which secondary electrons were filtered out through sample biasing so that only backscattered electrons were detected.",
+   "whole": "review",
+   "probs": [
+    0.005107145290821791,
+    0.9796975255012512,
+    0.015195332467556
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 123,
+   "gold": "partial",
+   "claim": "To check whether other tetragonal MAPbX3 compounds are also pyroelectric, we measured tetragonal MAPbBr3 (well below its Tc, which equals 235 K) and found no pyroelectric response.",
+   "whole": "supported",
+   "probs": [
+    0.5355413556098938,
+    0.4422045946121216,
+    0.022254059091210365
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 124,
+   "gold": "supported",
+   "claim": "All animals underwent MRI before sonication to ensure that rats had normal brain ventricular anatomy.",
+   "whole": "unclear",
+   "probs": [
+    0.23298338055610657,
+    0.6568073034286499,
+    0.11020930111408234
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 125,
+   "gold": "unsupported",
+   "claim": "other parameters including Gruneisen parameter of 1.7 and Poisson ratio of 0.243 are taken from the literature.",
+   "whole": "review",
+   "probs": [
+    0.0005039594834670424,
+    0.012603587470948696,
+    0.9868925213813782
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 126,
+   "gold": "supported",
+   "claim": "The Coulombic efficiency during Li plating/stripping was probed in a Li | Cu cell according to Aurbach et al..",
+   "whole": "unclear",
+   "probs": [
+    0.0899040699005127,
+    0.031079301610589027,
+    0.879016637802124
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 127,
+   "gold": "partial",
+   "claim": "Li columns with a small average diameter (0.3 ~ 0.4 \u03bcm) were obtained in the nanodiamond-containing electrolyte, leading to a dendrite-free morphology.",
+   "whole": "unclear",
+   "probs": [
+    0.11802303045988083,
+    0.8570732474327087,
+    0.024903666228055954
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 128,
+   "gold": "supported",
+   "claim": "The contributions from the localized surface plasmon resonances (LSPRs) of the individual Mg nanoparticles and the Rayleigh-Wood anomalies (RAs) of the particle arrays are indicated using black and white lines, respectively.",
+   "whole": "unclear",
+   "probs": [
+    0.0737689733505249,
+    0.15301750600337982,
+    0.7732135653495789
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 129,
+   "gold": "partial",
+   "claim": "Different from other hydrogen-storage metals such as palladium (Pd) and yttrium, which are associated with poor optical response, Mg exhibits excellent plasmonic properties at high frequencies.",
+   "whole": "review",
+   "probs": [
+    0.006120007019490004,
+    0.9812377095222473,
+    0.012642315588891506
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 130,
+   "gold": "supported",
+   "claim": "Ten seconds before the end of the program, 100 ml of chlorobenzene were spin-coated on top of the perovskite layer, according to the antisolvent method previously described in literature.",
+   "whole": "review",
+   "probs": [
+    0.0054941666312515736,
+    0.2735688090324402,
+    0.7209370732307434
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 131,
+   "gold": "supported",
+   "claim": "Flexible fitting of the Hgb crystal structure was performed using the NAMD routine in MDFF22 followed by rebuilding with COOT.",
+   "whole": "review",
+   "probs": [
+    0.010986576788127422,
+    0.6802070140838623,
+    0.3088064193725586
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 132,
+   "gold": "partial",
+   "claim": "Prior to this study, isolated attosecond pulses (IAPs) were primarily generated using few-cycle near-infrared (NIR) Ti:Sapphire lasers with sub-cycle gating technique, such as amplitude gating, polarization gating, double optical gating, and the attosecond lighthouse.",
+   "whole": "unclear",
+   "probs": [
+    0.19970087707042694,
+    0.5848182439804077,
+    0.21548087894916534
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 133,
+   "gold": "unsupported",
+   "claim": "Hydrolytically stable cationic MOFs with pores of this size have not yet been reported, most likely because preventing the hydrolysis-induced collapse of mesoporous structures is challenging..",
+   "whole": "unclear",
+   "probs": [
+    0.0473712757229805,
+    0.9392264485359192,
+    0.01340227760374546
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 134,
+   "gold": "unsupported",
+   "claim": "The appearance of the strong peak at 1588, cm\u22121, weak peaks at 981 cm\u22121 and 927 cm\u22121, demonstrating the existence of N-doped graphene in the obtained nanoarchitecture.",
+   "whole": "review",
+   "probs": [
+    0.00026371836429461837,
+    0.00320416153408587,
+    0.9965320825576782
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 135,
+   "gold": "supported",
+   "claim": "After adding Ru source, Ru3+ ion diffused into the open framework of Co3[Co(CN)6]2, which triggered an ion-exchange reaction between Ru3+ and Co3+ while maintaining intrinsic framework structure.",
+   "whole": "unclear",
+   "probs": [
+    0.0465063638985157,
+    0.7954484224319458,
+    0.1580452173948288
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 136,
+   "gold": "unsupported",
+   "claim": "Besides, the electrochemical impedance spectroscopy images (Supplementary Fig. 15) showed that the Co@NC has a biggest semicircle radius, indicative of a slightly higher charge-transfer impedance than of S-1 (8.53 \u03a9), of S-2 (8.55 \u03a9), of S-3 (8.58 \u03a9), of S-4, of S-5 (8.53 \u03a9) and of S-6 (8.47 \u03a9).",
+   "whole": "unclear",
+   "probs": [
+    0.02688281051814556,
+    0.22093144059181213,
+    0.7521857619285583
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 137,
+   "gold": "unsupported",
+   "claim": "Non-small-cell lung cancer (NSCLC) harbouring an epidermal growth factor receptor (EGFR)-activating mutation accounts for \u223c30\u201340% of NSCLC in the Japanese population and \u223c15% in Caucasians.",
+   "whole": "unclear",
+   "probs": [
+    0.41516023874282837,
+    0.1682276874780655,
+    0.41661205887794495
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 138,
+   "gold": "supported",
+   "claim": "Spin-polarized DFT calculations were carried out using the VASP package.",
+   "whole": "review",
+   "probs": [
+    0.0041703348979353905,
+    0.9718676805496216,
+    0.023961931467056274
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 139,
+   "gold": "unsupported",
+   "claim": "These complementary properties in Ruddlesden-Popper phase MQW perovskites, that are typical of epitaxial vacuum-grown heterojunctions, render us new functionalities which are unavailable with traditional single-phase halide perovskites.",
+   "whole": "unclear",
+   "probs": [
+    0.16629615426063538,
+    0.43145495653152466,
+    0.40224894881248474
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 140,
+   "gold": "supported",
+   "claim": "The catalyst was prepared by a modified sol-gel solvent vaporization self-assembly method, followed by calcination in air and reduction with H2.",
+   "whole": "review",
+   "probs": [
+    0.0041739181615412235,
+    0.6919962763786316,
+    0.30382975935935974
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 141,
+   "gold": "supported",
+   "claim": "The diagnosis of AML was established according to the revised criteria of the World Health Organization.",
+   "whole": "supported",
+   "probs": [
+    0.98546302318573,
+    0.013964712619781494,
+    0.00057222944451496
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 142,
+   "gold": "supported",
+   "claim": "Moreover, Fig. 4b confirms that the laser linewidth is enhanced when the system operates in the parameter regime that corresponds to a third-order exceptional point, as is known to be the case, owing to the so-called Petermann factors.",
+   "whole": "supported",
+   "probs": [
+    0.571690559387207,
+    0.17813169956207275,
+    0.2501777708530426
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 143,
+   "gold": "supported",
+   "claim": "Individual libraries were mapped onto hg19 using TopHat (version 1.4.1) and assembled using Cufflinks (version 1.3.0) with default parameters and de novo assembled using Trinity (version r2012\u201301-25) with default parameters.",
+   "whole": "review",
+   "probs": [
+    0.01907089352607727,
+    0.17630887031555176,
+    0.8046202063560486
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 144,
+   "gold": "unsupported",
+   "claim": "Identifying and protecting spatial refugia is a common strategy for conservation of threatened species and ecosystems, including coral reefs.",
+   "whole": "supported",
+   "probs": [
+    0.5648530721664429,
+    0.09938401728868484,
+    0.3357629179954529
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 145,
+   "gold": "supported",
+   "claim": "RefSeq gene was calculated. Read counts were scaled by library size, quantile normalized and precision weights were calculated using the voom R package.",
+   "whole": "supported",
+   "probs": [
+    0.7738721966743469,
+    0.13238592445850372,
+    0.09374191612005234
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 146,
+   "gold": "partial",
+   "claim": "Consistent with our previous studies, genetic events targeting histone modifiers, especially those regulating lysine methylation and/or acetylation, were found across subgroups and contributed to a considerable proportion of cases.",
+   "whole": "unclear",
+   "probs": [
+    0.11561394482851028,
+    0.13447965681552887,
+    0.7499063611030579
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 147,
+   "gold": "supported",
+   "claim": "To analyze the data from the MiSeq run, paired-end reads were trimmed for quality using trimmomatic with parameters SLIDINGWINDOW:5:25.",
+   "whole": "supported",
+   "probs": [
+    0.5895028114318848,
+    0.3925962746143341,
+    0.017900845035910606
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 148,
+   "gold": "supported",
+   "claim": "TCGA RNA-seq data in form of normalized RNA-Seq by Expectation-Maximization (RSEM) values from multiple cancer data sets was downloaded from the Firehose Broad GDAC using the TCGA2STAT package for R.",
+   "whole": "supported",
+   "probs": [
+    0.9140986204147339,
+    0.06042948737740517,
+    0.0254720039665699
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 149,
+   "gold": "supported",
+   "claim": "We performed extracellular recordings with high-density silicon microelectrodes.",
+   "whole": "supported",
+   "probs": [
+    0.9943743944168091,
+    0.0047301677986979485,
+    0.0008954162476584315
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 150,
+   "gold": "supported",
+   "claim": "ChIP\u2013seq experiments showed that although the chromatin-remodelling component CHD4 and the deacetylase component MBD3 are widely distributed (data not shown), marked 3D clustering of NuRD-regulated genes occurs.",
+   "whole": "unclear",
+   "probs": [
+    0.15913748741149902,
+    0.18874353170394897,
+    0.652118980884552
+   ],
+   "split": [
+    "ChIP\u2013seq experiments showed that although the chromatin-remodelling component CHD4.",
+    "The deacetylase component MBD3 are widely distributed (data not shown), marked 3D clustering of NuRD-regulated genes occurs."
+   ],
+   "part_probs": [
+    [
+     0.925730288028717,
+     0.032208941876888275,
+     0.042060770094394684
+    ],
+    [
+     0.045672331005334854,
+     0.9441558122634888,
+     0.010171954520046711
+    ]
+   ],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 151,
+   "gold": "supported",
+   "claim": "We used the NODF statistic to quantify nestedness of the sample-by-taxa matrix.",
+   "whole": "supported",
+   "probs": [
+    0.8337598443031311,
+    0.08552239090204239,
+    0.08071780949831009
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 152,
+   "gold": "supported",
+   "claim": "The expression levels of mRNA species are linked to cellular function, and therefore can be used to classify cell types.",
+   "whole": "supported",
+   "probs": [
+    0.7309141159057617,
+    0.2669883966445923,
+    0.0020974718499928713
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 153,
+   "gold": "supported",
+   "claim": "Additional pressure estimates obtained from geobarometry of deep-crystallizing pyroxenes (SHV) and amphiboles suggest that many magmatic systems extend at least to the mid-crust.",
+   "whole": "unclear",
+   "probs": [
+    0.2344067096710205,
+    0.2926577627658844,
+    0.47293558716773987
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 154,
+   "gold": "supported",
+   "claim": "Similarly, observations of unusually high concentrations of incompatible elements in the lower oceanic crust have been used as evidence of reactive flow.",
+   "whole": "supported",
+   "probs": [
+    0.6904714703559875,
+    0.23465496301651,
+    0.07487355917692184
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 155,
+   "gold": "supported",
+   "claim": "In early studies, primary alkyl electrophiles were coupled with alkylmagnesium reagents (Grignard reagents) in the presence of transition metal catalysts such as copper.",
+   "whole": "unclear",
+   "probs": [
+    0.08136122673749924,
+    0.06232958287000656,
+    0.8563092350959778
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 156,
+   "gold": "supported",
+   "claim": "A recent band structure analysis of the I41/amd space group by Borinaga et al. shows that for this structure, electrons in SMH are close to the free-electron limit, which supports the application of a Drude model.",
+   "whole": "supported",
+   "probs": [
+    0.9705038070678711,
+    0.021381214261054993,
+    0.008114896714687347
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 157,
+   "gold": "supported",
+   "claim": "In general, the reactions that are used in the formation of COFs can be classified in terms of the linkages they form. These are (i) B\u2013O (boroxine, boronate ester, borosilicate, and spiroborate); (ii) C=N (imine, hydrazone, and squaraine); (iii) C=N(aromatic) (triazine and phenazine); (iv) C=C (alkene); (v) C\u2013N (\u03b2-ketoenamine, imide, and amide); and (vi) B=N (borazine) or N=N (azodioxy).",
+   "whole": "unclear",
+   "probs": [
+    0.10675356537103653,
+    0.07467203587293625,
+    0.8185743689537048
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 158,
+   "gold": "supported",
+   "claim": "In combination with specific templates, the formation of much more elaborate interlocking molecules has been reported.",
+   "whole": "supported",
+   "probs": [
+    0.7469053268432617,
+    0.1980273276567459,
+    0.055067382752895355
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 159,
+   "gold": "supported",
+   "claim": "The challenge of making 2D and 3D covalent organic solids was addressed in the discovery and development of covalent organic frameworks (COFs), where extended structures are made by stitching organic molecules together through strong covalent bonds in a process termed reticular synthesis.",
+   "whole": "unclear",
+   "probs": [
+    0.2142052799463272,
+    0.5064247846603394,
+    0.27936989068984985
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 160,
+   "gold": "supported",
+   "claim": "H3K4 demethylases (KDM5) enable lung and melanoma cell lines to evade anti-proliferative therapies by adopting a slow-cycling persister state.",
+   "whole": "unclear",
+   "probs": [
+    0.021073689684271812,
+    0.9720112681388855,
+    0.006915050093084574
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 161,
+   "gold": "supported",
+   "claim": "Microglial enhancers are primed by relatively simple combinations of LDTFs to become sites of activity of broadly expressed signal-dependent transcription factors (SDTFs).",
+   "whole": "unclear",
+   "probs": [
+    0.02128913626074791,
+    0.9766968488693237,
+    0.00201400020159781
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 162,
+   "gold": "supported",
+   "claim": "The main challenge for harvesting hot carriers is the relatively short distance they travel before losing their excess energy to the lattice, typically on the picosecond time scale.",
+   "whole": "review",
+   "probs": [
+    0.014028668403625488,
+    0.9834958910942078,
+    0.002475418383255601
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 163,
+   "gold": "supported",
+   "claim": "Its existence could be spectroscopically demonstrated by the \u201czero-bias conductance anomalies\u201d modulated by external electrical/magnetic fields.",
+   "whole": "supported",
+   "probs": [
+    0.8825329542160034,
+    0.09917702525854111,
+    0.018290085718035698
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 164,
+   "gold": "supported",
+   "claim": "The model light curve parameters are as follows: Mej = 0.05 M\u2609, vej = 0.1c from.",
+   "whole": "unclear",
+   "probs": [
+    0.07648931443691254,
+    0.8860380053520203,
+    0.037472762167453766
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 165,
+   "gold": "supported",
+   "claim": "One possibility is that there is an intimate synergy between Cu and ZnO at the interface, where ZnO could act as a structural modifier, hydrogen reservoir, or direct promoter for bond activation.",
+   "whole": "unclear",
+   "probs": [
+    0.49237772822380066,
+    0.4878900945186615,
+    0.019732167944312096
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 168,
+   "gold": "supported",
+   "claim": "We also found that the spine density of the PFC engram cells on day 12 was significantly higher than on day 2 (Fig. 2, D and E, and fig. S7), in line with previous findings of a positive correlation between the dendritic spine density of memory engram cells and memory expression triggered by natural recall cues.",
+   "whole": "unclear",
+   "probs": [
+    0.15603141486644745,
+    0.4722262918949127,
+    0.371742308139801
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 169,
+   "gold": "supported",
+   "claim": "Although several catalysts, such as Pt, Ag, Au, Au-Pd alloys, nitrogen-doped carbon, and hierarchically porous carbon, have been explored, they were found to exhibit only modest performance in the production of hydrogen peroxide.",
+   "whole": "unclear",
+   "probs": [
+    0.042085714638233185,
+    0.07287730276584625,
+    0.8850370049476624
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 170,
+   "gold": "supported",
+   "claim": "During prolonged depolarization, slow inactivation takes place by a mechanism that is not well understood, although it is thought at least in some cases that a conformational change of the selectivity filter underlies this process in Nav and Kv channels.",
+   "whole": "unclear",
+   "probs": [
+    0.06324377655982971,
+    0.8992345929145813,
+    0.03752165287733078
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 171,
+   "gold": "supported",
+   "claim": "In PSCs, TiO2 is typically used as the mp-oxide; highly efficient PSCs (those exceeding a PCE of 20%) are fabricated with TiO2 as the ETL, although the use of other oxide materials, such as SnO2, ZnO, and Zn2SnO4, has been reported.",
+   "whole": "unclear",
+   "probs": [
+    0.30562159419059753,
+    0.21822422742843628,
+    0.4761541783809662
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 172,
+   "gold": "supported",
+   "claim": "The high availability of methane as the principal component of natural gas, as well as its surge as a potent greenhouse gas, calls for the development of efficient methods for its conversion into commodity chemicals and liquid fuels.",
+   "whole": "unclear",
+   "probs": [
+    0.16407713294029236,
+    0.12037020921707153,
+    0.7155526280403137
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 173,
+   "gold": "supported",
+   "claim": "Accordingly, at least two genes involved in cytoskeleton and cell shape are down-regulated by IDH-O-specific mutations (table S3): (i) GFAP, a marker commonly used to assess astrocytic lineage in histopathology, is positively regulated by CIC and is thus more highly expressed in IDH-A than IDH-O; and (ii) RHOC, encoding RhoC guanosine triphosphatase, a well-known regulator of cell shape and motility, is located on chromosome arm 1p and is therefore more highly expressed in IDH-A.",
+   "whole": "unclear",
+   "probs": [
+    0.08137676119804382,
+    0.21943454444408417,
+    0.6991887092590332
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 174,
+   "gold": "supported",
+   "claim": "Possible fabrication techniques include photolithographic patterning, nanostructure templating, and phase separation, but only the latter method can simultaneously introduce all desirable features in one step, is more scalable, and can be achieved at low cost.",
+   "whole": "review",
+   "probs": [
+    8.171509398380294e-05,
+    0.0015481156297028065,
+    0.9983702301979065
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 175,
+   "gold": "supported",
+   "claim": "To improve the signal-to-noise ratio, the entangled photons in the channel cannot simply be amplified because of the quantum noncloning theorem, but radically new methods to reduce the link attenuation must be developed.",
+   "whole": "review",
+   "probs": [
+    0.0028017396107316017,
+    0.013894667848944664,
+    0.9833035469055176
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 176,
+   "gold": "supported",
+   "claim": "To further confirm the large d33, we used a piezoresponse force microscopy (PFM) technique, whose submicrometer spatial resolution allows us to probe the piezoresponse within a single domain.",
+   "whole": "supported",
+   "probs": [
+    0.7586045265197754,
+    0.14441706240177155,
+    0.09697844088077545
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 177,
+   "gold": "supported",
+   "claim": "Although researchers focus on improving the spontaneous polarization (Ps) and the phase-transition temperature (Tc) of organic ferroelectrics, the piezoresponse of organic materials still do not match that of piezoceramics such as BTO.",
+   "whole": "unclear",
+   "probs": [
+    0.294812947511673,
+    0.5307140350341797,
+    0.1744730919599533
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 178,
+   "gold": "supported",
+   "claim": "On the basis of this principle, a plethora of molecular assemblies from synthetic nucleic acids have been generated such as tubes, ribbons, lattices, and other complex shapes.",
+   "whole": "unclear",
+   "probs": [
+    0.020540345460176468,
+    0.8569864630699158,
+    0.12247315794229507
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 179,
+   "gold": "supported",
+   "claim": "Multiple cross-linking mechanisms, often involving physical entanglement and chemical bonding of two types of polymer chains, have been combined to achieve hydrogels with superior toughness and high fracture energy.",
+   "whole": "unclear",
+   "probs": [
+    0.11703865975141525,
+    0.1277392953634262,
+    0.7552220821380615
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 180,
+   "gold": "supported",
+   "claim": "In contrast, synthetic polyelectrolytes offer much better control over the electrostatic properties. A common example is the poly(L-lysine) (PLL)/PAA pair.",
+   "whole": "review",
+   "probs": [
+    0.010151118971407413,
+    0.9517396092414856,
+    0.03810920938849449
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 181,
+   "gold": "supported",
+   "claim": "The Raman spectrum from the peripheral region displays one prominent peak at 250 cm\u22121 (green line in Fig. 2A2), in agreement with the A1\u2032 resonance modes of WSe2.",
+   "whole": "review",
+   "probs": [
+    0.01004572119563818,
+    0.9845897555351257,
+    0.005364489741623402
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 182,
+   "gold": "supported",
+   "claim": "A pattern of local-scale genetic differentiation is commonly observed among brooding species and is generally associated with the more localized dispersal of both sperm and larvae.",
+   "whole": "supported",
+   "probs": [
+    0.5765594840049744,
+    0.40778475999832153,
+    0.015655728057026863
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 183,
+   "gold": "supported",
+   "claim": "The spectra for the Ni substrate contained three different peaks [that is, a peak corresponding to metallic Ni (Ni0) at 852.1 eV, a peak corresponding to Ni2+ at 853.5 eV, and another intense peak corresponding to Ni3+ at 855.3 eV].",
+   "whole": "unclear",
+   "probs": [
+    0.19195814430713654,
+    0.6461768746376038,
+    0.1618649959564209
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 184,
+   "gold": "supported",
+   "claim": "For instance, tracking Earth\u2019s heat and ocean heat is one of the key topics of the so-called \u201cglobal warming hiatus\u201d research surge.",
+   "whole": "unclear",
+   "probs": [
+    0.16481325030326843,
+    0.22312766313552856,
+    0.6120591163635254
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 185,
+   "gold": "supported",
+   "claim": "We resorted to the extensive body of research on suitable kernels and descriptors for the energy prediction task.",
+   "whole": "unclear",
+   "probs": [
+    0.10281646996736526,
+    0.30065229535102844,
+    0.5965312123298645
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 186,
+   "gold": "supported",
+   "claim": "Very recently, it was shown that it is, in principle, possible to realize anomalously reflecting metasurfaces that operate perfectly, that is, without any parasitic reflections, scattering, and absorption.",
+   "whole": "supported",
+   "probs": [
+    0.9856541752815247,
+    0.013464690186083317,
+    0.000881141924764961
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 187,
+   "gold": "supported",
+   "claim": "Agricultural expansion as well as legal and illegal logging cause further desiccation of vegetation, and human-induced forest fires devastate large areas in primate range regions yearly, resulting in increased tree mortality and losses of up to one-third of canopy cover.",
+   "whole": "review",
+   "probs": [
+    0.018953189253807068,
+    0.11927642673254013,
+    0.8617703914642334
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 188,
+   "gold": "supported",
+   "claim": "Attempts have been made to reduce and mitigate Li dendrites in liquid electrolyte systems through the use of separators, electrolyte additives, and Li-hosted matrices.",
+   "whole": "unclear",
+   "probs": [
+    0.4626571536064148,
+    0.19493339955806732,
+    0.3424094021320343
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 189,
+   "gold": "supported",
+   "claim": "Attempts have been made to reduce and mitigate Li dendrites in liquid electrolyte systems through the use of separators, electrolyte additives, and Li-hosted matrices.",
+   "whole": "unclear",
+   "probs": [
+    0.18245413899421692,
+    0.4993818402290344,
+    0.3181639611721039
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 190,
+   "gold": "supported",
+   "claim": "Phanerozoic epochs (for example, Oligocene, Middle Jurassic, and Middle Devonian), the nonglacial interlude can be globally correlated. In East Greenland, East Svalbard, and South China, 0.2 to 0.3 km (uncompacted) of fine-grained terrigenous strata appear.",
+   "whole": "review",
+   "probs": [
+    0.0003786459274124354,
+    0.002101504011079669,
+    0.9975197911262512
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 191,
+   "gold": "supported",
+   "claim": "The worldwide distribution of late Precambrian glacial deposits (Fig. 4) became evident in the 1930s, but only recently has their synchroneity been demonstrated radiometrically.",
+   "whole": "unclear",
+   "probs": [
+    0.08523373305797577,
+    0.10888790339231491,
+    0.8058784008026123
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 192,
+   "gold": "supported",
+   "claim": "Cryoconite deposits should only occur at low paleolatitudes, and recent modeling of Snowball ocean circulation is directly relevant to the search for Cryogenian cryoconite deposits.",
+   "whole": "unclear",
+   "probs": [
+    0.16759845614433289,
+    0.815252959728241,
+    0.017148634418845177
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 193,
+   "gold": "supported",
+   "claim": "Recently, graphene oxide (GO) or reduced graphene oxide (rGO) has demonstrated electrochemical and electrocatalytic properties.",
+   "whole": "unclear",
+   "probs": [
+    0.4368452727794647,
+    0.5567850470542908,
+    0.0063696266151964664
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 194,
+   "gold": "supported",
+   "claim": "Once the spines are assembled, the enzyme binds substrates cooperatively and transfers the \u03b3-phosphate of ATP to Ser/Thr acceptors.",
+   "whole": "review",
+   "probs": [
+    0.0034880342427641153,
+    0.9629788398742676,
+    0.03353307023644447
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 195,
+   "gold": "supported",
+   "claim": "A critical question for sustainable development is whether the use of outdoor light will continue to grow exponentially or whether developed countries are nearing saturation in demand.",
+   "whole": "review",
+   "probs": [
+    0.016749167814850807,
+    0.03521464765071869,
+    0.9480361938476562
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 196,
+   "gold": "supported",
+   "claim": "Long-term changes in the radiometric calibration of the DNB itself are well understood and corrected.",
+   "whole": "supported",
+   "probs": [
+    0.9560114145278931,
+    0.04299616441130638,
+    0.0009923671605065465
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 197,
+   "gold": "supported",
+   "claim": "Various kinds of flexible and stretchable devices based on an ultrathin and stretchable design have been developed for monitoring individual health status and delivering the corresponding feedback therapy.",
+   "whole": "unclear",
+   "probs": [
+    0.0667206421494484,
+    0.9064912796020508,
+    0.02678803727030754
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 198,
+   "gold": "supported",
+   "claim": "To date, Pt-based NW electrocatalysts have been achieved through several approaches.",
+   "whole": "supported",
+   "probs": [
+    0.9321627616882324,
+    0.052999045699834824,
+    0.014838128350675106
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 199,
+   "gold": "supported",
+   "claim": "The resulting strain is lower than typically observed for pure PPy films but similar to other CP devices.",
+   "whole": "review",
+   "probs": [
+    0.004867380950599909,
+    0.9907541275024414,
+    0.004378435667604208
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 200,
+   "gold": "supported",
+   "claim": "Experimental measurements and dynamics simulations revealed that thermal conductivities in HOIPs and their all-inorganic counterparts range from 10\u22121 to 100 W m\u22121 K\u22121.",
+   "whole": "review",
+   "probs": [
+    0.0198679119348526,
+    0.8873134255409241,
+    0.09281860291957855
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 201,
+   "gold": "supported",
+   "claim": "Because metadata always have an uncertain relationship with ground truth, failure to find a good division that correlates with our metadata is a highly confounded outcome, arising for any of several reasons: (i) These particular metadata are irrelevant to the structure of the network, (ii) the detected communities and the metadata capture different aspects of the network\u2019s structure, (iii) the network contains no communities as in a simple random graph or a network that is sufficiently sparse that its communities are not detectable.",
+   "whole": "unclear",
+   "probs": [
+    0.056554585695266724,
+    0.20297622680664062,
+    0.7404691576957703
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 202,
+   "gold": "supported",
+   "claim": "This correspondence has been used productively by researchers to assist in the inference of community structure, to learn the relationship between metadata and network topology, and to explain dependencies between metadata and network structure.",
+   "whole": "unclear",
+   "probs": [
+    0.16212216019630432,
+    0.1061684638261795,
+    0.7317094206809998
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 203,
+   "gold": "supported",
+   "claim": "However, significant challenges to implementation exist, including the placement, micromotion, and wiring of individual nanowires to external recording/stimulation systems.",
+   "whole": "review",
+   "probs": [
+    0.00380444317124784,
+    0.134869784116745,
+    0.8613258004188538
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 204,
+   "gold": "supported",
+   "claim": "Recent work in which four electrodes are attached to a transparent sheet of a highly deformable conductive gel, one to each corner, reports the detection of touch and of stretch.",
+   "whole": "unclear",
+   "probs": [
+    0.2865806519985199,
+    0.4931079149246216,
+    0.2203114777803421
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 205,
+   "gold": "supported",
+   "claim": "At 300 K, the dielectric loss spectra exhibit two characteristic relaxation frequencies, a low-frequency component at frequencies of <104 Hz attributed to ionic relaxation and a high-frequency component (~105 to 106 Hz), which can be ascribed to an electronic conduction and trapping mechanism in MAPbI3.",
+   "whole": "review",
+   "probs": [
+    0.016421668231487274,
+    0.9727272391319275,
+    0.010851147584617138
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 206,
+   "gold": "supported",
+   "claim": "Some mid-Holocene (6 ka) model simulations do show evidence of drier conditions below ca. 10\u00b0N in response to a northward shift in the monsoon.",
+   "whole": "review",
+   "probs": [
+    0.014273833483457565,
+    0.9835330843925476,
+    0.0021931100636720657
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 207,
+   "gold": "supported",
+   "claim": "On the other hand, at high charge carrier densities, a universal Arrhenius-like temperature dependence has been observed for disordered conjugated polymers.",
+   "whole": "supported",
+   "probs": [
+    0.7045467495918274,
+    0.27966347336769104,
+    0.015789777040481567
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 208,
+   "gold": "supported",
+   "claim": "Although Herring referred to the degeneracies as \u201caccidental,\u201d recent advances in band theory have led to the understanding that they are topologically protected and realize a so-called Weyl semimetal.",
+   "whole": "review",
+   "probs": [
+    0.0013332990929484367,
+    0.004404486157000065,
+    0.9942622184753418
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 209,
+   "gold": "supported",
+   "claim": "There have been many theoretical works predicting specific new topological phenomena, including an exotic chiral anomaly whose transport response strongly depends on the direction of the electric current, an antichiral effect of the chiral Landau level, a modified anomalous Hall effect, magnetic breakdown, Klein tunneling, etc.",
+   "whole": "unclear",
+   "probs": [
+    0.08692145347595215,
+    0.04784005507826805,
+    0.8652384877204895
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 210,
+   "gold": "supported",
+   "claim": "The CRISPR-Cas (CRISPR-associated proteins) system represents a promising approach for correction of diverse genetic defects.",
+   "whole": "supported",
+   "probs": [
+    0.9486120939254761,
+    0.04260193556547165,
+    0.008786029182374477
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 211,
+   "gold": "supported",
+   "claim": "Several other methods of light stimuli\u2013responsive origami could be found in some recent reviews.",
+   "whole": "supported",
+   "probs": [
+    0.9724456667900085,
+    0.024585656821727753,
+    0.0029686917550861835
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 212,
+   "gold": "supported",
+   "claim": "In particular, changes in atmospheric circulation patterns related to changes in planetary waves may be partly responsible for the detected change in correlation in some regions.",
+   "whole": "unclear",
+   "probs": [
+    0.02002290077507496,
+    0.06135313957929611,
+    0.9186239838600159
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 213,
+   "gold": "supported",
+   "claim": "Through theoretical studies, Haruyama et al. investigated the influence of different terminations at the grain boundaries and interstitials and found that the grain boundary composition terminated by either the iodide or the ammonium ion can significantly affect the optoelectronic properties of the perovskite grains.",
+   "whole": "unclear",
+   "probs": [
+    0.05421977490186691,
+    0.261887788772583,
+    0.6838924288749695
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 214,
+   "gold": "supported",
+   "claim": "The massive Franklin LIP at ca. 717 Ma immediately preceded the most dramatic and longest global glaciation of the Neoproterozoic, the Sturtian.",
+   "whole": "unclear",
+   "probs": [
+    0.09413640201091766,
+    0.8211290836334229,
+    0.08473452180624008
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 215,
+   "gold": "supported",
+   "claim": "Among the seven strains, P. putida is the most abundant in the root microbiome, which is inconsistent with the previous findings that Pseudomonas dominated in maize rhizosphere and rhizoplane bacterial communities, where the relative abundance of Pseudomonas was up to 67%.",
+   "whole": "unclear",
+   "probs": [
+    0.031021704897284508,
+    0.9535147547721863,
+    0.015463602729141712
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 216,
+   "gold": "supported",
+   "claim": "Based on these results, which indicated that the maize seedlings select a subset of species present in bulk soil, we used host-mediated microbiota selection as an aid in obtaining a greatly simplified synthetic community that was representative of the more complex initial communities and able to colonize roots. Such approaches have been recently proposed and applied to improve plant and animal health.",
+   "whole": "unclear",
+   "probs": [
+    0.02355768531560898,
+    0.025032399222254753,
+    0.9514099359512329
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 217,
+   "gold": "supported",
+   "claim": "It is thus not surprising that research from recent years has identified complex, yet stable and predictable, microbial communities associated with specific sites on and within numerous plants and animals.",
+   "whole": "supported",
+   "probs": [
+    0.7774672508239746,
+    0.10426229983568192,
+    0.11827041208744049
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 218,
+   "gold": "supported",
+   "claim": "We allow no reduction in existing cropland area, but we assume grazing lands in forested ecoregions can be reforested, consistent with agricultural intensification and diet change scenarios.",
+   "whole": "review",
+   "probs": [
+    0.004854341968894005,
+    0.07242516428232193,
+    0.9227204918861389
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 219,
+   "gold": "supported",
+   "claim": "We limit our discussion to croplands, which cover 12% of Earth\u2019s ice-free land area, but exclude pastures.",
+   "whole": "unclear",
+   "probs": [
+    0.22372449934482574,
+    0.4584667384624481,
+    0.31780871748924255
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 220,
+   "gold": "supported",
+   "claim": "India, for example, has strictly regulated foreign direct investment into multibrand retail (the Indian equivalent to large supermarkets). Still, there is evidence of an \u201cemerging supermarket revolution in India\u201d, driven by domestic capital.",
+   "whole": "unclear",
+   "probs": [
+    0.06688841432332993,
+    0.12504003942012787,
+    0.8080715537071228
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 221,
+   "gold": "supported",
+   "claim": "It was noted that nanoporous LixSi\u2013Li2O composite was obtained in the form of a matrix under vigorous stirring, where LixSi and Li2O can serve as the Li-ion conductive components, with the extra amount of Li embedded within the nanopores.",
+   "whole": "unclear",
+   "probs": [
+    0.16640886664390564,
+    0.12111106514930725,
+    0.7124800682067871
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 222,
+   "gold": "supported",
+   "claim": "Researchers, marveling at these miracles, have devoted their work to bio-inspired structure colors materials. Structural color hydrogels are one of the most important examples and have been widely studied and used in switches, optical devices, sensing materials, and wearable electronics, etc.",
+   "whole": "unclear",
+   "probs": [
+    0.03938693553209305,
+    0.03444373607635498,
+    0.9261692762374878
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 223,
+   "gold": "supported",
+   "claim": "Elevated chloride concentrations can have adverse effects on water quality and aquatic ecosystems.",
+   "whole": "unclear",
+   "probs": [
+    0.202419251203537,
+    0.7964922785758972,
+    0.00108853611163795
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 224,
+   "gold": "supported",
+   "claim": "Although previous large-scale phosphoproteomics studies revealed that phosphorylation preferentially targets nuclear proteins, a significant portion of the EV phosphoproteomes are distinctively from membranes and organelles.",
+   "whole": "review",
+   "probs": [
+    0.0031629831064492464,
+    0.072907455265522,
+    0.9239295721054077
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 225,
+   "gold": "supported",
+   "claim": "Osteophytes were generally large and expansive on eburnated knees but were not used as a diagnostic criterion for knee OA because interobserver variation in identifying osteophytes in skeletal samples is high.",
+   "whole": "unclear",
+   "probs": [
+    0.038895733654499054,
+    0.9599051475524902,
+    0.0011990955099463463
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 226,
+   "gold": "supported",
+   "claim": "Traditional approaches that rely on an integer linear program (ILP) formulation, such as ref., also provide anytime guarantees for the multivehicle-routing problem.",
+   "whole": "unclear",
+   "probs": [
+    0.04168083518743515,
+    0.9304770827293396,
+    0.02784210629761219
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 227,
+   "gold": "supported",
+   "claim": "Finally, small amounts of dinosterol are known from a modern species of diatom, and traces of dinosteranes are also present in Archean bitumens, where dinoflagellates could not have possibly existed.",
+   "whole": "unclear",
+   "probs": [
+    0.02723459154367447,
+    0.424999475479126,
+    0.5477659106254578
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 228,
+   "gold": "supported",
+   "claim": "On the other hand, power factors have also been enhanced via different approaches such as band engineering, inducing resonant levels, the carrier filtering effect, ionized impurity scattering, and modulation doping.",
+   "whole": "unclear",
+   "probs": [
+    0.028709271922707558,
+    0.05777657777070999,
+    0.9135141968727112
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 229,
+   "gold": "supported",
+   "claim": "The resulting GKS potential is not a multiplication operator but is in practice continuous (does not change when one delocalized electron is added to or subtracted from a solid) and self-adjoint for differentiable functionals of the noninteracting density matrix. It is an integral (Fock) operator for hybrids but a differential operator for meta-GGAs, the same operator for occupied and unoccupied one-electron states.",
+   "whole": "unclear",
+   "probs": [
+    0.25146517157554626,
+    0.43914416432380676,
+    0.309390664100647
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 230,
+   "gold": "supported",
+   "claim": "This is in accord with previous work, which described decreases of Tr1-like, IL-10\u2013producing T cells.",
+   "whole": "supported",
+   "probs": [
+    0.9715592861175537,
+    0.027584992349147797,
+    0.0008556405664421618
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 231,
+   "gold": "supported",
+   "claim": "The gut flora may also affect CNS autoimmune responses by changing the metabolic environment of the gastrointestinal tract to produce metabolites such as short-chain fatty acids and aryl hydrocarbon receptor (Ahr) ligands, which are known to affect microglia and astrocytes.",
+   "whole": "unclear",
+   "probs": [
+    0.24262464046478271,
+    0.3868227005004883,
+    0.3705526292324066
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 232,
+   "gold": "supported",
+   "claim": "Indeed, limited boosting after irradiated SPZ vaccination has been demonstrated in mouse models.",
+   "whole": "unclear",
+   "probs": [
+    0.14607176184654236,
+    0.820292592048645,
+    0.033635757863521576
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 233,
+   "gold": "supported",
+   "claim": "To this end, we use scanning tunneling microscopy and spectroscopy to examine the topography of the long-wavelength moir\u00e9 patterns and their local electronic properties.",
+   "whole": "supported",
+   "probs": [
+    0.8820521831512451,
+    0.059523869305849075,
+    0.05842389911413193
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 234,
+   "gold": "supported",
+   "claim": "Many investigations have shown that properties of confined water differ drastically from those of bulk water.",
+   "whole": "supported",
+   "probs": [
+    0.8978312611579895,
+    0.09433946758508682,
+    0.007829178124666214
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 235,
+   "gold": "supported",
+   "claim": "Although there have been instances of sexual and perinatal/vertical transmission and the potential for transmission by transfusion is present, ZIKV spreads primarily through infected Aedes mosquitoes.",
+   "whole": "review",
+   "probs": [
+    0.008675356395542622,
+    0.22455134987831116,
+    0.7667732834815979
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 236,
+   "gold": "supported",
+   "claim": "The NLRP3 inflammasome activates caspase-1, which can cleave off the suppressor C-terminal domain (CTD) of GSDMD and liberate the pore-forming N-terminal domain (NTD) to enable efficient pyroptosis and the release of mature IL-1\u03b2.",
+   "whole": "unclear",
+   "probs": [
+    0.03003879263997078,
+    0.6817305088043213,
+    0.28823068737983704
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 237,
+   "gold": "supported",
+   "claim": "In addition, there are a growing number of studies that have separately implicated necroptosis or NLRP3 in driving pathology of atherosclerosis, multiple sclerosis, and ischemia\u2013reperfusion injury of the heart and brain.",
+   "whole": "review",
+   "probs": [
+    0.0032343969214707613,
+    0.005363281350582838,
+    0.9914023280143738
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 238,
+   "gold": "supported",
+   "claim": "This is surprising, given that the addition of glycans on HA can dramatically affect Ab binding.",
+   "whole": "review",
+   "probs": [
+    0.013678116723895073,
+    0.9821959137916565,
+    0.0041260262951254845
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 239,
+   "gold": "supported",
+   "claim": "Since the early days of quantum mechanics, understanding how statistical ensembles arise from the unitary time evolution of an isolated quantum system has been a fascinating question.",
+   "whole": "supported",
+   "probs": [
+    0.8783549070358276,
+    0.10733984410762787,
+    0.014305312186479568
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 240,
+   "gold": "supported",
+   "claim": "Peripheral blood in cancer patients, including those with bladder cancer, also comprises high numbers of myeloid cells, indirectly indicating that tumors may recruit BM-derived cells to support tumor growth through multiple mechanisms including local immunosuppression in tumor site.",
+   "whole": "review",
+   "probs": [
+    0.00708790821954608,
+    0.06622414290904999,
+    0.9266879558563232
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 241,
+   "gold": "supported",
+   "claim": "Recent studies have identified substrate stiffness as a significant factor in cell spreading, migration, proliferation, and differentiation using both adipose-derived and bone marrow-derived stem cells.",
+   "whole": "unclear",
+   "probs": [
+    0.2800152003765106,
+    0.11792803555727005,
+    0.6020567417144775
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 242,
+   "gold": "supported",
+   "claim": "Indeed, C2C12 myoblasts, which have been shown to have a pattern of YAP expression and nuclear localization different from that of stem cells, were found to have a much broader transition zone, with nuclear localization increasing steadily from 2 to 38 kPa (Fig. 4J).",
+   "whole": "unclear",
+   "probs": [
+    0.20840248465538025,
+    0.3216378688812256,
+    0.46995967626571655
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 243,
+   "gold": "supported",
+   "claim": "ER appositions were also found with lysosomes and multivesicular bodies, as expected.",
+   "whole": "review",
+   "probs": [
+    0.0058533442206680775,
+    0.47393321990966797,
+    0.5202134251594543
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 244,
+   "gold": "supported",
+   "claim": "Similar to previous reports, 2 h after pMCAO there was no difference in neurological score between wild-type and NSEMT1-GFP mice (line 1).",
+   "whole": "review",
+   "probs": [
+    0.0005250405520200729,
+    0.004957865457981825,
+    0.9945170283317566
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 245,
+   "gold": "supported",
+   "claim": "However, recent identification of GPCRs on intracellular membranes including endosomal, endoplasmic reticulum, nuclear, and mitochondrial membranes point to previously unrecognized cellular functions for intracellular GPCR signaling systems.",
+   "whole": "review",
+   "probs": [
+    0.0034436010755598545,
+    0.01889246143400669,
+    0.9776639342308044
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 246,
+   "gold": "supported",
+   "claim": "BBBD and changes in TJP expression represent one aspect of the effect of pFUS+MB that is associated with triggering the SIR, starting with increases in TNF\u03b1 and other cytokines.",
+   "whole": "review",
+   "probs": [
+    0.0005334348534233868,
+    0.009326966479420662,
+    0.9901395440101624
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "review",
+   "upgrade": "review"
+  },
+  {
+   "row": 247,
+   "gold": "supported",
+   "claim": "The impact of film microstructure on charge carrier transport, photoluminescence, device performance parameters (for example, Jsc, Voc, fill factor) and tolerance to moisture has been reported recently.",
+   "whole": "unclear",
+   "probs": [
+    0.22301045060157776,
+    0.09216117113828659,
+    0.6848284006118774
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 248,
+   "gold": "supported",
+   "claim": "Mutations in the dystrophin (DMD) gene result in loss of expression of both dystrophin and the dystrophin-glyocoprotein complex, causing muscle membrane fragility, cycles of necrosis and regeneration and progressive muscle wasting.",
+   "whole": "supported",
+   "probs": [
+    0.6965946555137634,
+    0.17865069210529327,
+    0.12475461512804031
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 249,
+   "gold": "supported",
+   "claim": "Aggregation of nanodiamond particles cannot be fully avoided in the electrolyte and nanodiamond clusters with a size of ~530 nm were measured by dynamic light scattering (Fig. 1e). This size of nanodiamond clusters was largely reduced compared to the pristine commercial nanodiamond.",
+   "whole": "unclear",
+   "probs": [
+    0.48421674966812134,
+    0.33803674578666687,
+    0.1777465045452118
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "unclear",
+   "upgrade": "unclear"
+  },
+  {
+   "row": 250,
+   "gold": "supported",
+   "claim": "Single-cell genome analysis is expected to have clinical utility in cancer treatment.",
+   "whole": "supported",
+   "probs": [
+    0.9871879816055298,
+    0.012427454814314842,
+    0.00038464312092401087
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  },
+  {
+   "row": 251,
+   "gold": "supported",
+   "claim": "The geometric phase, also called Berry phase, is produced from the rotation of the resonant elements in metasurface with a circularly-polarized incidence.",
+   "whole": "supported",
+   "probs": [
+    0.91466224193573,
+    0.08365920931100845,
+    0.0016784640029072762
+   ],
+   "split": [],
+   "part_probs": [],
+   "atomic": "supported",
+   "upgrade": "supported"
+  }
+ ]
+}
