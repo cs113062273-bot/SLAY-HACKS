@@ -26,6 +26,9 @@ Read this first in any new session. Details are in research/competition_and_land
   - running paper-preflight as a same-data comparator (the auto-mode classifier blocked it without approval);
   - the name collision with veracite.ch and the VeraCite CLI;
   - a human efficiency study (needs participants).
+- Freeze `6b9e7b2` pushed; Pages deployed and the live landing was checked headless. Detached worktree `.runs/blind8` (data and app/node_modules junctions to this workspace, original data as `data-snapshot`, PROTOCOL staged to clear the CRLF stat mismatch). A hidden Git Bash process runs `.runs/blind8/run-blind8-chain.sh`: `pick-blind4.py` (BLIND_SET=8, writes `data/blind8/selection.log`), then `run-blind4-when-ready.py` (writes `run.log`/`run.err`; waits for the 08:00 Taipei OpenAlex reset with ≥0.09 USD free and zero prepaid, then runs `blind-test.ts` once). Never rerun if `results.json` or `run.lock` exist; find the processes by command line.
+- Blind8 selection finished at 17:15 Taipei: 14 papers picked, 319 skipped (`selectionComplete: true`, freeze `6b9e7b2`). The waiter is idle until the 08:00 reset.
+- After the blind8 run: adjudicate with the tier hidden (`review-blind3.py flags|fields`, `merge-blind3-reviews.py`, `summarize-blind3.py` with BLIND_SET=8), then add the tier precision and recall. Only after that, run the one-shot HALLMARK v1.2.3 test (`bench-hallmark.ts --data ../data/hallmark-v1.2.3`), so it cannot spend the audit's OpenAlex allowance.
 
 ## December 12 seventh audit review and live-smoke fixes
 

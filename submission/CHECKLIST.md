@@ -39,9 +39,16 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 |---|---|
 | Innovation & Creativity (30) / Innovation & Originality (25) | Field-level cross-verification + claim support with evidence in one free in-browser tool; comparison in `COMPARISON.md` |
 | Technical Execution & Complexity (30) / Technical Implementation (25) | Layout-aware PDF parsing, scholarly index integrations with failure handling, a fine-tuned 4-bit DeBERTa running in WebAssembly, public benchmarks and seven frozen PDF audits |
-| Design & UX (20) / UX & Presentation (15) | Two audit scopes, streamed results, three-panel review workspace with manuscript and published record side by side, approved bibliography changes, keyboard navigation |
+| Design & UX (20) / UX & Presentation (15) | Landing shows a real confirmed error with its correction; flags graded Confirmed / Possible / Not located with the evidence sentence; two audit scopes, streamed results, three-panel review workspace with manuscript and published record side by side, approved bibliography changes, keyboard navigation |
 | Presentation & Impact (20) / Real-World Impact (20) | Fabricated-citation statistics from *The Lancet* and NeurIPS 2025; deployable static site, no account |
-| AI Integration & Responsible Use (15) | Calibrated labels (no verdict where the model is unreliable), evidence shown for every claim, private by design, limitations disclosed |
+| AI Integration & Responsible Use (15) | Calibrated labels (no verdict where the model is unreliable), evidence shown for every claim, compound claims scored part by part, your own PDF of the cited paper checked locally, private by design, limitations disclosed |
+
+## Owner decisions still open (December 12)
+
+- [x] Run paper-preflight 1.0.0 on the same data (HALLMARK v1.2.3, Zenodo 104, the eighth-audit papers) for a same-scorer comparison, at zero cost with no email or keys set. Approved December 12; scheduled after the eighth audit so it cannot spend that run's OpenAlex allowance.
+- [ ] Name: "Veracite" collides with veracite.ch and the VeraCite CLI. Keep or rename before submission.
+- [ ] Human efficiency study (time to first actionable error, with and without the tool) needs participants; protocol can be drafted on request.
+- [ ] Demo video recording: owner says not yet (December 12); the core still has open work.
 
 ## Current acceptance gates (November 22)
 
