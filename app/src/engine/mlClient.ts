@@ -48,9 +48,31 @@ export function loadModels(progress?: (loaded: number, total: number) => void, d
   return ready;
 }
 
-export const embed = (texts: string[], query = false) => call<number[][]>({ type: 'embed', texts, query });
-export const verifyPairs = (pairs: { claim: string; evidence: string }[]) => call<number[][]>({ type: 'verify', pairs });
+/**
+ * Inference results for identical inputs are reused within this tab: a retry, a re-audit of the same paper, or the
+ * same part checked twice costs no model time. Memory only, never storage: inputs can hold the reader's own PDF text,
+ * which is not cached. A failed call is forgotten so that it can be retried.
+ */
+const memo = new Map<string, Promise<unknown>>();
+const MEMO_MAX = 4000;
+function cached<T>(msg: Record<string, unknown>): Promise<T> {
+  const key = JSON.stringify(msg);
+  const hit = memo.get(key);
+  if (hit) {
+    memo.delete(key);
+    memo.set(key, hit);
+    return hit as Promise<T>;
+  }
+  const p = call<T>(msg);
+  memo.set(key, p);
+  p.catch(() => memo.delete(key));
+  if (memo.size > MEMO_MAX) memo.delete(memo.keys().next().value!);
+  return p;
+}
+
+export const embed = (texts: string[], query = false) => cached<number[][]>({ type: 'embed', texts, query });
+export const verifyPairs = (pairs: { claim: string; evidence: string }[]) => cached<number[][]>({ type: 'verify', pairs });
 
 export type RankedPassage = { text: string; position: number };
 export const verifyPassages = (claim: string, passages: RankedPassage[]) =>
-  call<{ probs?: number[]; count: number }>({ type: 'verifyPassages', claim, passages });
+  cached<{ probs?: number[]; count: number }>({ type: 'verifyPassages', claim, passages });
