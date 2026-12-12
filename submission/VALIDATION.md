@@ -1,5 +1,19 @@
 # Production acceptance evidence
 
+## Attached source PDF, claim scope and identity (December 12, local build)
+
+`app/scripts/claim-scope-e2e.ts` drives the NeurIPS sample in headless Chrome against the local preview, with every request outside the page, arXiv PDFs, blob: and data: answered locally.
+
+| Check | Result |
+|---|---|
+| Claim scope | "… [1], while … [2]": citation [1] is checked only on the clause it covers (Supported, basis whole sentence part) |
+| Wrong source PDF (BERT for arXiv 2406.02543) | Blocked with an identity warning; nothing attached until the user overrides |
+| Right source PDF | Identity confirmed (title, first author, year); claims rechecked on it, labelled "your PDF" |
+| Privacy of the attached PDF | 0 outgoing requests after the two uploads (7,639 words read locally); 0 non-GET requests; 0 matches for five 7-word windows of its text |
+| Page errors | none |
+
+This is a bounded observation of one session, not a proof. The attached PDF is read by pdf.js in the page, shown through a blob: URL and never cached in IndexedDB. Exports drop blob: URLs.
+
 ## December 12 candidate acceptance
 
 The production build of `054ec1d` passed locally. Fresh headless Chrome used public citations and manuscripts through the ordinary file, paste and arXiv entry points. The app made no requests for recorded index responses in these checks.
