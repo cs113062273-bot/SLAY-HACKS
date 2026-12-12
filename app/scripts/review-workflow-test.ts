@@ -5,7 +5,7 @@ import { parseBibtex } from '../src/core/bibtex';
 import { compareClaimEffects } from '../src/core/claimAlignment';
 import { mainClauseOppositeEffect, oppositeEffect } from '../src/core/claimProbe';
 import type { Http } from '../src/core/http';
-import { europePmcFullText } from '../src/core/sources';
+import { europePmcFullText, fromCrossref } from '../src/core/sources';
 import { assessClaim } from '../src/engine/claimConfig';
 import { planClaimChecks } from '../src/engine/claimPlan';
 import { docFromBibtex, docFromText } from '../src/engine/inputs';
@@ -104,4 +104,8 @@ assert.equal(mainClauseOppositeEffect('Compared with Lower Dose (LD), Drug A sig
 const articleXml = '<article><body><p>During follow-up, response was 36.3&#x000a0;% and the range was 5&#8211;8 weeks <xref>1</xref>.</p></body></article>';
 const sourceHttp = { get: async () => articleXml } as unknown as Http;
 assert.deepEqual(await europePmcFullText(sourceHttp, 'PMC123'), ['During follow-up, response was 36.3 % and the range was 5–8 weeks .']);
+const optionalMetadata = fromCrossref({ DOI: '10.1234/record', title: ['Citations &amp; evidence'], abstract: null, 'container-title': [null] });
+assert.equal(optionalMetadata.title, 'Citations & evidence');
+assert.equal(optionalMetadata.venue, undefined);
+assert.equal(optionalMetadata.abstract, undefined);
 console.log('Review workflow fixtures passed');

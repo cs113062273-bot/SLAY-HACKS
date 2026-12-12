@@ -18,8 +18,9 @@ function splitFullName(name: string): Person {
   return { family: toks.slice(i).join(' '), given: toks.slice(0, i).join(' ') };
 }
 
-function stripTags(s?: string): string | undefined {
-  return s === undefined ? undefined : decodeEntities(s.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+function stripTags(s?: string | null): string | undefined {
+  const text = s?.replace(/<[^>]+>/g, ' ');
+  return text === undefined ? undefined : decodeEntities(text).replace(/\s+/g, ' ').trim();
 }
 
 const TEX_SYMBOL: Record<string, string> = { rightarrow: '→', to: '→', leftarrow: '←', pm: '±', mp: '∓', times: '×', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', Delta: 'Δ', epsilon: 'ε', eta: 'η', theta: 'θ', kappa: 'κ', lambda: 'λ', Lambda: 'Λ', mu: 'μ', nu: 'ν', xi: 'ξ', Xi: 'Ξ', pi: 'π', rho: 'ρ', sigma: 'σ', Sigma: 'Σ', tau: 'τ', phi: 'φ', Phi: 'Φ', chi: 'χ', psi: 'ψ', omega: 'ω', Omega: 'Ω', ell: 'ℓ', infty: '∞', prime: '′' };
