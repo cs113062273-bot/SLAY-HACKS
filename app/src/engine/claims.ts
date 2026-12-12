@@ -10,7 +10,7 @@ import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
 import type { RefResult } from '../core/types';
 import { cache, type ClaimCheck, type Getter, type Setter } from './session';
-import { assessClaim, CLAIM_CONFIG } from './claimConfig';
+import { assessClaim, CLAIM_CONFIG, combineParts, labelFromProbs } from './claimConfig';
 import { planClaimChecks, type SelectedClaim } from './claimPlan';
 
 interface Source {
@@ -173,6 +173,25 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
     }
   }
 
+  /** hybrid retrieval: BM25 prefilter, then dense re-scoring of the candidates, fused by reciprocal rank */
+  async function retrieve(text: string, src: Source) {
+    const bmAll = bm25(text, src.sentences);
+    const cand = bmAll.map((s, j) => [s, j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.prefilter).map(([, j]) => j);
+    let fused = cand.map((j) => bmAll[j]);
+    if (modelOk) {
+      try {
+        src.vecs ??= new Map();
+        const missing = cand.filter((j) => !src.vecs!.has(j));
+        if (missing.length) (await ml.embed(missing.map((j) => src.sentences[j]))).forEach((v, k) => src.vecs!.set(missing[k], v));
+        const [q] = await ml.embed([text], true);
+        fused = rrf([cand.map((j) => bmAll[j]), cand.map((j) => cosine(src.vecs!.get(j)!, q))]);
+      } catch {
+        /* BM25 only */
+      }
+    }
+    return cand.map((j, k) => [fused[k], j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.topK);
+  }
+
   async function processOne(i: number, src: Source | null) {
     const t = tasks[i];
     const claim = doc.citances[t.citanceId].claim;
@@ -185,22 +204,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       return;
     }
     update(i, { status: 'running', sourceKind: src.kind, sourceUrl: src.url });
-    // hybrid retrieval: BM25 prefilter, then dense re-scoring of the candidates, fused by reciprocal rank
-    const bmAll = bm25(claim, src.sentences);
-    const cand = bmAll.map((s, j) => [s, j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.prefilter).map(([, j]) => j);
-    let fused = cand.map((j) => bmAll[j]);
-    if (modelOk) {
-      try {
-        src.vecs ??= new Map();
-        const missing = cand.filter((j) => !src.vecs!.has(j));
-        if (missing.length) (await ml.embed(missing.map((j) => src.sentences[j]))).forEach((v, k) => src.vecs!.set(missing[k], v));
-        const [q] = await ml.embed([claim], true);
-        fused = rrf([cand.map((j) => bmAll[j]), cand.map((j) => cosine(src.vecs!.get(j)!, q))]);
-      } catch {
-        /* BM25 only */
-      }
-    }
-    const order = cand.map((j, k) => [fused[k], j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.topK);
+    const order = await retrieve(claim, src);
     const evidence = order.map(([s, j]) => ({ text: src.sentences[j], score: s, page: src.pages?.[j] }));
     if (!modelOk) {
       update(i, { status: 'done', evidence, note: 'Verifier model unavailable; showing retrieved evidence only' });
@@ -224,17 +228,30 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
           effectProbe = { opposite, support: check.probs[0] };
         }
       }
-      // each assertion of a compound sentence, scored on the same passages; displayed for the reader only
+      // atomic check: each assertion of a compound sentence is retrieved and verified on its own passages; a part
+      // that is not supported lowers a supported sentence (never the reverse), see combineParts
       let parts: ClaimCheck['parts'];
+      let atomic: ReturnType<typeof combineParts> | undefined;
       const split = claimParts(claim);
       if (split.length && my === current()) {
-        const scored = await Promise.all(split.map((text) => ml.verifyPassages(text, ranked.slice(0, count)).catch(() => undefined)));
-        if (scored.every((x) => x?.probs && x.count === count)) parts = split.map((text, k) => ({ text, support: scored[k]!.probs![0] }));
+        const scored = await Promise.all(split.map(async (text) => {
+          const own = await retrieve(text, src);
+          const r = await ml.verifyPassages(text, own.map(([, j]) => ({ text: src.sentences[j], position: j }))).catch(() => undefined);
+          return r?.probs ? { text, probs: r.probs, evidence: own.slice(0, r.count).map(([s, j]) => ({ text: src.sentences[j], score: s, page: src.pages?.[j] })) } : undefined;
+        }));
+        if (scored.every(Boolean)) {
+          const ok = scored as { text: string; probs: number[]; evidence: ClaimCheck['evidence'] }[];
+          parts = ok.map((x) => ({ text: x.text, support: x.probs[0], label: labelFromProbs(x.probs, citedWorks), evidence: x.evidence.slice(0, 2) }));
+          atomic = combineParts(label, ok, citedWorks);
+        }
       }
+      const lowered = !effectProbe && atomic && atomic.label !== label ? atomic : undefined;
       update(i, {
         status: 'done', evidence: used, probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, modelLabel,
-        label: effectProbe ? 'unclear' : label, effectProbe, parts,
+        label: effectProbe ? 'unclear' : lowered ? lowered.label : label, effectProbe, parts,
+        wholeLabel: lowered ? label : undefined,
         note: effectProbe ? 'The verifier scored the opposite effect higher on these same passages.'
+          : lowered ? `The sentence as a whole scores as supported, but one of its parts is not supported by the cited text: “${parts![lowered.weakest!].text}”`
           : bound ? 'The retrieved passages need review at the study or measurement level.' : undefined,
         unrelated: !bound && label === 'review' && p[2] > p[1],
       });

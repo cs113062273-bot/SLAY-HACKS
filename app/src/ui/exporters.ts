@@ -54,7 +54,7 @@ export function markdownReport(s: State): string {
         const location = e.page && c.sourceUrl ? ` ([source page ${e.page}](<${c.sourceUrl}#page=${e.page}>))` : '';
         lines.push(`  - “${e.text}”${location}`);
       }
-      if (c.parts) lines.push(`  - Parts: ${c.parts.map((x) => `“${x.text}” ${Math.round(x.support * 100)}%`).join('; ')}`);
+      if (c.parts) lines.push(`  - Parts: ${c.parts.map((x) => `“${x.text}” ${x.label ? SUPPORT[x.label].label.toLowerCase() + ', ' : ''}${Math.round(x.support * 100)}%`).join('; ')}`);
     }
   }
   return lines.join('\n');
@@ -91,7 +91,8 @@ export function jsonReport(s: State): string {
           alignment: c.status === 'done' && c.evidence.length ? compareClaimEffects(ci.claim, c.evidence) : undefined,
           modelLabel: c.modelLabel,
           effectProbe: c.effectProbe,
-          parts: c.parts,
+          parts: c.parts?.map((x) => ({ text: x.text, support: x.support, label: x.label, evidence: x.evidence?.map((e) => e.text) })),
+          wholeLabel: c.wholeLabel,
         };
       }),
     },

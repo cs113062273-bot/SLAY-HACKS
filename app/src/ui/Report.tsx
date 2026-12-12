@@ -744,17 +744,30 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
         <section className="claim-parts" aria-label="Parts of this claim">
           <div className="section-h">
             <h3>Parts of this claim</h3>
-            <small>Each part scored on the same passages</small>
+            <small>Each part checked against its own closest passages</small>
           </div>
           <ul>
-            {c.parts.map((part, k) => (
-              <li key={k} className={part.support >= 0.5 ? 'part-supported' : 'part-open'}>
-                <span className="cite">{part.text}</span>
-                <span className="part-score num">{Math.round(part.support * 100)}%</span>
-              </li>
-            ))}
+            {c.parts.map((part, k) => {
+              const pl = part.label ?? (part.support >= 0.5 ? 'supported' : 'unclear');
+              return (
+                <li key={k} className={pl === 'supported' ? 'part-supported' : 'part-open'}>
+                  <div className="part-head">
+                    <span className="cite">{part.text}</span>
+                    <span className={`chip s-${pl}`}>{SUPPORT[pl].label}</span>
+                    <span className="part-score num" title="Verifier support for this part">{Math.round(part.support * 100)}%</span>
+                  </div>
+                  {part.evidence?.[0] && (
+                    <p className="part-ev">
+                      <span className="cite">{markShared(part.evidence[0].text, part.text)}</span>
+                      {part.evidence[0].page && sourceUrl && <a href={`${sourceUrl}#page=${part.evidence[0].page}`} target="_blank" rel="noreferrer">Page {part.evidence[0].page} ↗</a>}
+                    </p>
+                  )}
+                </li>
+              );
+            })}
           </ul>
-          {c.parts.some((part) => part.support < 0.5) && c.parts.some((part) => part.support >= 0.5) && <p className="parts-note">The passages support part of this sentence. Check the parts below 50% in the source.</p>}
+          {c.wholeLabel && <p className="parts-note">As a whole the sentence scored {SUPPORT[c.wholeLabel].label.toLowerCase()}; the label above follows its weakest part.</p>}
+          {!c.wholeLabel && c.parts.some((part) => part.support < 0.5) && c.parts.some((part) => part.support >= 0.5) && <p className="parts-note">The cited text supports only some parts of this sentence. Check the open parts in the source.</p>}
         </section>
       )}
       {c.evidence.length > 0 && (

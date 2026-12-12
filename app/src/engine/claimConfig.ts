@@ -31,3 +31,17 @@ export function assessClaim(probs: number[], count: number, claim: string, passa
   const bound = modelLabel === 'supported' && count === 1 ? boundReview(compareClaimEffects(claim, passages)) : undefined;
   return { modelLabel, bound, label: bound ?? modelLabel };
 }
+
+/**
+ * Atomic check of a compound sentence: each part is retrieved and verified on its own. Downgrade only: a sentence
+ * the verifier supports as a whole is not supported when one of its parts is not (P(accurate) below the supported
+ * threshold on that part's own passages); it needs review when that part meets the review threshold itself.
+ * A sentence never gains support from its parts (pre-registered in data/claim_v2/ATOMIC_PROTOCOL.md).
+ */
+export function combineParts(label: SupportLabel, parts: { probs: number[] }[], nRefs = 1): { label: SupportLabel; weakest?: number } {
+  if (label !== 'supported' || parts.length < 2) return { label };
+  const partLabels = parts.map((x) => labelFromProbs(x.probs, nRefs));
+  const weak = parts.map((x, k) => ({ k, acc: x.probs[0], l: partLabels[k] })).filter((x) => x.l !== 'supported').sort((a, b) => a.acc - b.acc);
+  if (!weak.length) return { label };
+  return { label: weak.some((x) => x.l === 'review') ? 'review' : 'unclear', weakest: weak[0].k };
+}

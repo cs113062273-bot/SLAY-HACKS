@@ -547,7 +547,11 @@ a:hover {
 .own-source p { margin: 0; flex: 1; }
 .own-source .btn { flex: none; }
 .claim-parts ul { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 6px; }
-.claim-parts li { display: flex; gap: 12px; align-items: baseline; padding: 8px 12px; border-radius: 8px; background: var(--wash); border-left: 3px solid var(--rule-2); }
+.claim-parts li { display: grid; gap: 6px; padding: 8px 12px; border-radius: 8px; background: var(--wash); border-left: 3px solid var(--rule-2); }
+.claim-parts .part-head { display: flex; gap: 12px; align-items: baseline; }
+.claim-parts .part-head .chip { flex: none; }
+.claim-parts .part-ev { margin: 0; display: flex; gap: 12px; align-items: baseline; font-size: var(--t-sm); color: var(--ink-2); }
+.claim-parts .part-ev .cite { flex: 1; }
 .claim-parts li.part-supported { border-left-color: var(--ok); }
 .claim-parts li.part-open { border-left-color: var(--warn); }
 .claim-parts .cite { flex: 1; }

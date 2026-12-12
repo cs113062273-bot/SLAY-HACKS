@@ -1191,7 +1191,9 @@ export function alertEvidence(p: ParsedRef, verdict: Verdict, checks: FieldCheck
     const otherRecordsAgree = sameWork.every((x) => x.authors.omitted > 0 || x.rec.authors.length >= r.authors.length);
     // the left-out names must be people written in the reference's script, not an organisation or a transliteration
     const omittedPeople = au.missing.length > 0 && au.missing.every((x) => /^\p{Script=Latin}[\p{Script=Latin}\p{M}'’ -]+$/u.test(x.family) && !isGroupName(x) && !/["“”«»]/.test(x.family));
-    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
+    // (a thesis has one author: a second name in its record is usually the supervisor or a committee member)
+    const thesis = p.kind === 'thesis' || /dissertation|thesis/i.test(r.type ?? '') || /\b(?:thesis|dissertation|ph\.?\s?d|doctoral)\b/i.test(raw) || (p.authors.length === 1 && /\buniversity\b|\bcollege\b/i.test(p.venue ?? raw) && !p.volume);
+    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !thesis && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
       supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the registered record, which lists ${r.authors.length} authors; the reference names ${au.cited.length} without “et al.”` });
   }
   // a named co-author replaced by another person: same number of authors, the rest in place

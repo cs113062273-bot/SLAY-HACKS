@@ -22,8 +22,10 @@ export interface ClaimCheck {
   label?: SupportLabel;
   modelLabel?: SupportLabel;
   effectProbe?: { opposite: string; support: number };
-  /** the separate assertions of a compound sentence, each scored on the same passages (shown, not used for the label) */
-  parts?: { text: string; support: number }[];
+  /** the separate assertions of a compound sentence, each retrieved and verified on its own passages */
+  parts?: { text: string; support: number; label?: SupportLabel; evidence?: Evidence[] }[];
+  /** the label before the parts were checked, when a part lowered it */
+  wholeLabel?: SupportLabel;
   probs?: Record<string, number>;
   evidence: Evidence[];
   sourceKind?: 'abstract' | 'full text' | 'your PDF';

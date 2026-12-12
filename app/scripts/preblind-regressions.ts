@@ -145,4 +145,8 @@ assert.deepEqual(claimParts('Exercise reduced systolic blood pressure by 5 mmHg,
 assert.deepEqual(claimParts('Transformers outperform recurrent networks on translation; they also train faster on modern hardware.').length, 2);
 assert.deepEqual(claimParts('The effect of exercise on blood pressure and the effect of diet on weight in older adults.'), []);
 assert.deepEqual(claimParts('Prior work studied this and it failed.'), []);
-console.log(JSON.stringify({ passed: true, claimPartAssertions: 4, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
+assert.deepEqual(claimParts('In mice, the drug reduces tumor growth and improves survival over ten weeks.'), ['In mice, the drug reduces tumor growth.', 'In mice, the drug improves survival over ten weeks.']);
+assert.deepEqual(claimParts('Secukinumab, ixekizumab and brodalumab, as inhibitors of IL-17 and its receptor, have been shown to be effective in psoriasis.'), []);
+assert.deepEqual(claimParts('Aspirin reduces headaches and seizures in children with migraine.'), []);
+assert.deepEqual(claimParts('Instances of diabetes have increased and it is expected that there will be over 472 million people with diabetes by 2030.'), []);
+console.log(JSON.stringify({ passed: true, claimPartAssertions: 8, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
