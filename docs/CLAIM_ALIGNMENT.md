@@ -62,6 +62,20 @@ A citing sentence that makes two assertions is split into clauses (`app/src/core
 - Attribution comes before verification (December 12, after the review of `919d0fb`). In a sentence citing several works, the verifier sees only the part(s) the citation covers, located by the marker's exact offset (`Citance.offset`), not the whole sentence. A part that ties between markers is checked and marked as possibly shared. Each part now gets its own quantitative and effect-direction checks. A part that fails is shown as unchecked and is never counted as support. A sentence too long for the verifier is labelled from its parts. A sentence citing several works under one marker also gets a joint check on their pooled passages. These changes came after the pre-registered evaluation above and have not been measured on independent data yet; attribution accuracy is part of the next independent evaluation.
 - [SciFact rows](../data/claim_v2/atomic-parts-controlled.json) · [HealthVer rows](../data/claim_v2/atomic-parts-healthver.json) · [Natural rows](../data/claim_v2/atomic-parts-natural.json)
 
+## Evidence retrieval variants (December 12)
+
+Does the verifier miss support because retrieval picks the wrong passages? Five passage strategies were compared on Citation-Integrity dev (316 claims, 255 with gold evidence sentences in the cited full text). All five used the shipped verifier, its thresholds and the 512-token input budget. The decision rule was committed before the full run: a variant replaces the browser method only if Supported recall on ACCURATE claims rises by at least 5 points, Supported precision falls by no more than 2 points, and Needs review on ACCURATE claims does not rise. [Protocol](../data/claim_v2/RETRIEVAL_PROTOCOL.md) · [Dev output](../data/claim_v2/retrieval-variants-dev.json)
+
+| Variant | Gold sentence in verifier input | Supported precision | Supported recall (ACCURATE) | Needs review on ACCURATE |
+|---|---:|---:|---:|---:|
+| **browser** (BM25 top 40 → e5 → RRF, top 5 sentences) | 59.6% | 75.4% | **72.3%** | 0.5% |
+| no prefilter (fusion over every sentence) | 59.2% | 75.8% | 70.7% | 0.5% |
+| top 10 sentences (control) | 72.6% | 78.7% | 69.6% | 2.1% |
+| each sentence with its neighbours | 66.7% | 78.4% | 55.0% | 2.1% |
+| 3-sentence windows | 57.7% | 77.5% | 59.7% | 2.6% |
+
+No variant qualified, so the browser method stays and the test split was not used. Reading more text does put the gold sentence in front of the verifier more often (59.6% → 72.6%), but Supported recall falls and Needs review on accurate claims rises. The 512-token verifier handles longer, mixed passages worse, so a larger K is not an improvement. The BM25 prefilter keeps the gold sentence in its top 40 for 83.5% of claims, and removing the prefilter does not help. The remaining gap is in the verifier's reading of the retrieved text more than in retrieval. Python BM25 and PyTorch e5 stand in for the browser's implementations, so absolute numbers can differ slightly from the app's.
+
 ## Citation-Integrity external baselines
 
 The [published label mapping](https://academic.oup.com/bioinformatics/article/40/7/btae420/7699794) assigns ETIQUETTE to Not accurate and IRRELEVANT to NEI. The dev loader recovered 37 ETIQUETTE records previously counted as NEI. The resulting dev set has 191 Accurate, 101 Not accurate and 24 NEI. The historical shipped weights were trained under the old mapping. This comparison assesses ranking from existing support probabilities and uses the same cached top-five passages for each model, with each model's own tokenization. BibWarden used this set for development. The CI test split was excluded from this work.

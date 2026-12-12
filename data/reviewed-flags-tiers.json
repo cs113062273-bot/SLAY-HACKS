@@ -80,11 +80,10 @@
  {
   "key": "physics.plasm-ph_2611.24523.pdf#2",
   "judgement": "false",
-  "verdict": "not_found",
-  "tier": "not_located",
-  "basis": "No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
   "issues": [
-   "OpenAlex did not respond; re-run later to confirm",
+   "OpenAlex did not respond; retry to finish this check",
    "No matching work in Crossref, Semantic Scholar, Europe PMC"
   ],
   "misses": 2
@@ -167,12 +166,9 @@
  {
   "key": "astro-ph.HE_2611.26547.pdf#2",
   "judgement": "false",
-  "verdict": "metadata_error",
-  "tier": "possible",
-  "basis": "The title differs from the closest record; it may be another version or a different work.",
-  "issues": [
-   "Title differs from the published title (cited “triplet”)"
-  ],
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
   "misses": 0
  },
  {
@@ -298,12 +294,9 @@
  {
   "key": "astro-ph.HE_2611.26547.pdf#139",
   "judgement": "false",
-  "verdict": "metadata_error",
-  "tier": "possible",
-  "basis": "The title differs from the closest record; it may be another version or a different work.",
-  "issues": [
-   "Title differs from the published title (cited “2”, published “numerical”, published “ii”)"
-  ],
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
   "misses": 0
  },
  {
@@ -359,9 +352,8 @@
   "judgement": "false",
   "verdict": "id_mismatch",
   "tier": "possible",
-  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
+  "basis": "The identifier may have been broken across lines or belong to another version; open it to compare.",
   "issues": [
-   "Author list does not match the published work: chadron not among its authors",
    "doi:10.5281/zenodo.19446771 points to a different work: “HFLAV results for b-lifetimes and oscillations parameters”"
   ],
   "misses": 0
@@ -764,7 +756,7 @@
   "tier": "possible",
   "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
   "issues": [
-   "Author list does not match the published work: Brehmer, Behrends, Haan, Cohen, Centre not among its authors",
+   "Author list does not match the published work: Brehmer, Behrends, Haan, Cohen not among its authors",
    "Year 2025 does not match the published record (2021)"
   ],
   "misses": 0
@@ -945,11 +937,10 @@
  {
   "key": "math.DS_2611.26566.pdf#1",
   "judgement": "false",
-  "verdict": "not_found",
-  "tier": "not_located",
-  "basis": "No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.",
+  "verdict": "unchecked",
+  "tier": "now unchecked",
   "issues": [
-   "OpenAlex did not respond; re-run later to confirm",
+   "OpenAlex did not respond; retry to finish this check",
    "No matching work in Crossref, Semantic Scholar, DataCite, Europe PMC",
    "Nearest record: “Roughness of Geodesic Flows on Compact Riemannian Manifolds of Negative Curvature” (77% title similarity)"
   ],
@@ -1015,12 +1006,9 @@
  {
   "key": "physics.med-ph_2611.18301.pdf#50",
   "judgement": "false",
-  "verdict": "metadata_error",
-  "tier": "possible",
-  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
-  "issues": [
-   "Author list does not match the published work: dL not among its authors"
-  ],
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
   "misses": 1
  },
  {
@@ -2356,12 +2344,9 @@
  {
   "key": "plos_10_1371_journal_pone_0363660.pdf#11",
   "judgement": "false",
-  "verdict": "metadata_error",
-  "tier": "possible",
-  "basis": "The author difference may come from how the list was read from the PDF or from the index record; compare with the source.",
-  "issues": [
-   "Author list does not match the published work: JJ not among its authors"
-  ],
+  "verdict": "verified_minor",
+  "tier": "no longer flagged",
+  "issues": [],
   "misses": 1
  },
  {
