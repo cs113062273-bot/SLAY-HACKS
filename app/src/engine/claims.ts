@@ -10,7 +10,7 @@ import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
 import type { RefResult } from '../core/types';
 import { cache, type ClaimCheck, type ClaimPart, type Evidence, type Getter, type Setter } from './session';
-import { assessClaim, CLAIM_CONFIG, combineParts, labelFromParts, labelFromProbs } from './claimConfig';
+import { assessClaim, CLAIM_CONFIG, combineParts, jointFromParts, labelFromParts, type PartOnSource } from './claimConfig';
 import { planClaimChecks, type SelectedClaim } from './claimPlan';
 
 interface Source {
@@ -322,7 +322,11 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
 
   /**
    * Joint evidence: a sentence that cites several works with one marker ("[3, 4]") may be supported by them together
-   * even when no single source supports it. Pool the closest passages of each source and verify the claim on them.
+   * even when no single source supports it, as when each work backs one of its assertions. Passages of different
+   * studies are never combined into one verifier input: that can stitch together support that no study gives (one
+   * finding in mice, another in patients). Instead the sentence is split into its assertions and each one is verified
+   * against each cited work alone. It counts as supported together only when every part is supported by some single
+   * work, and different works cover different parts. A sentence with one assertion gets no joint result.
    */
   async function jointChecks() {
     const byCitance = new Map<number, number[]>();
@@ -333,18 +337,20 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       const done = idx.filter((i) => get().claims[i + existing.length]?.status === 'done' && resolved.get(tasks[i].refIndex));
       const labels = done.map((i) => get().claims[i + existing.length].label);
       if (done.length < 2 || labels.includes('supported') || labels.includes('mention')) continue;
+      const split = claimParts(cit.claim);
+      if (split.length < 2) continue;
       try {
-        // the best passage of every source first, then each source's second best (scores differ in scale by source)
-        const pooled: { text: string; position: number; rank: number; ev: Evidence & { ref: number } }[] = [];
-        for (const [k, i] of done.entries()) {
-          const src = resolved.get(tasks[i].refIndex)!;
-          const order = (await retrieve(cit.claim, src)).slice(0, 2);
-          order.forEach(([sc, j], rank) => pooled.push({ text: src.sentences[j], position: k * 1e6 + j, rank, ev: { text: src.sentences[j], score: sc, page: src.pages?.[j], ref: tasks[i].refIndex } }));
+        const perPart = [];
+        for (const text of split) {
+          const results: PartOnSource<Evidence & { ref: number }>[] = [];
+          for (const i of done) {
+            const ref = tasks[i].refIndex;
+            const r = await verifyText(text, resolved.get(ref)!, 1);
+            if (r.probs && r.label) results.push({ ref, label: r.label, support: r.probs[0], evidence: r.used?.[0] && { ...r.used[0], ref } });
+          }
+          perPart.push({ text, results });
         }
-        const ranked = pooled.sort((a, b) => a.rank - b.rank);
-        const { probs, count } = await ml.verifyPassages(cit.claim, ranked);
-        if (!probs) continue;
-        const joint = { label: labelFromProbs(probs, 1), support: probs[0], refs: done.map((i) => tasks[i].refIndex), evidence: ranked.slice(0, count).map((x) => x.ev) };
+        const joint = { refs: done.map((i) => tasks[i].refIndex), ...jointFromParts(perPart) };
         for (const i of done) update(i, { joint });
       } catch (e) {
         console.warn('Joint check failed:', e);

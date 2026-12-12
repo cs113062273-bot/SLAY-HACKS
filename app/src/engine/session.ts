@@ -36,6 +36,8 @@ export interface SourceIdentity {
   status: 'confirmed' | 'likely' | 'unconfirmed';
   /** what matched on the PDF's first pages */
   matched: string[];
+  /** why the file is taken for another work (it shows an identifier the audit found pointing elsewhere) */
+  conflict?: string;
 }
 
 export interface ClaimCheck {
@@ -54,8 +56,9 @@ export interface ClaimCheck {
   scope?: { text: string; attribution: 'part' | 'parts' | 'shared' };
   /** what the final label rests on: the sentence (or scope) as a whole, its parts, or the opposite-effect probe */
   basis?: 'whole' | 'parts' | 'effect';
-  /** a sentence citing several works for one claim, verified on their passages together */
-  joint?: { label: SupportLabel; support: number; refs: number[]; evidence: (Evidence & { ref: number })[] };
+  /** a sentence citing several works with one marker: each of its parts verified against each work alone; `ref` is
+   * the work that supports the part, if any */
+  joint?: { label: SupportLabel; refs: number[]; parts: { text: string; support: number; ref?: number; evidence?: Evidence & { ref: number } }[] };
   /** for 'your PDF': does the file look like the cited work (DOI, title, first author, year on its first pages)? */
   sourceIdentity?: SourceIdentity['status'];
   probs?: Record<string, number>;
@@ -355,6 +358,23 @@ export async function runClaimAudit(selected?: { refIndex: number; citanceId?: n
   await mod.runClaimChecks(ctx.my, () => runId, getState, set, ctx.http, selected);
 }
 
+/** After the verifier failed to load: drop the claims checked without it and run them again with a fresh model worker. */
+export async function retryClaimModel() {
+  const s = getState();
+  if (s.claimPhase !== 'unavailable') return;
+  const failed = s.claims.filter((c) => c.note?.startsWith('Verifier model unavailable'));
+  set({ claims: s.claims.filter((c) => !failed.includes(c)), claimPhase: 'done' });
+  if (s.claimSelection === 'batch') return runClaimAudit();
+  const seen = new Set<string>();
+  for (const c of failed) {
+    const key = `${c.refIndex}:${c.citanceId}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    await runClaimAudit({ refIndex: c.refIndex, citanceId: c.citanceId });
+    if (getState().claimPhase === 'unavailable') return;
+  }
+}
+
 /** Thrown when a source PDF does not look like the cited work; the reader may approve it explicitly. */
 export class SourceIdentityError extends Error {
   constructor(public identity: SourceIdentity) {
@@ -363,7 +383,10 @@ export class SourceIdentityError extends Error {
 }
 
 function releaseUserSources(sources: Record<number, UserSource>) {
-  for (const u of Object.values(sources)) if (u.url?.startsWith('blob:')) URL.revokeObjectURL(u.url);
+  const list = Object.values(sources);
+  for (const u of list) if (u.url?.startsWith('blob:')) URL.revokeObjectURL(u.url);
+  // results computed on a reader's PDF go with it (the memo holds digests and numbers, but nothing should outlive the file)
+  if (list.length) void import('./mlClient').then((ml) => ml.clearInferenceMemo()).catch(() => undefined);
 }
 
 /**

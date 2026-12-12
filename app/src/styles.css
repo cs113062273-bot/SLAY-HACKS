@@ -176,6 +176,12 @@ a:hover {
   opacity: 0.5;
   cursor: default;
 }
+.btn.small {
+  height: 28px;
+  padding: 0 10px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
 
 /* ---------- verdict chips ---------- */
 .chip {
@@ -1188,6 +1194,8 @@ a:hover {
 .part-flags { margin: 4px 0 0; font-size: var(--t-xs, 12px); color: var(--warn); }
 .claim-joint { margin: 18px 0; }
 .claim-joint .ev small { margin-left: 8px; color: var(--ink-3); white-space: nowrap; }
+.claim-joint .ev .joint-ev { display: block; margin-top: 4px; color: var(--ink-2); font-size: 0.92em; }
+.claim-joint > p { max-width: 72ch; }
 .own-source { flex-wrap: wrap; }
 .own-actions { display: flex; gap: 8px; margin-top: 8px; }
 .own-source > .own-actions { margin-top: 0; }

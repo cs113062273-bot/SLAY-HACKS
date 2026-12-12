@@ -9,6 +9,7 @@ import type { WorkRecord } from '../src/core/types';
 import { claimParts, partsForMarker } from '../src/core/claimParts';
 import { buildDoc, normalizeClaim, type Line } from '../src/core/doc';
 import { sourceIdentity } from '../src/core/sourceIdentity';
+import { jointFromParts } from '../src/engine/claimConfig';
 import type { RefResult } from '../src/core/types';
 
 // Reference algorithm from 497cb22, before the exact-span fast path.
@@ -174,9 +175,39 @@ assert.deepEqual(claimParts('Instances of diabetes have increased and it is expe
 }
 {
   const ref = { parsed: parseReference('Yasin Abbasi Yadkori, Ilja Kuzborskij, András György, and Csaba Szepesvári. To believe or not to believe your llm. arXiv:2406.02543, 2024.') } as RefResult;
-  assert.equal(sourceIdentity('arXiv:2406.02543v3 [cs.LG] 17 Jul 2024 Some other heading', ref).status, 'confirmed');
+  // a printed identifier no index has checked makes the file likely, not confirmed
+  assert.equal(sourceIdentity('arXiv:2406.02543v3 [cs.LG] 17 Jul 2024 Some other heading', ref).status, 'likely');
+  const verified = { ...ref, verdict: 'verified', checks: [{ field: 'title', status: 'match' }], match: { title: 'To believe or not to believe your LLM', arxivId: '2406.02543', authors: [{ family: 'Abbasi Yadkori' }] } } as unknown as RefResult;
+  assert.equal(sourceIdentity('arXiv:2406.02543v3 [cs.LG] 17 Jul 2024 Some other heading', verified).status, 'confirmed');
   assert.equal(sourceIdentity('To Believe or Not to Believe Your LLM Yasin Abbasi Yadkori, Ilja Kuzborskij Google DeepMind', ref).status, 'confirmed');
   assert.equal(sourceIdentity('Attention Is All You Need Ashish Vaswani Google Brain', ref).status, 'unconfirmed');
+}
+{
+  // the printed DOI resolves to a different work: a PDF showing it is that other work, never the cited one
+  const parsed = parseReference('Gaitsgory, D. A "strange" functional equation for Eisenstein series and miraculous duality on the moduli stack of bundles. Ann. Sci. ENS 50.5 (2017). doi: 10.24033/asens.2641');
+  assert.ok(parsed.dois.includes('10.24033/asens.2641'));
+  const intended = { title: 'A "strange" functional equation for Eisenstein series and miraculous duality on the moduli stack of bundles', doi: '10.24033/asens.2341', authors: [{ family: 'Gaitsgory' }], year: 2017 };
+  const titleMatched = { parsed, verdict: 'id_mismatch', checks: [{ field: 'title', status: 'match' }, { field: 'identifier', status: 'mismatch' }], match: intended } as unknown as RefResult;
+  const other = 'Annales scientifiques de l ENS doi:10.24033/asens.2641 Algebraization techniques and rigid-analytic Artin-Grothendieck vanishing';
+  const wrong = sourceIdentity(other, titleMatched);
+  assert.equal(wrong.status, 'unconfirmed');
+  assert.match(wrong.conflict ?? '', /asens\.2641/);
+  assert.equal(sourceIdentity('doi:10.24033/asens.2341 A strange functional equation for Eisenstein series D. Gaitsgory', titleMatched).status, 'confirmed');
+  // the record found through the wrong DOI (title does not match) is not the cited work either
+  const resolvedOnly = { parsed, verdict: 'id_mismatch', checks: [{ field: 'title', status: 'mismatch' }], match: { title: 'Algebraization techniques and rigid-analytic Artin-Grothendieck vanishing', doi: '10.24033/asens.2641', authors: [{ family: 'Other' }] } } as unknown as RefResult;
+  assert.equal(sourceIdentity(other, resolvedOnly).status, 'unconfirmed');
+}
+{
+  // joint support is part-wise: each part needs one work that supports it alone, and the parts need different works
+  const r = (ref: number, label: 'supported' | 'unclear' | 'review', support: number) => ({ ref, label, support });
+  const complementary = jointFromParts([{ text: 'A reduces X.', results: [r(3, 'supported', 0.9), r(4, 'unclear', 0.3)] }, { text: 'B raises Y.', results: [r(3, 'unclear', 0.2), r(4, 'supported', 0.8)] }]);
+  assert.equal(complementary.label, 'supported');
+  assert.deepEqual(complementary.parts.map((x) => x.ref), [3, 4]);
+  // one part that no single work supports keeps the sentence unclear, whatever the pooled text might say
+  assert.equal(jointFromParts([{ text: 'A reduces X in mice.', results: [r(3, 'supported', 0.9)] }, { text: 'A reduces X in patients.', results: [r(3, 'unclear', 0.4), r(4, 'unclear', 0.45)] }]).label, 'unclear');
+  // every part supported by the same work is that work's finding, not joint support
+  assert.equal(jointFromParts([{ text: 'A.', results: [r(3, 'supported', 0.9), r(4, 'unclear', 0.1)] }, { text: 'B.', results: [r(3, 'supported', 0.8), r(4, 'unclear', 0.1)] }]).label, 'unclear');
+  assert.equal(jointFromParts([{ text: 'A.', results: [r(3, 'supported', 0.9)] }]).label, 'unclear');
 }
 {
   // superscript citations (AIP/ACS/Nature style): read only when the body has no other citations and they form a sequence
@@ -192,4 +223,4 @@ assert.deepEqual(claimParts('Instances of diabetes have increased and it is expe
   assert.ok(!d.citances.some((c) => /r²|r2/.test(c.marker)));
   assert.equal(d.citances.length, 5);
 }
-console.log(JSON.stringify({ passed: true, claimPartAssertions: 15, sourceIdentityAssertions: 3, superscriptCitationAssertions: 4, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
+console.log(JSON.stringify({ passed: true, claimPartAssertions: 15, sourceIdentityAssertions: 8, jointSupportAssertions: 5, superscriptCitationAssertions: 4, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));

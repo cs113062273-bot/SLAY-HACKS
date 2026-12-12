@@ -5,7 +5,7 @@ import { compareClaimEffects, type ClaimFrame } from '../core/claimAlignment';
 import { hasClaimSource } from '../engine/claimConfig';
 import { MAX_TASKS, planClaimChecks } from '../engine/claimPlan';
 import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verify';
-import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, removeSourcePdf, reset, retryUnchecked, runClaimAudit, SourceIdentityError, useSession, type ClaimCheck, type SourceIdentity } from '../engine/session';
+import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, removeSourcePdf, reset, retryClaimModel, retryUnchecked, runClaimAudit, SourceIdentityError, useSession, type ClaimCheck, type SourceIdentity } from '../engine/session';
 import { Brand } from './Brand';
 import { Tabs } from './Tabs';
 import { bibliographyCorrection, correctedBibtex, download, jsonReport, markdownReport } from './exporters';
@@ -339,9 +339,9 @@ function Ledger({ filter, setFilter, openClaims }: { filter: Filter; setFilter: 
             {claimPhase === 'running' && <p>Checked {claims.filter((c) => c.status === 'done' || c.status === 'no_source').length} of {claims.length} claims…</p>}
             {claimPhase === 'unavailable' &&
               (claims.length ? (
-                <p>The verifier model could not load (offline, or blocked by this browser). Retrieved evidence is still shown for each claim.</p>
+                <p>The verifier model could not load (offline, or blocked by this browser). Retrieved evidence is still shown for each claim. <button className="btn small" onClick={() => void retryClaimModel()}>Try again</button></p>
               ) : (
-                <p>Claim checks could not start (the connection dropped, or this browser blocked them). The reference results are complete.</p>
+                <p>Claim checks could not start (the connection dropped, or this browser blocked them). The reference results are complete. <button className="btn small" onClick={() => void retryClaimModel()}>Try again</button></p>
               ))}
           </>
         )}
@@ -435,7 +435,9 @@ function OwnSource({ i, onToast }: { i: number; onToast: (m: string) => void }) 
     <div className="own-source">
       {doubt ? (
         <div className="callout warn" role="alert">
-          <b>{doubt.file.name} does not look like the cited work.</b> Its first pages show no matching DOI or arXiv ID, and not enough of the title and first author{doubt.identity.matched.length ? ` (found: ${doubt.identity.matched.join(', ')})` : ''}.
+          <b>{doubt.file.name} does not look like the cited work.</b> {doubt.identity.conflict
+            ? <>Its first page {doubt.identity.conflict}: the citation's identifier is wrong, so this file is probably that other work.</>
+            : <>Its first pages show no confirmed DOI or arXiv ID, and not enough of the title and first author{doubt.identity.matched.length ? ` (found: ${doubt.identity.matched.join(', ')})` : ''}.</>}
           Claims checked against the wrong paper are meaningless.
           <div className="own-actions">
             <button className="btn" onClick={() => pick(doubt.file, true)}>Use it anyway, marked unconfirmed</button>
@@ -815,12 +817,18 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
         <section className="claim-joint" aria-label="Joint support">
           <div className="section-h">
             <h3>Cited works together</h3>
-            <small>{c.joint.refs.map(refLabel).join(' + ')} verified on their passages combined</small>
+            <small>each part checked against {c.joint.refs.map(refLabel).join(' and ')} separately</small>
           </div>
-          <p><span className={`chip s-${c.joint.label}`}>{SUPPORT[c.joint.label].label}</span> <span className="num">{Math.round(c.joint.support * 100)}%</span>
-            {c.joint.label === 'supported' ? ' No single source supports this sentence, but the cited works do together.' : ' The cited works do not support this sentence together either.'}</p>
+          <p><span className={`chip s-${c.joint.label}`}>{SUPPORT[c.joint.label].label}</span>
+            {c.joint.label === 'supported' ? ' No single work supports the whole sentence, but each part is supported by one of the cited works.' : ' Part by part, the cited works do not cover this sentence either.'}
+            {' '}Passages from different works are never read as one text, so findings from different studies are not merged.</p>
           <ol className="ev">
-            {c.joint.evidence.map((e, k) => <li key={k}><span className="cite">{markShared(e.text, ci.claim)}</span><small>{refLabel(e.ref)}{e.page ? ` · page ${e.page}` : ''}</small></li>)}
+            {c.joint.parts.map((x, k) => (
+              <li key={k}><span className="cite">{x.text}</span>
+                <small>{x.ref !== undefined ? `supported by ${refLabel(x.ref)}` : 'no single cited work supports this part'} · <span className="num">{Math.round(x.support * 100)}%</span>{x.evidence?.page ? ` · page ${x.evidence.page}` : ''}</small>
+                {x.evidence && x.ref !== undefined && <span className="cite joint-ev">“{x.evidence.text}”</span>}
+              </li>
+            ))}
           </ol>
         </section>
       )}

@@ -58,3 +58,20 @@ A confirmed arm still needs a browser implementation that reproduces its splits 
 Recovery by connector (heuristic / dependency / propositionizer): "; " 75 / 88 / 88%; ", and" 3 / 88 / 100%; " and" 7 / 17 / 93%; ", while" 59 / 56 / 94%; ", whereas" 77 / 70 / 100%.
 
 The dependency splitter is chosen. The propositionizer recovers nearly every compound and cuts false Supported to 1, but it also splits 29% of single claims (it decomposes relative clauses into separate propositions) and loses more supported compounds, so it fails the over-splitting condition. Raw rows: [decomposition-scifact.json](decomposition-scifact.json). HealthVer dev is run once with `--splitters heuristic,dependency`.
+
+## HealthVer dev confirmation (run once)
+
+600 compounds (300 not supported, 300 supported), 300 single claims. Whole-sentence checking: 55 false Supported, 101 retained.
+
+| Arm | Part recovery | Single claims split | False Supported | Supported retained |
+|---|---:|---:|---:|---:|
+| heuristic | 12.2% | 0.0% | 52 | 100 |
+| dependency | 34.0% (+21.8) | 6.1% | 45 | 83 (−5.7 points) |
+
+The dependency splitter is **not confirmed**: it fails the retention condition (−5.7 points against a limit of 2). The heuristic stays. Rows: [decomposition-healthver.json](decomposition-healthver.json).
+
+HealthVer dev was also used to choose the atomic-checking rule, so this is a cross-dataset check of the splitters, not an untouched test of the whole claim pipeline.
+
+## Known gap in this protocol (external review, December 13)
+
+Part recovery is measured by content-word overlap with a stop list that drops "not", "may" and "can". A part that loses a negation, a modal, a number or a population ("X does not reduce mortality" → "X reduces mortality") can still count as recovered. The follow-up study ([DECOMPOSITION_V2_PROTOCOL.md](DECOMPOSITION_V2_PROTOCOL.md)) adds semantic-fidelity checks and author-written compounds; the numbers above are recovery only.

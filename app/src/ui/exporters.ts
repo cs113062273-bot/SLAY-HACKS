@@ -64,7 +64,10 @@ export function markdownReport(s: State): string {
         lines.push(`  - Part: “${x.text}”: ${state}${x.bound ? '; numbers differ from the passages' : ''}${x.opposite !== undefined ? `; opposite effect ${Math.round(x.opposite * 100)}%` : ''}`);
         for (const e of x.evidence ?? []) lines.push(`    - “${e.text}”${at(e.page)}`);
       }
-      if (c.joint) lines.push(`  - Cited works together (refs ${c.joint.refs.map((r) => r + 1).join(', ')}): ${SUPPORT[c.joint.label].label.toLowerCase()} ${Math.round(c.joint.support * 100)}%`);
+      if (c.joint) {
+        lines.push(`  - Cited works together (refs ${c.joint.refs.map((r) => r + 1).join(', ')}), each part against each work alone: ${SUPPORT[c.joint.label].label.toLowerCase()}`);
+        for (const x of c.joint.parts) lines.push(`    - “${x.text}”: ${x.ref !== undefined ? `supported by ref ${x.ref + 1}` : 'no single work supports it'} (${Math.round(x.support * 100)}%)`);
+      }
     }
   }
   const unchecked = s.doc ? planClaimChecks(s.doc.citances, s.results, undefined, s.claims).remaining : 0;
@@ -110,7 +113,10 @@ export function jsonReport(s: State): string {
             evidence: x.evidence?.map((e) => ({ text: e.text, page: e.page ?? null })),
           })),
           wholeLabel: c.wholeLabel,
-          joint: c.joint && { ...c.joint, refs: c.joint.refs.map((r) => r + 1), evidence: c.joint.evidence.map((e) => ({ text: e.text, page: e.page ?? null, reference: e.ref + 1 })) },
+          joint: c.joint && {
+            label: c.joint.label, method: 'each part verified against each cited work alone', refs: c.joint.refs.map((r) => r + 1),
+            parts: c.joint.parts.map((x) => ({ text: x.text, support: x.support, supportedBy: x.ref !== undefined ? x.ref + 1 : null, evidence: x.evidence ? { text: x.evidence.text, page: x.evidence.page ?? null } : null })),
+          },
         };
       }),
     },

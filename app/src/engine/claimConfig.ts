@@ -56,3 +56,21 @@ export function labelFromParts(labels: SupportLabel[], total: number): SupportLa
   if (labels.includes('review')) return 'review';
   return labels.length === total && labels.length > 1 && labels.every((l) => l === 'supported') ? 'supported' : 'unclear';
 }
+
+/** One part of a multi-work sentence, verified against one cited work alone. */
+export interface PartOnSource<E> { ref: number; label: SupportLabel; support: number; evidence?: E }
+
+/**
+ * Joint support from part-wise checks: for each part, the work that supports it (preferring a Supported label, then
+ * the highest support). The sentence is supported together only when every part is supported by some single work and
+ * different works cover different parts; otherwise it stays unclear. Passages are never pooled across works.
+ */
+export function jointFromParts<E>(parts: { text: string; results: PartOnSource<E>[] }[]) {
+  const best = parts.map(({ text, results }) => {
+    const top = [...results].sort((a, b) => Number(b.label === 'supported') - Number(a.label === 'supported') || b.support - a.support)[0];
+    return { text, support: top?.support ?? 0, ref: top?.label === 'supported' ? top.ref : undefined, evidence: top?.label === 'supported' ? top.evidence : undefined };
+  });
+  const covering = new Set(best.map((x) => x.ref));
+  const label: SupportLabel = best.length >= 2 && best.every((x) => x.ref !== undefined) && covering.size >= 2 ? 'supported' : 'unclear';
+  return { label, parts: best };
+}
