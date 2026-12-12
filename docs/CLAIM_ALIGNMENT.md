@@ -59,6 +59,7 @@ A citing sentence that makes two assertions is split into clauses (`app/src/core
 - The downgrade-only rule failed its retention limit on SciFact. The combined rule was then pre-specified and passed both outcomes on HealthVer, which the shipped model never saw.
 - On 242 author-written citing sentences only 4 split, and no label changed. Most real citing sentences are single assertions, or compounds the splitter declines to cut.
 - Retrieval in the harness is BM25. The browser adds dense retrieval.
+- When one sentence carries several citations ("A does X [1], while B does Y [2]"), each part is checked only against the reference whose marker covers it. A visual check of the NeurIPS sample found the earlier code checking both parts against [2] and raising the label to Supported on a passage about a different method. Now a part that belongs to another marker is skipped, and with only one part left the whole-sentence label stands. This can only reduce label changes, so the results above still hold (`partsForMarker` in `claimParts.ts`, 4 regression assertions).
 - [SciFact rows](../data/claim_v2/atomic-parts-controlled.json) · [HealthVer rows](../data/claim_v2/atomic-parts-healthver.json) · [Natural rows](../data/claim_v2/atomic-parts-natural.json)
 
 ## Citation-Integrity external baselines

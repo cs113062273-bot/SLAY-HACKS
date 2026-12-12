@@ -4,7 +4,7 @@
  */
 import { bm25, rrf } from '../core/bm25';
 import { ambiguousEffect, mainClauseOppositeEffect } from '../core/claimProbe';
-import { claimParts } from '../core/claimParts';
+import { claimParts, partsForMarker } from '../core/claimParts';
 import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
@@ -232,8 +232,11 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       // is not supported lowers a supported sentence, and parts that are all supported raise it (see combineParts)
       let parts: ClaimCheck['parts'];
       let atomic: ReturnType<typeof combineParts> | undefined;
-      const split = claimParts(claim);
-      if (split.length && my === current()) {
+      // in a sentence with several citations, only the parts this citation covers are checked against its source
+      const cit = doc.citances[t.citanceId];
+      const others = doc.citances.filter((c) => c.sentenceIndex === cit.sentenceIndex && c.marker !== cit.marker).map((c) => c.marker);
+      const split = partsForMarker(claimParts(claim), cit.sentence, cit.marker, others);
+      if (split.length > 1 && my === current()) {
         const scored = await Promise.all(split.map(async (text) => {
           const own = await retrieve(text, src);
           const r = await ml.verifyPassages(text, own.map(([, j]) => ({ text: src.sentences[j], position: j }))).catch(() => undefined);

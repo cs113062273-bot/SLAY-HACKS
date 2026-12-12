@@ -6,7 +6,7 @@ import { parseReference } from '../src/core/parse';
 import type { Http } from '../src/core/http';
 import { venueGeneralCheck, verifyReference, type VerifyContext } from '../src/core/verify';
 import type { WorkRecord } from '../src/core/types';
-import { claimParts } from '../src/core/claimParts';
+import { claimParts, partsForMarker } from '../src/core/claimParts';
 
 // Reference algorithm from 497cb22, before the exact-span fast path.
 function frozenFuzzy(needle: string, haystack: string) {
@@ -149,4 +149,16 @@ assert.deepEqual(claimParts('In mice, the drug reduces tumor growth and improves
 assert.deepEqual(claimParts('Secukinumab, ixekizumab and brodalumab, as inhibitors of IL-17 and its receptor, have been shown to be effective in psoriasis.'), []);
 assert.deepEqual(claimParts('Aspirin reduces headaches and seizures in children with migraine.'), []);
 assert.deepEqual(claimParts('Instances of diabetes have increased and it is expected that there will be over 472 million people with diabetes by 2030.'), []);
-console.log(JSON.stringify({ passed: true, claimPartAssertions: 8, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
+{
+  const s = 'For example, semantic entropy has been proposed to quantify aleatoric uncertainty by clustering generated outputs into semantic equivalence classes [1], while mutual information computed via iterative prompting has been used to lower-bound certain forms of epistemic uncertainty [2].';
+  const parts = claimParts(s.replace(/ \[\d\]/g, ''));
+  assert.equal(parts.length, 2);
+  assert.deepEqual(partsForMarker(parts, s, '[2]', ['[1]']), [parts[1]]);
+  assert.deepEqual(partsForMarker(parts, s, '[1]', ['[2]']), [parts[0]]);
+  assert.deepEqual(partsForMarker(parts, s, '[1]', []), parts);
+  const n = 'Smith et al. (2020) showed that exercise lowers blood pressure, while Jones (2021) found that diet reduces weight.';
+  const np = claimParts(n.replace(/ \(\d{4}\)/g, ''));
+  assert.equal(np.length, 2);
+  assert.deepEqual(partsForMarker(np, n, 'Jones (2021)', ['Smith et al. (2020)']), [np[1]]);
+}
+console.log(JSON.stringify({ passed: true, claimPartAssertions: 12, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
