@@ -115,6 +115,7 @@ const HOST_SOURCE: Record<string, SourceName> = {
   'api.datacite.org': 'datacite',
   'www.ebi.ac.uk': 'europepmc',
   'inspirehep.net': 'inspire',
+  'proceedings.mlr.press': 'pmlr',
   'api.github.com': 'github',
   'huggingface.co': 'huggingface',
 };

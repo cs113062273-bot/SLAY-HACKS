@@ -1,0 +1,72 @@
+{
+  "astro-ph.SR_2612.17111.pdf": {
+    "mainEntries": 90,
+    "separateSourceIdentities": 90,
+    "note": "Physical pp.16–19. First Abbo and last Zurbuchen; appendix begins on p.20. All 90 extracted entries match main_final.bbl in order."
+  },
+  "astro-ph.IM_2612.16208.pdf": {
+    "mainEntries": 101,
+    "separateSourceIdentities": 101,
+    "note": "Physical pp.65–74; numbered bibliography [1]–[101]. Every extracted row has exactly its own printed number and corresponding main.bbl entry."
+  },
+  "astro-ph.GA_2612.17300.pdf": {
+    "mainEntries": 74,
+    "separateSourceIdentities": 74,
+    "note": "Physical pp.14–17. The first parsed row combines Abdurro’uf and Astropy Collaboration from opposite columns on p.14; only one row is credited. Starting with Bacon, the remaining rows map separately to the source bibliography."
+  },
+  "cs.CE_2612.16807.pdf": {
+    "mainEntries": 31,
+    "separateSourceIdentities": 31,
+    "note": "The numbered main bibliography begins p.20 and continues through p.23. All 31 rows separately identify the original bibliography entries."
+  },
+  "cs.CG_2612.14988.pdf": {
+    "mainEntries": 21,
+    "separateSourceIdentities": 21,
+    "note": "Physical pp.29–30 contain the numbered main bibliography. The first 21 entries align separately and in order. Printed [22], Watson (1981), is missing; appendix starts on p.31."
+  },
+  "cs.LG_2612.17319.pdf": {
+    "mainEntries": 38,
+    "separateSourceIdentities": 38,
+    "note": "Physical pp.13–15 host 38 alphabetically ordered main bibliography entries, each corresponding to a separate source row. The appendix follows the last entry on p.15."
+  },
+  "math.AG_2612.17021.pdf": {
+    "mainEntries": 74,
+    "separateSourceIdentities": 74,
+    "note": "Physical pp.117–121 print 77 alphabetic entries, [AHR20] to [Zho24]. The 74 extracted rows map separately and in order. Three stub entries without a date or venue are missing: [Gai] What Acts on Geometric Eisenstein Series, [Lur] Derived Algebraic Geometry IX and [Ras] An Arithmetic Application of Geometric Langlands."
+  },
+  "math.GT_2612.14207.pdf": {
+    "mainEntries": 17,
+    "separateSourceIdentities": 17,
+    "note": "Physical pp.21–22 print 17 alphabetic entries, [AS87] to [Uek26c]. All 17 extracted rows map separately and in order to the source bibliography."
+  },
+  "cond-mat.quant-gas_2612.16534.pdf": {
+    "mainEntries": 71,
+    "separateSourceIdentities": 71,
+    "note": "Physical pp.5–7 print numbered entries [1]–[75]. The 71 cited works map separately and in order. Printed notes [30] (supplement pointer), [51], [53] and [54] cite no work and were not extracted; they remain in the denominator."
+  },
+  "physics.data-an_2612.12617.pdf": {
+    "mainEntries": 10,
+    "separateSourceIdentities": 10,
+    "note": "Physical p.24 prints entries 1)–10). All ten extracted rows map separately and in order."
+  },
+  "physics.comp-ph_2612.17116.pdf": {
+    "mainEntries": 58,
+    "separateSourceIdentities": 58,
+    "note": "Physical pp.14–15 print 58 superscript-numbered entries, Samec to Jacqmin. All 58 extracted rows map separately and in order."
+  },
+  "cond-mat.mtrl-sci_2612.16970.pdf": {
+    "mainEntries": 50,
+    "separateSourceIdentities": 50,
+    "note": "Physical pp.9–10 print entries [1]–[51]. Fifty extracted rows map separately and in order. [11] Rao and Bradlyn, Hall viscosity in quantum systems with discrete symmetry, has no separate row."
+  },
+  "plos_10_1371_journal_pone_0363660.pdf": {
+    "mainEntries": 58,
+    "separateSourceIdentities": 58,
+    "note": "Physical pp.18–21 print numbered references 1–58. All 58 extracted rows map separately and in order to the JATS reference list."
+  },
+  "plos_10_1371_journal_pone_0364468.pdf": {
+    "mainEntries": 24,
+    "separateSourceIdentities": 24,
+    "note": "Physical pp.10–11 print numbered references 1–24. All 24 extracted rows map separately and in order to the JATS reference list."
+  }
+}

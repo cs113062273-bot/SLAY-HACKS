@@ -27,7 +27,7 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 
 ## Before pressing Submit
 
-1. Run `VERACITE_URL=https://cs113062273-bot.github.io/SLAY-HACKS/ npx tsx scripts/live-e2e.ts` (cross-origin isolation, site asset errors, samples, all five inputs, exports and claim support). `deploy-check.ts` is the shorter sample-only alternative. A private-window check on a second physical machine is still the owner's final check.
+1. Run `VERACITE_URL=https://cs113062273-bot.github.io/SLAY-HACKS/ npx tsx scripts/live-e2e.ts` (cross-origin isolation, site asset errors, all five inputs, exports and claim support). A private-window check on a second physical machine is still the owner's final check.
 2. Run `VERACITE_URL=https://cs113062273-bot.github.io/SLAY-HACKS/ npx tsx scripts/privacy-audit.ts ../data/inputs/test.docx` against the live site: no non-GET requests and no body-text windows observed in requests. Reference metadata is expected to leave the device. These environment-variable examples use Bash; PowerShell uses `$env:VERACITE_URL='https://cs113062273-bot.github.io/SLAY-HACKS/'` first.
 3. Check that the Devpost text, README and landing page show the same numbers.
 4. Make the repository public (or confirm judges can access it).
@@ -38,8 +38,8 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 | Criterion (weight) | Where the evidence is |
 |---|---|
 | Innovation & Creativity (30) / Innovation & Originality (25) | Field-level cross-verification + claim support with evidence in one free in-browser tool; comparison in `COMPARISON.md` |
-| Technical Execution & Complexity (30) / Technical Implementation (25) | Layout-aware PDF parsing, 7 index integrations with failure handling, a fine-tuned 4-bit DeBERTa running in WebAssembly, three public benchmarks |
-| Design & UX (20) / UX & Presentation (15) | Quick vs full mode, results stream in, per-field diff, one-click corrected BibTeX, keyboard navigation, dark mode |
+| Technical Execution & Complexity (30) / Technical Implementation (25) | Layout-aware PDF parsing, scholarly index integrations with failure handling, a fine-tuned 4-bit DeBERTa running in WebAssembly, public benchmarks and seven frozen PDF audits |
+| Design & UX (20) / UX & Presentation (15) | Two audit scopes, streamed results, three-panel review workspace with manuscript and published record side by side, approved bibliography changes, keyboard navigation |
 | Presentation & Impact (20) / Real-World Impact (20) | Fabricated-citation statistics from *The Lancet* and NeurIPS 2025; deployable static site, no account |
 | AI Integration & Responsible Use (15) | Calibrated labels (no verdict where the model is unreliable), evidence shown for every claim, private by design, limitations disclosed |
 
@@ -63,3 +63,7 @@ Live target: https://cs113062273-bot.github.io/SLAY-HACKS/. No video will be rec
 ## December 1 acceptance update
 
 Fourth frozen PDF audit complete. The candidate at `5155430` scored 469/589 (79.6%) capped count completeness, 18/469 (3.84%) false alarms and 373/469 (79.5%) verified coverage. Full review and scope corrections are in `docs/EVALUATION.md` and `data/blind4/`. All three pre-registered quality targets remain open for a new independent end-to-end evaluation of the repaired candidate.
+
+## December 12 acceptance update
+
+Seventh frozen PDF audit complete at `054ec1d`: 717/727 (98.62%) main-bibliography recall, 626/717 (87.31%) verified coverage, 39/717 (5.44%) confirmed false alarms and 5/45 alert precision. Recall passed; coverage, false alarms and precision failed. Every flag, 70 parsed references, 42 verified references and each paper's scope were reviewed (`data/blind7/`, `docs/EVALUATION.md`). Fixes since the audit are development evidence on spent data. The landing page, README, COMPARISON and DEVPOST now show the same seventh-audit numbers.

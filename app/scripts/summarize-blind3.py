@@ -79,7 +79,7 @@ raw_completeness = sum(min(p['refs'], p['truthRefs']) for p in papers) / truth i
 completeness = raw_completeness
 scope_pending = 0
 wrong_scope = 0
-if ROOT.name in ('blind5', 'blind6'):
+if ROOT.name in ('blind5', 'blind6', 'blind7'):
     scope_path = ROOT / 'scope_review.json'
     scopes = json.loads(scope_path.read_text(encoding='utf-8')) if scope_path.exists() else {}
     main_entries = 0
@@ -133,14 +133,28 @@ summary = {
 if coverage_target is not None:
     summary['coverageComparators']['blind3'] = coverage_target
     summary['overallAcceptance'] = 'passed' if summary['numericTargetsMet'] else 'failed' if review_complete else 'manual review pending'
-if ROOT.name in ('blind5', 'blind6'):
+if ROOT.name in ('blind5', 'blind6', 'blind7'):
     summary['rawCappedCountCompleteness'] = raw_completeness
     summary['scopeEvidencePending'] = scope_pending
     summary['wrongScopeEntries'] = wrong_scope if scope_pending == 0 else None
-if ROOT.name == 'blind6':
+if ROOT.name in ('blind6', 'blind7'):
     identities = [scopes.get(p['file'], {}).get('separateSourceIdentities') for p in papers]
     if all(type(n) is int and 0 <= n <= min(p['refs'], p['truthRefs']) for p, n in zip(papers, identities)):
         summary['separatelyExtractedSourceIdentities'] = sum(identities)
         summary['identityExtractionRecall'] = sum(identities) / truth if truth else None
+if ROOT.name == 'blind7':
+    identity_recall = summary.get('identityExtractionRecall')
+    precision = summary['flagPrecision']
+    summary['numericTargetsMet'] = None
+    if review_complete and None not in (identity_recall, coverage, false_share, precision):
+        summary['numericTargetsMet'] = (
+            len(papers) == 14 and all(p['refs'] for p in papers)
+            and identity_recall >= .98 and coverage >= .9 and false_share <= .02 and precision >= .8
+        )
+    summary['overallAcceptance'] = (
+        'passed' if summary['numericTargetsMet']
+        else 'failed' if summary['numericTargetsMet'] is False
+        else 'manual review or required evidence pending'
+    )
 (ROOT / 'summary.json').write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 print(json.dumps(summary, indent=2, ensure_ascii=False))

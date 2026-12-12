@@ -279,7 +279,7 @@ a:hover {
 .landing-bar nav a,
 .footer a { color: var(--ink-2); font-weight: 500; }
 .landing-bar .btn { border-color: var(--rule); }
-.skip-link { position: fixed; inset: 12px auto auto 16px; z-index: 100; padding: 8px 14px; background: var(--sheet); transform: translateY(-150%); }
+.skip-link { position: fixed; inset: 12px auto auto 16px; z-index: 100; padding: 8px 14px; background: var(--sheet); transform: translateY(calc(-100% - 24px)); }
 .skip-link:focus { transform: none; }
 
 .hero {
@@ -419,7 +419,7 @@ a:hover {
 .evaluation h2 { font: 600 24px / 1.15 var(--f-cite); }
 .evaluation p { margin: 3px 0 0; color: var(--ink-2); font-size: var(--t-sm); }
 .evaluation a { font-weight: 500; }
-.evaluation-metrics { display: grid; grid-template-columns: repeat(3, 1fr); margin: 20px 0 0; }
+.evaluation-metrics { display: grid; grid-template-columns: repeat(4, 1fr); margin: 20px 0 0; }
 .evaluation-metrics > div { padding: 0 22px; border-left: 1px solid var(--rule); }
 .evaluation-metrics > div:first-child { padding-left: 0; border: 0; }
 .evaluation-metrics dt { font-weight: 500; }
@@ -622,6 +622,7 @@ a:hover {
 .queue-view select { flex: 0 0 auto; max-width: 50%; background: var(--sheet); }
 .active-filter { display: flex; justify-content: space-between; gap: 8px; padding: 7px 12px; background: var(--accent-wash); color: var(--accent); font-size: var(--t-sm); }
 .queue-empty { padding: 14px 16px; margin: 0; font-size: var(--t-sm); color: var(--ink-2); }
+.claim-start p { margin: 0 0 10px; }
 .detail-placeholder { align-content: center; min-height: 70%; text-align: center; }
 .detail-placeholder h2, .detail-title { font: 600 29px / 1.15 var(--f-cite); letter-spacing: -.035em; }
 .detail-placeholder p { color: var(--ink-2); margin: 7px auto 0; max-width: 42ch; }

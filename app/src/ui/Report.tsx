@@ -342,8 +342,9 @@ function ClaimList({ rows, sel, setSel }: { rows: { c: ClaimCheck; i: number }[]
   if (!rows.length) {
     if (doc.citances.length && mode === 'quick' && claimPhase === 'idle')
       return (
-        <div className="detail">
-          <p className="queue-empty">{phase === 'done' ? 'Use Check claim support to review the cited passages.' : 'Claim checks are available after the reference audit.'}</p>
+        <div className="queue-empty claim-start">
+          <p>{phase === 'done' ? `Check ${doc.citances.length} citing ${doc.citances.length === 1 ? 'sentence' : 'sentences'} against the cited passages.` : 'Claim checks are available after the reference audit.'}</p>
+          {phase === 'done' && <button className="btn" onClick={() => runClaimAudit()}>Check claim support</button>}
         </div>
       );
     return <p className="queue-empty">{!doc.citances.length ? 'No in-text citations found.' : claimPhase === 'done' ? 'No eligible claims were found.' : 'Claims appear here as they are checked.'}</p>;
@@ -430,6 +431,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
   const publishedUrl = showMatch && r.match
     ? r.match.doi ? `https://doi.org/${r.match.doi}` : r.match.arxivId ? `https://arxiv.org/abs/${r.match.arxivId}` : r.match.url
     : undefined;
+  const catalogUrl = p.urls.find((url) => /^https:\/\/ascl\.net\/\d{4}\.\d{3,4}\/?$/i.test(url));
   return (
     <>
       <div className="dhead">
@@ -456,7 +458,8 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
           <p className="cite">{conflict?.found ?? (showMatch && r.match ? formatReference(r.match) : 'No confirmed match')}</p>
           {citedIdentifier
             ? <a href={citedIdentifier} target="_blank" rel="noreferrer">Open cited identifier ↗</a>
-            : publishedUrl && <a href={publishedUrl} target="_blank" rel="noreferrer">Open published record ↗</a>}
+            : publishedUrl ? <a href={publishedUrl} target="_blank" rel="noreferrer">Open published record ↗</a>
+            : catalogUrl && <a href={catalogUrl} target="_blank" rel="noreferrer">Open software catalog entry ↗</a>}
         </section>
       </div>
       {(!conflict || r.issues.length > 1) && <div className={`callout ${tone}`}>

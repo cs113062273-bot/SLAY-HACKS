@@ -17,7 +17,7 @@ Five checkers, published results (arXiv:2607.22693, Zenodo 10.5281/zenodo.214574
 | RefChecker | .970 | .493 | .471 | .634 | 36 of 71 |
 | **Veracite** | **1.000** | **.972** | **.943** | **.971** | **2 of 71** |
 
-The benchmark supplies clean reference strings and was used during development. In the sixth independent PDF audit, 783 of 786 bibliography entries were recovered, 706 of 783 were verified and 26 of 783 were confirmed false alarms. The 32 flags included five real errors and one unresolved case. [PDF evaluation](../docs/EVALUATION.md)
+The benchmark supplies clean reference strings and was used during development. In the seventh frozen PDF audit, 717 of 727 bibliography entries were recovered, 626 of 717 were verified and 39 of 717 were confirmed false alarms. The 45 flags included five real errors and one unresolved case. [PDF evaluation](../docs/EVALUATION.md)
 
 ### Hallucinated-citation detection: HALLMARK v1.2 `test_public`, 825 citations, held out
 

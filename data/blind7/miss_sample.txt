@@ -1,0 +1,209 @@
+## astro-ph.SR_2612.17111.pdf [77] verified_minor
+CITED: Virtanen, P., Gommers, R., Oliphant, T. E., et al. 2020, Nature Methods, 17, 261, doi: 10.1038/s41592-019-0686-2
+MATCH: SciPy 1.0: fundamental algorithms for scientific computing in Python | Virtanen, Gommers, Oliphant, Haberland, Reddy, Cournapeau, Burovski, Peterson, Weckesser, Bright, van der Walt, Brett, Wilson, Millman, Mayorov, Nelson, Jones, Kern, Larson, Carey, Polat, Feng, Moore, VanderPlas, Laxalde, Perktold, Cimrman, Henriksen, Quintero, Harris, Archibald, Ribeiro, Pedregosa, van Mulbregt, Contributors, Vijaykumar, Bardelli, Rothberg, Hilboll, Kloeckner, Scopatz, Lee, Rokem, Woods, Fulton, Masson, Häggström, Fitzgerald, Nicholson, Hagen, Pasechnik, Olivetti, Martin, Wieser, Silva, Lenders, Wilhelm, Young, Price, Ingold, Allen, Lee, Audren, Probst, Dietrich, Silterra, Webber, Slavič, Nothman, Buchner, Kulick, Schönberger, de Miranda Cardoso, Reimer, Harrington, Rodríguez, Nunez-Iglesias, Kuczynski, Tritz, Thoma, Newville, Kümmerer, Bolingbroke, Tartre, Pak, Smith, Nowaczyk, Shebanov, Pavlyk, Brodtkorb, Lee, McGibbon, Feldbauer, Lewis, Tygier, Sievert, Vigna, Peterson, More, Pudlik, Oshima, Pingel, Robitaille, Spura, Jones, Cera, Leslie, Zito, Krauss, Upadhyay, Halchenko, Vázquez-Baeza | 2020 | Nature Methods | 10.1038/s41592-019-0686-2
+JUDGEMENT: 
+
+## astro-ph.SR_2612.17111.pdf [73] verified_minor
+CITED: Tripathy, S. K., Krishna Prasad, S., & Banerjee, D. 2025, ApJ, 987, 57, doi: 10.3847/1538-4357/ade3c8
+MATCH: Properties of Slow Magnetoacoustic Waves Observed Simultaneously Using Hi-C 2.1 and AIA | Tripathy, Prasad, Banerjee | 2025 | The Astrophysical Journal | 10.3847/1538-4357/ade3c8
+JUDGEMENT: 
+
+## astro-ph.SR_2612.17111.pdf [54] verified_minor
+CITED: Patel, R., Pant, V., Chandrashekhar, K., & Banerjee, D. 2020, A&A, 644, A158, doi: 10.1051/0004-6361/202039000
+MATCH: A statistical study of plasmoids associated with a post-CME current sheet | Patel, Pant, Chandrashekhar, Banerjee | 2020 | Astronomy & Astrophysics | 10.1051/0004-6361/202039000
+JUDGEMENT: 
+
+## astro-ph.IM_2612.16208.pdf [9] verified
+CITED: [9] Fraas LM. Mirrors in space for low-cost terrestrial solar electric power at night. In 2012 38th IEEE Photovoltaic Specialists Conference, 2012, 002862-002867, doi:10.1109/pvsc.2012.6318186.
+MATCH: Mirrors in space for low-cost terrestrial solar electric power at night | Fraas | 2012 | 2012 38th IEEE Photovoltaic Specialists Conference | 10.1109/pvsc.2012.6318186
+JUDGEMENT: 
+
+## astro-ph.IM_2612.16208.pdf [10] verified
+CITED: [10] Fraas LM, Palisoc A, Derbes B. Mirrors in Dawn Dusk Orbit for Low-Cost Terrestrial Solar Electric Power in the Evening. In 51st AIAA Aerospace Sciences Meeting, 2013, doi:10.2514/6.2013-1191.
+MATCH: Mirrors in Dawn Dusk Orbit for Low-Cost Terrestrial Solar Electric Power in the Evening | Fraas, Palisoc, Derbes | 2013 | 51st AIAA Aerospace Sciences Meeting including the New Horizons Forum and Aerospace Exposition | 10.2514/6.2013-1191
+JUDGEMENT: 
+
+## astro-ph.IM_2612.16208.pdf [92] verified
+CITED: [92] International Commission on Non-Ionizing Radiation Protection. ICNIRP Guidelines on Limits of Exposure to Incoherent Visible and Infrared Radiation. Health Physics, 2013, 105(1): 74-96, doi:10.1097/HP.0b013e318289a611.
+MATCH: ICNIRP Guidelines on Limits of Exposure to Incoherent Visible and Infrared Radiation |  | 2013 | Health Physics | 10.1097/hp.0b013e318289a611
+JUDGEMENT: 
+
+## astro-ph.GA_2612.17300.pdf [46] verified_minor
+CITED: McMillan, P. J. 2017, MNRAS, 465, 76, doi: 10.1093/mnras/stw2759
+MATCH: The mass distribution and gravitational potential of the Milky Way | McMillan | 2016/2017 | Monthly Notices of the Royal Astronomical Society | 10.1093/mnras/stw2759
+JUDGEMENT: 
+
+## astro-ph.GA_2612.17300.pdf [63] verified_minor
+CITED: Torrealba, G., Belokurov, V., Koposov, S. E., et al. 2019, MNRAS, 488, 2743, doi: 10.1093/mnras/stz1624
+MATCH: The hidden giant: discovery of an enormous Galactic dwarf satellite in Gaia DR2 | Torrealba, Belokurov, Koposov, Li, Walker, Sanders, Geringer-Sameth, Zucker, Kuehn, Evans, Dehnen | 2019 | Monthly Notices of the Royal Astronomical Society | 10.1093/mnras/stz1624
+JUDGEMENT: 
+
+## astro-ph.GA_2612.17300.pdf [15] verified_minor
+CITED: Cerny, W., Geha, M., Simon, J. D., et al. 2026b, arXiv e-prints, arXiv:2610.07182,
+MATCH: Spectroscopic Confirmation of the Milky Way Satellites Boötes V and Leo Minor I and the LMC Satellite DELVE 2: Three Small Ultra-Faint Dwarf Galaxies | Cerny, Geha, Simon, Li, Pace, van der Marel, Kallivayalil, Ji, Drlica-Wagner, Crnojević, Limberg, Noël, Riley, Sand, Stringfellow, Choi, Ferguson, Martínez-Vázquez, Massana, Medina, Mutlu-Pakdil, Sakowska, Tan, Vivas, Bruce | 2026 | arXiv | 10.48550/arxiv.2610.07182
+JUDGEMENT: 
+
+## cs.CE_2612.16807.pdf [9] verified
+CITED: 9. Gsoels PD, Guirguis Y, Hansen JC. Frequency response estimation via multi-coefficient surrogate models of rational complex functions. In: 2025 International Symposium on Electromagnetic Compatibility - EMC Europe. 2025:256-260
+MATCH: Frequency Response Estimation via Multi-Coefficient Surrogate Models of Rational Complex Functions | Gsoels, Guirguis, Hansen | 2025 | 2025 International Symposium on Electromagnetic Compatibility – EMC Europe | 10.1109/emceurope61644.2025.11176250
+JUDGEMENT: 
+
+## cs.CE_2612.16807.pdf [18] verified
+CITED: 18. Ferranti F, Knockaert L, Dhaene T, Antonini G. Parametric macromodeling based on amplitude and frequency scaled systems with guaranteed passivity. International Journal of Numerical Modelling: Electronic Networks, Devices and Fields. 2012;25(2):139-151. doi: 10.1002/jnm.819
+MATCH: Parametric macromodeling based on amplitude and frequency scaled systems with guaranteed passivity | Ferranti, Knockaert, Dhaene, Antonini | 2011/2012 | International Journal of Numerical Modelling: Electronic Networks, Devices and Fields | 10.1002/jnm.819
+JUDGEMENT: 
+
+## cs.CE_2612.16807.pdf [3] verified
+CITED: 3. Gsoels PD, Lopera JR, Hackl H, et al. Achieving EMC compliance in traction inverters via multiobjective optimization. IEEE Open Journal of the Industrial Electronics Society. 2026;7:525-550. doi: 10.1109/OJIES.2026.3673213
+MATCH: Achieving EMC Compliance in Traction Inverters via Multiobjective Optimization | Gsoels, Lopera, Hackl, Riener, Vollmaier, Stoiber, Henninger, Kratzer, Heinisch, Auinger, Hansen, Deutschmann | 2026 | IEEE Open Journal of the Industrial Electronics Society | 10.1109/ojies.2026.3673213
+JUDGEMENT: 
+
+## cs.CG_2612.14988.pdf [9] verified_minor
+CITED: [9] Kenneth L. Clarkson. Building triangulations using epsilon-nets. In STOC ’06, page 326-335, New York, NY, USA, 2006. URL: https://kenclarkson.org/enet_tris/p. pdf, doi:10.1145/1132516.1132564.
+MATCH: Building triangulations using ε-nets | Clarkson | 2006 | Proceedings of the thirty-eighth annual ACM symposium on Theory of Computing | 10.1145/1132516.1132564
+JUDGEMENT: 
+
+## cs.CG_2612.14988.pdf [2] verified
+CITED: [2] Mikhail Bogdanov, Olivier Devillers, and Monique Teillaud. Hyperbolic delaunay complexes and voronoi diagrams made practical. In Proceedings of the twenty-ninth Annual Symposium on Computational Geometry, pages 67-76, 2013.
+MATCH: Hyperbolic delaunay complexes and voronoi diagrams made practical | Bogdanov, Devillers, Teillaud | 2013 | Proceedings of the twenty-ninth annual symposium on Computational geometry | 10.1145/2462356.2462365
+JUDGEMENT: 
+
+## cs.CG_2612.14988.pdf [14] verified
+CITED: [14] Matthijs Ebbens, Iordan Iordanov, Monique Teillaud, and Gert Vegter. Delaunay triangulations of generalized Bolza surfaces. Journal of Computational Geometry, 13(1):125-177, April 2022. URL: https://inria.hal.science/hal-03664678, doi:10.20382/jocg.v13i1a5.
+MATCH: Delaunay triangulations of generalized Bolza surfaces | Ebbens, Iordanov, Teillaud, Vegter | 2022 | Journal of Computational Geometry | 10.20382/jocg.v13i1a5
+JUDGEMENT: 
+
+## cs.LG_2612.17319.pdf [37] verified
+CITED: Yifan Zhang and Team Math-AI. American Invitational Mathematics Examination (AIME) 2025. Hugging Face dataset, 2025. URL https://huggingface.co/datasets/math-ai/ aime25.
+MATCH: math-ai/aime25 | math-ai | 2025 | Hugging Face | https://huggingface.co/datasets/math-ai/aime25
+JUDGEMENT: 
+
+## cs.LG_2612.17319.pdf [35] verified
+CITED: Yilun Xu, Shengjia Zhao, Jiaming Song, Russell Stewart, and Stefano Ermon. A theory of usable information under computational constraints. In International Conference on Learning Representations (ICLR), 2020. URL https://arxiv.org/abs/2002.10689.
+MATCH: A Theory of Usable Information Under Computational Constraints | Xu, Zhao, Song, Stewart, Ermon | 2020/2020 | International Conference on Learning Representations | 10.48550/arxiv.2002.10689
+JUDGEMENT: 
+
+## cs.LG_2612.17319.pdf [2] verified
+CITED: John R. Anderson. Acquisition of cognitive skill. Psychological Review, 89(4):369-406, 1982. doi: 10.1037/0033-295X.89.4.369.
+MATCH: Acquisition of cognitive skill. | Anderson | 1982 | Psychological Review | 10.1037/0033-295x.89.4.369
+JUDGEMENT: 
+
+## math.AG_2612.17021.pdf [7] verified
+CITED: [Ben+15] Oren Ben-Bassat, Christopher Brav, Vittoria Bussi, and Dominic Joyce. “A ‘Darboux Theorem’ for Shifted Symplectic Structures on Derived Artin Stacks, with Applications”. In: Geometry & Topology 19.3 (Jan. 2015), pp. 1287- 1359. issn: 1465-3060, 1364-0380. doi: 10.2140/gt.2015.19.1287.
+MATCH: A ‘Darboux theorem’ for shifted symplectic structures on derived Artin stacks, with applications | Ben-Bassat, Brav, Bussi, Joyce | 2015 | Geometry & Topology | 10.2140/gt.2015.19.1287
+JUDGEMENT: 
+
+## math.AG_2612.17021.pdf [38] verified
+CITED: [HP25] Julian Holstein and Mauro Porta. “Analytification of Mapping Stacks”. In: Algebraic Geometry (Jan. 2025), pp. 13- 83. issn: 22142584. doi: 10.14231/AG-2025-002.
+MATCH: Analytification of mapping stacks | Holstein, Porta | 2025 | Algebraic Geometry | 10.14231/ag-2025-002
+JUDGEMENT: 
+
+## math.AG_2612.17021.pdf [63] verified
+CITED: [Pan+13] Tony Pantev, Bertrand Toën, Michel Vaquié, and Gabriele Vezzosi. “Shifted Symplectic Structures”. In: Publications mathématiques de l’IHÉS 117.1 (June 2013), pp. 271-328. issn: 1618-1913. doi: 10.1007/s10240-013-0054-1.
+MATCH: Shifted symplectic structures | Pantev, Toën, Vaquié, Vezzosi | 2013 | Publications Mathématiques de l'IHÉS | 10.1007/s10240-013-0054-1
+JUDGEMENT: 
+
+## math.GT_2612.14207.pdf [5] verified
+CITED: [McM13] Curtis T. McMullen, Knots which behave like the prime numbers, Compos. Math. 149 (2013), no. 8, 1235-1244. MR 3103063
+MATCH: Knots which behave like the prime numbers | McMullen | 2013 | Compositio Mathematica | 10.1112/s0010437x13007173
+JUDGEMENT: 
+
+## math.GT_2612.14207.pdf [15] verified
+CITED: [Uek26a] , Modular knots obey the Chebotarev law for compact Lie groups, preprint. arXiv:2611.41471, November 2026.
+MATCH: Modular knots obey the Chebotarev law for compact Lie groups | Ueki | 2026 | arXiv | 10.48550/arxiv.2611.41471
+JUDGEMENT: 
+
+## math.GT_2612.14207.pdf [11] verified
+CITED: [PP86] William Parry and Mark Pollicott, The Chebotarov theorem for Galois coverings of Axiom A flows, Ergodic Theory Dynam. Systems 6 (1986), no. 1, 133-148. MR 837980
+MATCH: The Chebotarov theorem for Galois coverings of Axiom A flows | Parry, Pollicott | 1986/2008 | Ergodic Theory and Dynamical Systems | 10.1017/s0143385700003333
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2612.16534.pdf [1] verified_minor
+CITED: [1] G. E. Crooks, Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences, Physical Review E 60, 2721 (1999).
+MATCH: Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences | Crooks | 1999 | Physical Review E | 10.1103/physreve.60.2721
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2612.16534.pdf [20] verified
+CITED: [20] G. T. Landi and M. Paternostro, Irreversible entropy production: From classical to quantum, Reviews of Modern Physics 93, 035008 (2021).
+MATCH: Irreversible entropy production: From classical to quantum | Landi, Paternostro | 2021 | Reviews of Modern Physics | 10.1103/revmodphys.93.035008
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2612.16534.pdf [61] verified
+CITED: [65] M. Naghiloo, D. Tan, P. Harrington, J. Alonso, E. Lutz, A. Romito, and K. Murch, Heat and Work Along Individual Trajectories of a Quantum Bit, Physical Review Letters 124, 110604 (2020).
+MATCH: Heat and Work Along Individual Trajectories of a Quantum Bit | Naghiloo, Tan, Harrington, Alonso, Lutz, Romito, Murch | 2020 | Physical Review Letters | 10.1103/physrevlett.124.110604
+JUDGEMENT: 
+
+## physics.data-an_2612.12617.pdf [8] verified_minor
+CITED: 8) S. Tokuda, S. Souma, K. Segawa, T. Takahashi, Y. Ando, T. Nakanishi, and T. Sato, Commun. Phys. 4, 170 (2021).
+MATCH: Unveiling quasiparticle dynamics of topological insulators through Bayesian modelling | Tokuda, Souma, Segawa, Takahashi, Ando, Nakanishi, Sato | 2021 | Communications Physics | 10.1038/s42005-021-00673-6
+JUDGEMENT: 
+
+## physics.data-an_2612.12617.pdf [5] verified_minor
+CITED: 5) K. Nagata, S. Sugita, and M. Okada, Neural Networks 28, 82 (2012).
+MATCH: undefined | undefined | undefined |  | 
+JUDGEMENT: 
+
+## physics.data-an_2612.12617.pdf [9] verified_minor
+CITED: 9) K. Hukushima and K. Nemoto, J. Phys. Soc. Jpn. 65, 1604 (1996).
+MATCH: undefined | undefined | undefined |  | 
+JUDGEMENT: 
+
+## physics.comp-ph_2612.17116.pdf [47] verified_minor
+CITED: A. M. Il’in, “Differencing scheme for a differential equation with a small parameter affecting the highest derivative,” Mathematical Notes of the Academy of Sciences of the USSR 6, 596-602 (1969).
+MATCH: Differencing scheme for a differential equation with a small parameter affecting the highest derivative | Il'in | 1969 | Mathematical Notes of the Academy of Sciences of the USSR | 10.1007/bf01093706
+JUDGEMENT: 
+
+## physics.comp-ph_2612.17116.pdf [48] verified_minor
+CITED: J. Chang and G. Cooper, “A practical difference scheme for Fokker-Planck equations,” Journal of Computational Physics 6, 1-16 (1970).
+MATCH: A practical difference scheme for Fokker-Planck equations | Chang, Cooper | 1970 | Journal of Computational Physics | 10.1016/0021-9991(70)90001-x
+JUDGEMENT: 
+
+## physics.comp-ph_2612.17116.pdf [5] verified
+CITED: M. Bier, J. Zwanikken, and R. van Roij, “Liquid-Liquid Interfacial Tension of Electrolyte Solutions,” Physical Review Letters 101, 046104 (2008).
+MATCH: Liquid-Liquid Interfacial Tension of Electrolyte Solutions | Bier, Zwanikken, van Roij | 2008 | Physical Review Letters | 10.1103/physrevlett.101.046104
+JUDGEMENT: 
+
+## cond-mat.mtrl-sci_2612.16970.pdf [36] verified
+CITED: [37] V. Vargiamidis, P. Vasilopoulos, and N. Neophytou, Tunable topological phases in monolayer Pt2HgSe3 with exchange fields, Phys. Rev. B 106, 205416 (2022).
+MATCH: Tunable topological phases in monolayer Pt 2 HgSe 3 with exchange fields | Vargiamidis, Vasilopoulos, Neophytou | 2022 | Physical Review B | 10.1103/physrevb.106.205416
+JUDGEMENT: 
+
+## cond-mat.mtrl-sci_2612.16970.pdf [7] verified
+CITED: [7] T. L. Hughes, R. G. Leigh, and E. Fradkin, Torsional response and dissipationless viscosity in topological insulators, Phys. Rev. Lett. 107, 075502 (2011).
+MATCH: Torsional Response and Dissipationless Viscosity in Topological Insulators | Hughes, Leigh, Fradkin | 2011 | Physical Review Letters | 10.1103/physrevlett.107.075502
+JUDGEMENT: 
+
+## cond-mat.mtrl-sci_2612.16970.pdf [31] verified
+CITED: [32] M. Yarmohammadi, J. K. Freericks, and J. Sinova, Optopiezo-anomalous Hall effect: Diagnosing altermagnets, (2026), arXiv:arXiv:2612.02414.
+MATCH: Optopiezo-anomalous Hall effect: Diagnosing altermagnets | Yarmohammadi, Freericks, Sinova | 2026 | arXiv | 10.48550/arxiv.2612.02414
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363660.pdf [16] verified
+CITED: 16. Smith WL, DeWitt DL, Garavito RM. Cyclooxygenases: Structural, cellular, and molecular biology. Annual Review of Biochemistry. 2000;69:145-82. https://doi.org/10.1146/annurev.biochem.69.1.145
+MATCH: Cyclooxygenases: Structural, Cellular, and Molecular Biology | Smith, DeWitt, Garavito | 2000 | Annual Review of Biochemistry | 10.1146/annurev.biochem.69.1.145
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363660.pdf [40] verified_minor
+CITED: 40. Cheng X, Yang Y, Kuang C, Yang Q. Copper(I) iodide catalyzed synthesis of 1,4-disubstituted 1,2,3-triazoles from anti-3-aryl-2,3-dibromopropanoic acids and organic azides. Synthesis. 2011;2011:2907-12. https://doi.org/10.1055/s-0030-1261030
+MATCH: Copper(I) Iodide Catalyzed Synthesis of 1,4-Disubstituted 1,2,3-Triazoles from anti-3-Aryl-2,3-dibromopropanoic Acids and Organic Azides | Kuang, Yang, Cheng, Yang | 2011 | Synthesis | 10.1055/s-0030-1261030
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363660.pdf [41] verified
+CITED: 41. Tornøe CW, Christensen C, Meldal M. Peptidotriazoles on solid phase: [1,2,3]-triazoles by regiospecific copper(I)-catalyzed 1,3-dipolar cycloadditions of terminal alkynes to azides. J Org Chem. 2002;67:3057-64. https://doi.org/10.1021/jo011148j
+MATCH: Peptidotriazoles on Solid Phase: [1,2,3]-Triazoles by Regiospecific Copper(I)-Catalyzed 1,3-Dipolar Cycloadditions of Terminal Alkynes to Azides | Tornøe, Christensen, Meldal | 2002 | The Journal of Organic Chemistry | 10.1021/jo011148j
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0364468.pdf [5] verified
+CITED: 5. Donald A, Campos F, Vaillant J, Cucagna ME. Investing in childcare for women’s economic empowerment. Gender Innovation Lab Policy Brief. 2018. Available from: https://pdf.usaid.gov/pdf_docs/PA00WF41.pdf
+MATCH: Investing in Childcare for Women's Economic Empowerment | Donald, Campos, Vaillant, Cucagna | 2018 |  | 10.1596/30273
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0364468.pdf [9] verified
+CITED: 9. Clark S, Kabiru CW, Laszlo S, Muthuri S. The Impact of Childcare on Poor Urban Women’s Economic Empowerment in Africa. Demography. 2019;56(4):1247-72. https://doi.org/10.1007/s13524-019-00793-3 PMID: 31286428
+MATCH: The Impact of Childcare on Poor Urban Women's Economic Empowerment in Africa | Clark, Kabiru, Laszlo, Muthuri | 2019 | Demography | 10.1007/s13524-019-00793-3
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0364468.pdf [23] verified
+CITED: 23. Richardson RA, Harper S, Schmitz N, Nandi A. The effect of affordable daycare on women’s mental health: Evidence from a cluster randomized trial in rural India. Soc Sci Med. 2018;217:32-41. https://doi.org/10.1016/j.socscimed.2018.09.061 PMID: 30292875
+MATCH: The effect of affordable daycare on women's mental health: Evidence from a cluster randomized trial in rural India | Richardson, Harper, Schmitz, Nandi | 2018 | Social Science & Medicine | 10.1016/j.socscimed.2018.09.061
+JUDGEMENT: 

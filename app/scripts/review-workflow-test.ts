@@ -1,11 +1,13 @@
 import assert from 'node:assert/strict';
-import { findCitations, type Citance } from '../src/core/doc';
+import { findCitations, orderLines, splitEntries, type Citance, type Line } from '../src/core/doc';
 import type { RefResult, Verdict, WorkRecord } from '../src/core/types';
 import { parseBibtex } from '../src/core/bibtex';
 import { compareClaimEffects } from '../src/core/claimAlignment';
 import { mainClauseOppositeEffect, oppositeEffect } from '../src/core/claimProbe';
 import type { Http } from '../src/core/http';
-import { europePmcFullText, fromCrossref } from '../src/core/sources';
+import { extractDois, parseReference } from '../src/core/parse';
+import { europePmcFullText, fromCrossref, fromDatacite, pmlrByUrl } from '../src/core/sources';
+import { align, verifyReference } from '../src/core/verify';
 import { assessClaim } from '../src/engine/claimConfig';
 import { planClaimChecks } from '../src/engine/claimPlan';
 import { docFromBibtex, docFromText } from '../src/engine/inputs';
@@ -108,4 +110,61 @@ const optionalMetadata = fromCrossref({ DOI: '10.1234/record', title: ['Citation
 assert.equal(optionalMetadata.title, 'Citations & evidence');
 assert.equal(optionalMetadata.venue, undefined);
 assert.equal(optionalMetadata.abstract, undefined);
+
+const serialDoi = '10.1175/1520-0477(1998)079<0061:apgtwa>2.0.co;2';
+const historical = parseReference('Torrence, C., & Compo, G. P. 1998, Bulletin of the American Meteorological Society, 79, 61, doi: 10.1175/1520-0477(1998)079<0061: APGTWA>2.0.CO;2');
+assert.deepEqual(historical.dois, [serialDoi]);
+assert.equal(historical.titleOmitted, true);
+assert.equal(historical.pages, '61');
+assert.deepEqual(extractDois(`https://doi.org/${serialDoi}`), [serialDoi]);
+assert.deepEqual(extractDois('doi: 10.1175/1520-0469(1978)035⟨2123: RPIEWC⟩2.0.CO;2'), ['10.1175/1520-0469(1978)035<2123:rpiewc>2.0.co;2']);
+assert.deepEqual(extractDois(String.raw`doi:10.1007/978-3-642-04128-0\_6`), ['10.1007/978-3-642-04128-0_6']);
+const vancouver = parseReference('[57] Mortari D, Wilkins MP, Bruccoleri C. The Flower Constellations. The Journal of the Astronautical Sciences, 2004, 52(1-2): 107-127, doi:10.1007/BF03546424.');
+assert.equal(vancouver.title, 'The Flower Constellations');
+assert.deepEqual(vancouver.authors.map(person => person.family), ['Mortari', 'Wilkins', 'Bruccoleri']);
+assert.equal(parseReference('[2] Oberth H. Wege zur Raumschiffahrt. München & Berlin: R. Oldenbourg, 1929.').title, 'Wege zur Raumschiffahrt');
+const translated = parseReference('Starovoytov EI, Poklad MN. Problems in the Earth’s surface orbital illumination systems implementation. Engineering Journal: Science and Innovation, 2017, (5), doi:10.18698/2308-6033-2 017-5-1622, in Russian.');
+assert.deepEqual(translated.dois, ['10.18698/2308-6033-2017-5-1622']);
+assert.equal(align(translated, fromCrossref({ title: [translated.title], author: [{ family: 'Старовойтов' }, { family: 'Poklad' }] })).authors.matched, 2);
+const citedProceedings = parseReference('McKinney, W. 2010, in Proceedings of the 9th Python in Science Conference, 56–61, doi: 10.25080/Majora-92bf1922-00a');
+assert.equal(citedProceedings.titleOmitted, true);
+assert.equal(citedProceedings.venue, 'Proceedings of the 9th Python in Science Conference');
+const registeredPreprint = fromDatacite({ doi: '10.48550/arxiv.math/0611617', publicationYear: 2006, dates: [
+  { date: '2009-10-23', dateType: 'Submitted', dateInformation: 'v2' },
+  { date: '2026-01-01', dateType: 'Updated', dateInformation: 'v2' },
+] });
+assert.deepEqual(registeredPreprint.years, [2006, 2009]);
+const positioned = (text: string, x: number, y: number, w = 230): Line => ({ text, page: 1, x, y, w, size: 9 });
+const mixed = [
+  ...Array.from({ length: 8 }, (_, k) => positioned('Full width preceding body line', 42, k * 16, 500)),
+  positioned('REFERENCES', 270, 160, 60),
+  positioned('Abdurro’uf, Accetta, K., Aerts, C., et al. 2022, ApJS, 259,', 45, 180),
+  positioned('Astropy Collaboration, Price-Whelan, A. M., Lim, P. L.,', 325, 180),
+  positioned('35, doi: 10.3847/1538-4365/ac4414', 54, 195),
+  positioned('et al. 2022, ApJ, 935, 167, doi: 10.3847/1538-4357/ac7c74', 334, 195),
+];
+const ordered = orderLines(mixed, new Map([[1, 600]]));
+assert.deepEqual(splitEntries(ordered.slice(9)).map(extractDois), [['10.3847/1538-4365/ac4414'], ['10.3847/1538-4357/ac7c74']]);
+const catalog = parseReference('Dere, K. 2013, ChiantiPy. Astrophysics Source Code Library, record ascl:1308.017');
+assert.equal(catalog.kind, 'software');
+assert.ok(catalog.urls.includes('https://ascl.net/1308.017'));
+const registeredRelease = fromDatacite({
+  doi: '10.5281/zenodo.14757042', titles: [{ title: 'fiasco' }], types: { resourceTypeGeneral: 'Software' }, version: 'v0.4.0',
+  relatedIdentifiers: [{ relatedIdentifierType: 'URL', relatedIdentifier: 'https://github.com/wtbarnes/fiasco/tree/v0.4.0' }],
+});
+const release = 'Barnes, W., Stansby, D., Murphy, N., et al. 2025, wtbarnes/fiasco: v0.4.0, v0.4.0 Zenodo, doi: 10.5281/zenodo.14757042';
+assert.equal(align(parseReference(release), registeredRelease).title, 1);
+assert.ok(align(parseReference(release.replace('wtbarnes/fiasco: v0.4.0', 'wtbarnes/fiasco: v0.5.0')), registeredRelease).title < 1);
+const pmlr = 'https://proceedings.mlr.press/v306/shenfeld26a.html';
+const proceedingsHtml = '<meta name="citation_title" content="Self-Distillation Enables Continual Learning"><meta name="citation_author" content="Idan Shenfeld"><meta name="citation_publication_date" content="2026/09/29"><meta name="citation_conference_title" content="International Conference on Machine Learning">';
+const proceedingsHttp = { get: async (url: string, params?: { as?: string }) => {
+  if (url !== pmlr) return {};
+  assert.equal(params?.as, 'text');
+  return proceedingsHtml;
+} } as unknown as Http;
+assert.equal((await pmlrByUrl(proceedingsHttp, pmlr))?.volume, '306');
+assert.equal(await pmlrByUrl(proceedingsHttp, pmlr.replace('.press/', '.press.example/')), null);
+const published = await verifyReference('Idan Shenfeld. Self-Distillation Enables Continual Learning. International Conference on Machine Learning, 2026. URL https://proceedings. mlr.press/v306/shenfeld26a.html.', {http: proceedingsHttp, sources: ['pmlr']});
+assert.equal(published.verdict, 'verified');
+assert.equal(published.match?.url, pmlr);
 console.log('Review workflow fixtures passed');

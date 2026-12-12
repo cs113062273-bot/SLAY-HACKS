@@ -1,0 +1,36 @@
+{
+  "candidate": "working tree after 7296975 (December 12 development fixes)",
+  "kind": "development recheck on the spent seventh set; reparses the 14 PDFs and verifies live with recorded responses reused; not an independent estimate",
+  "references": 719,
+  "flags": 12,
+  "judgedFalseAlarmsNoLongerFlagged": "34/39 (3 of these became unchecked)",
+  "judgedRealErrorsStillFlagged": "5/5",
+  "uncertainStillFlagged": "1/1",
+  "newFlags": [
+    {
+      "ref": "cs.LG_2612.17319.pdf [14] Kaur et al. 2026",
+      "judgement": "false alarm",
+      "evidence": "NeurIPS 2026 poster page https://neurips.cc/virtual/2026/poster/152392; cited as NeurIPS 2026 with only the arXiv record 2607.05184 indexed"
+    }
+  ],
+  "falseAlarmsNow": "6/719 (0.83%)",
+  "flagPrecisionNow": "5/12",
+  "verdicts": "verified 443, verified_minor 212, unverifiable 42, unchecked 10, metadata_error 9, id_mismatch 2, not_found 1",
+  "details": [
+    "recheck-final.txt",
+    "recheck-final-flags.json"
+  ],
+  "tally": {
+    "oldFalse": 39,
+    "oldFalseGone": 34,
+    "oldFalseGoneUnanswered": 3,
+    "newFlagsUnanswered": 0,
+    "oldReal": 5,
+    "oldRealKept": 5,
+    "oldUncertain": 1,
+    "oldUncertainKept": 1,
+    "refs": 719,
+    "flagsNow": 12,
+    "newFlags": 1
+  }
+}

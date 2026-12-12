@@ -60,6 +60,8 @@ export interface WorkRecord {
   pages?: string;
   abstract?: string;
   pdfUrl?: string;
+  /** A software DOI explicitly tied to a repository tag by the registry. */
+  softwareRelease?: { repository: string; version: string };
   isRetracted?: boolean;
   updates?: { type: string; doi?: string; label?: string }[];
   /** notices that update this work (retraction, correction…), when the source embeds them (Crossref `updated-by`) */
@@ -73,6 +75,7 @@ export type SourceName =
   | 'datacite'
   | 'europepmc'
   | 'inspire'
+  | 'pmlr'
   | 'github'
   | 'huggingface'
   | 'pubmed';

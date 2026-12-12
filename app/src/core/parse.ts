@@ -1,8 +1,15 @@
 import type { ParsedRef, Person, RefKind } from './types';
 import { fold } from './text';
 
-const DOI_RE = /\b(10\.\d{4,9}\/[^\s"<>]+)/gi;
+// Legacy serial DOIs encode the journal, date, locator and article code as a SICI suffix.
+const SICI_DOI = String.raw`10\.\d{4,9}\/\d{4}-\d{3}[\dX]\(\d{4}\)\d+\s*[<⟨]\s*\d+[A-Z]?\s*:\s*[\w-]+\s*[>⟩]\s*\d+(?:\.\d+)*\.[A-Z]+\s*;\s*\d+`;
+const DOI_RE = new RegExp(String.raw`\b(${SICI_DOI}|10\.\d{4,9}\/[^\s"<>]+)`, 'gi');
+const ASCL_ID = /\bascl\s*:\s*(\d{4}\.\d{3,4})\b/i;
 const OLD_ARXIV = String.raw`(?:astro-ph|cond-mat|gr-qc|hep-(?:ex|lat|ph|th)|math-ph|nlin|nucl-(?:ex|th)|physics|quant-ph|math|cs|q-bio|chao-dyn|solv-int|patt-sol|adap-org|cmp-lg|supr-con|mtrl-th|acc-phys|alg-geom|dg-ga|funct-an|q-alg|chem-ph|atom-ph|plasm-ph)(?:\.[A-Z]{2})?\/\d{7}`;
+
+function normalizeDoi(text: string): string {
+  return text.replace(/\s+/g, '').replace(/\\_/g, '_').replace(/⟨/g, '<').replace(/⟩/g, '>');
+}
 
 /**
  * PDF text layers often space out a DOI or URL ("DOI: 10 . 1109 / Py HPC49452.2019.00006", "https : / / host").
@@ -12,15 +19,25 @@ const OLD_ARXIV = String.raw`(?:astro-ph|cond-mat|gr-qc|hep-(?:ex|lat|ph|th)|mat
 export function joinSpacedIds(s: string): string {
   s = s.replace(/\bh\s*t\s*t\s*p(?:\s*s)?(?=\s*:\s*\/\s*\/)/gi, (m) => m.replace(/\s+/g, ''));
   s = s.replace(/\bhttps?\s*:\s*\/\s*\/\s*/gi, (m) => m.replace(/\s+/g, ''));
+  s = s.replace(new RegExp(SICI_DOI, 'gi'), normalizeDoi);
   s = s.replace(/(https?:\/\/(?:dx\.)?doi)\s*\.\s*org\s*\/\s*/gi, '$1.org/')
     .replace(/(https?:\/\/[^\s<>"]+\/)\s+(?=(?:[\w.-]+\/)*[a-f\d]{24,}[-\w.]*\b)/gi, '$1');
+  s = s.replace(/(https?:\/\/[^\s<>"]+#)\s+(?=[A-Za-z][\w.-]*[A-Z][\w.-]*[\s.]|[A-Za-z][\w.-]*[A-Z][\w.-]*$)/g, '$1')
+    .replace(/(https?:\/\/[\w.-]+\.)\s+(?=(?:[\w-]+\.)*[a-z]{2,12}\/)/gi, '$1')
+    .replace(/(https?:\/\/[^\s<>"]+\.)\s+(?=(?:pdf|html?)(?:[.\s,]|$))/gi, '$1')
+    .replace(/(https?:\/\/proceedings\.mlr\.press\/)\s+(?=(?:v\d+\/)\w[\w-]+\.html\b)/i, '$1')
+    .replace(/(https?:\/\/arxiv\.org\/)\s+(?=(?:abs|pdf)\/)/ig, '$1')
+    .replace(/(https?:\/\/huggingface\.co\/(?:spaces|datasets)\/[\w.-]+\/)\s+(?=[\w-]+(?:\.[\w-]+)*(?:[.]?(?:\s*[,;)]|\s*$)))/i, '$1');
+  s = s.replace(/(10\.48550\/arxiv\.[a-z-]+(?:\.[a-z]{2})?\/)\s+(\d{7})(?!\d)/gi, '$1$2');
+  // biblatex can space an old arXiv identifier: "arXiv: math / 0611617"
+  s = s.replace(new RegExp(String.raw`(\barxiv\s*:\s*)(${OLD_ARXIV.replace(String.raw`\/\d{7}`, '')})\s*\/\s*(\d{7})\b`, 'gi'), '$1$2/$3');
   // Old arXiv categories have a fixed vocabulary. A wrap at their hyphen can drop it.
   s = s.replace(/(\barxiv\s*:\s*|arxiv\.org\/(?:abs|pdf)\/)(astro|cond|gr|hep|math|nucl|quant)(ph|mat|qc|ex|lat|th)\/([0-9]{7})/gi,
     (original, prefix: string, a: string, b: string, number: string) => {
       const id = `${a.toLowerCase()}-${b.toLowerCase()}/${number}`;
       return new RegExp(`^${OLD_ARXIV}$`, 'i').test(id) ? prefix + id : original;
     });
-  return s.replace(/(\bdoi\s*:?\s*|https?:\/\/(?:dx\.)?doi\.org\/\s*)(1\s?0\s?\.[\s\S]+?)(\s+(?:arXiv|PMID|PMCID)\s*:[\s\S]*|\s+PMID\s+\d{5,9})?\s*\.?\s*$/i, (all, marker: string, tail: string, nextId?: string) => {
+  return s.replace(/(\bdoi\s*:?\s*|https?:\/\/(?:dx\.)?doi\.org\/\s*)(1\s?0\s?\.[\s\S]+?)(\s+(?:arXiv|PMID|PMCID)\s*:[\s\S]*|\s+PMID\s+\d{5,9}|,\s+in\s+[A-Za-z]+\s*\.?)?\s*\.?\s*$/i, (all, marker: string, tail: string, nextId?: string) => {
     // "doi:10.18653/v1/D16-1250. URL https://…" is a DOI followed by a URL, not one DOI split by the text layer
     if (!/\s/.test(tail) || /[,;[\]"“”]|:\/\/|\b(?:arxiv|pmid|pmcid|url|www|available|accessed|retrieved)\b/i.test(tail)) return all;
     const pieces = tail.split(/\s+/);
@@ -78,7 +95,7 @@ const DOI_CONT_RE = /^\s([0-9a-z][\w.\-/()]*?\d[\w\-/()]*)(?=[.,;]?(?:\s|$))/i;
 export function extractDois(s: string): string[] {
   const out: string[] = [];
   for (const m of s.matchAll(DOI_RE)) {
-    let d = stripTrailingPunct(m[1]);
+    let d = normalizeDoi(stripTrailingPunct(m[1]));
     if (m[1].endsWith('.')) {
       const cont = s.slice((m.index ?? 0) + m[0].length).match(DOI_CONT_RE);
       if (cont && !/^(?:1[89]|20)\d\d$/.test(cont[1])) d = `${d}.${stripTrailingPunct(cont[1])}`;
@@ -146,7 +163,13 @@ function extractYears(s: string): { years: number[]; cited?: number } {
   let t = s
     .replace(URL_RE, ' ')
     .replace(DOI_RE, ' ')
+    .replace(/\bpp?\.\s*\d+(?:\s*-\s*\d+)?/gi, ' ')
     .replace(/\d{4}\.\d{4,5}/g, ' ');
+  // an access date ("accessed 19 October 2026", "Accessed: Jan. 5, 2025") is not the publication year when another year is cited
+  const noAccess = t.replace(/\b(?:last\s+)?(?:accessed|retrieved|visited|viewed)(?:\s+on)?\s*:?\s*(?:\d{1,2}\s+)?(?:\p{L}+\.?\s+)?(?:\d{1,2},?\s+)?(?:1[89]|20)\d\d\b/giu, ' ');
+  YEAR_RE.lastIndex = 0;
+  if (noAccess !== t && YEAR_RE.test(noAccess)) t = noAccess;
+  YEAR_RE.lastIndex = 0;
   // an ISO date ("accessed 2024-05-01", a page-footer stamp "2026-11-19") is not the publication year when one is cited
   const noIso = t.replace(/\b(?:1[89]|20)\d\d-[01]\d-[0-3]\d\b/g, ' ');
   if (noIso !== t && YEAR_RE.test(noIso)) t = noIso;
@@ -313,12 +336,15 @@ export function segments(s: string): string[] {
 
 // one "A. B. Surname" name (initials first, particles allowed, accents possibly split off by PDF extraction)
 const NAME_CHARS = "\\p{L}'’´¨ˇ˚`~^-"; // letters plus accents that PDF extraction splits off ("Schir`o", "Gr¨une")
-const APS_NAME = String.raw`(?:\p{Lu}\p{Ll}?\.(?:\s?-?\p{Lu}\p{Ll}?\.)*\s)+(?:(?:van|von|de|der|den|da|di|du|la|le|del|dos)\s)*\p{Lu}[` + NAME_CHARS + ']+';
+const APS_NAME = String.raw`(?:\p{Lu}\p{Ll}?\.(?:\s?-?\p{Lu}\p{Ll}?\.)*\s)+(?:(?:[Vv]an|[Vv]on|[Dd]e|[Dd]er|[Dd]en|[Dd]a|[Dd]i|[Dd]u|[Ll]a|[Ll]e|[Dd]el|[Dd]os)\s)*\p{Lu}[` + NAME_CHARS + ']+';
 // an initials-first author list followed by a comma (APS, AIP, many physics and maths journals)
 const APS_HEAD = new RegExp(String.raw`^(${APS_NAME}(?:,\s(?:and\s)?${APS_NAME})*(?:,?\s(?:and|&)\s${APS_NAME})?(?:,?\s+et\s+al\.?)?),\s+(.+)$`, 'u');
 const NAME_WORD = String.raw`\p{Lu}(?:[\p{Ll}\p{M}'’-]+|\.)`;
 const FULL_NAME = String.raw`${NAME_WORD}(?:\s+(?:${NAME_WORD}|van|von|de|der|del|du|di)){0,4}\s+\p{Lu}[\p{L}\p{M}'’-]+`;
 const ALPHABETIC_AUTHOR_HEAD = new RegExp(String.raw`^(?=\p{Lu}\p{Ll})(${FULL_NAME}(?:(?:,\s+${FULL_NAME})*,?\s+and\s+${FULL_NAME})?),\s+(.+)$`, 'u');
+const FAMILY = String.raw`\p{Lu}[\p{L}\p{M}'’-]+`;
+const VANCOUVER_NAME = String.raw`(?:(?:de|del|der|la|van|von)\s+){0,3}${FAMILY}(?:\s+(?:(?:de|del|der|la|van|von)|${FAMILY})){0,3}\s+\p{Lu}{1,4}`;
+const VANCOUVER_HEAD = new RegExp(String.raw`^(${VANCOUVER_NAME}(?:,\s+${VANCOUVER_NAME})*(?:,\s*et\s+al)?)\.\s+([“"\p{Lu}\d].+)$`, 'u');
 // a comma-free journal name, then "volume, page (year)"
 // "Phys. Rev. B 59, 1758 (1999)" (APS) or "JHEP 02 (2021) 139" / "Canad. J. Math. (2025) 1-36" (JHEP, many math journals)
 const JOURNAL_TAIL = String.raw`([\p{Lu}][\p{L}.&\s:'-]{1,80}?)(?:\s\d{1,4}[A-Z]?,\s*[A-Z]?\d[\d–-]*\s*\((?:1[89]|20)\d\d\)|(?:\s\d{1,4}[A-Z]?)?\s\((?:1[89]|20)\d\d\)\s*(?:,\s*)?(?:no\.\s*\d+\s*)?(?:[A-Z]?\d|Paper\b))`;
@@ -327,15 +353,15 @@ const APS_TITLED = new RegExp(String.raw`^(.{8,300}?),\s+${JOURNAL_TAIL}`, 'u');
 const APS_BOOK = /^(.{8,300}?)\s\(([^()]{3,120}?),\s*((?:1[89]|20)\d\d)\)/u;
 const journalLike = (j: string) => {
   const words = j.trim().split(/\s+/).filter((w) => /\p{L}/u.test(w));
-  return words.length > 0 && words.filter((w) => /^(?:[dl]['’])?\p{Lu}/u.test(w) || /^(?:of|and|the|for|in|on|der|des|für|de|du|la|del|di)$/.test(w)).length / words.length >= 0.8;
+  return words.length > 0 && words.filter((w) => /^(?:[dl]['’])?\p{Lu}|^\d\p{Lu}/u.test(w) || /^(?:of|and|the|for|in|on|der|des|für|de|du|la|del|di)$/.test(w)).length / words.length >= 0.8;
 };
 
 export function parseReference(input: string): ParsedRef {
   const raw = cleanRefString(input);
   let s = raw;
   let label: string | undefined;
-  // labels: "[12]", "[ABC+20]", "(12)", "12.", "12 " and author–year keys "[Bacon et al., 2016]", "[Sutton and Barto 2018a]"
-  const lab = s.match(/^\s*(?:\[([\p{L}\d_+]{1,12})\]|\((\d{1,4})\)|(\d{1,4})\.(?=\s)|(\d{1,4})\s(?=\p{Lu})|\[(\p{Lu}[^\]\d]{1,80}?,?\s(?:1[89]|20)\d\d[a-z]?)\])\s*/u);
+  // labels: "[12]", "[ABC+20]", "(12)", "12)", "12.", "12 " and author–year keys "[Bacon et al., 2016]", "[Sutton and Barto 2018a]"
+  const lab = s.match(/^\s*(?:\[([\p{L}\d_+]{1,12})\]|\((\d{1,4})\)|(\d{1,4})[.)](?=\s)|(\d{1,4})\s(?=\p{Lu})|\[(\p{Lu}[^\]\d]{1,80}?,?\s(?:1[89]|20)\d\d[a-z]?)\])\s*/u);
   if (lab) {
     label = lab[1] ?? lab[2] ?? lab[3] ?? lab[4] ?? lab[5];
     s = s.slice(lab[0].length);
@@ -344,6 +370,8 @@ export function parseReference(input: string): ParsedRef {
   const dois = extractDois(s);
   const arxivIds = extractArxiv(s);
   const urls = [...s.matchAll(URL_RE)].map((m) => stripTrailingPunct(m[0]));
+  const ascl = s.match(ASCL_ID)?.[1];
+  if (ascl && !urls.includes(`https://ascl.net/${ascl}`)) urls.push(`https://ascl.net/${ascl}`);
   const pmidM = s.match(/\bPMID:?\s*(\d{5,9})/i);
   const placeholders = detectPlaceholders(s);
   const { years, cited: year } = extractYears(s);
@@ -358,6 +386,8 @@ export function parseReference(input: string): ParsedRef {
     // APA "Smith, J., Doe, K., . . . Lee, M." — only after a comma or an initial, not inside a title ("science: . . .Error")
     .replace(/(?:,\s*|(?<=\b\p{Lu}\.)\s*)(?:(?:\.\s?){3}|…)\s*(?=&|\p{Lu})/gu, ', et al., ')
     .replace(/\.\s?\.\s?\./g, '…') // any other ellipsis is part of a title and must not end a segment
+    .replace(new RegExp(String.raw`(?:https?:\/\/(?:dx\.)?doi\.org\/)?${SICI_DOI}`, 'gi'), ' ')
+    .replace(/\bdoi\s*:\s*$/i, '')
     .replace(/\bdoi\s*:?\s*(?:10\.\S+|(?=https?:\/\/))/gi, ' ')
     .replace(URL_RE, ' ')
     .replace(/\b(?:url|URL|Available (?:at|from)|Retrieved from|Accessed|\(visited on [^)]*\))\s*:?/g, ' ')
@@ -368,6 +398,7 @@ export function parseReference(input: string): ParsedRef {
     // name precedes the person list; keep the persons
     .replace(/^(?:[\p{Lu}][\p{L}\d-]*\s+){1,4}(?:and\s+(?:[\p{Lu}][\p{L}\d-]*\s+){1,3})?(?:[Cc]ollaborations?|[Gg]roup|[Cc]onsortium),\s+(?=\p{Lu}\.)/u, '')
     .replace(/(\p{Ll})\.(\p{Lu}\p{Ll}{2,})/gu, '$1. $2')
+    .replace(/(\s\p{Lu}[\p{Ll}'’-]+) M d (\p{Lu}{1,2})(?=[,.])/gu, '$1 M$2') // PDF spacing in "Rahman MdR" (Md, an abbreviated Mohammad)
     .replace(/\s+/g, ' ')
     .replace(/(?:\.\s*){2,}/g, '. ')
     .trim();
@@ -380,7 +411,8 @@ export function parseReference(input: string): ParsedRef {
   let publisherParen = false;
 
   // (a) quoted title
-  const q = [...body.matchAll(/[“"‘«]([^”"’»]{8,400})[”"’»]/g)].sort((a, b) => b[1].length - a[1].length).at(0);
+  const q = body.match(/“(.{8,500}?)”\s*\.?\s*(?=In:)/)
+    ?? [...body.matchAll(/[“"‘«]([^”"’»]{8,400})[”"’»]/g)].sort((a, b) => b[1].length - a[1].length).at(0);
   // a quote inside a title ("Co-infection with “Candidatus N. mikurensis” and ...") is not the title: the
   // words before it, after the last sentence break, end in a lowercase title word
   const beforeQuote = q ? body.slice(0, q.index).split(/\.\s+/).pop()! : '';
@@ -502,12 +534,24 @@ export function parseReference(input: string): ParsedRef {
     }
   }
 
+  // The period after a Vancouver initial ends the author list, even when sentence segmentation keeps it.
+  // "John R. Anderson. Title" and "Earl K. Miller and Jonathan D. Cohen. Title" are full names, not "John R" in Vancouver form
+  const vancouverMatch = body.match(VANCOUVER_HEAD);
+  const vancouver = vancouverMatch && !(!vancouverMatch[1].includes(',') && /^\p{Lu}[\p{Ll}'’-]+(?:\.\s|,\s|\s+(?:and|&)\s)/u.test(vancouverMatch[2])) ? vancouverMatch : null;
+  if (vancouver) {
+    authorsText = vancouver[1];
+    const [first, ...rest] = segments(vancouver[2]);
+    title = first;
+    after = rest.join(' ');
+  }
+
   // APS / AIP style without a title: "C. Cianci, S. Smith, and R. Grima, Physical Review E 95, 052118 (2017)."
   // and with an unquoted title: "G. Kresse and D. Joubert, From ultrasoft …, Phys. Rev. B 59, 1758 (1999)."
   // or a book: "H.-P. Breuer and F. Petruccione, The Theory of Open Quantum Systems (Oxford University Press, 2007)."
   const apsBody = body.replace(/(\bet al\.)\s+\((?:[A-Z][A-Z0-9 -]*|[\p{L}\d -]+ [Cc]ollaboration)\)(?=,)/u, '$1');
   const apsHead = springerAuthors ? null : apsBody.match(APS_HEAD);
-  const head = q && /^[“"‘«]/.test(apsHead?.[2] ?? '') ? null : apsHead;
+  // "A. Vaswani, N. Shazeer, N. Parmar, et al. Attention is all you need." is sentence style: APS writes "et al., Title"
+  const head = (q && /^[“"‘«]/.test(apsHead?.[2] ?? '')) || /^et\.?\s*al\.\s/.test(apsHead?.[2] ?? '') ? null : apsHead;
   if (head) {
     const rest = head[2];
     const nt = rest.match(APS_NOTITLE);
@@ -536,7 +580,7 @@ export function parseReference(input: string): ParsedRef {
       authorsText = head[1];
       title = tt[1];
       after = rest.slice(tt[1].length).replace(/^[\s,]+/, '');
-    } else if (bk && PUBLISHER_RE.test(bk[2]) && authorLikeness(bk[1]) < 0.5) {
+    } else if (bk && PUBLISHER_RE.test(bk[2])) {
       authorsText = head[1];
       title = bk[1];
       after = rest.slice(bk[1].length).trim().replace(/^\(/, '');
@@ -577,12 +621,13 @@ export function parseReference(input: string): ParsedRef {
     && (coordinates[3] || dois.length || /,\s*$/.test(authorYear?.[3] ?? '')) ? coordinates : null;
   const astronomyPreprint = arxivIds.length > 0 && /^arXiv e-prints[.,]\s*arXiv$/i.test(astronomyTail);
   const astronomyChapter = astronomyTail.match(/^in\s+(.+?),\s*vol\.?\s*(\d{1,6}),\s*(?:.+,\s*)?([A-Z]{0,2}\d{1,7}[A-Z]?(?:-\d{1,7})?)(?:[.,]\s*arXiv)?$/i);
-  if (authorYear && (journalCitation || astronomyPreprint || astronomyChapter)) {
+  const astronomyProceedings = dois.length === 1 ? astronomyTail.match(/^in\s+(Proceedings of .+),\s*(\d{1,7}(?:-\d{1,7})?)$/i) : null;
+  if (authorYear && (journalCitation || astronomyPreprint || astronomyChapter || astronomyProceedings)) {
     authorsText = authorYear[1];
     yearAfterAuthors = Number(authorYear[2]);
     title = undefined;
     titleOmitted = true;
-    after = astronomyPreprint ? 'arXiv' : undefined;
+    after = astronomyPreprint ? 'arXiv' : astronomyProceedings?.slice(1).join(', ');
   }
 
   // Alphabetic bibliographies can print full names before the first title delimiter.
@@ -596,6 +641,19 @@ export function parseReference(input: string): ParsedRef {
       after = split.after;
     }
   }
+  // A single-author alphabetic key ("[Kap96] M. M. Kapranov. Eisenstein Series and …") names the author segment,
+  // even when a Title Case title reads like a list of names.
+  const authorKey = label?.match(/^(\p{Lu}\p{Ll}{1,3})\d{2}[a-z]?$/u)?.[1];
+  if (!q && authorKey) {
+    const [first, second, ...more] = segments(body);
+    const surname = first?.trim().split(/\s+/).pop() ?? '';
+    if (second && first.length <= 60 && fold(authorsText ?? '') !== fold(first) && authorLikeness(first) >= 0.8 && fold(surname).startsWith(fold(authorKey))) {
+      authorsText = first;
+      title = second;
+      titleOmitted = undefined;
+      after = more.join(' ');
+    }
+  }
 
   if (title) {
     title = title
@@ -603,7 +661,7 @@ export function parseReference(input: string): ParsedRef {
       .replace(/[.,;:\s]+$/, '')
       .replace(/\s*\[[^\]]*\]\s*$/, '') // translated title / medium in brackets
       .replace(/,?\s*in these proceedings$|,?\s*\(?this volume\)?$/i, '')
-      .replace(/,\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(?:1[89]|20)\d\d[a-z]?$/i, '') // "Title, December 2013" (Zotero arXiv exports)
+      .replace(/[,.]\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(?:1[89]|20)\d\d[a-z]?$/i, '') // "Title, December 2013" (Zotero arXiv exports), "Title. Sept. 2019" (biblatex)
       .replace(/,\s*(?:1[89]|20)\d\d[a-z]?$/, '') // numbered styles: "Title, 2022. URL …"
       .replace(/,\s*volume\s+\d+\s+of\s+.+$/i, '') // "Title, volume 99 of Series"
       .replace(/\s*\((?:no\.|vol\.|volume|[^()]*\beds?\.)[^()]*\)\s*$/i, '') // "(No. 137)", "(Vol. 26, …)", "(J. B. Carroll, Ed.)"
@@ -645,13 +703,22 @@ export function parseReference(input: string): ParsedRef {
     if (vm) {
       volume = vm[1];
       issue = vm[2] ?? vm[3];
+      if (issue && /^(?:1[89]|20)\d\d$/.test(issue)) issue = undefined; // "61 (2015)": the parenthesis holds the year
     }
-    venue = v
+    // "Phys. Rev. B 97, 115160 (2018)" and "Selecta Mathematica 22.4 (Oct. 2016)": the volume follows the journal name
+    const apsCoordinates = v.trim().match(/^((?:\p{Lu}|\d\p{Lu})[^()]{1,120}?)\s(\d{1,4}[A-Z]?),\s*([A-Z]?\d[\d-]*)(?:\s*\(R\))?\s*\((?:1[89]|20)\d\d\)/u);
+    const volumeIssue = v.trim().match(/^(\p{Lu}[\p{L}.&'’\s-]{1,120}?)\s(\d{1,4})\.(\d{1,3})\s*\(/u);
+    if (apsCoordinates && journalLike(apsCoordinates[1])) {
+      [, venue, volume] = apsCoordinates;
+      pages ??= apsCoordinates[3];
+    } else if (volumeIssue) {
+      [, venue, volume, issue] = volumeIssue;
+    } else venue = v
       .split(/,\s*(?:vol|pp?\.|pages|volume|\d)|\s\d{1,4}\s*\(|\(\s*(?:1[89]|20)\d\d|;\s*\d|\s(?:1[89]|20)\d\d\b(?!\s+(?:conference|annual|international|meeting|workshop|joint|ieee|acm|[a-z]+\s+conference))/i)[0]
       .replace(/[.,;:\s]+$/, '')
       .replace(/^[\s.,;:]+/, '')
       .trim();
-    if (venue.length < 2) venue = undefined;
+    if (venue && venue.length < 2) venue = undefined;
     // A publication date left after title/venue segmentation is not a venue, e.g. "(December 2022)".
     if (venue && /^[([]?\s*(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Sept(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s*[)\]]?$/i.test(venue)
       && /^[\s.,;:(]*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(?:\d{1,2},?\s+)?(?:1[89]|20)\d\d\b/i.test(after)) venue = undefined;
@@ -749,9 +816,9 @@ function classifyKind(raw: string, urls: string[], dois: string[], arxiv: string
   const r = raw.toLowerCase();
   if (arxiv.length) return 'article';
   // standards and specifications
-  if (/\b(?:ansi|niso|iso(?:\/iec)?|ieee std|rfc|w3c|ietf|astm)\s*[/\s]?\s*[a-z]?\d/i.test(raw) && !dois.length) return 'web';
+  if (/\b(?:ansi|niso|iso(?:\/iec)?|ieee std|rfc|w3c|ietf|astm|nfpa)\s*[/\s]?\s*[a-z]?\d/i.test(raw) && !dois.length) return 'web';
   // "owner/repo: v1.2" is how Zenodo titles archived GitHub releases
-  if (urls.some((u) => SOFTWARE_HOSTS.test(u) && !/huggingface\.co\/(?:blog|docs|papers|learn|posts)\b/i.test(u)) || /\[computer software\]|\(version [\d.]+\)/.test(r) || /(?:^|[\s“"])[\w.-]+\/[\w.-]+:\s*v?\d+\.\d+/.test(raw)) {
+  if (ASCL_ID.test(raw) || urls.some((u) => SOFTWARE_HOSTS.test(u) && !/huggingface\.co\/(?:blog|docs|papers|learn|posts)\b/i.test(u)) || /\[computer software\]|\(version [\d.]+\)/.test(r) || /(?:^|[\s“"])[\w.-]+\/[\w.-]+:\s*v?\d+\.\d+/.test(raw)) {
     if (/\bdataset\b/.test(r)) return 'dataset';
     return 'software';
   }

@@ -2,6 +2,16 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 12 seventh audit review and live-smoke fixes
+
+- Seventh frozen audit fully adjudicated (`data/blind7/`): recall 717/727 (98.62%), verified 626/717 (87.31%), false alarms 39/717 (5.44%), precision 5/45 (11.11%), 0/42 sampled misses. Recall passed; coverage, false alarms and precision failed. PLOS 0363660 #38 is a real error (six of nine authors, no et al.; Europe PMC).
+- A smoke test of 18 classic references found live false alarms that also existed at HEAD: `A. Vaswani, …, et al. Attention is all you need.` (et al. read into the title), Kingma & Welling VAE (same-titled papers by others; the real arXiv record never retrieved), and full-name authors (`John R. Anderson.` read as Vancouver `John R`, a regression in the uncommitted tree). Fixed with a DataCite title-and-author search, an author-qualified second retrieval when no candidate agrees on title, author and year, and an S2 enrichment that ignores misattributed same-title records. 17/18 verify; GAN (NIPS 2014) needs OpenAlex or S2, both throttled on this IP today.
+- Other generic fixes: access dates are not publication years; biblatex `Title. Sept. 2019`; DOI hyphenation added or lost at line breaks; `61 (2015)` is a year, not an issue; journal names starting with a digit (`2D Mater. 3, 011002`); a cited arXiv title with the volume and page of a differently titled published version is flagged with the published title.
+- The uncommitted "preprint only → unverifiable" rule cut HALLMARK dev to .945 (wrong and nonexistent venues). It now stays a flag unless the citation gives volume and pages or a proceedings page; a different first author also flags. arXiv revision years no longer widen the two-year preprint tolerance. Offline replays: Zenodo .971 (33/0/2/69), HALLMARK dev 310 .983 with FPR 0, both equal to HEAD. Parser corpus 1837/1839.
+- Final development recheck of blind7 with this code (`data/blind7/recheck-final.txt`, `dec12-development-recheck.json`): flags 45 → 12; 34/39 judged false alarms gone (3 unchecked), 5/5 real and 1/1 uncertain kept; one new false alarm (Kaur et al., NeurIPS 2026 poster exists, only arXiv indexed). Development false alarms 6/719.
+- Landing evaluation strip, README, COMPARISON, DEVPOST and CHECKLIST now show the seventh audit with the seven-round trend; DEVPOST no longer mentions samples, Quick check or Investigate this citation. EVALUATION.md opens with a seven-round table, newest first.
+- Next: an eighth frozen audit of this candidate needs a protocol committed before selection and the 08:00 Taipei OpenAlex reset. No demo video without permission.
+
 ## December 12 full product acceptance
 
 - Candidate `054ec1d` fixes titleless journal coordinates, PDF locator continuations, damaged identifiers, author names, DOI title variants and ambiguous author–year citation linkage. It also cancels queued source lookups when the audit changes and records report completeness in Markdown.

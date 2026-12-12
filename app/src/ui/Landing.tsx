@@ -116,7 +116,7 @@ export function Landing() {
                   <div className="upload-illustration" aria-hidden="true"><span /></div>
                   <strong>Drop your manuscript here</strong>
                   <span className="file-formats">PDF, DOCX, BibTeX, TXT or Markdown</span>
-                  <button type="button" className="btn primary" onClick={() => file.current?.click()}>Choose a file <span aria-hidden="true">↗</span></button>
+                  <button type="button" className="btn primary" onClick={() => file.current?.click()}>Choose a file</button>
                   <input ref={file} id="file-input" type="file" accept=".pdf,.docx,.bib,.txt,.md,application/pdf" hidden
                     onChange={(event) => { onFiles(event.target.files); event.target.value = ''; }} />
                 </div>
@@ -162,15 +162,16 @@ export function Landing() {
           <div className="page-width">
             <div className="evaluation-heading">
               <div>
-                <h2 id="evaluation-heading">Measured on real papers</h2>
-                <p>14 previously unseen PDFs in the latest frozen evaluation</p>
+                <h2 id="evaluation-heading">Measured results</h2>
+                <p>Public benchmarks and seven frozen audits of previously unseen PDFs</p>
               </div>
-              <a href={`${repo}/blob/main/docs/EVALUATION.md#sixth-independent-pdf-audit-december-4-2026-taiwan-time`} target="_blank" rel="noreferrer">Read the evaluation <span aria-hidden="true">↗</span></a>
+              <a href={`${repo}/blob/main/docs/EVALUATION.md`} target="_blank" rel="noreferrer">Read the evaluation <span aria-hidden="true">↗</span></a>
             </div>
             <dl className="evaluation-metrics">
-              <div><dt>References recovered</dt><dd><strong>99.6%</strong><span>783 of 786 bibliography entries</span></dd></div>
-              <div><dt>References verified</dt><dd><strong>90.2%</strong><span>706 of 783 extracted references</span></dd></div>
-              <div><dt>False alarms</dt><dd><strong>3.3%</strong><span>26 of 783 extracted references</span></dd></div>
+              <div><dt>Reference benchmark</dt><dd><strong>.971 F1</strong><span>best of five published checkers: .644</span></dd></div>
+              <div><dt>HALLMARK held-out test</dt><dd><strong>.959 F1</strong><span>825 citations, no language model</span></dd></div>
+              <div><dt>References recovered</dt><dd><strong>98.6%</strong><span>717 of 727 entries in 14 unseen PDFs</span></dd></div>
+              <div><dt>False alarms</dt><dd><strong>5.4%</strong><span>39 of 717 references in the same audit</span></dd></div>
             </dl>
           </div>
         </section>

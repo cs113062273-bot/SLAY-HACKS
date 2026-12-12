@@ -1,0 +1,1281 @@
+{
+  "about": "Manual judgments against physical PDF pages and primary publication records.",
+  "flags": {
+    "astro-ph.SR_2612.17111.pdf#12": {
+      "judgement": "false alarm",
+      "review": "PDF p.17 prints the exact repository, v0.4.0 and release DOI. The registration names the software fiasco and explicitly links that repository tag. https://api.datacite.org/dois/10.5281/zenodo.14757042"
+    },
+    "astro-ph.SR_2612.17111.pdf#26": {
+      "judgement": "false alarm",
+      "review": "PDF p.17 cites Ken Dere’s ChiantiPy package with the correct catalog ID and name. The matched article concerns CHIANTI and does not invalidate the software citation. https://ascl.net/1308.017"
+    },
+    "astro-ph.SR_2612.17111.pdf#72": {
+      "judgement": "false alarm",
+      "review": "PDF p.18 prints Torrence and Compo in BAMS 79, p.61 and the full SICI DOI, with an inserted text-layer space. The publisher confirms the entire identifier and coordinates. https://journals.ametsoc.org/view/journals/bams/79/1/1520-0477_1998_079_0061_apgtwa_2_0_co_2.xml"
+    },
+    "astro-ph.IM_2612.16208.pdf#2": {
+      "judgement": "false alarm",
+      "review": "PDF p.65 prints H. Oberth, Wege zur Raumschiffahrt, Oldenbourg (1929), with the publisher and title identified in the catalog. The parser promoted Raumschiffahrt to a surname. https://doi.org/10.1515/9783486760521"
+    },
+    "astro-ph.IM_2612.16208.pdf#13": {
+      "judgement": "false alarm",
+      "review": "PDF p.66 prints Ehricke, JBIS 34, pp.511–518 (1981), including the complete title. NASA's contemporary abstract index lists the matching article A82-14445. https://ntrs.nasa.gov/api/citations/19830016254/downloads/19830016254.pdf#page=13"
+    },
+    "astro-ph.IM_2612.16208.pdf#21": {
+      "judgement": "false alarm",
+      "review": "PDF p.66 prints the full DOI split by text-layer spacing. The publisher lists Starovoytov and Poklad in the Latin-script citation and the English title. https://doi.org/10.18698/2308-6033-2017-5-1622"
+    },
+    "astro-ph.IM_2612.16208.pdf#39": {
+      "judgement": "false alarm",
+      "review": "PDF p.68 identifies both RPG 2022 and its IET Conference Proceedings series. The DOI publisher lists the conference and pages 130–134. https://doi.org/10.1049/icp.2022.1687"
+    },
+    "astro-ph.IM_2612.16208.pdf#41": {
+      "judgement": "false alarm",
+      "review": "PDF p.68 lists six authors and conference paper IAC-22,C3,2,1,x70070. TU Delft's publication record confirms the six authors and event. https://repository.tudelft.nl/record/uuid%3Add83f3d4-bdb1-4889-bd52-7983c372a035"
+    },
+    "astro-ph.IM_2612.16208.pdf#47": {
+      "judgement": "false alarm",
+      "review": "PDF p.69 includes the identifiable title, authors, conference paper number and repository URL. The proceedings host resolves the exact work. https://digitalcommons.usu.edu/smallsat/2025/all2025/98"
+    },
+    "astro-ph.IM_2612.16208.pdf#57": {
+      "judgement": "false alarm",
+      "review": "PDF p.70 prints Mortari, Wilkins and Bruccoleri above The Flower Constellations. The journal source lists all three authors; Constellations is a title word. https://doi.org/10.1007/BF03546424"
+    },
+    "astro-ph.IM_2612.16208.pdf#68": {
+      "judgement": "false alarm",
+      "review": "PDF p.71 includes the urban centre database, its authors and exact DOI. The JRC citation confirms its author list; the index contributor subset and parsed Dataset token do not establish an author mismatch. https://data.jrc.ec.europa.eu/dataset/1a338be6-7eaf-480c-9664-3a8ade88cbcd"
+    },
+    "astro-ph.IM_2612.16208.pdf#69": {
+      "judgement": "false alarm",
+      "review": "PDF p.71 includes the authors and JRC139768. The official report confirms the complete personal author list and PDF DOI on its first two pages; the index retained only the group. https://publications.jrc.ec.europa.eu/repository/bitstream/JRC139768/JRC139768_01.pdf#page=1"
+    },
+    "astro-ph.IM_2612.16208.pdf#70": {
+      "judgement": "false alarm",
+      "review": "PDF p.71 lists Schiavina, Freire, Carioli and MacManus. The current official dataset citation confirms all four, including Carioli; the catalog shows a later year on the updated record. https://data.jrc.ec.europa.eu/dataset/2ff68a52-5b5b-4a22-8f40-c41da8332cfe"
+    },
+    "astro-ph.IM_2612.16208.pdf#73": {
+      "judgement": "false alarm",
+      "review": "PDF p.71 prints the full SICI DOI with angled glyphs and spacing, alongside Stephens, JAS 35, 2123–2132. The DOI resolves after normalizing the PDF glyphs. https://doi.org/10.1175/1520-0469(1978)035%3C2123:rpiewc%3E2.0.co;2"
+    },
+    "astro-ph.IM_2612.16208.pdf#76": {
+      "judgement": "false alarm",
+      "review": "PDF p.72 lists Hersbach and colleagues with the journal and DOI. The publisher confirms those names. Society was extracted from the printed journal name. https://doi.org/10.1002/qj.3803"
+    },
+    "astro-ph.IM_2612.16208.pdf#78": {
+      "judgement": "false alarm",
+      "review": "PDF p.72 prints the 2018 NFPA 101 Life Safety Code. NFPA publishes errata under that exact designation and edition; the nearest encyclopedia article is unrelated. https://docinfofiles.nfpa.org/files/AboutTheCodes/101/Errata_101_18_1.pdf"
+    },
+    "astro-ph.IM_2612.16208.pdf#85": {
+      "judgement": "false alarm",
+      "review": "PDF p.73 prints the full SICI DOI with angular glyphs. Canonicalizing those glyphs resolves the cited work by Kidder and Vonder Haar on pp.517–522. https://doi.org/10.1175/1520-0426(1990)007%3C0517:otuosi%3E2.0.co;2"
+    },
+    "astro-ph.GA_2612.17300.pdf#1": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 prints two separate references across columns with their correct DOIs. Reading down each column identifies Abdurro’uf et al. and Astropy Collaboration separately. https://doi.org/10.3847/1538-4365/ac4414 https://doi.org/10.3847/1538-4357/ac7c74"
+    },
+    "astro-ph.GA_2612.17300.pdf#45": {
+      "judgement": "false alarm",
+      "review": "PDF p.16 cites McKinney in the 2010 SciPy proceedings on pp.56–61, with the correct individual article DOI and no printed article title. The conference name was parsed as the title. https://proceedings.scipy.org/articles/proceedings-2010.pdf#page=63"
+    },
+    "cs.CE_2612.16807.pdf#21": {
+      "judgement": "false alarm",
+      "review": "PDF p.22 cites Johnson, Moore and Ylvisaker with the correct title, year and pages. The journal lists those authors. The parser inserted Minimax from the title as a surname. https://doi.org/10.1016/0378-3758(90)90122-b"
+    },
+    "cs.CG_2612.14988.pdf#8": {
+      "judgement": "false alarm",
+      "review": "PDF p.29 cites Caroli and Teillaud's chapter with metadata and ISBN-based DOI. A TeX escape precedes the underscore; the publisher confirms the canonical DOI. https://doi.org/10.1007/978-3-642-04128-0_6"
+    },
+    "cs.CG_2612.14988.pdf#16": {
+      "judgement": "false alarm",
+      "review": "PDF p.30 gives the title, Eppstein, MSRI workshop and 2003. The speaker's university publication page confirms this invited lecture. https://ics.uci.edu/~eppstein/pubs/geom-hyperbolic.html"
+    },
+    "cs.LG_2612.17319.pdf#12": {
+      "judgement": "false alarm",
+      "review": "PDF pp.13–14 cites Hübotter et al., ICML 2026 pp.48677–48721. PMLR itself identifies the article and pages with the exact cited URL after joining the line. https://proceedings.mlr.press/v306/hubotter26a.html"
+    },
+    "cs.LG_2612.17319.pdf#15": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 cites Kim et al., COLM 2026 and the correct arXiv work. The authors' institutional publication record confirms the venue and year. https://www.microsoft.com/en-us/research/publication/why-does-self-distillation-sometimes-degrade-the-reasoning-capability-of-llms/"
+    },
+    "cs.LG_2612.17319.pdf#16": {
+      "judgement": "false alarm",
+      "review": "PDF p.14 prints the ZebraLogic Space URL across a line break. It resolves after joining the owner and name, and describes the cited benchmark. https://huggingface.co/spaces/allenai/ZebraLogic"
+    },
+    "cs.LG_2612.17319.pdf#32": {
+      "judgement": "false alarm",
+      "review": "PDF p.15 cites Shenfeld, Damani, Hübotter and Agrawal, ICML 2026 pp.111542–111558. The explicitly cited publisher page confirms publication. https://proceedings.mlr.press/v306/shenfeld26a.html"
+    },
+    "cs.LG_2612.17319.pdf#38": {
+      "judgement": "false alarm",
+      "review": "PDF p.15 cites Zhao et al., ICML 2026 pp.162433–162448. The publisher page confirms all coordinates; the dotted host was cut at a PDF line break. https://proceedings.mlr.press/v306/zhao26be.html"
+    },
+    "math.AG_2612.17021.pdf#22": {
+      "judgement": "false alarm",
+      "review": "PDF p.118 breaks the DOI after 0262- and continues with x. The text-layer join dropped the hyphen. Crossref confirms Drinfeld and Wang, Selecta Math. 22, 1825-1880 (2016) under the printed identifier. https://doi.org/10.1007/s00029-016-0262-x"
+    },
+    "math.AG_2612.17021.pdf#29": {
+      "judgement": "real error",
+      "review": "PDF p.118 prints doi 10.24033/asens.2641 for Gaitsgory's strange functional equation paper. That DOI resolves to Gabber and Zavyalov's algebraization paper. The cited article is 10.24033/asens.2341. https://doi.org/10.24033/asens.2641 https://doi.org/10.24033/asens.2341"
+    },
+    "math.AG_2612.17021.pdf#41": {
+      "judgement": "false alarm",
+      "review": "PDF p.119 cites Kapranov alone with the correct arXiv identifier and title. The parser read the title word Series as an author. https://arxiv.org/abs/alg-geom/9604018"
+    },
+    "math.AG_2612.17021.pdf#66": {
+      "judgement": "false alarm",
+      "review": "PDF p.120 cites Sala and Schiffmann in Algebraic Geometry (2020), pp.346-376, with the publisher DOI. The DOI resolves to the 2020 issue 3 article; the index year is the preprint year. https://doi.org/10.14231/AG-2020-010"
+    },
+    "math.AG_2612.17021.pdf#69": {
+      "judgement": "false alarm",
+      "review": "PDF p.121 cites the October 2009 revision of Schiffmann's lecture notes. arXiv records v1 in November 2006 and the revision on 2009-10-23. https://arxiv.org/abs/math/0611617v2"
+    },
+    "math.GT_2612.14207.pdf#16": {
+      "judgement": "false alarm",
+      "review": "PDF p.21 cites arXiv:2105.10745v6 dated November 2026 and names the former title. arXiv records the latest revision on 2026-11-30; 2021 is the first version. https://arxiv.org/abs/2105.10745v6"
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#19": {
+      "judgement": "false alarm",
+      "review": "PDF p.5 cites Seifert, Stochastic Thermodynamics (Cambridge University Press, 2025). The parser read the publisher as part of the title; Cambridge confirms the book and year. https://doi.org/10.1017/9781009024358"
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#66": {
+      "judgement": "false alarm",
+      "review": "PDF p.7 cites Stepanov's 1957 Doklady Akademii Nauk paper, vol.112, pp.839-841. The Math-Net.Ru record lists that title, volume, issue 5 and pages; no indexed DOI exists. https://geodesic.mathdoc.fr/export_citation/DAN_1957_112_5_a15/bib"
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#69": {
+      "judgement": "false alarm",
+      "review": "PDF p.7 lists all four authors, with B. J. De Salvo. Nature Physics lists Johansen, DeSalvo, Patel and Chin; the particle split the name. https://doi.org/10.1038/nphys4130"
+    },
+    "physics.data-an_2612.12617.pdf#3": {
+      "judgement": "false alarm",
+      "review": "PDF p.24 cites Nakatani et al., Phys. Rev. B 97, 115160 (2018) without a title. APS lists the same 15 authors, article number and year. https://doi.org/10.1103/PhysRevB.97.115160"
+    },
+    "physics.comp-ph_2612.17116.pdf#51": {
+      "judgement": "uncertain",
+      "review": "PDF p.15 cites the authors' own DaRUS replication dataset, doi:10.18419/DARUS-6732 (2026). The parser attached (2026 to the DOI, but the printed DOI itself returned 404 at doi.org and DataCite on 2026-12-12, likely a reserved dataset DOI. The dataset could not be confirmed. https://doi.org/10.18419/DARUS-6732 https://api.datacite.org/dois/10.18419/darus-6732"
+    },
+    "cond-mat.mtrl-sci_2612.16970.pdf#13": {
+      "judgement": "real error",
+      "review": "PDF p.9 pairs the arXiv title Hall viscosity from elastic gauge fields in Dirac crystals with 2D Mater. 3, 011002 (2016). That article is published as Visco elasticity in 2D materials. The alert named the wrong closest record but the cited title does not match. https://doi.org/10.1088/2053-1583/3/1/011002 https://arxiv.org/abs/1506.05136"
+    },
+    "cond-mat.mtrl-sci_2612.16970.pdf#15": {
+      "judgement": "real error",
+      "review": "PDF p.9 cites Kimura, Hall and spin Hall viscosity ratio in 2d topological insulators, J. Phys. Soc. Jpn. 90, 064705 (2021). JPSJ published that article as Hall and Spin Hall Viscosity in 2d Topological Systems. https://doi.org/10.7566/jpsj.90.064705"
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#8": {
+      "judgement": "false alarm",
+      "review": "PDF p.19 cites Lewis, Austen and Soberman, NEJM 1990. PubMed lists exactly these three authors. Crossref adds the journal editor Epstein as an author. https://pubmed.ncbi.nlm.nih.gov/2166915/"
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#11": {
+      "judgement": "false alarm",
+      "review": "PDF p.19 prints the first author as P JJ, exactly as PubMed indexes the article. The parser split the name into family P and a separate author JJ. https://pubmed.ncbi.nlm.nih.gov/29883727/"
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#38": {
+      "judgement": "real error",
+      "review": "PDF p.20 lists six authors, ending with Mahmud S, without et al. Europe PMC and Crossref list nine authors; Ghoneim MM, Alruwaily M and Alshehri S are omitted. https://doi.org/10.3389/fmolb.2022.864286 https://europepmc.org/search?query=DOI%3A10.3389%2Ffmolb.2022.864286"
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#53": {
+      "judgement": "false alarm",
+      "review": "PDF p.21 prints the title with its inner quotation and the correct five authors, year, article number and DOI. The parser split the title at the inner quote. https://doi.org/10.3390/life16010163"
+    },
+    "plos_10_1371_journal_pone_0364468.pdf#12": {
+      "judgement": "real error",
+      "review": "PDF p.11 cites Lwanga and Lemeshow's 1991 WHO sample-size manual with doi 10.4324/9781315771113-22. That DOI is the chapter Case-control studies in a 2014 Routledge textbook. https://doi.org/10.4324/9781315771113-22"
+    }
+  },
+  "fields": {
+    "astro-ph.SR_2612.17111.pdf#71": {
+      "pdfPage": 18,
+      "expected": {
+        "entry": "Tian, DeLuca, Cranmer et al. (2014), Science 346, 1255711. DOI 10.1126/science.1255711."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.17111.pdf#77": {
+      "pdfPage": 18,
+      "expected": {
+        "entry": "Virtanen, Gommers, Oliphant et al. (2020), Nature Methods 17, 261. DOI 10.1038/s41592-019-0686-2."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.17111.pdf#78": {
+      "pdfPage": 18,
+      "expected": {
+        "entry": "Wang, Ofman, Davila and Mariska (2009), A&A 503, L25. DOI 10.1051/0004-6361/200912534."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.17111.pdf#89": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "Zurbuchen, Fisk, Gloeckler and von Steiger (2002), Geophys. Res. Lett. 29, 1352. DOI 10.1029/2001GL013946."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.SR_2612.17111.pdf#90": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "Zurbuchen, Hefti, Fisk, Gloeckler and Schwadron (2000), J. Geophys. Res. 105, 18327. DOI 10.1029/1999JA000427."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.IM_2612.16208.pdf#40": {
+      "pdfPage": 68,
+      "expected": {
+        "entry": "Oderinwale and McInnes (2022). Enhancing solar energy generation and usage: Orbiting solar reflectors as alternative to energy storage. Applied Energy 317, 119154. DOI 10.1016/j.apenergy.2022.119154."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.IM_2612.16208.pdf#68": {
+      "pdfPage": 71,
+      "expected": {
+        "entry": "Mari Rivero et al. (2024). GHS-UCDB R2024A – GHS Urban Centre Database 2025, version 1.2. European Commission, Joint Research Centre dataset, DOI 10.2905/1a338be6-7eaf-480c-9664-3a8ade88cbcd."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": true
+      },
+      "note": "The parser treated the access/update phrase as the title, consumed a type label into authors and lost the publisher."
+    },
+    "astro-ph.IM_2612.16208.pdf#78": {
+      "pdfPage": 72,
+      "expected": {
+        "entry": "NFPA (2018). NFPA 101: Life Safety Code. National Fire Protection Association, Quincy, MA, section 7.9.2."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "The title and author were replaced by a section and publisher fragments. No DOI, arXiv, PMID or URL was printed."
+    },
+    "astro-ph.IM_2612.16208.pdf#86": {
+      "pdfPage": 73,
+      "expected": {
+        "entry": "Gaston, Bennie, Davies and Hopkins (2013). The ecological impacts of nighttime light pollution: a mechanistic appraisal. Biological Reviews 88, 912–927. DOI 10.1111/brv.12036."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.IM_2612.16208.pdf#91": {
+      "pdfPage": 73,
+      "expected": {
+        "entry": "Tähkämö, Partonen and Pesonen (2019). Systematic review of light exposure impact on human circadian rhythm. Chronobiology International 36, 151–170. DOI 10.1080/07420528.2018.1527773."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.17300.pdf#11": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Cantat-Gaudin, Anders, Castro-Ginard et al. (2020), A&A 640, A1; DOI 10.1051/0004-6361/202038192."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.17300.pdf#22": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Drlica-Wagner, Bechtol, Rykoff et al. (2015), ApJ 813, 109; DOI 10.1088/0004-637X/813/2/109."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.17300.pdf#50": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "Ochsenbein, Bauer and Marcout (2000), A&AS 143, 23; DOI 10.1051/aas:2000169."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.17300.pdf#69": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "Wenger, Ochsenbein, Egret et al. (2000), A&AS 143, 9; DOI 10.1051/aas:2000332."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "astro-ph.GA_2612.17300.pdf#72": {
+      "pdfPage": 16,
+      "expected": {
+        "entry": "Wright, Eisenhardt, Mainzer et al. (2010), AJ 140, 1868; DOI 10.1088/0004-6256/140/6/1868."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CE_2612.16807.pdf#3": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "Gsoels, Lopera, Hackl et al. (2026). Achieving EMC compliance in traction inverters via multiobjective optimization. IEEE Open Journal of the Industrial Electronics Society 7, 525–550; DOI 10.1109/OJIES.2026.3673213."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CE_2612.16807.pdf#4": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "Klaedtke, von Tresckow, Bergfried et al. (2026). Pole-residue surrogate modeling for electromagnetic compatibility analysis using clustering. e+i Elektrotechnik und Informationstechnik 143, 45–56; DOI 10.1007/s00502-025-01397-z."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CE_2612.16807.pdf#7": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "Cao, Wang and Zhang (2009). A new training approach for parametric modeling of microwave passive components using combined neural networks and transfer functions. IEEE Transactions on Microwave Theory and Techniques 57, 2727–2742; DOI 10.1109/TMTT.2009.2032476."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.CE_2612.16807.pdf#16": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "Deschrijver, Dhaene and De Zutter (2008). Robust parametric macromodeling using multivariate orthonormal vector fitting. IEEE Transactions on Microwave Theory and Techniques 56, 1661–1667."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.CE_2612.16807.pdf#28": {
+      "pdfPage": 22,
+      "expected": {
+        "entry": "Rasmussen and Williams (2006). Gaussian Processes for Machine Learning. MIT Press, Cambridge, MA."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.CG_2612.14988.pdf#2": {
+      "pdfPage": 29,
+      "expected": {
+        "entry": "Bogdanov, Devillers and Teillaud (2013). Hyperbolic delaunay complexes and voronoi diagrams made practical. Proceedings of the twenty-ninth Annual Symposium on Computational Geometry, pp.67–76."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.CG_2612.14988.pdf#7": {
+      "pdfPage": 29,
+      "expected": {
+        "entry": "Caroli, Pellé, Rouxel-Labbé and Teillaud (2025). 3D periodic triangulations. CGAL User and Reference Manual 6.1. URL https://doc.cgal.org/6.1/Manual/packages.html#PkgPeriodic3Triangulation3."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": false
+      },
+      "note": ""
+    },
+    "cs.CG_2612.14988.pdf#16": {
+      "pdfPage": 30,
+      "expected": {
+        "entry": "Eppstein (2003). Hyperbolic geometry, Möbius transformations, and geometric optimization. MSRI Introductory Workshop on Discrete and Computational Geometry."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.CG_2612.14988.pdf#20": {
+      "pdfPage": 30,
+      "expected": {
+        "entry": "Rouxel-Labbé, Teillaud and Werner (2025). 2D triangulations on the sphere. CGAL User and Reference Manual 6.1. URL https://doc.cgal.org/6.1/Manual/packages.html#PkgTriangulationOnSphere2."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": false
+      },
+      "note": ""
+    },
+    "cs.CG_2612.14988.pdf#21": {
+      "pdfPage": 30,
+      "expected": {
+        "entry": "Sleator, Tarjan and Thurston (1986). Rotation distance, triangulations, and hyperbolic geometry. Proceedings of the eighteenth annual ACM symposium on Theory of computing, pp.122–135."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "cs.LG_2612.17319.pdf#10": {
+      "pdfPage": 13,
+      "expected": {
+        "entry": "Ethayarajh, Choi and Swayamdipta (2022). Understanding dataset difficulty with V-usable information. ICML, PMLR 162. URL https://proceedings.mlr.press/v162/ethayarajh22a.html."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.LG_2612.17319.pdf#16": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Lin, Le Bras and Choi (2024). Zebralogic: Benchmarking the logical reasoning ability of language models. URL https://huggingface.co/spaces/allenai/ZebraLogic."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": false
+      },
+      "note": ""
+    },
+    "cs.LG_2612.17319.pdf#21": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Muennighoff et al. (2025). s1: Simple test-time scaling. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. URL https://arxiv.org/abs/2501.19393."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "cs.LG_2612.17319.pdf#23": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Nicolicioiu, Pezeshki and Courville (2026). On-policy self-distillation with sampled demonstrations reduces output diversity. URL https://arxiv.org/abs/2606.26091."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": false
+      },
+      "note": ""
+    },
+    "cs.LG_2612.17319.pdf#28": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "Posner and Snyder (1975). Attention and cognitive control. Information Processing and Cognition: The Loyola Symposium, pp.55–85, Lawrence Erlbaum."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": "na"
+      },
+      "note": ""
+    },
+    "math.AG_2612.17021.pdf#30": {
+      "pdfPage": 118,
+      "expected": {
+        "entry": "[GR24a] Dennis Gaitsgory and Sam Raskin. Proof of the Geometric Langlands Conjecture I: Construction of the Functor. Sept. 2024. doi: 10.48550/arXiv.2405.03599. arXiv: 2405.03599 [math]."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": "na",
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "math.AG_2612.17021.pdf#7": {
+      "pdfPage": 117,
+      "expected": {
+        "entry": "[Ben+15] Oren Ben-Bassat, Christopher Brav, Vittoria Bussi, and Dominic Joyce. “A ‘Darboux Theorem’ for Shifted Symplectic Structures on Derived Artin Stacks, with Applications”. In: Geometry & Topology 19.3 (Jan. 2015), pp. 1287- 1359. issn: 1465-3060, 1364-0380. doi: 10.2140/gt.2015.19.1287."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": true
+      },
+      "note": "Title cut at its inner quotation; the rest of the title leaked into the venue."
+    },
+    "math.AG_2612.17021.pdf#39": {
+      "pdfPage": 119,
+      "expected": {
+        "entry": "[HSS15] Marc Hoyois, Sarah Scherotzke, and Nicolò Sibilla. Higher Traces, Noncommutative Motives, and the Categorified Chern Character. https://arxiv.org/abs/1511.03589v3. Nov. 2015."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": "na",
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "math.AG_2612.17021.pdf#54": {
+      "pdfPage": 120,
+      "expected": {
+        "entry": "[Lus90a] G. Lusztig. “Canonical Bases Arising from Quantized Enveloping Algebras”. In: Journal of the American Mathematical Society 3.2 (1990), pp. 447-498. issn: 0894-0347. doi: 10.2307/1990961. JSTOR: 1990961."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": true
+      },
+      "note": "Volume and issue in venue."
+    },
+    "math.AG_2612.17021.pdf#49": {
+      "pdfPage": 119,
+      "expected": {
+        "entry": "[Laf02] Laurent Lafforgue. “Chtoucas de Drinfeld et correspondance de Langlands”. In: Inventiones mathematicae 147.1 (Jan. 2002), pp. 1-241. issn: 1432-1297. doi: 10.1007/s002220100174."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": true
+      },
+      "note": "Volume, issue and month in venue."
+    },
+    "math.GT_2612.14207.pdf#13": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[Tas25] Hirotaka Tashiro, On Hasse norm principle for 3-manifolds in arithmetic topology, Res. Math. Sci. 12 (2025), no. 2, Paper No. 27. MR 4884597"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": false
+      },
+      "note": "MR number not extracted."
+    },
+    "math.GT_2612.14207.pdf#8": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[Nii14] Hirofumi Niibo, Idèlic class field theory for 3-manifolds, Kyushu J. Math. 68 (2014), no. 2, 421-436. MR 3243372"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": false
+      },
+      "note": "MR number not extracted."
+    },
+    "math.GT_2612.14207.pdf#1": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[AS87] Toshiaki Adachi and Toshikazu Sunada, Twisted Perron-Frobenius theorem and Lfunctions, J. Funct. Anal. 71 (1987), no. 1, 1-46. MR 879699"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": false
+      },
+      "note": "Line-end hyphen in L-functions dropped. MR number not extracted."
+    },
+    "math.GT_2612.14207.pdf#15": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[Uek26a] , Modular knots obey the Chebotarev law for compact Lie groups, preprint. arXiv:2611.41471, November 2026."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": true
+      },
+      "note": "The repeated-author dash for Ueki was not resolved; title and venue carry punctuation and the date."
+    },
+    "math.GT_2612.14207.pdf#5": {
+      "pdfPage": 21,
+      "expected": {
+        "entry": "[McM13] Curtis T. McMullen, Knots which behave like the prime numbers, Compos. Math. 149 (2013), no. 8, 1235-1244. MR 3103063"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": false
+      },
+      "note": "MR number not extracted."
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#51": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[55] F. Werner, Virial theorems for trapped cold atoms, Physical Review A 78, 025601 (2008)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#35": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[36] M. Gievers, M. Wagner, and R. Schmidt, Probing Polaron Clouds by Rydberg Atom Spectroscopy, Physical Review Letters 132, 053401 (2024)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#50": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[52] R. Schmidt, M. Knap, D. A. Ivanov, J.-S. You, M. Cetina, and E. Demler, Universal many-body response of heavy impurities coupled to a Fermi sea: A review of recent progress, Reports on Progress in Physics 81, 024401 (2018)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#31": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[32] M. Knap, A. Shashi, Y. Nishida, A. Imambekov, D. A. Abanin, and E. Demler, Time-Dependent Impurity in Ultracold Fermions: Orthogonality Catastrophe and Beyond, Physical Review X 2, 041020 (2012)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.quant-gas_2612.16534.pdf#43": {
+      "pdfPage": 6,
+      "expected": {
+        "entry": "[44] D. S. Petrov, Three-body problem in Fermi gases with short-range interparticle interaction, Physical Review A 67, 010703(R) (2003)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "physics.data-an_2612.12617.pdf#5": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "5) K. Nagata, S. Sugita, and M. Okada, Neural Networks 28, 82 (2012)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Titleless JPSJ-style entry read whole as a title; authors and journal lost."
+    },
+    "physics.data-an_2612.12617.pdf#4": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "4) S. Katakami, H. Sakamoto, K. Nagata, T.-h. Arima, and M. Okada, Phys. Rev. E 105, 065301 (2022)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Titleless entry split at T.-h. Arima; authors and journal lost."
+    },
+    "physics.data-an_2612.12617.pdf#9": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "9) K. Hukushima and K. Nemoto, J. Phys. Soc. Jpn. 65, 1604 (1996)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Titleless JPSJ-style entry read whole as a title; authors and journal lost."
+    },
+    "physics.data-an_2612.12617.pdf#10": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "10) S. Danzenbächer, Y. Kucherenko, D. V. Vyalikh, M. Holder, C. Laubschat, A. N. Yaresko, C. Krellner, Z. Hossain, C. Geibel, X. J. Zhou, W. L. Yang, N. Mannella, Z. Hussain, Z.-X. Shen, M. Shi, L. Patthey, and S. L. Molodtsov, Phys. Rev. B 75, 045109 (2007). 24/24"
+      },
+      "correct": {
+        "segmentation": false,
+        "title": false,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Page footer 24/24 appended and read as the title; journal lost."
+    },
+    "physics.data-an_2612.12617.pdf#1": {
+      "pdfPage": 24,
+      "expected": {
+        "entry": "1) H. Zhang, T. Pincelli, C. Jozwiak, T. Kondo, R. Ernstorfer, T. Sato, and S. Zhou, Nat. Rev. Methods Primers 2, 54 (2022)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": "na",
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Nat from the journal abbreviation became an author; venue starts at Rev."
+    },
+    "physics.comp-ph_2612.17116.pdf#43": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "F. Brezzi, L. D. Marini, and P. Pietra, “Two-Dimensional Exponential Fitting and Applications to Drift-Diffusion Models,” SIAM Journal on Numerical Analysis 26, 1342-1355 (1989)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "physics.comp-ph_2612.17116.pdf#47": {
+      "pdfPage": 15,
+      "expected": {
+        "entry": "A. M. Il’in, “Differencing scheme for a differential equation with a small parameter affecting the highest derivative,” Mathematical Notes of the Academy of Sciences of the USSR 6, 596-602 (1969)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "physics.comp-ph_2612.17116.pdf#3": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "J. Sheng, “Critical review of low-salinity waterflooding,” Journal of Petroleum Science and Engineering 120, 216-224 (2014)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "physics.comp-ph_2612.17116.pdf#11": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "Y. Lin, P. Skjetne, and A. Carlson, “A phase field model for multiphase electro-hydrodynamic flow,” International Journal of Multiphase Flow 45, 1-11 (2012)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "physics.comp-ph_2612.17116.pdf#17": {
+      "pdfPage": 14,
+      "expected": {
+        "entry": "H. Liu and Z. Wang, “A free energy satisfying finite difference method for Poisson-Nernst-Planck equations,” Journal of Computational Physics 268, 363-376 (2014)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.mtrl-sci_2612.16970.pdf#39": {
+      "pdfPage": 10,
+      "expected": {
+        "entry": "[40] A. Vymazalová, F. Laufek, M. Drábek, A. R. Cabral, J. Haloda, T. Sidorinová, B. Lehmann, H. F. Galbiatti, and J. Drahokoupil, Jacutingaite, Pt2HgSe3, a new platinum-group mineral species from the Cauˆe iron-ore deposit, Itabira district, Minas Gerais, Brazil, Can. Mineral. 50, 431 (2012)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.mtrl-sci_2612.16970.pdf#35": {
+      "pdfPage": 10,
+      "expected": {
+        "entry": "[36] N. Q. Bau, T. T. Tho, L. T. T. Phuong, and B. D. Hoi, Edelstein effect in optically driven monolayer jacutingaite Pt2HgSe3, Phys. Rev. B 112, 035428 (2025)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.mtrl-sci_2612.16970.pdf#8": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "[8] T. L. Hughes, R. G. Leigh, and O. Parrikar, Torsional anomalies, Hall viscosity, and bulk-boundary correspondence in topological states, Phys. Rev. D 88, 025040 (2013)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "cond-mat.mtrl-sci_2612.16970.pdf#46": {
+      "pdfPage": 10,
+      "expected": {
+        "entry": "[47] M. Yarmohammadi, P.-H. Fu, and J. K. Freericks, Efficient two-color Floquet control of the RKKY interaction in altermagnets, arXiv:2602.20862 (2026)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": "Freericks leaked into the title and was lost from the authors."
+    },
+    "cond-mat.mtrl-sci_2612.16970.pdf#4": {
+      "pdfPage": 9,
+      "expected": {
+        "entry": "[4] B. Bradlyn, M. Goldstein, and N. Read, Kubo formulas for viscosity: Hall viscosity, Ward identities, and the relation with conductivity, Phys. Rev. B 86, 245309 (2012)."
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": false,
+        "identifiers": "na"
+      },
+      "note": "Volume in venue."
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#24": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "24. Jahnavi K, Pavani Reddy P, Vasudha B, Narender B. Non-steroidal anti-inflammatory drugs: an overview. J Drug Delivery Ther. 2019;9(1-s):442-8. https://doi.org/10.22270/jddt.v9i1-s.2287"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#41": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "41. Tornøe CW, Christensen C, Meldal M. Peptidotriazoles on solid phase: [1,2,3]-triazoles by regiospecific copper(I)-catalyzed 1,3-dipolar cycloadditions of terminal alkynes to azides. J Org Chem. 2002;67:3057-64. https://doi.org/10.1021/jo011148j"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#40": {
+      "pdfPage": 20,
+      "expected": {
+        "entry": "40. Cheng X, Yang Y, Kuang C, Yang Q. Copper(I) iodide catalyzed synthesis of 1,4-disubstituted 1,2,3-triazoles from anti-3-aryl-2,3-dibromopropanoic acids and organic azides. Synthesis. 2011;2011:2907-12. https://doi.org/10.1055/s-0030-1261030"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#25": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "25. Stevens PE, Levin A, Kidney Disease: Improving Global Outcomes Chronic Kidney Disease Guideline Development Work Group Members. Evaluation and management of chronic kidney disease: synopsis of the kidney disease: improving global outcomes 2012 clinical practice guideline. Ann Intern Med. 2013;158(11):825-30. https://doi.org/10.7326/0003-4819-158-11-201306040-00007 PMID: 23732715"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": false,
+        "authors": false,
+        "year": true,
+        "venue": false,
+        "identifiers": true
+      },
+      "note": "Group author list read as the title; the title moved into the venue."
+    },
+    "plos_10_1371_journal_pone_0363660.pdf#26": {
+      "pdfPage": 19,
+      "expected": {
+        "entry": "26. Scheiman JM. Outcomes studies of the gastrointestinal safety of cyclooxygenase-2 inhibitors. Cleve Clin J Med. 2002;69 Suppl 1:SI40-6. https:// doi.org/10.3949/ccjm.69.suppl_1.si40 PMID: 12086292 19 / 21"
+      },
+      "correct": {
+        "segmentation": false,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": "Page footer 19 / 21 appended to the entry."
+    },
+    "plos_10_1371_journal_pone_0364468.pdf#5": {
+      "pdfPage": 11,
+      "expected": {
+        "entry": "5. Donald A, Campos F, Vaillant J, Cucagna ME. Investing in childcare for women’s economic empowerment. Gender Innovation Lab Policy Brief. 2018. Available from: https://pdf.usaid.gov/pdf_docs/PA00WF41.pdf"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0364468.pdf#11": {
+      "pdfPage": 11,
+      "expected": {
+        "entry": "11. Martínez CA, Perticará M. Childcare effects on maternal employment: evidence from Chile. J Dev Econ. 2017;126:127-37. https://doi. org/10.1016/j.jdeveco.2017.01.001"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0364468.pdf#16": {
+      "pdfPage": 11,
+      "expected": {
+        "entry": "16. Coates J, Swindale A, Bilinsky P. Household food insecurity access scale (HFIAS) for measurement of food access: indicator guide (v.3). Food and Nutrition Technical Assistance Project (FANTA); 2007. Available from: https://www.fantaproject.org/sites/default/files/resources/HFIAS_ENG_v3_ Aug07.pdf"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": false
+      },
+      "note": "URL truncated at its line wrap (Aug07.pdf lost)."
+    },
+    "plos_10_1371_journal_pone_0364468.pdf#18": {
+      "pdfPage": 11,
+      "expected": {
+        "entry": "18. Delbiso TD. Early childhood development and its association with women’s empowerment in the context of urban poverty in Ethiopia. Glob Pediatr. 2024;8:100168. https://doi.org/10.1016/j.gpeds.2024.100168"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    },
+    "plos_10_1371_journal_pone_0364468.pdf#20": {
+      "pdfPage": 11,
+      "expected": {
+        "entry": "20. Moussié R. Childcare services in cities: challenges and emerging solutions for women informal workers and their children. Environ Urban. 2021;33(1):117-30. https://doi.org/10.1177/0956247820987096"
+      },
+      "correct": {
+        "segmentation": true,
+        "title": true,
+        "authors": true,
+        "year": true,
+        "venue": true,
+        "identifiers": true
+      },
+      "note": ""
+    }
+  },
+  "misses": {
+    "astro-ph.SR_2612.17111.pdf#54": "correct – PDF p.18, Patel, Pant, Chandrashekhar and Banerjee, A&A 644, A158 (2020). https://doi.org/10.1051/0004-6361/202039000",
+    "astro-ph.SR_2612.17111.pdf#73": "correct – PDF p.18, Tripathy, Krishna Prasad and Banerjee, ApJ 987, 57 (2025). https://doi.org/10.3847/1538-4357/ade3c8",
+    "astro-ph.SR_2612.17111.pdf#77": "correct – PDF p.18, Virtanen, Gommers, Oliphant et al., Nature Methods 17, 261 (2020). https://doi.org/10.1038/s41592-019-0686-2",
+    "astro-ph.IM_2612.16208.pdf#9": "correct – PDF p.65. DOI, author, title and conference report agree. https://doi.org/10.1109/pvsc.2012.6318186",
+    "astro-ph.IM_2612.16208.pdf#10": "correct – PDF p.65. The AIAA proceeding confirms the title and three authors. https://doi.org/10.2514/6.2013-1191",
+    "astro-ph.IM_2612.16208.pdf#92": "correct – PDF p.73. ICNIRP's own publication identifies itself as the group author with the exact journal, pages and DOI. https://www.icnirp.org/cms/upload/publications/ICNIRPVisible_Infrared2013.pdf#page=4",
+    "astro-ph.GA_2612.17300.pdf#15": "correct – PDF p.15. Cerny, Geha and Simon lead the cited 2026 preprint. https://arxiv.org/abs/2610.07182",
+    "astro-ph.GA_2612.17300.pdf#46": "correct – PDF p.16. McMillan, MNRAS 465 p.76, appears in the 2017 issue. https://doi.org/10.1093/mnras/stw2759",
+    "astro-ph.GA_2612.17300.pdf#63": "correct – PDF p.16. Torrealba, Belokurov and Koposov lead the work in MNRAS 488 p.2743. https://doi.org/10.1093/mnras/stz1624",
+    "cs.CE_2612.16807.pdf#3": "correct – PDF p.20. IEEE confirms the authors, title and volume. https://doi.org/10.1109/OJIES.2026.3673213",
+    "cs.CE_2612.16807.pdf#9": "correct – PDF p.21. Conference title, authors, year and pages identify the 2025 paper. https://doi.org/10.1109/emceurope61644.2025.11176250",
+    "cs.CE_2612.16807.pdf#18": "correct – PDF p.21. Wiley lists the four authors and 2012 issue volume and pages. https://doi.org/10.1002/jnm.819",
+    "cs.CG_2612.14988.pdf#2": "correct – PDF p.29. ACM confirms the same three authors, venue and pages. https://doi.org/10.1145/2462356.2462365",
+    "cs.CG_2612.14988.pdf#9": "correct – PDF p.29. Clarkson's article appears in the stated ACM proceedings and pages; epsilon is printed as a Greek letter in the publisher title. https://doi.org/10.1145/1132516.1132564",
+    "cs.CG_2612.14988.pdf#14": "correct – PDF p.30. The journal confirms all four authors, title, year and pages. https://doi.org/10.20382/jocg.v13i1a5",
+    "cs.LG_2612.17319.pdf#2": "correct – PDF p.13. Anderson, Psychological Review 89(4), 369–406, matches APA's paper. https://doi.org/10.1037/0033-295x.89.4.369",
+    "cs.LG_2612.17319.pdf#35": "correct – PDF p.15. ICLR/OpenReview and arXiv list the same five authors. https://openreview.net/forum?id=r1eBeyHFDH https://arxiv.org/abs/2002.10689",
+    "cs.LG_2612.17319.pdf#37": "correct – PDF p.15. The full ID and benchmark name agree with the linked dataset after joining the line. https://huggingface.co/datasets/math-ai/aime25",
+    "math.AG_2612.17021.pdf#7": "correct – PDF p.117. Geometry & Topology lists the four authors, 2015, vol.19 no.3, pp.1287-1359. https://doi.org/10.2140/gt.2015.19.1287",
+    "math.AG_2612.17021.pdf#38": "correct – PDF p.119. Algebraic Geometry lists Holstein and Porta, 2025, pp.13-83. https://doi.org/10.14231/AG-2025-002",
+    "math.AG_2612.17021.pdf#63": "correct – PDF p.120. Springer lists the four authors, Publ. Math. IHÉS 117 (2013), pp.271-328. https://doi.org/10.1007/s10240-013-0054-1",
+    "math.GT_2612.14207.pdf#5": "correct – PDF p.21. Compositio lists McMullen, vol.149 no.8 (2013), pp.1235-1244. https://doi.org/10.1112/S0010437X13007173",
+    "math.GT_2612.14207.pdf#15": "correct – PDF p.21. arXiv lists Ueki's November 2026 preprint under the cited identifier and title. https://arxiv.org/abs/2611.41471",
+    "math.GT_2612.14207.pdf#11": "correct – PDF p.21. Cambridge lists Parry and Pollicott, ETDS 6 no.1 (1986), pp.133-148. https://doi.org/10.1017/S0143385700003333",
+    "cond-mat.quant-gas_2612.16534.pdf#1": "correct – PDF p.5. APS lists Crooks, Phys. Rev. E 60, 2721 (1999). https://doi.org/10.1103/PhysRevE.60.2721",
+    "cond-mat.quant-gas_2612.16534.pdf#20": "correct – PDF p.5. APS lists Landi and Paternostro, Rev. Mod. Phys. 93, 035008 (2021). https://doi.org/10.1103/RevModPhys.93.035008",
+    "cond-mat.quant-gas_2612.16534.pdf#61": "correct – PDF p.7. APS lists the seven authors, Phys. Rev. Lett. 124, 110604 (2020). https://doi.org/10.1103/PhysRevLett.124.110604",
+    "physics.data-an_2612.12617.pdf#8": "correct – PDF p.24. Communications Physics lists the seven authors, vol.4, article 170 (2021). https://doi.org/10.1038/s42005-021-00673-6",
+    "physics.data-an_2612.12617.pdf#5": "correct – PDF p.24. Elsevier lists Nagata, Sugita and Okada, Neural Networks 28, pp.82-89 (2012). https://doi.org/10.1016/j.neunet.2011.12.001",
+    "physics.data-an_2612.12617.pdf#9": "correct – PDF p.24. JPSJ lists Hukushima and Nemoto, vol.65, pp.1604-1608 (1996). https://doi.org/10.1143/JPSJ.65.1604",
+    "physics.comp-ph_2612.17116.pdf#47": "correct – PDF p.15. Springer lists Il'in, Math. Notes 6, pp.596-602 (1969). https://doi.org/10.1007/BF01093706",
+    "physics.comp-ph_2612.17116.pdf#48": "correct – PDF p.15. Elsevier lists Chang and Cooper, J. Comput. Phys. 6, pp.1-16 (1970). https://doi.org/10.1016/0021-9991(70)90001-X",
+    "physics.comp-ph_2612.17116.pdf#5": "correct – PDF p.14. APS lists Bier, Zwanikken and van Roij, Phys. Rev. Lett. 101, 046104 (2008). https://doi.org/10.1103/PhysRevLett.101.046104",
+    "cond-mat.mtrl-sci_2612.16970.pdf#36": "correct – PDF p.10. APS lists the three authors, Phys. Rev. B 106, 205416 (2022). https://doi.org/10.1103/PhysRevB.106.205416",
+    "cond-mat.mtrl-sci_2612.16970.pdf#7": "correct – PDF p.9. APS lists Hughes, Leigh and Fradkin, Phys. Rev. Lett. 107, 075502 (2011). https://doi.org/10.1103/PhysRevLett.107.075502",
+    "cond-mat.mtrl-sci_2612.16970.pdf#31": "correct – PDF p.10. arXiv lists the three authors and title under the cited 2026 identifier. https://arxiv.org/abs/2612.02414",
+    "plos_10_1371_journal_pone_0363660.pdf#16": "correct – PDF p.19. Annual Reviews lists Smith, DeWitt and Garavito, vol.69 (2000), pp.145-182. https://doi.org/10.1146/annurev.biochem.69.1.145",
+    "plos_10_1371_journal_pone_0363660.pdf#40": "correct – PDF p.20. The cited order Cheng, Yang, Kuang, Yang matches the paper; Crossref reorders the authors. Synthesis 2011, pp.2907-2912. https://www.organic-chemistry.org/abstracts/lit3/385.shtm https://doi.org/10.1055/s-0030-1261030",
+    "plos_10_1371_journal_pone_0363660.pdf#41": "correct – PDF p.20. ACS lists Tornøe, Christensen and Meldal, J. Org. Chem. 67, pp.3057-3064 (2002). https://doi.org/10.1021/jo011148j",
+    "plos_10_1371_journal_pone_0364468.pdf#5": "correct – PDF p.11. The World Bank repository lists the four authors and the 2018 Gender Innovation Lab brief. https://doi.org/10.1596/30273",
+    "plos_10_1371_journal_pone_0364468.pdf#9": "correct – PDF p.11. Springer lists the four authors, Demography 56(4), pp.1247-1272 (2019). https://doi.org/10.1007/s13524-019-00793-3",
+    "plos_10_1371_journal_pone_0364468.pdf#23": "correct – PDF p.11. Elsevier lists the four authors, Soc. Sci. Med. 217, pp.32-41 (2018). https://doi.org/10.1016/j.socscimed.2018.09.061"
+  }
+}

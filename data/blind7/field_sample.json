@@ -1,0 +1,3540 @@
+[
+  {
+    "file": "astro-ph.SR_2612.17111.pdf",
+    "parsed": {
+      "raw": "Virtanen, P., Gommers, R., Oliphant, T. E., et al. 2020, Nature Methods, 17, 261, doi: 10.1038/s41592-019-0686-2",
+      "clean": "Virtanen, P., Gommers, R., Oliphant, T. E., et al. 2020, Nature Methods, 17, 261,",
+      "dois": [
+        "10.1038/s41592-019-0686-2"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Virtanen",
+          "given": "P."
+        },
+        {
+          "family": "Gommers",
+          "given": "R."
+        },
+        {
+          "family": "Oliphant",
+          "given": "T. E"
+        }
+      ],
+      "authorsText": "Virtanen, P., Gommers, R., Oliphant, T. E., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "Nature Methods",
+      "volume": "17",
+      "pages": "261",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 77,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.17111.pdf",
+    "parsed": {
+      "raw": "Zurbuchen, T. H., Fisk, L. A., Gloeckler, G., & von Steiger, R. 2002, Geophys. Res. Lett., 29, 1352, doi: 10.1029/2001GL013946",
+      "clean": "Zurbuchen, T. H., Fisk, L. A., Gloeckler, G., & von Steiger, R. 2002, Geophys. Res. Lett., 29, 1352,",
+      "dois": [
+        "10.1029/2001gl013946"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2002,
+      "years": [
+        2002
+      ],
+      "authors": [
+        {
+          "family": "Zurbuchen",
+          "given": "T. H."
+        },
+        {
+          "family": "Fisk",
+          "given": "L. A."
+        },
+        {
+          "family": "Gloeckler",
+          "given": "G."
+        },
+        {
+          "family": "von Steiger",
+          "given": "R"
+        }
+      ],
+      "authorsText": "Zurbuchen, T. H., Fisk, L. A., Gloeckler, G., & von Steiger, R.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "Geophys. Res. Lett.",
+      "volume": "29",
+      "pages": "1352",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 89,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.17111.pdf",
+    "parsed": {
+      "raw": "Wang, T. J., Ofman, L., Davila, J. M., & Mariska, J. T. 2009, A&A, 503, L25, doi: 10.1051/0004-6361/200912534",
+      "clean": "Wang, T. J., Ofman, L., Davila, J. M., & Mariska, J. T. 2009, A&A, 503, L25,",
+      "dois": [
+        "10.1051/0004-6361/200912534"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2009,
+      "years": [
+        2009
+      ],
+      "authors": [
+        {
+          "family": "Wang",
+          "given": "T. J."
+        },
+        {
+          "family": "Ofman",
+          "given": "L."
+        },
+        {
+          "family": "Davila",
+          "given": "J. M."
+        },
+        {
+          "family": "Mariska",
+          "given": "J. T"
+        }
+      ],
+      "authorsText": "Wang, T. J., Ofman, L., Davila, J. M., & Mariska, J. T.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "A&A",
+      "volume": "503",
+      "pages": "L25",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 78,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.17111.pdf",
+    "parsed": {
+      "raw": "Tian, H., DeLuca, E. E., Cranmer, S. R., et al. 2014, Science, 346, 1255711, doi: 10.1126/science.1255711",
+      "clean": "Tian, H., DeLuca, E. E., Cranmer, S. R., et al. 2014, Science, 346, 1255711,",
+      "dois": [
+        "10.1126/science.1255711"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2014,
+      "years": [
+        2014
+      ],
+      "authors": [
+        {
+          "family": "Tian",
+          "given": "H."
+        },
+        {
+          "family": "DeLuca",
+          "given": "E. E."
+        },
+        {
+          "family": "Cranmer",
+          "given": "S. R"
+        }
+      ],
+      "authorsText": "Tian, H., DeLuca, E. E., Cranmer, S. R., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "Science",
+      "volume": "346",
+      "pages": "1255711",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 71,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.SR_2612.17111.pdf",
+    "parsed": {
+      "raw": "Zurbuchen, T. H., Hefti, S., Fisk, L. A., Gloeckler, G., & Schwadron, N. A. 2000, J. Geophys. Res., 105, 18327, doi: 10.1029/1999JA000427",
+      "clean": "Zurbuchen, T. H., Hefti, S., Fisk, L. A., Gloeckler, G., & Schwadron, N. A. 2000, J. Geophys. Res., 105, 18327,",
+      "dois": [
+        "10.1029/1999ja000427"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2000,
+      "years": [
+        2000
+      ],
+      "authors": [
+        {
+          "family": "Zurbuchen",
+          "given": "T. H."
+        },
+        {
+          "family": "Hefti",
+          "given": "S."
+        },
+        {
+          "family": "Fisk",
+          "given": "L. A."
+        },
+        {
+          "family": "Gloeckler",
+          "given": "G."
+        },
+        {
+          "family": "Schwadron",
+          "given": "N. A"
+        }
+      ],
+      "authorsText": "Zurbuchen, T. H., Hefti, S., Fisk, L. A., Gloeckler, G., & Schwadron, N. A.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "J. Geophys. Res.",
+      "volume": "105",
+      "pages": "18327",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 90,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.16208.pdf",
+    "parsed": {
+      "raw": "[40] Oderinwale T, McInnes CR. Enhancing solar energy generation and usage: Orbiting solar reflectors as alternative to energy storage. Applied Energy, 2022, 317: 119154, doi:10.1016/j.apenergy.202 2.119154.",
+      "clean": "Oderinwale T, McInnes CR. Enhancing solar energy generation and usage: Orbiting solar reflectors as alternative to energy storage. Applied Energy, 2022, 317: 119154,",
+      "label": "40",
+      "dois": [
+        "10.1016/j.apenergy.2022.119154"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2022,
+      "years": [
+        2022
+      ],
+      "authors": [
+        {
+          "family": "Oderinwale",
+          "given": "T"
+        },
+        {
+          "family": "McInnes",
+          "given": "CR"
+        }
+      ],
+      "authorsText": "Oderinwale T, McInnes CR.",
+      "etAl": false,
+      "title": "Enhancing solar energy generation and usage: Orbiting solar reflectors as alternative to energy storage",
+      "venue": "Applied Energy",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 40,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.16208.pdf",
+    "parsed": {
+      "raw": "[86] Gaston KJ, Bennie J, Davies TW, Hopkins J. The ecological impacts of nighttime light pollution: a mechanistic appraisal. Biological Reviews, 2013, 88(4): 912-927, doi:10.1111/brv.12036.",
+      "clean": "Gaston KJ, Bennie J, Davies TW, Hopkins J. The ecological impacts of nighttime light pollution: a mechanistic appraisal. Biological Reviews, 2013, 88(4): 912-927,",
+      "label": "86",
+      "dois": [
+        "10.1111/brv.12036"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Gaston",
+          "given": "KJ"
+        },
+        {
+          "family": "Bennie",
+          "given": "J"
+        },
+        {
+          "family": "Davies",
+          "given": "TW"
+        },
+        {
+          "family": "Hopkins",
+          "given": "J"
+        }
+      ],
+      "authorsText": "Gaston KJ, Bennie J, Davies TW, Hopkins J",
+      "etAl": false,
+      "title": "The ecological impacts of nighttime light pollution: a mechanistic appraisal",
+      "venue": "Biological Reviews",
+      "volume": "88",
+      "issue": "4",
+      "pages": "912-927",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 86,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.16208.pdf",
+    "parsed": {
+      "raw": "[68] Mari Rivero I, Melchiorri M, Florio P, Schiavina M, Goch K, Politis P, Uhl JH, Pesaresi M, Maffenini L, Sulis P, Crippa M, Guizzardi D, Pisoni E, Belis C, Jacome Felix Oom D, Branco A, Mwaniki D, Kochulem E, Githira D, Carioli A, Ehrlich D, Tommasi P, Kemper T, Dijkstra L. GHS- UCDB R2024A - GHS Urban Centre Database 2025, version 1.2. Dataset, European Commission, Joint Research Centre (JRC), 2024, doi:10.2905/1a338be6-7eaf-480c-9664-3a8ade88cbcd, last updated 15 May 2026.",
+      "clean": "Mari Rivero I, Melchiorri M, Florio P, Schiavina M, Goch K, Politis P, Uhl JH, Pesaresi M, Maffenini L, Sulis P, Crippa M, Guizzardi D, Pisoni E, Belis C, Jacome Felix Oom D, Branco A, Mwaniki D, Kochulem E, Githira D, Carioli A, Ehrlich D, Tommasi P, Kemper T, Dijkstra L. GHS- UCDB R2024A - GHS Urban Centre Database 2025, version 1.2. Dataset, European Commission, Joint Research Centre (JRC), 2024, last updated 15 May 2026.",
+      "label": "68",
+      "dois": [
+        "10.2905/1a338be6-7eaf-480c-9664-3a8ade88cbcd"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2024,
+      "years": [
+        2025,
+        2024,
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Mari Rivero",
+          "given": "I"
+        },
+        {
+          "family": "Melchiorri",
+          "given": "M"
+        },
+        {
+          "family": "Florio",
+          "given": "P"
+        },
+        {
+          "family": "Schiavina",
+          "given": "M"
+        },
+        {
+          "family": "Goch",
+          "given": "K"
+        },
+        {
+          "family": "Politis",
+          "given": "P"
+        },
+        {
+          "family": "Uhl",
+          "given": "JH"
+        },
+        {
+          "family": "Pesaresi",
+          "given": "M"
+        },
+        {
+          "family": "Maffenini",
+          "given": "L"
+        },
+        {
+          "family": "Sulis",
+          "given": "P"
+        },
+        {
+          "family": "Crippa",
+          "given": "M"
+        },
+        {
+          "family": "Guizzardi",
+          "given": "D"
+        },
+        {
+          "family": "Pisoni",
+          "given": "E"
+        },
+        {
+          "family": "Belis",
+          "given": "C"
+        },
+        {
+          "family": "Jacome Felix Oom",
+          "given": "D"
+        },
+        {
+          "family": "Branco",
+          "given": "A"
+        },
+        {
+          "family": "Mwaniki",
+          "given": "D"
+        },
+        {
+          "family": "Kochulem",
+          "given": "E"
+        },
+        {
+          "family": "Githira",
+          "given": "D"
+        },
+        {
+          "family": "Carioli",
+          "given": "A"
+        },
+        {
+          "family": "Ehrlich",
+          "given": "D"
+        },
+        {
+          "family": "Tommasi",
+          "given": "P"
+        },
+        {
+          "family": "Kemper",
+          "given": "T"
+        },
+        {
+          "family": "Dataset",
+          "given": "version 1.2."
+        },
+        {
+          "family": "Commission",
+          "given": "European"
+        },
+        {
+          "family": "JRC",
+          "given": "Joint Research Centre"
+        }
+      ],
+      "authorsText": "Mari Rivero I, Melchiorri M, Florio P, Schiavina M, Goch K, Politis P, Uhl JH, Pesaresi M, Maffenini L, Sulis P, Crippa M, Guizzardi D, Pisoni E, Belis C, Jacome Felix Oom D, Branco A, Mwaniki D, Kochulem E, Githira D, Carioli A, Ehrlich D, Tommasi P, Kemper T, Dijkstra L. GHS- UCDB R2024A - GHS Urban Centre Database 2025, version 1.2. Dataset, European Commission, Joint Research Centre (JRC)",
+      "etAl": false,
+      "title": "last updated 15 May 2026",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 68,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.16208.pdf",
+    "parsed": {
+      "raw": "[91] Tähkämö L, Partonen T, Pesonen AK. Systematic review of light exposure impact on human circadian rhythm. Chronobiology International, 2019, 36(2): 151-170, doi:10.1080/07420528.2 018.1527773.",
+      "clean": "Tähkämö L, Partonen T, Pesonen AK. Systematic review of light exposure impact on human circadian rhythm. Chronobiology International, 2019, 36(2): 151-170,",
+      "label": "91",
+      "dois": [
+        "10.1080/07420528.2018.1527773"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2019,
+      "years": [
+        2019
+      ],
+      "authors": [
+        {
+          "family": "Tähkämö",
+          "given": "L"
+        },
+        {
+          "family": "Partonen",
+          "given": "T"
+        },
+        {
+          "family": "Pesonen",
+          "given": "AK"
+        }
+      ],
+      "authorsText": "Tähkämö L, Partonen T, Pesonen AK.",
+      "etAl": false,
+      "title": "Systematic review of light exposure impact on human circadian rhythm",
+      "venue": "Chronobiology International",
+      "volume": "36",
+      "issue": "2",
+      "pages": "151-170",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 91,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.IM_2612.16208.pdf",
+    "parsed": {
+      "raw": "[78] NFPA. NFPA 101: Life Safety Code. Code, National Fire Protection Association, Quincy, MA, 2018, § 7.9.2, Performance of system.",
+      "clean": "NFPA. NFPA 101: Life Safety Code. Code, National Fire Protection Association, Quincy, MA, 2018, § 7.9.2, Performance of system.",
+      "label": "78",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2018,
+      "years": [
+        2018
+      ],
+      "authors": [
+        {
+          "family": "Code",
+          "given": "NFPA. NFPA 101: Life Safety Code."
+        },
+        {
+          "family": "Association",
+          "given": "National Fire Protection"
+        },
+        {
+          "family": "Quincy"
+        }
+      ],
+      "authorsText": "NFPA. NFPA 101: Life Safety Code. Code, National Fire Protection Association, Quincy, MA",
+      "etAl": false,
+      "title": "§ 7.9.2, Performance of system",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 78,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.17300.pdf",
+    "parsed": {
+      "raw": "Drlica-Wagner, A., Bechtol, K., Rykoff, E. S., et al. 2015, ApJ, 813, 109, doi: 10.1088/0004-637X/813/2/109",
+      "clean": "Drlica-Wagner, A., Bechtol, K., Rykoff, E. S., et al. 2015, ApJ, 813, 109,",
+      "dois": [
+        "10.1088/0004-637x/813/2/109"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2015,
+      "years": [
+        2015
+      ],
+      "authors": [
+        {
+          "family": "Drlica-Wagner",
+          "given": "A."
+        },
+        {
+          "family": "Bechtol",
+          "given": "K."
+        },
+        {
+          "family": "Rykoff",
+          "given": "E. S"
+        }
+      ],
+      "authorsText": "Drlica-Wagner, A., Bechtol, K., Rykoff, E. S., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "ApJ",
+      "volume": "813",
+      "pages": "109",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 22,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.17300.pdf",
+    "parsed": {
+      "raw": "Ochsenbein, F., Bauer, P., & Marcout, J. 2000, A&AS, 143, 23, doi: 10.1051/aas:2000169",
+      "clean": "Ochsenbein, F., Bauer, P., & Marcout, J. 2000, A&AS, 143, 23,",
+      "dois": [
+        "10.1051/aas:2000169"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2000,
+      "years": [
+        2000
+      ],
+      "authors": [
+        {
+          "family": "Ochsenbein",
+          "given": "F."
+        },
+        {
+          "family": "Bauer",
+          "given": "P."
+        },
+        {
+          "family": "Marcout",
+          "given": "J"
+        }
+      ],
+      "authorsText": "Ochsenbein, F., Bauer, P., & Marcout, J.",
+      "etAl": false,
+      "titleOmitted": true,
+      "venue": "A&AS",
+      "volume": "143",
+      "pages": "23",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 50,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.17300.pdf",
+    "parsed": {
+      "raw": "Wenger, M., Ochsenbein, F., Egret, D., et al. 2000, A&AS, 143, 9, doi: 10.1051/aas:2000332",
+      "clean": "Wenger, M., Ochsenbein, F., Egret, D., et al. 2000, A&AS, 143, 9,",
+      "dois": [
+        "10.1051/aas:2000332"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2000,
+      "years": [
+        2000
+      ],
+      "authors": [
+        {
+          "family": "Wenger",
+          "given": "M."
+        },
+        {
+          "family": "Ochsenbein",
+          "given": "F."
+        },
+        {
+          "family": "Egret",
+          "given": "D"
+        }
+      ],
+      "authorsText": "Wenger, M., Ochsenbein, F., Egret, D., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "A&AS",
+      "volume": "143",
+      "pages": "9",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 69,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.17300.pdf",
+    "parsed": {
+      "raw": "Cantat-Gaudin, T., Anders, F., Castro-Ginard, A., et al. 2020, A&A, 640, A1, doi: 10.1051/0004-6361/202038192",
+      "clean": "Cantat-Gaudin, T., Anders, F., Castro-Ginard, A., et al. 2020, A&A, 640, A1,",
+      "dois": [
+        "10.1051/0004-6361/202038192"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2020,
+      "years": [
+        2020
+      ],
+      "authors": [
+        {
+          "family": "Cantat-Gaudin",
+          "given": "T."
+        },
+        {
+          "family": "Anders",
+          "given": "F."
+        },
+        {
+          "family": "Castro-Ginard",
+          "given": "A"
+        }
+      ],
+      "authorsText": "Cantat-Gaudin, T., Anders, F., Castro-Ginard, A., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "A&A",
+      "volume": "640",
+      "pages": "A1",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 11,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "astro-ph.GA_2612.17300.pdf",
+    "parsed": {
+      "raw": "Wright, E. L., Eisenhardt, P. R. M., Mainzer, A. K., et al. 2010, AJ, 140, 1868, doi: 10.1088/0004-6256/140/6/1868",
+      "clean": "Wright, E. L., Eisenhardt, P. R. M., Mainzer, A. K., et al. 2010, AJ, 140, 1868,",
+      "dois": [
+        "10.1088/0004-6256/140/6/1868"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2010,
+      "years": [
+        2010,
+        1868
+      ],
+      "authors": [
+        {
+          "family": "Wright",
+          "given": "E. L."
+        },
+        {
+          "family": "Eisenhardt",
+          "given": "P. R. M."
+        },
+        {
+          "family": "Mainzer",
+          "given": "A. K"
+        }
+      ],
+      "authorsText": "Wright, E. L., Eisenhardt, P. R. M., Mainzer, A. K., et al.",
+      "etAl": true,
+      "titleOmitted": true,
+      "venue": "AJ",
+      "volume": "140",
+      "pages": "1868",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 72,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.16807.pdf",
+    "parsed": {
+      "raw": "3. Gsoels PD, Lopera JR, Hackl H, et al. Achieving EMC compliance in traction inverters via multiobjective optimization. IEEE Open Journal of the Industrial Electronics Society. 2026;7:525-550. doi: 10.1109/OJIES.2026.3673213",
+      "clean": "Gsoels PD, Lopera JR, Hackl H, et al. Achieving EMC compliance in traction inverters via multiobjective optimization. IEEE Open Journal of the Industrial Electronics Society. 2026;7:525-550.",
+      "label": "3",
+      "dois": [
+        "10.1109/ojies.2026.3673213"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Gsoels",
+          "given": "PD"
+        },
+        {
+          "family": "Lopera"
+        },
+        {
+          "family": "Hackl",
+          "given": "H"
+        }
+      ],
+      "authorsText": "Gsoels PD, Lopera JR, Hackl H, et al.",
+      "etAl": true,
+      "title": "Achieving EMC compliance in traction inverters via multiobjective optimization",
+      "venue": "IEEE Open Journal of the Industrial Electronics Society",
+      "pages": "525-550",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 3,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.16807.pdf",
+    "parsed": {
+      "raw": "16. Deschrijver D, Dhaene T, De Zutter D. Robust parametric macromodeling using multivariate orthonormal vector fitting. IEEE Transactions on Microwave Theory and Techniques. 2008;56(7):1661-1667.",
+      "clean": "Deschrijver D, Dhaene T, De Zutter D. Robust parametric macromodeling using multivariate orthonormal vector fitting. IEEE Transactions on Microwave Theory and Techniques. 2008;56(7):1661-1667.",
+      "label": "16",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2008,
+      "years": [
+        2008
+      ],
+      "authors": [
+        {
+          "family": "Deschrijver",
+          "given": "D"
+        },
+        {
+          "family": "Dhaene",
+          "given": "T"
+        },
+        {
+          "family": "De Zutter",
+          "given": "D"
+        }
+      ],
+      "authorsText": "Deschrijver D, Dhaene T, De Zutter D",
+      "etAl": false,
+      "title": "Robust parametric macromodeling using multivariate orthonormal vector fitting",
+      "venue": "IEEE Transactions on Microwave Theory and Techniques",
+      "volume": "56",
+      "issue": "7",
+      "pages": "1661-1667",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 16,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.16807.pdf",
+    "parsed": {
+      "raw": "28. Rasmussen CE, Williams CKI. Gaussian Processes for Machine Learning. Cambridge, MA: MIT Press, 2006.",
+      "clean": "Rasmussen CE, Williams CKI. Gaussian Processes for Machine Learning. Cambridge, MA: MIT Press, 2006.",
+      "label": "28",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2006,
+      "years": [
+        2006
+      ],
+      "authors": [
+        {
+          "family": "Rasmussen",
+          "given": "CE"
+        },
+        {
+          "family": "Williams",
+          "given": "CKI"
+        }
+      ],
+      "authorsText": "Rasmussen CE, Williams CKI.",
+      "etAl": false,
+      "title": "Gaussian Processes for Machine Learning",
+      "venue": "Cambridge, MA: MIT Press",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 28,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.16807.pdf",
+    "parsed": {
+      "raw": "4. Klaedtke A, von Tresckow M, Bergfried C, et al. Pole-residue surrogate modeling for electromagnetic compatibility analysis using clustering. e+i Elektrotechnik und Informationstechnik. 2026;143(1):45-56. doi: 10.1007/s00502-025-01397-z",
+      "clean": "Klaedtke A, von Tresckow M, Bergfried C, et al. Pole-residue surrogate modeling for electromagnetic compatibility analysis using clustering. e+i Elektrotechnik und Informationstechnik. 2026;143(1):45-56.",
+      "label": "4",
+      "dois": [
+        "10.1007/s00502-025-01397-z"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Klaedtke",
+          "given": "A"
+        },
+        {
+          "family": "von Tresckow",
+          "given": "M"
+        },
+        {
+          "family": "Bergfried",
+          "given": "C"
+        }
+      ],
+      "authorsText": "Klaedtke A, von Tresckow M, Bergfried C, et al.",
+      "etAl": true,
+      "title": "Pole-residue surrogate modeling for electromagnetic compatibility analysis using clustering",
+      "venue": "e+i Elektrotechnik und Informationstechnik",
+      "volume": "143",
+      "issue": "1",
+      "pages": "45-56",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 4,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CE_2612.16807.pdf",
+    "parsed": {
+      "raw": "7. Cao Y, Wang G, Zhang QJ. A new training approach for parametric modeling of microwave passive components using combined neural networks and transfer functions. IEEE Transactions on Microwave Theory and Techniques. 2009;57(11):2727-2742. doi: 10.1109/TMTT.2009.2032476",
+      "clean": "Cao Y, Wang G, Zhang QJ. A new training approach for parametric modeling of microwave passive components using combined neural networks and transfer functions. IEEE Transactions on Microwave Theory and Techniques. 2009;57(11):2727-2742.",
+      "label": "7",
+      "dois": [
+        "10.1109/tmtt.2009.2032476"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2009,
+      "years": [
+        2009
+      ],
+      "authors": [
+        {
+          "family": "Cao",
+          "given": "Y"
+        },
+        {
+          "family": "Wang",
+          "given": "G"
+        },
+        {
+          "family": "Zhang",
+          "given": "QJ"
+        }
+      ],
+      "authorsText": "Cao Y, Wang G, Zhang QJ.",
+      "etAl": false,
+      "title": "A new training approach for parametric modeling of microwave passive components using combined neural networks and transfer functions",
+      "venue": "IEEE Transactions on Microwave Theory and Techniques",
+      "volume": "57",
+      "issue": "11",
+      "pages": "2727-2742",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 7,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.14988.pdf",
+    "parsed": {
+      "raw": "[2] Mikhail Bogdanov, Olivier Devillers, and Monique Teillaud. Hyperbolic delaunay complexes and voronoi diagrams made practical. In Proceedings of the twenty-ninth Annual Symposium on Computational Geometry, pages 67-76, 2013.",
+      "clean": "Mikhail Bogdanov, Olivier Devillers, and Monique Teillaud. Hyperbolic delaunay complexes and voronoi diagrams made practical. In Proceedings of the twenty-ninth Annual Symposium on Computational Geometry, pages 67-76, 2013.",
+      "label": "2",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Bogdanov",
+          "given": "Mikhail"
+        },
+        {
+          "family": "Devillers",
+          "given": "Olivier"
+        },
+        {
+          "family": "Teillaud",
+          "given": "Monique"
+        }
+      ],
+      "authorsText": "Mikhail Bogdanov, Olivier Devillers, and Monique Teillaud.",
+      "etAl": false,
+      "title": "Hyperbolic delaunay complexes and voronoi diagrams made practical",
+      "venue": "Proceedings of the twenty-ninth Annual Symposium on Computational Geometry",
+      "pages": "67-76",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 2,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.14988.pdf",
+    "parsed": {
+      "raw": "[7] Manuel Caroli, Aymeric Pellé, Mael Rouxel-Labbé, and Monique Teillaud. 3D periodic triangulations. In CGAL User and Reference Manual. CGAL Editorial Board, 6.1 edition, 2025. URL: https://doc.cgal.org/6.1/Manual/packages.html# PkgPeriodic3Triangulation3.",
+      "clean": "Manuel Caroli, Aymeric Pellé, Mael Rouxel-Labbé, and Monique Teillaud. 3D periodic triangulations. In CGAL User and Reference Manual. CGAL Editorial Board, 6.1 edition, 2025. PkgPeriodic3Triangulation3.",
+      "label": "7",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://doc.cgal.org/6.1/Manual/packages.html#"
+      ],
+      "year": 2025,
+      "years": [
+        2025
+      ],
+      "authors": [
+        {
+          "family": "Caroli",
+          "given": "Manuel"
+        },
+        {
+          "family": "Pellé",
+          "given": "Aymeric"
+        },
+        {
+          "family": "Rouxel-Labbé",
+          "given": "Mael"
+        },
+        {
+          "family": "Teillaud",
+          "given": "Monique"
+        }
+      ],
+      "authorsText": "Manuel Caroli, Aymeric Pellé, Mael Rouxel-Labbé, and Monique Teillaud.",
+      "etAl": false,
+      "title": "3D periodic triangulations",
+      "venue": "CGAL User and Reference Manual. CGAL Editorial Board",
+      "volume": "6",
+      "issue": "1",
+      "kind": "web",
+      "placeholders": []
+    },
+    "n": 7,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.14988.pdf",
+    "parsed": {
+      "raw": "[21] Daniel Dominic Sleator, Robert Endre Tarjan, and William P Thurston. Rotation distance, triangulations, and hyperbolic geometry. In Proceedings of the eighteenth annual ACM symposium on Theory of computing, pages 122-135, 1986.",
+      "clean": "Daniel Dominic Sleator, Robert Endre Tarjan, and William P Thurston. Rotation distance, triangulations, and hyperbolic geometry. In Proceedings of the eighteenth annual ACM symposium on Theory of computing, pages 122-135, 1986.",
+      "label": "21",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1986,
+      "years": [
+        1986
+      ],
+      "authors": [
+        {
+          "family": "Sleator",
+          "given": "Daniel Dominic"
+        },
+        {
+          "family": "Tarjan",
+          "given": "Robert Endre"
+        },
+        {
+          "family": "Thurston",
+          "given": "William P"
+        }
+      ],
+      "authorsText": "Daniel Dominic Sleator, Robert Endre Tarjan, and William P Thurston.",
+      "etAl": false,
+      "title": "Rotation distance, triangulations, and hyperbolic geometry",
+      "venue": "Proceedings of the eighteenth annual ACM symposium on Theory of computing",
+      "pages": "122-135",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 21,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.14988.pdf",
+    "parsed": {
+      "raw": "[20] Mael Rouxel-Labbé, Monique Teillaud, and Claudia Werner. 2D triangulations on the sphere. In CGAL User and Reference Manual. CGAL Editorial Board, 6.1 edition, 2025. URL: https://doc.cgal.org/6.1/Manual/packages.html# PkgTriangulationOnSphere2.",
+      "clean": "Mael Rouxel-Labbé, Monique Teillaud, and Claudia Werner. 2D triangulations on the sphere. In CGAL User and Reference Manual. CGAL Editorial Board, 6.1 edition, 2025. PkgTriangulationOnSphere2.",
+      "label": "20",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://doc.cgal.org/6.1/Manual/packages.html#"
+      ],
+      "year": 2025,
+      "years": [
+        2025
+      ],
+      "authors": [
+        {
+          "family": "Rouxel-Labbé",
+          "given": "Mael"
+        },
+        {
+          "family": "Teillaud",
+          "given": "Monique"
+        },
+        {
+          "family": "Werner",
+          "given": "Claudia"
+        }
+      ],
+      "authorsText": "Mael Rouxel-Labbé, Monique Teillaud, and Claudia Werner.",
+      "etAl": false,
+      "title": "2D triangulations on the sphere",
+      "venue": "CGAL User and Reference Manual. CGAL Editorial Board",
+      "volume": "6",
+      "issue": "1",
+      "kind": "web",
+      "placeholders": []
+    },
+    "n": 20,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.CG_2612.14988.pdf",
+    "parsed": {
+      "raw": "[16] David Eppstein. Hyperbolic geometry, Möbius transformations, and geometric optimization. In MSRI Introductory Workshop on Discrete and Computational Geometry, 2003.",
+      "clean": "David Eppstein. Hyperbolic geometry, Möbius transformations, and geometric optimization. In MSRI Introductory Workshop on Discrete and Computational Geometry, 2003.",
+      "label": "16",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2003,
+      "years": [
+        2003
+      ],
+      "authors": [
+        {
+          "family": "Eppstein",
+          "given": "David"
+        }
+      ],
+      "authorsText": "David Eppstein.",
+      "etAl": false,
+      "title": "Hyperbolic geometry, Möbius transformations, and geometric optimization",
+      "venue": "MSRI Introductory Workshop on Discrete and Computational Geometry",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 16,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.17319.pdf",
+    "parsed": {
+      "raw": "Kawin Ethayarajh, Yejin Choi, and Swabha Swayamdipta. Understanding dataset difficulty with V-usable information. In Proceedings of the 39th International Conference on Machine Learning (ICML), volume 162 of Proceedings of Machine Learning Research, 2022. URL https:// proceedings.mlr.press/v162/ethayarajh22a.html.",
+      "clean": "Kawin Ethayarajh, Yejin Choi, and Swabha Swayamdipta. Understanding dataset difficulty with V-usable information. In Proceedings of the 39th International Conference on Machine Learning (ICML), volume 162 of Proceedings of Machine Learning Research, 2022.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://proceedings.mlr.press/v162/ethayarajh22a.html"
+      ],
+      "year": 2022,
+      "years": [
+        2022
+      ],
+      "authors": [
+        {
+          "family": "Ethayarajh",
+          "given": "Kawin"
+        },
+        {
+          "family": "Choi",
+          "given": "Yejin"
+        },
+        {
+          "family": "Swayamdipta",
+          "given": "Swabha"
+        }
+      ],
+      "authorsText": "Kawin Ethayarajh, Yejin Choi, and Swabha Swayamdipta.",
+      "etAl": false,
+      "title": "Understanding dataset difficulty with V-usable information",
+      "venue": "Proceedings of the 39th International Conference on Machine Learning (ICML)",
+      "kind": "dataset",
+      "placeholders": []
+    },
+    "n": 10,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.17319.pdf",
+    "parsed": {
+      "raw": "Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, and Tatsunori Hashimoto. s1: Simple testtime scaling. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, 2025. URL https://arxiv.org/abs/2501.19393.",
+      "clean": "Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, and Tatsunori Hashimoto. s1: Simple testtime scaling. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, 2025.",
+      "dois": [],
+      "arxivIds": [
+        "2501.19393"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2501.19393"
+      ],
+      "year": 2025,
+      "years": [
+        2025,
+        2025
+      ],
+      "authors": [
+        {
+          "family": "Muennighoff",
+          "given": "Niklas"
+        },
+        {
+          "family": "Yang",
+          "given": "Zitong"
+        },
+        {
+          "family": "Shi",
+          "given": "Weijia"
+        },
+        {
+          "family": "Li",
+          "given": "Xiang Lisa"
+        },
+        {
+          "family": "Fei-Fei",
+          "given": "Li"
+        },
+        {
+          "family": "Hajishirzi",
+          "given": "Hannaneh"
+        },
+        {
+          "family": "Zettlemoyer",
+          "given": "Luke"
+        },
+        {
+          "family": "Liang",
+          "given": "Percy"
+        },
+        {
+          "family": "Candès",
+          "given": "Emmanuel"
+        },
+        {
+          "family": "Hashimoto",
+          "given": "Tatsunori"
+        }
+      ],
+      "authorsText": "Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, and Tatsunori Hashimoto.",
+      "etAl": false,
+      "title": "s1: Simple testtime scaling",
+      "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 21,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.17319.pdf",
+    "parsed": {
+      "raw": "Michael I. Posner and Charles R. R. Snyder. Attention and cognitive control. In Robert L. Solso (ed.), Information Processing and Cognition: The Loyola Symposium, pp. 55-85. Lawrence Erlbaum, Hillsdale, NJ, 1975.",
+      "clean": "Michael I. Posner and Charles R. R. Snyder. Attention and cognitive control. In Robert L. Solso (ed.), Information Processing and Cognition: The Loyola Symposium, pp. 55-85. Lawrence Erlbaum, Hillsdale, NJ, 1975.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1975,
+      "years": [
+        1975
+      ],
+      "authors": [
+        {
+          "family": "Posner",
+          "given": "Michael I."
+        },
+        {
+          "family": "Snyder",
+          "given": "Charles R. R."
+        }
+      ],
+      "authorsText": "Michael I. Posner and Charles R. R. Snyder.",
+      "etAl": false,
+      "title": "Attention and cognitive control",
+      "venue": "Information Processing and Cognition: The Loyola Symposium",
+      "pages": "55-85",
+      "kind": "book",
+      "placeholders": []
+    },
+    "n": 28,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.17319.pdf",
+    "parsed": {
+      "raw": "Bill Yuchen Lin, Ronan Le Bras, and Yejin Choi. Zebralogic: Benchmarking the logical reasoning ability of language models, 2024. URL https://huggingface.co/spaces/allenai/ ZebraLogic.",
+      "clean": "Bill Yuchen Lin, Ronan Le Bras, and Yejin Choi. Zebralogic: Benchmarking the logical reasoning ability of language models, 2024. ZebraLogic.",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://huggingface.co/spaces/allenai/"
+      ],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Lin",
+          "given": "Bill Yuchen"
+        },
+        {
+          "family": "Le Bras",
+          "given": "Ronan"
+        },
+        {
+          "family": "Choi",
+          "given": "Yejin"
+        }
+      ],
+      "authorsText": "Bill Yuchen Lin, Ronan Le Bras, and Yejin Choi.",
+      "etAl": false,
+      "title": "Zebralogic: Benchmarking the logical reasoning ability of language models",
+      "venue": "ZebraLogic",
+      "kind": "software",
+      "placeholders": []
+    },
+    "n": 16,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cs.LG_2612.17319.pdf",
+    "parsed": {
+      "raw": "Andrei Liviu Nicolicioiu, Mohammad Pezeshki, and Aaron Courville. On-policy self-distillation with sampled demonstrations reduces output diversity, 2026. URL https://arxiv.org/ abs/2606.26091.",
+      "clean": "Andrei Liviu Nicolicioiu, Mohammad Pezeshki, and Aaron Courville. On-policy self-distillation with sampled demonstrations reduces output diversity, 2026. abs/2606.26091.",
+      "dois": [],
+      "arxivIds": [
+        "2606.26091"
+      ],
+      "urls": [
+        "https://arxiv.org/"
+      ],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Nicolicioiu",
+          "given": "Andrei Liviu"
+        },
+        {
+          "family": "Pezeshki",
+          "given": "Mohammad"
+        },
+        {
+          "family": "Courville",
+          "given": "Aaron"
+        }
+      ],
+      "authorsText": "Andrei Liviu Nicolicioiu, Mohammad Pezeshki, and Aaron Courville.",
+      "etAl": false,
+      "title": "On-policy self-distillation with sampled demonstrations reduces output diversity",
+      "venue": "abs/2606.26091",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 23,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.17021.pdf",
+    "parsed": {
+      "raw": "[GR24a] Dennis Gaitsgory and Sam Raskin. Proof of the Geometric Langlands Conjecture I: Construction of the Functor. Sept. 2024. doi: 10.48550/arXiv.2405.03599. arXiv: 2405.03599 [math].",
+      "clean": "Dennis Gaitsgory and Sam Raskin. Proof of the Geometric Langlands Conjecture I: Construction of the Functor. Sept. 2024. arXiv.",
+      "label": "GR24a",
+      "dois": [],
+      "arxivIds": [
+        "2405.03599"
+      ],
+      "urls": [],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Gaitsgory",
+          "given": "Dennis"
+        },
+        {
+          "family": "Raskin",
+          "given": "Sam"
+        }
+      ],
+      "authorsText": "Dennis Gaitsgory and Sam Raskin.",
+      "etAl": false,
+      "title": "Proof of the Geometric Langlands Conjecture I: Construction of the Functor",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 30,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.17021.pdf",
+    "parsed": {
+      "raw": "[Ben+15] Oren Ben-Bassat, Christopher Brav, Vittoria Bussi, and Dominic Joyce. “A ‘Darboux Theorem’ for Shifted Symplectic Structures on Derived Artin Stacks, with Applications”. In: Geometry & Topology 19.3 (Jan. 2015), pp. 1287- 1359. issn: 1465-3060, 1364-0380. doi: 10.2140/gt.2015.19.1287.",
+      "clean": "Oren Ben-Bassat, Christopher Brav, Vittoria Bussi, and Dominic Joyce. “A ‘Darboux Theorem’ for Shifted Symplectic Structures on Derived Artin Stacks, with Applications”. In: Geometry & Topology 19.3 (Jan. 2015), pp. 1287- 1359. issn: 1465-3060, 1364-0380.",
+      "label": "Ben+15",
+      "dois": [
+        "10.2140/gt.2015.19.1287"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2015,
+      "years": [
+        2015
+      ],
+      "authors": [
+        {
+          "family": "Ben-Bassat",
+          "given": "Oren"
+        },
+        {
+          "family": "Brav",
+          "given": "Christopher"
+        },
+        {
+          "family": "Bussi",
+          "given": "Vittoria"
+        },
+        {
+          "family": "Joyce",
+          "given": "Dominic"
+        }
+      ],
+      "authorsText": "Oren Ben-Bassat, Christopher Brav, Vittoria Bussi, and Dominic Joyce",
+      "etAl": false,
+      "title": "A ‘Darboux Theorem",
+      "venue": "for Shifted Symplectic Structures on Derived Artin Stacks, with Applications”. In: Geometry & Topology 19.3 (Jan",
+      "volume": "19",
+      "issue": "3",
+      "pages": "1287-1359",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 7,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.17021.pdf",
+    "parsed": {
+      "raw": "[HSS15] Marc Hoyois, Sarah Scherotzke, and Nicolò Sibilla. Higher Traces, Noncommutative Motives, and the Categorified Chern Character. https://arxiv.org/abs/1511.03589v3. Nov. 2015.",
+      "clean": "Marc Hoyois, Sarah Scherotzke, and Nicolò Sibilla. Higher Traces, Noncommutative Motives, and the Categorified Chern Character. Nov. 2015.",
+      "label": "HSS15",
+      "dois": [],
+      "arxivIds": [
+        "1511.03589"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1511.03589v3"
+      ],
+      "year": 2015,
+      "years": [
+        2015
+      ],
+      "authors": [
+        {
+          "family": "Hoyois",
+          "given": "Marc"
+        },
+        {
+          "family": "Scherotzke",
+          "given": "Sarah"
+        },
+        {
+          "family": "Sibilla",
+          "given": "Nicolò"
+        }
+      ],
+      "authorsText": "Marc Hoyois, Sarah Scherotzke, and Nicolò Sibilla.",
+      "etAl": false,
+      "title": "Higher Traces, Noncommutative Motives, and the Categorified Chern Character",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 39,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.17021.pdf",
+    "parsed": {
+      "raw": "[Lus90a] G. Lusztig. “Canonical Bases Arising from Quantized Enveloping Algebras”. In: Journal of the American Mathematical Society 3.2 (1990), pp. 447-498. issn: 0894-0347. doi: 10.2307/1990961. JSTOR: 1990961.",
+      "clean": "G. Lusztig. “Canonical Bases Arising from Quantized Enveloping Algebras”. In: Journal of the American Mathematical Society 3.2 (1990), pp. 447-498. issn: 0894-0347. JSTOR: 1990961.",
+      "label": "Lus90a",
+      "dois": [
+        "10.2307/1990961"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1990,
+      "years": [
+        1990
+      ],
+      "authors": [
+        {
+          "family": "Lusztig",
+          "given": "G."
+        }
+      ],
+      "authorsText": "G. Lusztig",
+      "etAl": false,
+      "title": "Canonical Bases Arising from Quantized Enveloping Algebras",
+      "venue": "Journal of the American Mathematical Society 3.2",
+      "volume": "3",
+      "issue": "2",
+      "pages": "447-498",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 54,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.AG_2612.17021.pdf",
+    "parsed": {
+      "raw": "[Laf02] Laurent Lafforgue. “Chtoucas de Drinfeld et correspondance de Langlands”. In: Inventiones mathematicae 147.1 (Jan. 2002), pp. 1-241. issn: 1432-1297. doi: 10.1007/s002220100174.",
+      "clean": "Laurent Lafforgue. “Chtoucas de Drinfeld et correspondance de Langlands”. In: Inventiones mathematicae 147.1 (Jan. 2002), pp. 1-241. issn: 1432-1297.",
+      "label": "Laf02",
+      "dois": [
+        "10.1007/s002220100174"
+      ],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2002,
+      "years": [
+        2002
+      ],
+      "authors": [
+        {
+          "family": "Lafforgue",
+          "given": "Laurent"
+        }
+      ],
+      "authorsText": "Laurent Lafforgue",
+      "etAl": false,
+      "title": "Chtoucas de Drinfeld et correspondance de Langlands",
+      "venue": "Inventiones mathematicae 147.1 (Jan",
+      "volume": "147",
+      "issue": "1",
+      "pages": "1-241",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 49,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.14207.pdf",
+    "parsed": {
+      "raw": "[Tas25] Hirotaka Tashiro, On Hasse norm principle for 3-manifolds in arithmetic topology, Res. Math. Sci. 12 (2025), no. 2, Paper No. 27. MR 4884597",
+      "clean": "Hirotaka Tashiro, On Hasse norm principle for 3-manifolds in arithmetic topology, Res. Math. Sci. 12 (2025), no. 2, Paper No. 27. MR 4884597",
+      "label": "Tas25",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2025,
+      "years": [
+        2025
+      ],
+      "authors": [
+        {
+          "family": "Tashiro",
+          "given": "Hirotaka"
+        }
+      ],
+      "authorsText": "Hirotaka Tashiro",
+      "etAl": false,
+      "title": "On Hasse norm principle for 3-manifolds in arithmetic topology",
+      "venue": "Res. Math. Sci",
+      "volume": "12",
+      "issue": "2025",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 13,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.14207.pdf",
+    "parsed": {
+      "raw": "[Nii14] Hirofumi Niibo, Idèlic class field theory for 3-manifolds, Kyushu J. Math. 68 (2014), no. 2, 421-436. MR 3243372",
+      "clean": "Hirofumi Niibo, Idèlic class field theory for 3-manifolds, Kyushu J. Math. 68 (2014), no. 2, 421-436. MR 3243372",
+      "label": "Nii14",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2014,
+      "years": [
+        2014
+      ],
+      "authors": [
+        {
+          "family": "Niibo",
+          "given": "Hirofumi"
+        }
+      ],
+      "authorsText": "Hirofumi Niibo",
+      "etAl": false,
+      "title": "Idèlic class field theory for 3-manifolds",
+      "venue": "Kyushu J. Math",
+      "volume": "68",
+      "issue": "2014",
+      "pages": "421-436",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 8,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.14207.pdf",
+    "parsed": {
+      "raw": "[AS87] Toshiaki Adachi and Toshikazu Sunada, Twisted Perron-Frobenius theorem and Lfunctions, J. Funct. Anal. 71 (1987), no. 1, 1-46. MR 879699",
+      "clean": "Toshiaki Adachi and Toshikazu Sunada, Twisted Perron-Frobenius theorem and Lfunctions, J. Funct. Anal. 71 (1987), no. 1, 1-46. MR 879699",
+      "label": "AS87",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1987,
+      "years": [
+        1987
+      ],
+      "authors": [
+        {
+          "family": "Adachi",
+          "given": "Toshiaki"
+        },
+        {
+          "family": "Sunada",
+          "given": "Toshikazu"
+        }
+      ],
+      "authorsText": "Toshiaki Adachi and Toshikazu Sunada",
+      "etAl": false,
+      "title": "Twisted Perron-Frobenius theorem and Lfunctions",
+      "venue": "J. Funct. Anal",
+      "volume": "71",
+      "issue": "1987",
+      "pages": "1-46",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 1,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.14207.pdf",
+    "parsed": {
+      "raw": "[Uek26a] , Modular knots obey the Chebotarev law for compact Lie groups, preprint. arXiv:2611.41471, November 2026.",
+      "clean": ", Modular knots obey the Chebotarev law for compact Lie groups, preprint. arXiv. , November 2026.",
+      "label": "Uek26a",
+      "dois": [],
+      "arxivIds": [
+        "2611.41471"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": ", Modular knots obey the Chebotarev law for compact Lie groups, preprint",
+      "venue": "arXiv. , November",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 15,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "math.GT_2612.14207.pdf",
+    "parsed": {
+      "raw": "[McM13] Curtis T. McMullen, Knots which behave like the prime numbers, Compos. Math. 149 (2013), no. 8, 1235-1244. MR 3103063",
+      "clean": "Curtis T. McMullen, Knots which behave like the prime numbers, Compos. Math. 149 (2013), no. 8, 1235-1244. MR 3103063",
+      "label": "McM13",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "McMullen",
+          "given": "Curtis T."
+        }
+      ],
+      "authorsText": "Curtis T. McMullen",
+      "etAl": false,
+      "title": "Knots which behave like the prime numbers",
+      "venue": "Compos. Math",
+      "volume": "149",
+      "issue": "2013",
+      "pages": "1235-1244",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 5,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2612.16534.pdf",
+    "parsed": {
+      "raw": "[55] F. Werner, Virial theorems for trapped cold atoms, Physical Review A 78, 025601 (2008).",
+      "clean": "F. Werner, Virial theorems for trapped cold atoms, Physical Review A 78, 025601 (2008).",
+      "label": "55",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2008,
+      "years": [
+        2008
+      ],
+      "authors": [
+        {
+          "family": "Werner",
+          "given": "F."
+        }
+      ],
+      "authorsText": "F. Werner",
+      "etAl": false,
+      "title": "Virial theorems for trapped cold atoms",
+      "venue": "Physical Review A 78",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 51,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2612.16534.pdf",
+    "parsed": {
+      "raw": "[36] M. Gievers, M. Wagner, and R. Schmidt, Probing Polaron Clouds by Rydberg Atom Spectroscopy, Physical Review Letters 132, 053401 (2024).",
+      "clean": "M. Gievers, M. Wagner, and R. Schmidt, Probing Polaron Clouds by Rydberg Atom Spectroscopy, Physical Review Letters 132, 053401 (2024).",
+      "label": "36",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Gievers",
+          "given": "M."
+        },
+        {
+          "family": "Wagner",
+          "given": "M."
+        },
+        {
+          "family": "Schmidt",
+          "given": "R."
+        }
+      ],
+      "authorsText": "M. Gievers, M. Wagner, and R. Schmidt",
+      "etAl": false,
+      "title": "Probing Polaron Clouds by Rydberg Atom Spectroscopy",
+      "venue": "Physical Review Letters 132",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 35,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2612.16534.pdf",
+    "parsed": {
+      "raw": "[52] R. Schmidt, M. Knap, D. A. Ivanov, J.-S. You, M. Cetina, and E. Demler, Universal many-body response of heavy impurities coupled to a Fermi sea: A review of recent progress, Reports on Progress in Physics 81, 024401 (2018).",
+      "clean": "R. Schmidt, M. Knap, D. A. Ivanov, J.-S. You, M. Cetina, and E. Demler, Universal many-body response of heavy impurities coupled to a Fermi sea: A review of recent progress, Reports on Progress in Physics 81, 024401 (2018).",
+      "label": "52",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2018,
+      "years": [
+        2018
+      ],
+      "authors": [
+        {
+          "family": "Schmidt",
+          "given": "R."
+        },
+        {
+          "family": "Knap",
+          "given": "M."
+        },
+        {
+          "family": "Ivanov",
+          "given": "D. A."
+        },
+        {
+          "family": "You",
+          "given": "J.-S."
+        },
+        {
+          "family": "Cetina",
+          "given": "M."
+        },
+        {
+          "family": "Demler",
+          "given": "E."
+        }
+      ],
+      "authorsText": "R. Schmidt, M. Knap, D. A. Ivanov, J.-S. You, M. Cetina, and E. Demler",
+      "etAl": false,
+      "title": "Universal many-body response of heavy impurities coupled to a Fermi sea: A review of recent progress",
+      "venue": "Reports on Progress in Physics 81",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 50,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2612.16534.pdf",
+    "parsed": {
+      "raw": "[32] M. Knap, A. Shashi, Y. Nishida, A. Imambekov, D. A. Abanin, and E. Demler, Time-Dependent Impurity in Ultracold Fermions: Orthogonality Catastrophe and Beyond, Physical Review X 2, 041020 (2012).",
+      "clean": "M. Knap, A. Shashi, Y. Nishida, A. Imambekov, D. A. Abanin, and E. Demler, Time-Dependent Impurity in Ultracold Fermions: Orthogonality Catastrophe and Beyond, Physical Review X 2, 041020 (2012).",
+      "label": "32",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Knap",
+          "given": "M."
+        },
+        {
+          "family": "Shashi",
+          "given": "A."
+        },
+        {
+          "family": "Nishida",
+          "given": "Y."
+        },
+        {
+          "family": "Imambekov",
+          "given": "A."
+        },
+        {
+          "family": "Abanin",
+          "given": "D. A."
+        },
+        {
+          "family": "Demler",
+          "given": "E."
+        }
+      ],
+      "authorsText": "M. Knap, A. Shashi, Y. Nishida, A. Imambekov, D. A. Abanin, and E. Demler",
+      "etAl": false,
+      "title": "Time-Dependent Impurity in Ultracold Fermions: Orthogonality Catastrophe and Beyond",
+      "venue": "Physical Review X 2",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 31,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.quant-gas_2612.16534.pdf",
+    "parsed": {
+      "raw": "[44] D. S. Petrov, Three-body problem in Fermi gases with short-range interparticle interaction, Physical Review A 67, 010703(R) (2003).",
+      "clean": "D. S. Petrov, Three-body problem in Fermi gases with short-range interparticle interaction, Physical Review A 67, 010703(R) (2003).",
+      "label": "44",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2003,
+      "years": [
+        2003
+      ],
+      "authors": [
+        {
+          "family": "Petrov",
+          "given": "D. S."
+        }
+      ],
+      "authorsText": "D. S. Petrov",
+      "etAl": false,
+      "title": "Three-body problem in Fermi gases with short-range interparticle interaction",
+      "venue": "Physical Review A 67",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 43,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2612.12617.pdf",
+    "parsed": {
+      "raw": "5) K. Nagata, S. Sugita, and M. Okada, Neural Networks 28, 82 (2012).",
+      "clean": "5) K. Nagata, S. Sugita, and M. Okada, Neural Networks 28, 82 (2012).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "5) K. Nagata, S. Sugita, and M. Okada, Neural Networks 28, 82 (2012)",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 5,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2612.12617.pdf",
+    "parsed": {
+      "raw": "4) S. Katakami, H. Sakamoto, K. Nagata, T.-h. Arima, and M. Okada, Phys. Rev. E 105, 065301 (2022).",
+      "clean": "4) S. Katakami, H. Sakamoto, K. Nagata, T.-h. Arima, and M. Okada, Phys. Rev. E 105, 065301 (2022).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2022,
+      "years": [
+        2022
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "4) S. Katakami, H. Sakamoto, K. Nagata, T.-h",
+      "venue": "Arima, and M. Okada, Phys. Rev. E 105",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 4,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2612.12617.pdf",
+    "parsed": {
+      "raw": "9) K. Hukushima and K. Nemoto, J. Phys. Soc. Jpn. 65, 1604 (1996).",
+      "clean": "9) K. Hukushima and K. Nemoto, J. Phys. Soc. Jpn. 65, 1604 (1996).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1996,
+      "years": [
+        1996
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "9) K. Hukushima and K. Nemoto, J. Phys. Soc. Jpn. 65, 1604 (1996)",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 9,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2612.12617.pdf",
+    "parsed": {
+      "raw": "10) S. Danzenbächer, Y. Kucherenko, D. V. Vyalikh, M. Holder, C. Laubschat, A. N. Yaresko, C. Krellner, Z. Hossain, C. Geibel, X. J. Zhou, W. L. Yang, N. Mannella, Z. Hussain, Z.-X. Shen, M. Shi, L. Patthey, and S. L. Molodtsov, Phys. Rev. B 75, 045109 (2007). 24/24",
+      "clean": "10) S. Danzenbächer, Y. Kucherenko, D. V. Vyalikh, M. Holder, C. Laubschat, A. N. Yaresko, C. Krellner, Z. Hossain, C. Geibel, X. J. Zhou, W. L. Yang, N. Mannella, Z. Hussain, Z.-X. Shen, M. Shi, L. Patthey, and S. L. Molodtsov, Phys. Rev. B 75, 045109 (2007). 24/24",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2007,
+      "years": [
+        2007
+      ],
+      "authors": [
+        {
+          "family": "Danzenbächer",
+          "given": "10) S."
+        },
+        {
+          "family": "Kucherenko",
+          "given": "Y."
+        },
+        {
+          "family": "Vyalikh",
+          "given": "D. V."
+        },
+        {
+          "family": "Holder",
+          "given": "M."
+        },
+        {
+          "family": "Laubschat",
+          "given": "C."
+        },
+        {
+          "family": "Yaresko",
+          "given": "A. N."
+        },
+        {
+          "family": "Krellner",
+          "given": "C."
+        },
+        {
+          "family": "Hossain",
+          "given": "Z."
+        },
+        {
+          "family": "Geibel",
+          "given": "C."
+        },
+        {
+          "family": "Zhou",
+          "given": "X. J."
+        },
+        {
+          "family": "Yang",
+          "given": "W. L."
+        },
+        {
+          "family": "Mannella",
+          "given": "N."
+        },
+        {
+          "family": "Hussain",
+          "given": "Z."
+        },
+        {
+          "family": "Shen",
+          "given": "Z.-X."
+        },
+        {
+          "family": "Shi",
+          "given": "M."
+        },
+        {
+          "family": "Patthey",
+          "given": "L."
+        },
+        {
+          "family": "Molodtsov",
+          "given": "S. L."
+        }
+      ],
+      "authorsText": "10) S. Danzenbächer, Y. Kucherenko, D. V. Vyalikh, M. Holder, C. Laubschat, A. N. Yaresko, C. Krellner, Z. Hossain, C. Geibel, X. J. Zhou, W. L. Yang, N. Mannella, Z. Hussain, Z.-X. Shen, M. Shi, L. Patthey, and S. L. Molodtsov, Phys. Rev. B 75, 045109 (2007).",
+      "etAl": false,
+      "title": "24/24",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 10,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.data-an_2612.12617.pdf",
+    "parsed": {
+      "raw": "1) H. Zhang, T. Pincelli, C. Jozwiak, T. Kondo, R. Ernstorfer, T. Sato, and S. Zhou, Nat. Rev. Methods Primers 2, 54 (2022).",
+      "clean": "1) H. Zhang, T. Pincelli, C. Jozwiak, T. Kondo, R. Ernstorfer, T. Sato, and S. Zhou, Nat. Rev. Methods Primers 2, 54 (2022).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2022,
+      "years": [
+        2022
+      ],
+      "authors": [
+        {
+          "family": "Zhang",
+          "given": "1) H."
+        },
+        {
+          "family": "Pincelli",
+          "given": "T."
+        },
+        {
+          "family": "Jozwiak",
+          "given": "C."
+        },
+        {
+          "family": "Kondo",
+          "given": "T."
+        },
+        {
+          "family": "Ernstorfer",
+          "given": "R."
+        },
+        {
+          "family": "Sato",
+          "given": "T."
+        },
+        {
+          "family": "Zhou",
+          "given": "S."
+        },
+        {
+          "family": "Nat"
+        }
+      ],
+      "authorsText": "1) H. Zhang, T. Pincelli, C. Jozwiak, T. Kondo, R. Ernstorfer, T. Sato, and S. Zhou, Nat.",
+      "etAl": false,
+      "venue": "Rev. Methods Primers 2",
+      "volume": "54",
+      "issue": "2022",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 1,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2612.17116.pdf",
+    "parsed": {
+      "raw": "F. Brezzi, L. D. Marini, and P. Pietra, “Two-Dimensional Exponential Fitting and Applications to Drift-Diffusion Models,” SIAM Journal on Numerical Analysis 26, 1342-1355 (1989).",
+      "clean": "F. Brezzi, L. D. Marini, and P. Pietra, “Two-Dimensional Exponential Fitting and Applications to Drift-Diffusion Models,” SIAM Journal on Numerical Analysis 26, 1342-1355 (1989).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1989,
+      "years": [
+        1989
+      ],
+      "authors": [
+        {
+          "family": "Brezzi",
+          "given": "F."
+        },
+        {
+          "family": "Marini",
+          "given": "L. D."
+        },
+        {
+          "family": "Pietra",
+          "given": "P."
+        }
+      ],
+      "authorsText": "F. Brezzi, L. D. Marini, and P. Pietra",
+      "etAl": false,
+      "title": "Two-Dimensional Exponential Fitting and Applications to Drift-Diffusion Models",
+      "venue": "SIAM Journal on Numerical Analysis 26",
+      "volume": "1355",
+      "issue": "1989",
+      "pages": "1342-1355",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 43,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2612.17116.pdf",
+    "parsed": {
+      "raw": "A. M. Il’in, “Differencing scheme for a differential equation with a small parameter affecting the highest derivative,” Mathematical Notes of the Academy of Sciences of the USSR 6, 596-602 (1969).",
+      "clean": "A. M. Il’in, “Differencing scheme for a differential equation with a small parameter affecting the highest derivative,” Mathematical Notes of the Academy of Sciences of the USSR 6, 596-602 (1969).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 1969,
+      "years": [
+        1969
+      ],
+      "authors": [
+        {
+          "family": "Il’in",
+          "given": "A. M."
+        }
+      ],
+      "authorsText": "A. M. Il’in",
+      "etAl": false,
+      "title": "Differencing scheme for a differential equation with a small parameter affecting the highest derivative",
+      "venue": "Mathematical Notes of the Academy of Sciences of the USSR 6",
+      "volume": "602",
+      "issue": "1969",
+      "pages": "596-602",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 47,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2612.17116.pdf",
+    "parsed": {
+      "raw": "J. Sheng, “Critical review of low-salinity waterflooding,” Journal of Petroleum Science and Engineering 120, 216-224 (2014).",
+      "clean": "J. Sheng, “Critical review of low-salinity waterflooding,” Journal of Petroleum Science and Engineering 120, 216-224 (2014).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2014,
+      "years": [
+        2014
+      ],
+      "authors": [
+        {
+          "family": "Sheng",
+          "given": "J."
+        }
+      ],
+      "authorsText": "J. Sheng",
+      "etAl": false,
+      "title": "Critical review of low-salinity waterflooding",
+      "venue": "Journal of Petroleum Science and Engineering 120",
+      "volume": "224",
+      "issue": "2014",
+      "pages": "216-224",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 3,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2612.17116.pdf",
+    "parsed": {
+      "raw": "Y. Lin, P. Skjetne, and A. Carlson, “A phase field model for multiphase electro-hydrodynamic flow,” International Journal of Multiphase Flow 45, 1-11 (2012).",
+      "clean": "Y. Lin, P. Skjetne, and A. Carlson, “A phase field model for multiphase electro-hydrodynamic flow,” International Journal of Multiphase Flow 45, 1-11 (2012).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Lin",
+          "given": "Y."
+        },
+        {
+          "family": "Skjetne",
+          "given": "P."
+        },
+        {
+          "family": "Carlson",
+          "given": "A."
+        }
+      ],
+      "authorsText": "Y. Lin, P. Skjetne, and A. Carlson",
+      "etAl": false,
+      "title": "A phase field model for multiphase electro-hydrodynamic flow",
+      "venue": "International Journal of Multiphase Flow 45",
+      "volume": "11",
+      "issue": "2012",
+      "pages": "1-11",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 11,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "physics.comp-ph_2612.17116.pdf",
+    "parsed": {
+      "raw": "H. Liu and Z. Wang, “A free energy satisfying finite difference method for Poisson-Nernst-Planck equations,” Journal of Computational Physics 268, 363-376 (2014).",
+      "clean": "H. Liu and Z. Wang, “A free energy satisfying finite difference method for Poisson-Nernst-Planck equations,” Journal of Computational Physics 268, 363-376 (2014).",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2014,
+      "years": [
+        2014
+      ],
+      "authors": [
+        {
+          "family": "Liu",
+          "given": "H."
+        },
+        {
+          "family": "Wang",
+          "given": "Z."
+        }
+      ],
+      "authorsText": "H. Liu and Z. Wang",
+      "etAl": false,
+      "title": "A free energy satisfying finite difference method for Poisson-Nernst-Planck equations",
+      "venue": "Journal of Computational Physics 268",
+      "volume": "376",
+      "issue": "2014",
+      "pages": "363-376",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 17,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.mtrl-sci_2612.16970.pdf",
+    "parsed": {
+      "raw": "[40] A. Vymazalová, F. Laufek, M. Drábek, A. R. Cabral, J. Haloda, T. Sidorinová, B. Lehmann, H. F. Galbiatti, and J. Drahokoupil, Jacutingaite, Pt2HgSe3, a new platinum-group mineral species from the Cauˆe iron-ore deposit, Itabira district, Minas Gerais, Brazil, Can. Mineral. 50, 431 (2012).",
+      "clean": "A. Vymazalová, F. Laufek, M. Drábek, A. R. Cabral, J. Haloda, T. Sidorinová, B. Lehmann, H. F. Galbiatti, and J. Drahokoupil, Jacutingaite, Pt2HgSe3, a new platinum-group mineral species from the Cauˆe iron-ore deposit, Itabira district, Minas Gerais, Brazil, Can. Mineral. 50, 431 (2012).",
+      "label": "40",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Vymazalová",
+          "given": "A."
+        },
+        {
+          "family": "Laufek",
+          "given": "F."
+        },
+        {
+          "family": "Drábek",
+          "given": "M."
+        },
+        {
+          "family": "Cabral",
+          "given": "A. R."
+        },
+        {
+          "family": "Haloda",
+          "given": "J."
+        },
+        {
+          "family": "Sidorinová",
+          "given": "T."
+        },
+        {
+          "family": "Lehmann",
+          "given": "B."
+        },
+        {
+          "family": "Galbiatti",
+          "given": "H. F."
+        },
+        {
+          "family": "Drahokoupil",
+          "given": "J."
+        }
+      ],
+      "authorsText": "A. Vymazalová, F. Laufek, M. Drábek, A. R. Cabral, J. Haloda, T. Sidorinová, B. Lehmann, H. F. Galbiatti, and J. Drahokoupil",
+      "etAl": false,
+      "title": "Jacutingaite, Pt2HgSe3, a new platinum-group mineral species from the Cauˆe iron-ore deposit, Itabira district, Minas Gerais, Brazil",
+      "venue": "Can. Mineral. 50",
+      "volume": "431",
+      "issue": "2012",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 39,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.mtrl-sci_2612.16970.pdf",
+    "parsed": {
+      "raw": "[36] N. Q. Bau, T. T. Tho, L. T. T. Phuong, and B. D. Hoi, Edelstein effect in optically driven monolayer jacutingaite Pt2HgSe3, Phys. Rev. B 112, 035428 (2025).",
+      "clean": "N. Q. Bau, T. T. Tho, L. T. T. Phuong, and B. D. Hoi, Edelstein effect in optically driven monolayer jacutingaite Pt2HgSe3, Phys. Rev. B 112, 035428 (2025).",
+      "label": "36",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2025,
+      "years": [
+        2025
+      ],
+      "authors": [
+        {
+          "family": "Bau",
+          "given": "N. Q."
+        },
+        {
+          "family": "Tho",
+          "given": "T. T."
+        },
+        {
+          "family": "Phuong",
+          "given": "L. T. T."
+        },
+        {
+          "family": "Hoi",
+          "given": "B. D."
+        }
+      ],
+      "authorsText": "N. Q. Bau, T. T. Tho, L. T. T. Phuong, and B. D. Hoi",
+      "etAl": false,
+      "title": "Edelstein effect in optically driven monolayer jacutingaite Pt2HgSe3",
+      "venue": "Phys. Rev. B 112",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 35,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.mtrl-sci_2612.16970.pdf",
+    "parsed": {
+      "raw": "[8] T. L. Hughes, R. G. Leigh, and O. Parrikar, Torsional anomalies, Hall viscosity, and bulk-boundary correspondence in topological states, Phys. Rev. D 88, 025040 (2013).",
+      "clean": "T. L. Hughes, R. G. Leigh, and O. Parrikar, Torsional anomalies, Hall viscosity, and bulk-boundary correspondence in topological states, Phys. Rev. D 88, 025040 (2013).",
+      "label": "8",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2013,
+      "years": [
+        2013
+      ],
+      "authors": [
+        {
+          "family": "Hughes",
+          "given": "T. L."
+        },
+        {
+          "family": "Leigh",
+          "given": "R. G."
+        },
+        {
+          "family": "Parrikar",
+          "given": "O."
+        }
+      ],
+      "authorsText": "T. L. Hughes, R. G. Leigh, and O. Parrikar",
+      "etAl": false,
+      "title": "Torsional anomalies, Hall viscosity, and bulk-boundary correspondence in topological states",
+      "venue": "Phys. Rev. D 88",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 8,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.mtrl-sci_2612.16970.pdf",
+    "parsed": {
+      "raw": "[47] M. Yarmohammadi, P.-H. Fu, and J. K. Freericks, Efficient two-color Floquet control of the RKKY interaction in altermagnets, arXiv:2602.20862 (2026).",
+      "clean": "M. Yarmohammadi, P.-H. Fu, and J. K. Freericks, Efficient two-color Floquet control of the RKKY interaction in altermagnets. arXiv. (2026).",
+      "label": "47",
+      "dois": [],
+      "arxivIds": [
+        "2602.20862"
+      ],
+      "urls": [],
+      "year": 2026,
+      "years": [
+        2026
+      ],
+      "authors": [
+        {
+          "family": "Yarmohammadi",
+          "given": "M."
+        },
+        {
+          "family": "Fu",
+          "given": "P.-H."
+        }
+      ],
+      "authorsText": "M. Yarmohammadi, P.-H. Fu, and J. K",
+      "etAl": false,
+      "title": "Freericks, Efficient two-color Floquet control of the RKKY interaction in altermagnets",
+      "venue": "arXiv",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 46,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "cond-mat.mtrl-sci_2612.16970.pdf",
+    "parsed": {
+      "raw": "[4] B. Bradlyn, M. Goldstein, and N. Read, Kubo formulas for viscosity: Hall viscosity, Ward identities, and the relation with conductivity, Phys. Rev. B 86, 245309 (2012).",
+      "clean": "B. Bradlyn, M. Goldstein, and N. Read, Kubo formulas for viscosity: Hall viscosity, Ward identities, and the relation with conductivity, Phys. Rev. B 86, 245309 (2012).",
+      "label": "4",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [],
+      "year": 2012,
+      "years": [
+        2012
+      ],
+      "authors": [
+        {
+          "family": "Bradlyn",
+          "given": "B."
+        },
+        {
+          "family": "Goldstein",
+          "given": "M."
+        },
+        {
+          "family": "Read",
+          "given": "N."
+        }
+      ],
+      "authorsText": "B. Bradlyn, M. Goldstein, and N. Read",
+      "etAl": false,
+      "title": "Kubo formulas for viscosity: Hall viscosity, Ward identities, and the relation with conductivity",
+      "venue": "Phys. Rev. B 86",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 4,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363660.pdf",
+    "parsed": {
+      "raw": "24. Jahnavi K, Pavani Reddy P, Vasudha B, Narender B. Non-steroidal anti-inflammatory drugs: an overview. J Drug Delivery Ther. 2019;9(1-s):442-8. https://doi.org/10.22270/jddt.v9i1-s.2287",
+      "clean": "Jahnavi K, Pavani Reddy P, Vasudha B, Narender B. Non-steroidal anti-inflammatory drugs: an overview. J Drug Delivery Ther. 2019;9(1-s):442-8.",
+      "label": "24",
+      "dois": [
+        "10.22270/jddt.v9i1-s.2287"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.22270/jddt.v9i1-s.2287"
+      ],
+      "year": 2019,
+      "years": [
+        2019
+      ],
+      "authors": [
+        {
+          "family": "Jahnavi",
+          "given": "K"
+        },
+        {
+          "family": "Pavani Reddy",
+          "given": "P"
+        },
+        {
+          "family": "Vasudha",
+          "given": "B"
+        },
+        {
+          "family": "Narender",
+          "given": "B"
+        }
+      ],
+      "authorsText": "Jahnavi K, Pavani Reddy P, Vasudha B, Narender B",
+      "etAl": false,
+      "title": "Non-steroidal anti-inflammatory drugs: an overview",
+      "venue": "J Drug Delivery Ther",
+      "pages": "442-8",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 24,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363660.pdf",
+    "parsed": {
+      "raw": "41. Tornøe CW, Christensen C, Meldal M. Peptidotriazoles on solid phase: [1,2,3]-triazoles by regiospecific copper(I)-catalyzed 1,3-dipolar cycloadditions of terminal alkynes to azides. J Org Chem. 2002;67:3057-64. https://doi.org/10.1021/jo011148j",
+      "clean": "Tornøe CW, Christensen C, Meldal M. Peptidotriazoles on solid phase: [1,2,3]-triazoles by regiospecific copper(I)-catalyzed 1,3-dipolar cycloadditions of terminal alkynes to azides. J Org Chem. 2002;67:3057-64.",
+      "label": "41",
+      "dois": [
+        "10.1021/jo011148j"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1021/jo011148j"
+      ],
+      "year": 2002,
+      "years": [
+        2002
+      ],
+      "authors": [
+        {
+          "family": "Tornøe",
+          "given": "CW"
+        },
+        {
+          "family": "Christensen",
+          "given": "C"
+        },
+        {
+          "family": "Meldal",
+          "given": "M"
+        }
+      ],
+      "authorsText": "Tornøe CW, Christensen C, Meldal M",
+      "etAl": false,
+      "title": "Peptidotriazoles on solid phase: [1,2,3]-triazoles by regiospecific copper(I)-catalyzed 1,3-dipolar cycloadditions of terminal alkynes to azides",
+      "venue": "J Org Chem",
+      "pages": "3057-64",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 41,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363660.pdf",
+    "parsed": {
+      "raw": "40. Cheng X, Yang Y, Kuang C, Yang Q. Copper(I) iodide catalyzed synthesis of 1,4-disubstituted 1,2,3-triazoles from anti-3-aryl-2,3-dibromopropanoic acids and organic azides. Synthesis. 2011;2011:2907-12. https://doi.org/10.1055/s-0030-1261030",
+      "clean": "Cheng X, Yang Y, Kuang C, Yang Q. Copper(I) iodide catalyzed synthesis of 1,4-disubstituted 1,2,3-triazoles from anti-3-aryl-2,3-dibromopropanoic acids and organic azides. Synthesis. 2011;2011:2907-12.",
+      "label": "40",
+      "dois": [
+        "10.1055/s-0030-1261030"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1055/s-0030-1261030"
+      ],
+      "year": 2011,
+      "years": [
+        2011,
+        2011
+      ],
+      "authors": [
+        {
+          "family": "Cheng",
+          "given": "X"
+        },
+        {
+          "family": "Yang",
+          "given": "Y"
+        },
+        {
+          "family": "Kuang",
+          "given": "C"
+        },
+        {
+          "family": "Yang",
+          "given": "Q"
+        }
+      ],
+      "authorsText": "Cheng X, Yang Y, Kuang C, Yang Q",
+      "etAl": false,
+      "title": "Copper(I) iodide catalyzed synthesis of 1,4-disubstituted 1,2,3-triazoles from anti-3-aryl-2,3-dibromopropanoic acids and organic azides",
+      "venue": "Synthesis",
+      "pages": "2907-12",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 40,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363660.pdf",
+    "parsed": {
+      "raw": "25. Stevens PE, Levin A, Kidney Disease: Improving Global Outcomes Chronic Kidney Disease Guideline Development Work Group Members. Evaluation and management of chronic kidney disease: synopsis of the kidney disease: improving global outcomes 2012 clinical practice guideline. Ann Intern Med. 2013;158(11):825-30. https://doi.org/10.7326/0003-4819-158-11-201306040-00007 PMID: 23732715",
+      "clean": "Stevens PE, Levin A, Kidney Disease: Improving Global Outcomes Chronic Kidney Disease Guideline Development Work Group Members. Evaluation and management of chronic kidney disease: synopsis of the kidney disease: improving global outcomes 2012 clinical practice guideline. Ann Intern Med. 2013;158(11):825-30.",
+      "label": "25",
+      "dois": [
+        "10.7326/0003-4819-158-11-201306040-00007"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.7326/0003-4819-158-11-201306040-00007"
+      ],
+      "pmid": "23732715",
+      "year": 2013,
+      "years": [
+        2012,
+        2013
+      ],
+      "authors": [],
+      "etAl": false,
+      "title": "Stevens PE, Levin A, Kidney Disease: Improving Global Outcomes Chronic Kidney Disease Guideline Development Work Group Members",
+      "venue": "Evaluation and management of chronic kidney disease: synopsis of the kidney disease: improving global outcomes",
+      "volume": "158",
+      "issue": "11",
+      "pages": "825-30",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 25,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0363660.pdf",
+    "parsed": {
+      "raw": "26. Scheiman JM. Outcomes studies of the gastrointestinal safety of cyclooxygenase-2 inhibitors. Cleve Clin J Med. 2002;69 Suppl 1:SI40-6. https:// doi.org/10.3949/ccjm.69.suppl_1.si40 PMID: 12086292 19 / 21",
+      "clean": "Scheiman JM. Outcomes studies of the gastrointestinal safety of cyclooxygenase-2 inhibitors. Cleve Clin J Med. 2002;69 Suppl 1:SI40-6. 19 / 21",
+      "label": "26",
+      "dois": [
+        "10.3949/ccjm.69.suppl_1.si40"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.3949/ccjm.69.suppl_1.si40"
+      ],
+      "pmid": "12086292",
+      "year": 2002,
+      "years": [
+        2002
+      ],
+      "authors": [
+        {
+          "family": "Scheiman",
+          "given": "JM"
+        }
+      ],
+      "authorsText": "Scheiman JM.",
+      "etAl": false,
+      "title": "Outcomes studies of the gastrointestinal safety of cyclooxygenase-2 inhibitors",
+      "venue": "Cleve Clin J Med",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 26,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0364468.pdf",
+    "parsed": {
+      "raw": "5. Donald A, Campos F, Vaillant J, Cucagna ME. Investing in childcare for women’s economic empowerment. Gender Innovation Lab Policy Brief. 2018. Available from: https://pdf.usaid.gov/pdf_docs/PA00WF41.pdf",
+      "clean": "Donald A, Campos F, Vaillant J, Cucagna ME. Investing in childcare for women’s economic empowerment. Gender Innovation Lab Policy Brief. 2018.",
+      "label": "5",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://pdf.usaid.gov/pdf_docs/PA00WF41.pdf"
+      ],
+      "year": 2018,
+      "years": [
+        2018
+      ],
+      "authors": [
+        {
+          "family": "Donald",
+          "given": "A"
+        },
+        {
+          "family": "Campos",
+          "given": "F"
+        },
+        {
+          "family": "Vaillant",
+          "given": "J"
+        },
+        {
+          "family": "Cucagna",
+          "given": "ME"
+        }
+      ],
+      "authorsText": "Donald A, Campos F, Vaillant J, Cucagna ME.",
+      "etAl": false,
+      "title": "Investing in childcare for women’s economic empowerment",
+      "venue": "Gender Innovation Lab Policy Brief",
+      "kind": "web",
+      "placeholders": []
+    },
+    "n": 5,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0364468.pdf",
+    "parsed": {
+      "raw": "11. Martínez CA, Perticará M. Childcare effects on maternal employment: evidence from Chile. J Dev Econ. 2017;126:127-37. https://doi. org/10.1016/j.jdeveco.2017.01.001",
+      "clean": "Martínez CA, Perticará M. Childcare effects on maternal employment: evidence from Chile. J Dev Econ. 2017;126:127-37.",
+      "label": "11",
+      "dois": [
+        "10.1016/j.jdeveco.2017.01.001"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1016/j.jdeveco.2017.01.001"
+      ],
+      "year": 2017,
+      "years": [
+        2017
+      ],
+      "authors": [
+        {
+          "family": "Martínez",
+          "given": "CA"
+        },
+        {
+          "family": "Perticará",
+          "given": "M"
+        }
+      ],
+      "authorsText": "Martínez CA, Perticará M",
+      "etAl": false,
+      "title": "Childcare effects on maternal employment: evidence from Chile",
+      "venue": "J Dev Econ",
+      "pages": "127-37",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 11,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0364468.pdf",
+    "parsed": {
+      "raw": "16. Coates J, Swindale A, Bilinsky P. Household food insecurity access scale (HFIAS) for measurement of food access: indicator guide (v.3). Food and Nutrition Technical Assistance Project (FANTA); 2007. Available from: https://www.fantaproject.org/sites/default/files/resources/HFIAS_ENG_v3_ Aug07.pdf",
+      "clean": "Coates J, Swindale A, Bilinsky P. Household food insecurity access scale (HFIAS) for measurement of food access: indicator guide (v.3). Food and Nutrition Technical Assistance Project (FANTA); 2007. Aug07.pdf",
+      "label": "16",
+      "dois": [],
+      "arxivIds": [],
+      "urls": [
+        "https://www.fantaproject.org/sites/default/files/resources/HFIAS_ENG_v3_"
+      ],
+      "year": 2007,
+      "years": [
+        2007
+      ],
+      "authors": [
+        {
+          "family": "Coates",
+          "given": "J"
+        },
+        {
+          "family": "Swindale",
+          "given": "A"
+        },
+        {
+          "family": "Bilinsky",
+          "given": "P"
+        }
+      ],
+      "authorsText": "Coates J, Swindale A, Bilinsky P",
+      "etAl": false,
+      "title": "Household food insecurity access scale (HFIAS) for measurement of food access: indicator guide (v.3)",
+      "venue": "Food and Nutrition Technical Assistance Project (FANTA)",
+      "kind": "web",
+      "placeholders": []
+    },
+    "n": 16,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0364468.pdf",
+    "parsed": {
+      "raw": "18. Delbiso TD. Early childhood development and its association with women’s empowerment in the context of urban poverty in Ethiopia. Glob Pediatr. 2024;8:100168. https://doi.org/10.1016/j.gpeds.2024.100168",
+      "clean": "Delbiso TD. Early childhood development and its association with women’s empowerment in the context of urban poverty in Ethiopia. Glob Pediatr. 2024;8:100168.",
+      "label": "18",
+      "dois": [
+        "10.1016/j.gpeds.2024.100168"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1016/j.gpeds.2024.100168"
+      ],
+      "year": 2024,
+      "years": [
+        2024
+      ],
+      "authors": [
+        {
+          "family": "Delbiso",
+          "given": "TD"
+        }
+      ],
+      "authorsText": "Delbiso TD.",
+      "etAl": false,
+      "title": "Early childhood development and its association with women’s empowerment in the context of urban poverty in Ethiopia",
+      "venue": "Glob Pediatr",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 18,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  },
+  {
+    "file": "plos_10_1371_journal_pone_0364468.pdf",
+    "parsed": {
+      "raw": "20. Moussié R. Childcare services in cities: challenges and emerging solutions for women informal workers and their children. Environ Urban. 2021;33(1):117-30. https://doi.org/10.1177/0956247820987096",
+      "clean": "Moussié R. Childcare services in cities: challenges and emerging solutions for women informal workers and their children. Environ Urban. 2021;33(1):117-30.",
+      "label": "20",
+      "dois": [
+        "10.1177/0956247820987096"
+      ],
+      "arxivIds": [],
+      "urls": [
+        "https://doi.org/10.1177/0956247820987096"
+      ],
+      "year": 2021,
+      "years": [
+        2021
+      ],
+      "authors": [
+        {
+          "family": "Moussié",
+          "given": "R"
+        }
+      ],
+      "authorsText": "Moussié R",
+      "etAl": false,
+      "title": "Childcare services in cities: challenges and emerging solutions for women informal workers and their children",
+      "venue": "Environ Urban",
+      "volume": "33",
+      "issue": "1",
+      "pages": "117-30",
+      "kind": "article",
+      "placeholders": []
+    },
+    "n": 20,
+    "pdfPage": null,
+    "expected": {},
+    "correct": {
+      "segmentation": null,
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "identifiers": null
+    },
+    "note": ""
+  }
+]

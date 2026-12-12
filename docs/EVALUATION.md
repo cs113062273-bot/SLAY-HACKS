@@ -1,20 +1,126 @@
 # Veracite evaluation on real papers
 
-The public benchmarks in the README supply clean reference strings and were used, at least in part, during development. This page records what happens on real PDFs that nobody had looked at: three blind rounds, each chosen by a rule fixed in code before any paper was opened, audited once with the code frozen, and every flag judged by hand. Frozen outputs are never edited; later fixes are measured separately and labelled as development results.
+The public benchmarks in the README supply clean reference strings and were used, at least in part, during development. This page records what happens on real PDFs that nobody had looked at. Each round selects 14 new papers by a rule committed before any paper is opened, runs once at a frozen commit, and has every flag judged by hand against the citing PDF and the primary record. Frozen outputs are never edited. Later fixes are measured separately and labelled as development results.
 
-| | Blind 1 | Blind 2 | **Blind 3** |
-|---|---|---|---|
-| Code frozen at | `15daf9d` | `61f1844` | `3e47ac9` |
-| Papers / fields | 14 / 14 | 14 / 12 more | 14 / 12 more + 2 PLOS ONE |
-| PDFs that yielded no reference list | 4 of 18 (replaced) | 7 of 21 (replaced) | **0 of 14** |
-| Main-bibliography completeness | n/a | n/a | **964 / 969 (99.5%)** |
-| References audited | 635 | 465 | 964 |
-| Verified coverage | 79.7% | 77.8% | **81.1%** |
-| Real errors / uncertain / false alarms | 4 / 1 / 87 | 7 / 2 / 54 | 1 / 2 / 98 |
-| False alarms ÷ all references | 13.7% | 11.6% | **10.2%** (median paper 3.7%) |
-| Misses in a random sample of verified references | 0 / 42 | 0 / 41 | 0 / 42 |
+| Frozen audit | Commit | Main-bibliography entries recovered | Verified coverage | Real errors / uncertain / false alarms | False alarms ÷ extracted references | Sampled misses |
+|---|---|---:|---:|---|---:|---:|
+| **7** (Dec 12) | `054ec1d` | **717/727 (98.6%)** | 87.3% | 5 / 1 / 39 | 5.44% | 0/42 |
+| 6 (Dec 4) | `0fd0b96` | 783/786 (99.6%) | 90.2% | 5 / 1 / 26 | 3.32% | 1/42 |
+| 5 (Dec 2, stopped after 10 papers) | see protocol | 503 extracted | 77.1% | 3 / 3 / 59 | 11.7% | n/a |
+| 4 (Dec 1) | `5155430` | 469/589 (79.6%) | 79.5% | 7 / 0 / 18 | 3.84% | 0/39 |
+| 3 (Nov 21) | `3e47ac9` | 964/969 (99.5%) | 81.1% | 1 / 2 / 98 | 10.2% | 0/42 |
+| 2 | `61f1844` | n/a | 77.8% | 7 / 2 / 54 | 11.6% | 0/41 |
+| 1 | `15daf9d` | n/a | 79.7% | 4 / 1 / 87 | 13.7% | 0/42 |
 
-The trend is real but modest, and the 2% false-alarm target was **not** met. Extraction is no longer the problem (no failed PDF, 99.5% of entries found, segmentation 69/70 correct in the field sample). The remaining false alarms concentrate in two physics papers whose citation conventions the verifier did not know: a particle-physics paper (52 false alarms in 150 references: "JHEP" not recognised as the Journal of High Energy Physics, arXiv titles written in LaTeX, collaboration names before the author list) and an astrophysics paper (18 in 164: ApJ Letters filed under ApJ, INSPIRE-style title variants). The other twelve papers together have 28 false alarms in 650 references (4.3%).
+Extraction is no longer the bottleneck: the last two rounds recovered 98.6% and 99.6% of main-bibliography entries. The false-alarm share fell from 13.7% to between 3.3% and 5.4% in the three latest completed rounds, but the registered 2% target has **not** been met in any round. The remaining false alarms mostly come from reading a reference correctly out of a PDF (wrapped identifiers, author boundaries, publication versions), not from finding the cited work.
+
+## Seventh independent PDF audit (December 12, 2026 Taiwan time)
+
+The one-shot run at `054ec1df163cb01a425aa8f7a4ba6d9da17874df` processed all 14 newly selected PDFs in 33 minutes 21 seconds with an empty starting cache. The launch gate saw 797 anonymous OpenAlex credits and zero prepaid balance, under the [threshold amendment](../data/blind7/START_GATE_AMENDMENT.md) recorded before the run. All 45 alerts, 70 parsed references and 42 sampled verified references were reviewed against the citing PDFs and primary records. [Protocol](../data/blind7/PROTOCOL.md) · [Selection](../data/blind7/manifest.json) · [Allowance log](../data/blind7/allowance.jsonl) · [Raw run](../data/blind7/results.json) · [Summary](../data/blind7/summary.json) · [Adjudications](../data/blind7/reviews.json)
+
+| Metric | Result | Review target |
+|---|---:|---:|
+| PDFs processed | 14/14 | 14/14 |
+| Main-bibliography identity recall | 717/727 (98.62%) | ≥98% |
+| Verified coverage among extracted references | 626/717 (87.31%) | ≥90% |
+| Confirmed false alarms among extracted references | 39/717 (5.44%) | ≤2% |
+| Alert precision, retaining the unresolved case in the denominator | 5/45 (11.11%) | ≥80% |
+| Unverifiable / unchecked | 38 / 8 | |
+| Misses among sampled verified references | 0/42 | |
+
+The frozen candidate passed identity recall and failed coverage, false alarms and precision. Coverage against the source bibliography denominator was 626/727 (86.11%). The ten extraction misses are three undated stub entries in a mathematics bibliography, four REVTeX notes that cite no work, one merged two-column row, one entry absent from a numbered list and one final entry before an appendix. Every extracted row belongs to the main bibliography. [Page-level scope review](../data/blind7/scope_review.json)
+
+The five confirmed alerts are two DOIs that resolve to other works (Gaitsgory 2017, Lwanga and Lemeshow 1991), two physics citations that pair arXiv titles with journal coordinates whose published titles differ, and a six-author citation of a nine-author review without et al. One alert concerns a dataset DOI that was not registered on the review date. False alarms came mainly from layout and identifier extraction in PDFs (wrapped DOIs, SICI DOIs, a TeX escape, column merges), author boundaries (Vancouver initials, particles, mononyms, a Crossref record that lists the journal editor), arXiv revision dates, software catalog and release citations, and publisher text in titles. The field audit measured 68/70 for segmentation, 47/59 for title, 61/70 for authors, 70/70 for year, 40/68 for venue and 35/44 for identifier fidelity among applicable samples. [Adjudications and primary records](../data/blind7/reviews.json)
+
+Median processing time was 137 seconds per PDF (range 89–309 seconds). Crossref, Semantic Scholar and OpenAlex returned 506, 318 and 248 HTTP 429 responses, respectively, including retries. [Provider and timing counters](../data/blind7/summary.json)
+
+### December 12 development recheck
+
+After the review, the December candidate reparsed the same 14 PDFs and checked 719 entries live, reusing recorded responses. This set is now spent, so these are development results.
+
+| Seventh-round manual judgment | Count | December candidate |
+|---|---:|---|
+| Confirmed false alarm | 39 | 34 no longer flagged (3 of them unchecked), 5 still flagged |
+| Confirmed real error | 5 | All 5 still flagged |
+| Unresolved flag | 1 | Still flagged |
+
+One new flag appeared: a 2026 NeurIPS paper cited correctly while only its arXiv record is indexed (false alarm; [NeurIPS poster page](https://neurips.cc/virtual/2026/poster/152392)). The candidate therefore raises 12 flags, 6 of them false (0.83% of entries), and verifies 655 of 719 entries. The fixes cover sentence-style "et al." author lists, full-name authors, access dates, biblatex month suffixes, DOI hyphenation at line breaks, journal names beginning with a digit, same-titled works by other authors (now resolved through a DataCite title-and-author search), and arXiv titles cited with the coordinates of a differently titled published version. Offline replays on recorded responses keep the Zenodo benchmark at .971 F1 and the 310-row HALLMARK development sample at .983 F1 with no flags on its 100 valid entries, equal to the frozen seventh candidate. The 37-PDF extraction corpus yields 1837/1839 entries. A new frozen audit is needed for an independent estimate. [Recheck summary](../data/blind7/dec12-development-recheck.json) · [Per-reference output](../data/blind7/recheck-final.txt)
+
+## Sixth independent PDF audit (December 4, 2026 Taiwan time)
+
+The one-shot run at `0fd0b96311239884720a8535326b715526a6ed91` completed all 14 selected PDFs in 22 minutes 52 seconds with an empty starting cache. The original waiter stopped before acquiring the run lock. The same frozen runner subsequently started with 999 anonymous OpenAlex credits and zero prepaid balance. All 32 alerts, 70 parsed references and 42 sampled verified references were reviewed. [Protocol](../data/blind6/PROTOCOL.md) · [Selection](../data/blind6/manifest.json) · [Allowance log](../data/blind6/allowance.jsonl) · [Raw run](../data/blind6/results.json) · [Summary](../data/blind6/summary.json) · [Adjudications](../data/blind6/reviews.json)
+
+| Metric | Result | Review target |
+|---|---:|---:|
+| PDFs processed | 14/14 | 14/14 |
+| Main-bibliography identity recall | 783/786 (99.62%) | ≥98% |
+| Verified coverage among extracted references | 706/783 (90.17%) | ≥90% |
+| Confirmed false alarms among extracted references | 26/783 (3.32%) | ≤2% |
+| Alert precision, retaining the unresolved case in the denominator | 5/32 (15.63%) | ≥80% |
+| Unverifiable / unchecked | 40 / 5 | |
+| Misses among sampled verified references | 1/42 | |
+
+The frozen candidate failed the registered false-alarm limit. It passed the registered scope-adjusted count completeness (99.62% against 95%) and coverage (90.17% against 782/964) thresholds. Coverage against the source bibliography denominator was 706/786 (89.82%). The three extraction misses were one merged entry and two omitted entries. Every extracted row belongs to the main bibliography. [Page-level scope review](../data/blind6/scope_review.json) · [Source identity map](../data/blind6/source_identity_map.json)
+
+The five confirmed alerts cover a mismatched DOI, a published author-name discrepancy and three printed editorial placeholders. One alert remains unresolved because the original thesis contributor roles could not be established. The sampled verified miss was a master's thesis described as doctoral. Other false alerts arose from truncated coordinates, author parsing, title and venue boundaries, a translated title, publication versions and index misses. The field audit measured 69/70 for segmentation, 48/60 for title, 64/70 for authors, 68/70 for year, 48/70 for venue and 39/47 for DOI, arXiv and URL fidelity among applicable samples. [Adjudications and primary records](../data/blind6/reviews.json)
+
+Median processing time was 80.8 seconds per PDF (range 27.7–281.5 seconds). Crossref, Semantic Scholar and OpenAlex returned 647, 348 and 189 HTTP 429 responses, respectively. These counters include retries and measure responses, with five unchecked references at the end of the run. The Node harness uses the browser verification core and registered settings. The sample requires a source bibliography or JATS reference list and contains only PDFs with text layers. [Provider and timing counters](../data/blind6/summary.json)
+
+### December 12 development replay
+
+The December candidate `054ec1d` reparsed the same 14 PDFs and checked 783 entries. The replay reconstructs index responses from the saved candidate records. It compares the sixth frozen verifier and the candidate under the same records, and cannot reconstruct every live lookup or its timing.
+
+| Sixth-round manual judgment | Count | December candidate |
+|---|---:|---|
+| Confirmed false alarm | 26 | 11 still flagged, 8 verified, 7 unconfirmed |
+| Confirmed real error | 5 | All 5 still flagged |
+| Unresolved flag | 1 | Still flagged |
+
+No additional entry was flagged against the replayed control. Two flags absent from the original live result appeared under both replayed verifiers. The main changes restore wrapped journal coordinates, handle publication metadata outside titles, preserve compound surnames and require stronger identifier evidence for title variants or index failures. These outcomes characterize a development set. From `app/`, run `npx tsx scripts/replay-blind6.ts <sixth-frozen-worktree> <new-output.json>` with the original PDFs under `data/pdfs/blind6/`. [Per-case summary](../data/blind6/dec12-development-recheck.json) · [Next independent protocol](../data/blind7/PROTOCOL.md)
+
+On the development lookup cache, the 104-reference Zenodo benchmark remains at .971 F1. The 310-row HALLMARK development sample measured .983 F1 for the December candidate and .986 for the sixth frozen control, each with zero alerts on the 100 valid entries. The candidate flagged one fewer fabricated DOI when the DOI registry response was absent from the cache. A focused live check flagged that same DOI as an identifier error. Both complete offline runs had fully recorded responses for 105 of the 310 entries. The historical HALLMARK held-out test was left sealed after its original run.
+
+## Fifth PDF audit (December 2, 2026)
+
+The frozen run ended after 10 of its 14 papers. The completed prefix produced 503 extracted entries against 499 main-bibliography entries, with 388 verified (77.1%). Manual adjudication covered all 65 flags, 50 sampled parsed entries and 30 sampled verified entries. There were 59 confirmed false alarms (11.7% of extracted entries), three real errors and three uncertain flags. [Protocol](../data/blind5/PROTOCOL.md), [Partial results and review](../data/blind5/interrupted-review.json)
+
+The working version fixes titleless AAS entries, centered two-column bibliography boundaries, full-name and truncated author lists, and venue comparisons using publisher evidence. Offline replay of the recorded fifth-audit candidates verified 49 of the 59 known false alarms. Four body fragments were removed and six entries remained unverifiable. All three known real errors stayed flagged. The same replay produced no new flags relative to the frozen code with those recorded candidates. The replay uses seen PDFs and the saved candidate lists. It does not estimate independent performance.
+
+HALLMARK development remained at 0.986 F1, with zero flags on the 100 valid entries. The extraction development corpus remained at 1833/1839 capped entries across 37 PDFs. The sixth audit uses a new frozen candidate and a new 14-paper selection. [Sixth protocol](../data/blind6/PROTOCOL.md)
+
+## Fourth frozen PDF audit (December 1, 2026)
+
+The one-shot run on `5155430` completed all 14 selected PDFs. Manual review covered all 25 flags, 65 sampled parsed entries and 39 sampled verified entries. The manifest records the pre-run replacement of q-bio.CB with q-bio.MN. [Protocol](../data/blind4/PROTOCOL.md), [Summary](../data/blind4/summary.json), [Review evidence](../data/blind4/reviews.json)
+
+| Metric | Frozen round 4 | Target |
+|---|---:|---:|
+| Capped count completeness | 469/589 (79.6%) | ≥95% |
+| Verified coverage among extracted entries | 373/469 (79.5%) | ≥81.1% |
+| False alarms among extracted entries | 18/469 (3.84%) | ≤2% |
+| Flag precision | 7/25 (28.0%) | |
+| Unverifiable / unchecked | 60 / 11 | |
+| Missed citation errors in sampled verified entries | 0/39 | |
+| Median elapsed time per PDF | 76 s, range 1–329 s | |
+
+The capped count credits 14 supplementary entries extracted from `2611.18953v1`, whose 43-entry main bibliography is on physical pages 11–13. Removing those wrong-scope entries lowers the capped count to 455/589 (77.2%). `2611.22571v1` has 87 visible entries on page 12 and yielded zero. Its MNRAS-style list places authors and journal coordinates on a single line for most entries. The older splitter grouped the list into two overlong fragments and discarded them. [Main bibliography at page 11](https://arxiv.org/pdf/2611.18953v1#page=11), [MNRAS bibliography at page 12](https://arxiv.org/pdf/2611.22571v1#page=12)
+
+The seven correct flags include two duplicate entries with the same incorrect venue. Frequent false alarms include titleless references with valid identifiers, legitimate publication versions and sources indexed under a related work. Coverage and latency reflect live throttling. Crossref, OpenAlex and Semantic Scholar returned 239, 314 and 546 HTTP 429 responses, respectively. The sampled fields of the entries returned were 65/65 for segmentation, 38/51 for title, 56/65 for authors, 64/65 for year, 36/62 for venue and 22/27 for identifiers. The apparent segmentation accuracy includes correctly segmented supplementary entries and excludes unextracted entries.
+
+### Parser repair after the audit
+
+The parser now recognizes the first substantive bibliography in papers with multiple reference headings and detects surname–initial entries in single-line hanging-indent layouts. It retains journal coordinates in titleless entries. A journal record can resolve such an entry through the cited authors, journal, year, volume and article locator. A separate identifier check preserves explicit titles in mixed DOI and arXiv entries.
+
+Reparsing the fourth-round PDFs recovers all 87 MNRAS entries and the 43-entry main bibliography. Capped completeness rises from 469/589 to **585/589 (99.3%)**. The 37-paper development corpus remains at 1833/1839 (99.7%). These are extraction measurements. The post-repair false-alarm rate and verified coverage still need a new live run.
+
+Three additional MNRAS PDFs were selected before the repair and parsed afterwards with the frozen and repaired versions. The source archive counts are distinct citation-key estimates, which can differ slightly from the visible bibliography.
+
+| PDF | Source keys | Frozen entries | Repaired entries |
+|---|---:|---:|---:|
+| [2606.16277v1](https://arxiv.org/abs/2606.16277v1) | 126 | 128 | 128 |
+| [2607.05505v1](https://arxiv.org/abs/2607.05505v1) | 101 | 78 | 101 |
+| [2610.39987v1](https://arxiv.org/abs/2610.39987v1) | 90 | 78 | 90 |
+
+The updated app passed its TypeScript build and the browser claim evidence workflow. Recorded-response development replays retained F1 .971 on Zenodo and .986 on HALLMARK dev (310 entries). Recorded responses covered all requested lookups for 93/104 and 105/310 entries, respectively. Other entries encountered at least one unrecorded request. These diagnostics do not establish live coverage.
 
 ## Blind test 3 (frozen, November 21, 2026)
 
@@ -39,6 +145,8 @@ Review: every flag was checked against the PDF (poppler text, independent of the
 | PLOS ONE 0363220 | 45 / 45 | 76% | 4 | 3 (+1 real) | 118 |
 | PLOS ONE 0360499 | 25 / 25 | 76% | 5 | 5 | 64 |
 | **Total** | **964 / 969** | **81.1%** | **101** | **98** | median 208 |
+
+In this round the 2% false-alarm target was **not** met. Extraction was no longer the problem (no failed PDF, 99.5% of entries found, segmentation 69/70 correct in the field sample). The false alarms concentrated in two physics papers whose citation conventions the verifier did not yet know: a particle-physics paper (52 false alarms in 150 references: "JHEP" not recognised as the Journal of High Energy Physics, arXiv titles written in LaTeX, collaboration names before the author list) and an astrophysics paper (18 in 164: ApJ Letters filed under ApJ, INSPIRE-style title variants). The other twelve papers together had 28 false alarms in 650 references (4.3%).
 
 The real error is an incomplete author list (6 of 8 authors, no "et al.", and no volume) in a PLOS ONE paper. The two uncertain flags are a DOI that is not registered anywhere (Balsam, PyHPC 2019; the paper exists on arXiv) and a 1991 title cited in its INSPIRE wording rather than the published one. Flag precision is therefore 1/101; with only one real error among 964 references this set says little about recall beyond the miss sample.
 
@@ -141,82 +249,6 @@ This is development evidence on spent papers, with errors injected by our own ge
 
 Of the 67 fewer flags, 57 references now verify and 10 became unverifiable; all 10 had been judged false alarms (a company blog, a regulation, a census report, a committee web page, and physics references whose lookups were not recorded in replay). The new flags include two real errors that the earlier code missed: two arXiv IDs in a hep-ph paper that point to other papers (hep-ph/0306007 and hep-ph/0411341, confirmed in INSPIRE and DataCite). These rates were measured on papers the rules were developed against, so they are an upper bound on what the rules can do, not an independent estimate; the independent figure remains the frozen blind set 3 (10.2%) until a new frozen set is run.
 
-## Fourth frozen PDF audit (December 1, 2026)
-
-The one-shot run on `5155430` completed all 14 selected PDFs. Manual review covered all 25 flags, 65 sampled parsed entries and 39 sampled verified entries. The manifest records the pre-run replacement of q-bio.CB with q-bio.MN. [Protocol](../data/blind4/PROTOCOL.md), [Summary](../data/blind4/summary.json), [Review evidence](../data/blind4/reviews.json)
-
-| Metric | Frozen round 4 | Target |
-|---|---:|---:|
-| Capped count completeness | 469/589 (79.6%) | ≥95% |
-| Verified coverage among extracted entries | 373/469 (79.5%) | ≥81.1% |
-| False alarms among extracted entries | 18/469 (3.84%) | ≤2% |
-| Flag precision | 7/25 (28.0%) | |
-| Unverifiable / unchecked | 60 / 11 | |
-| Missed citation errors in sampled verified entries | 0/39 | |
-| Median elapsed time per PDF | 76 s, range 1–329 s | |
-
-The capped count credits 14 supplementary entries extracted from `2611.18953v1`, whose 43-entry main bibliography is on physical pages 11–13. Removing those wrong-scope entries lowers the capped count to 455/589 (77.2%). `2611.22571v1` has 87 visible entries on page 12 and yielded zero. Its MNRAS-style list places authors and journal coordinates on a single line for most entries. The older splitter grouped the list into two overlong fragments and discarded them. [Main bibliography at page 11](https://arxiv.org/pdf/2611.18953v1#page=11), [MNRAS bibliography at page 12](https://arxiv.org/pdf/2611.22571v1#page=12)
-
-The seven correct flags include two duplicate entries with the same incorrect venue. Frequent false alarms include titleless references with valid identifiers, legitimate publication versions and sources indexed under a related work. Coverage and latency reflect live throttling. Crossref, OpenAlex and Semantic Scholar returned 239, 314 and 546 HTTP 429 responses, respectively. The sampled fields of the entries returned were 65/65 for segmentation, 38/51 for title, 56/65 for authors, 64/65 for year, 36/62 for venue and 22/27 for identifiers. The apparent segmentation accuracy includes correctly segmented supplementary entries and excludes unextracted entries.
-
-### Parser repair after the audit
-
-The parser now recognizes the first substantive bibliography in papers with multiple reference headings and detects surname–initial entries in single-line hanging-indent layouts. It retains journal coordinates in titleless entries. A journal record can resolve such an entry through the cited authors, journal, year, volume and article locator. A separate identifier check preserves explicit titles in mixed DOI and arXiv entries.
-
-Reparsing the fourth-round PDFs recovers all 87 MNRAS entries and the 43-entry main bibliography. Capped completeness rises from 469/589 to **585/589 (99.3%)**. The 37-paper development corpus remains at 1833/1839 (99.7%). These are extraction measurements. The post-repair false-alarm rate and verified coverage still need a new live run.
-
-Three additional MNRAS PDFs were selected before the repair and parsed afterwards with the frozen and repaired versions. The source archive counts are distinct citation-key estimates, which can differ slightly from the visible bibliography.
-
-| PDF | Source keys | Frozen entries | Repaired entries |
-|---|---:|---:|---:|
-| [2606.16277v1](https://arxiv.org/abs/2606.16277v1) | 126 | 128 | 128 |
-| [2607.05505v1](https://arxiv.org/abs/2607.05505v1) | 101 | 78 | 101 |
-| [2610.39987v1](https://arxiv.org/abs/2610.39987v1) | 90 | 78 | 90 |
-
-The updated app passed its TypeScript build and the browser claim evidence workflow. Recorded-response development replays retained F1 .971 on Zenodo and .986 on HALLMARK dev (310 entries). Recorded responses covered all requested lookups for 93/104 and 105/310 entries, respectively. Other entries encountered at least one unrecorded request. These diagnostics do not establish live coverage.
-
-## Fifth PDF audit (December 2, 2026)
-
-The frozen run ended after 10 of its 14 papers. The completed prefix produced 503 extracted entries against 499 main-bibliography entries, with 388 verified (77.1%). Manual adjudication covered all 65 flags, 50 sampled parsed entries and 30 sampled verified entries. There were 59 confirmed false alarms (11.7% of extracted entries), three real errors and three uncertain flags. [Protocol](../data/blind5/PROTOCOL.md), [Partial results and review](../data/blind5/interrupted-review.json)
-
-The working version fixes titleless AAS entries, centered two-column bibliography boundaries, full-name and truncated author lists, and venue comparisons using publisher evidence. Offline replay of the recorded fifth-audit candidates verified 49 of the 59 known false alarms. Four body fragments were removed and six entries remained unverifiable. All three known real errors stayed flagged. The same replay produced no new flags relative to the frozen code with those recorded candidates. The replay uses seen PDFs and the saved candidate lists. It does not estimate independent performance.
-
-HALLMARK development remained at 0.986 F1, with zero flags on the 100 valid entries. The extraction development corpus remained at 1833/1839 capped entries across 37 PDFs. The sixth audit uses a new frozen candidate and a new 14-paper selection. [Sixth protocol](../data/blind6/PROTOCOL.md)
-
-## Sixth independent PDF audit (December 4, 2026 Taiwan time)
-
-The one-shot run at `0fd0b96311239884720a8535326b715526a6ed91` completed all 14 selected PDFs in 22 minutes 52 seconds with an empty starting cache. The original waiter stopped before acquiring the run lock. The same frozen runner subsequently started with 999 anonymous OpenAlex credits and zero prepaid balance. All 32 alerts, 70 parsed references and 42 sampled verified references were reviewed. [Protocol](../data/blind6/PROTOCOL.md) · [Selection](../data/blind6/manifest.json) · [Allowance log](../data/blind6/allowance.jsonl) · [Raw run](../data/blind6/results.json) · [Summary](../data/blind6/summary.json) · [Adjudications](../data/blind6/reviews.json)
-
-| Metric | Result | Review target |
-|---|---:|---:|
-| PDFs processed | 14/14 | 14/14 |
-| Main-bibliography identity recall | 783/786 (99.62%) | ≥98% |
-| Verified coverage among extracted references | 706/783 (90.17%) | ≥90% |
-| Confirmed false alarms among extracted references | 26/783 (3.32%) | ≤2% |
-| Alert precision, retaining the unresolved case in the denominator | 5/32 (15.63%) | ≥80% |
-| Unverifiable / unchecked | 40 / 5 | |
-| Misses among sampled verified references | 1/42 | |
-
-The frozen candidate failed the registered false-alarm limit. It passed the registered scope-adjusted count completeness (99.62% against 95%) and coverage (90.17% against 782/964) thresholds. Coverage against the source bibliography denominator was 706/786 (89.82%). The three extraction misses were one merged entry and two omitted entries. Every extracted row belongs to the main bibliography. [Page-level scope review](../data/blind6/scope_review.json) · [Source identity map](../data/blind6/source_identity_map.json)
-
-The five confirmed alerts cover a mismatched DOI, a published author-name discrepancy and three printed editorial placeholders. One alert remains unresolved because the original thesis contributor roles could not be established. The sampled verified miss was a master's thesis described as doctoral. Other false alerts arose from truncated coordinates, author parsing, title and venue boundaries, a translated title, publication versions and index misses. The field audit measured 69/70 for segmentation, 48/60 for title, 64/70 for authors, 68/70 for year, 48/70 for venue and 39/47 for DOI, arXiv and URL fidelity among applicable samples. [Adjudications and primary records](../data/blind6/reviews.json)
-
-Median processing time was 80.8 seconds per PDF (range 27.7–281.5 seconds). Crossref, Semantic Scholar and OpenAlex returned 647, 348 and 189 HTTP 429 responses, respectively. These counters include retries and measure responses, with five unchecked references at the end of the run. The Node harness uses the browser verification core and registered settings. The sample requires a source bibliography or JATS reference list and contains only PDFs with text layers. [Provider and timing counters](../data/blind6/summary.json)
-
-### December 12 development replay
-
-The December candidate `054ec1d` reparsed the same 14 PDFs and checked 783 entries. The replay reconstructs index responses from the saved candidate records. It compares the sixth frozen verifier and the candidate under the same records, and cannot reconstruct every live lookup or its timing.
-
-| Sixth-round manual judgment | Count | December candidate |
-|---|---:|---|
-| Confirmed false alarm | 26 | 11 still flagged, 8 verified, 7 unconfirmed |
-| Confirmed real error | 5 | All 5 still flagged |
-| Unresolved flag | 1 | Still flagged |
-
-No additional entry was flagged against the replayed control. Two flags absent from the original live result appeared under both replayed verifiers. The main changes restore wrapped journal coordinates, handle publication metadata outside titles, preserve compound surnames and require stronger identifier evidence for title variants or index failures. These outcomes characterize a development set. From `app/`, run `npx tsx scripts/replay-blind6.ts <sixth-frozen-worktree> <new-output.json>` with the original PDFs under `data/pdfs/blind6/`. [Per-case summary](../data/blind6/dec12-development-recheck.json) · [Next independent protocol](../data/blind7/PROTOCOL.md)
-
-On the development lookup cache, the 104-reference Zenodo benchmark remains at .971 F1. The 310-row HALLMARK development sample measured .983 F1 for the December candidate and .986 for the sixth frozen control, each with zero alerts on the 100 valid entries. The candidate flagged one fewer fabricated DOI when the DOI registry response was absent from the cache. A focused live check flagged that same DOI as an identifier error. Both complete offline runs had fully recorded responses for 105 of the 310 entries. The historical HALLMARK held-out test was left sealed after its original run.
-
 ## Earlier rounds
 
 ### Blind test: 14 new papers from 14 fields, code frozen
@@ -298,4 +330,3 @@ Five well-known papers were also used as clean controls during development. They
 | Bioinformatics survey (PLOS) | Vancouver | 32 | 32 | 0 |
 
 The three flags are a workshop paper indexed under its host conference (BERT), a ResNet reference with an extra word in the published title, and a false alarm on the VLFeat software citation. VLFeat's authors explicitly recommend the same 2008 citation used by ResNet. Before the two-column fix, BERT's reference list was read across both columns and showed 13 flags. ResNet showed 12 flags before fixes for hyphenated initials ("T.-Y. Lin"), journal acronyms (TPAMI, IJCV) and conference papers whose only indexed record is the later journal version. These papers are development data. [Desktop review pilot](REVIEW_WORKFLOW.md), [VLFeat citation](https://www.vlfeat.org/)
-

@@ -20,6 +20,18 @@ const suffix = process.env.RECHECK_SUFFIX ?? '';
 if (!/^(?:-[a-z0-9-]+)?$/i.test(suffix)) throw new Error('Invalid recheck output suffix');
 const root = fileURLToPath(new URL('../../data/', import.meta.url));
 const frozen = JSON.parse(readFileSync(`${root}${B}/results.json`, 'utf-8'));
+// Later rounds keep manual judgements in reviews.json instead of the frozen results.
+const reviewsPath = `${root}${B}/reviews.json`;
+if (!frozen.review && existsSync(reviewsPath)) {
+  const judged = JSON.parse(readFileSync(reviewsPath, 'utf-8')).flags as Record<string, { judgement: string }>;
+  let reviewIndex = 0;
+  for (const p of frozen.papers) for (const f of p.flags) {
+    const j = judged[`${p.file}#${f.n}`]?.judgement;
+    if (!j) throw new Error(`${B} flag ${p.file}#${f.n} has no judgement`);
+    Object.assign(f, { judgement: j, reviewIndex: ++reviewIndex });
+  }
+  frozen.review = { source: 'reviews.json' };
+}
 if (!frozen.review) throw new Error(`${B} has not been judged yet: re-checking is only for spent, judged sets`);
 const correctionsPath = `${root}${B}/review-corrections.json`;
 const corrections = new Map<number, string>(existsSync(correctionsPath)

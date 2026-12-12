@@ -1,0 +1,159 @@
+{
+  "freezeCommit": "054ec1df163cb01a425aa8f7a4ba6d9da17874df",
+  "startedAt": "2026-12-12T02:26:28.913Z",
+  "finishedAt": "2026-12-12T02:59:50.297Z",
+  "selectedPDFs": 14,
+  "selectionRejectedRecords": 147,
+  "extractionSuccesses": 14,
+  "extractionSuccessRate": 1.0,
+  "extractionFailures": [],
+  "references": 717,
+  "mainBibliographyTruthCount": 727,
+  "cappedCountCompleteness": 0.9862448418156808,
+  "excessEntries": 0,
+  "verified": 626,
+  "verifiedCoverage": 0.8730822873082287,
+  "verifiedCountOverTruthCount": 0.8610729023383769,
+  "unverifiable": 38,
+  "unchecked": 8,
+  "unverifiableShare": 0.05299860529986053,
+  "uncheckedShare": 0.011157601115760111,
+  "verdictCounts": {
+    "verified_minor": 258,
+    "id_mismatch": 5,
+    "metadata_error": 32,
+    "unverifiable": 38,
+    "verified": 368,
+    "not_found": 8,
+    "unchecked": 8
+  },
+  "flags": 45,
+  "flagReview": {
+    "real": 5,
+    "false": 39,
+    "uncertain": 1,
+    "pending": 0
+  },
+  "flagEvidencePending": 0,
+  "flagPrecision": 0.1111111111111111,
+  "falseAlarmsOverAllReferences": 0.05439330543933055,
+  "conditionalFalsePositiveRate": null,
+  "fieldSampleReferences": 70,
+  "fieldEvidencePending": 0,
+  "fields": {
+    "segmentation": {
+      "correct": 68,
+      "incorrect": 2,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9714285714285714
+    },
+    "title": {
+      "correct": 47,
+      "incorrect": 12,
+      "notApplicable": 11,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.7966101694915254
+    },
+    "authors": {
+      "correct": 61,
+      "incorrect": 9,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.8714285714285714
+    },
+    "year": {
+      "correct": 70,
+      "incorrect": 0,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 1.0
+    },
+    "venue": {
+      "correct": 40,
+      "incorrect": 28,
+      "notApplicable": 2,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.5882352941176471
+    },
+    "identifiers": {
+      "correct": 35,
+      "incorrect": 9,
+      "notApplicable": 26,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.7954545454545454
+    }
+  },
+  "missSample": {
+    "selected": 42,
+    "pending": 0,
+    "unclassified": 0,
+    "missed": 0
+  },
+  "endToEndSeconds": {
+    "median": 137.0455,
+    "min": 89.307,
+    "max": 308.859
+  },
+  "parseSeconds": 15.565,
+  "verifySeconds": 1984.537,
+  "hostStats": {
+    "api.crossref.org": {
+      "200": 1160,
+      "404": 22,
+      "429": 506,
+      "cache": 24
+    },
+    "api.datacite.org": {
+      "200": 68,
+      "404": 13
+    },
+    "api.semanticscholar.org": {
+      "200": 67,
+      "404": 70,
+      "429": 318,
+      "cache": 12
+    },
+    "api.openalex.org": {
+      "200": 78,
+      "404": 9,
+      "429": 248,
+      "cache": 2
+    },
+    "www.ebi.ac.uk": {
+      "200": 74,
+      "cache": 7,
+      "error": 2
+    },
+    "inspirehep.net": {
+      "200": 10,
+      "cache": 2
+    },
+    "doi.org": {
+      "404": 10
+    },
+    "huggingface.co": {
+      "200": 1,
+      "401": 12
+    }
+  },
+  "manualReviewComplete": true,
+  "numericTargetsMet": false,
+  "overallAcceptance": "failed",
+  "coverageComparators": {
+    "blind1": 0.7968503937007874,
+    "blind2": 0.7784946236559139
+  },
+  "caveats": [
+    "Selection requires a >=10-entry .bbl or JATS; source availability limits generality.",
+    "Node uses the browser core/settings but does not reproduce browser CORS behavior.",
+    "The intended scope is the main bibliography. Count completeness can include entries from the wrong scope.",
+    "Uncertain flags remain in precision denominator; no flags means undefined precision.",
+    "No sampled misses does not establish zero misses overall."
+  ],
+  "rawCappedCountCompleteness": 0.9862448418156808,
+  "scopeEvidencePending": 0,
+  "wrongScopeEntries": 0,
+  "separatelyExtractedSourceIdentities": 717,
+  "identityExtractionRecall": 0.9862448418156808
+}

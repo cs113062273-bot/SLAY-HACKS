@@ -1,0 +1,1102 @@
+[
+ {
+  "paper": "astro-ph.IM_2612.16208.pdf",
+  "n": 21,
+  "judgement": "false alarm",
+  "verdict": "metadata_error",
+  "raw": "[21] Starovoytov EI, Poklad MN. Problems in the Earth’s surface orbital illumination systems implementation. Engineering Journal: Science and Innovation, 2017, (5), doi:10.18698/2308-6033-2 017-5-1622, in Russian.",
+  "parsed": {
+   "title": "Problems in the Earth’s surface orbital illumination systems implementation",
+   "authors": [
+    "Starovoytov",
+    "Poklad"
+   ],
+   "year": 2017,
+   "venue": "Engineering Journal: Science and Innovation",
+   "kind": "article",
+   "dois": [
+    "10.18698/2308-6033-2017-5-1622"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "Problems in the Earth’s surface orbital illumination systems implementation",
+    "found": "Problems in the earth’s surface orbital illumination systems implementation",
+    "score": 1
+   },
+   {
+    "field": "identifier",
+    "status": "match",
+    "cited": "doi:10.18698/2308-6033-2017-5-1622",
+    "found": "10.18698/2308-6033-2017-5-1622"
+   },
+   {
+    "field": "authors",
+    "status": "mismatch",
+    "cited": "Starovoytov, Poklad",
+    "found": "\"Энергия\", Старовойтов, Поклад, Баумана",
+    "note": "2 author(s) omitted"
+   },
+   {
+    "field": "year",
+    "status": "match",
+    "cited": "2017",
+    "found": "2017"
+   },
+   {
+    "field": "venue",
+    "status": "match",
+    "cited": "Engineering Journal: Science and Innovation",
+    "found": "Engineering Journal: Science and Innovation"
+   }
+  ],
+  "issues": [
+   "Incomplete author list: 2 of 4 authors omitted without “et al.”"
+  ],
+  "match": {
+   "title": "Problems in the earth’s surface orbital illumination systems implementation",
+   "authors": [
+    [
+     "\"Энергия\"",
+     "ПАО \"РКК"
+    ],
+    [
+     "Старовойтов",
+     "Е.И."
+    ],
+    [
+     "Поклад",
+     "М.Н."
+    ],
+    [
+     "Баумана",
+     "МГТУ им. Н.Э."
+    ]
+   ],
+   "years": [
+    2017
+   ],
+   "venue": "Engineering Journal: Science and Innovation",
+   "aliases": [
+    "Engineering Journal: Science and Innovation",
+    "EJSI"
+   ],
+   "type": "journal-article",
+   "source": "crossref",
+   "doi": "10.18698/2308-6033-2017-5-1622"
+  },
+  "candidates": [
+   "crossref: Problems in the earth’s surface orbital illumination systems implementation / \"Энергия\", Старовойтов, Поклад / 2017 / Engineering Journal: Science and Innovation",
+   "crossref: Estimation of the Earth’s surface illumination by space reflector designed to stabilize atmosphere temperature regime / \"Энергия\", Старовойтов / 2017 / Engineering Journal: Science and Innovation",
+   "crossref: Possible Uses of Equipment in Space to Control Earth Surface Illumination / Eugene I. Starovoytov / 2018 / Light & Engineering",
+   "crossref: Strain engineering of H/transition metal systems / Shuttleworth / 2017 / Surface Science",
+   "crossref: Methods of studying sighting axis oscillations when observing the Earth’s surface from the Russian segment of the International Space Station / Evdokimov, Tugaenko, Smirnov / 2020 / Engineering Journal: Science and Innovation"
+  ],
+  "failed": [],
+  "unrecorded": 0
+ },
+ {
+  "paper": "astro-ph.IM_2612.16208.pdf",
+  "n": 39,
+  "judgement": "false alarm",
+  "verdict": "metadata_error",
+  "raw": "[39] Oderinwale T, McInnes CR. Economic feasibility of alternative technological concepts to harness renewable energy from space. In 11th International Conference on Renewable Power Generation (RPG 2022), IET Conference Proceedings, 2022, 130-134, doi:10.1049/icp.2022.1687.",
+  "parsed": {
+   "title": "Economic feasibility of alternative technological concepts to harness renewable energy from space",
+   "authors": [
+    "Oderinwale",
+    "McInnes"
+   ],
+   "year": 2022,
+   "venue": "11th International Conference on Renewable Power Generation (RPG",
+   "kind": "article",
+   "dois": [
+    "10.1049/icp.2022.1687"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "Economic feasibility of alternative technological concepts to harness renewable energy from space",
+    "found": "Economic feasibility of alternative technological concepts to harness renewable energy from space",
+    "score": 1
+   },
+   {
+    "field": "identifier",
+    "status": "match",
+    "cited": "doi:10.1049/icp.2022.1687",
+    "found": "10.1049/icp.2022.1687"
+   },
+   {
+    "field": "authors",
+    "status": "match",
+    "cited": "Oderinwale, McInnes",
+    "found": "Oderinwale, McInnes"
+   },
+   {
+    "field": "year",
+    "status": "match",
+    "cited": "2022",
+    "found": "2022"
+   },
+   {
+    "field": "venue",
+    "status": "mismatch",
+    "cited": "11th International Conference on Renewable Power Generation (RPG",
+    "found": "IET Conference Proceedings"
+   }
+  ],
+  "issues": [
+   "Published in “IET Conference Proceedings”, not “11th International Conference on Renewable Power Generation (RPG”"
+  ],
+  "match": {
+   "title": "Economic feasibility of alternative technological concepts to harness renewable energy from space",
+   "authors": [
+    [
+     "Oderinwale",
+     "T."
+    ],
+    [
+     "McInnes",
+     "C. R."
+    ]
+   ],
+   "years": [
+    2022
+   ],
+   "venue": "IET Conference Proceedings",
+   "aliases": [
+    "IET Conference Proceedings",
+    "IET Conf. Proc."
+   ],
+   "type": "journal-article",
+   "source": "crossref",
+   "doi": "10.1049/icp.2022.1687"
+  },
+  "candidates": [
+   "crossref: Economic feasibility of alternative technological concepts to harness renewable energy from space / Oderinwale, McInnes / 2022 / IET Conference Proceedings",
+   "crossref: Guest Editorial: Selected Papers from the 5th IET Renewable Power Generation Conference 2016 / Tricoli, O'Hare / 2018 / IET Renewable Power Generation",
+   "crossref: Guest Editorial: Special issue from 9th IET Renewable Power Generation Conference / Flynn, Ging, Wu / 2022 / IET Renewable Power Generation",
+   "crossref: Short-circuit current contribution from large scale PV power plant in the context of distribution power system protection performance / Sidhu, Bejmert / 2011 / IET Conference on Renewable Power Generation (RPG 2011)",
+   "crossref: Superconducting generators for renewable energy applications / Keysan, Mueller / 2011 / IET Conference on Renewable Power Generation (RPG 2011)"
+  ],
+  "failed": [],
+  "unrecorded": 0
+ },
+ {
+  "paper": "astro-ph.IM_2612.16208.pdf",
+  "n": 47,
+  "judgement": "false alarm",
+  "verdict": "metadata_error",
+  "raw": "[47] Sidick E, Nowack B, Semmelhack T. Night Sky Brightness Caused by Orbital Reflectors. In 39th Annual Small Satellite Conference, Salt Lake City, UT, 2025, paper SSC25-P2-61, https: //digitalcommons.usu.edu/smallsat/2025/all2025/98.",
+  "parsed": {
+   "title": "Night Sky Brightness Caused by Orbital Reflectors",
+   "authors": [
+    "Sidick",
+    "Nowack",
+    "Semmelhack"
+   ],
+   "year": 2025,
+   "venue": "39th Annual Small Satellite Conference, Salt Lake City, UT",
+   "kind": "article",
+   "dois": [],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "mismatch",
+    "cited": "Night Sky Brightness Caused by Orbital Reflectors",
+    "found": "SSC25-P2-61 Night Sky Brightness Caused by Orbital Reflectors",
+    "score": 0.9,
+    "note": "words differ: published “ssc25”, published “p2”"
+   },
+   {
+    "field": "authors",
+    "status": "match",
+    "cited": "Sidick, Nowack, Semmelhack",
+    "found": "Sidick, Nowack, Semmelhack"
+   },
+   {
+    "field": "venue",
+    "status": "na",
+    "cited": "39th Annual Small Satellite Conference, Salt Lake City, UT"
+   }
+  ],
+  "issues": [
+   "Title differs from the published title (published “ssc25”, published “p2”)"
+  ],
+  "match": {
+   "title": "SSC25-P2-61 Night Sky Brightness Caused by Orbital Reflectors",
+   "authors": [
+    [
+     "Sidick",
+     "E."
+    ],
+    [
+     "Nowack",
+     "Ben"
+    ],
+    [
+     "Semmelhack",
+     "Tristan"
+    ]
+   ],
+   "years": [],
+   "aliases": [],
+   "type": "Review",
+   "source": "semanticscholar"
+  },
+  "candidates": [
+   "semanticscholar: SSC25-P2-61 Night Sky Brightness Caused by Orbital Reflectors / Sidick, Nowack, Semmelhack /  / ",
+   "crossref: NIGHT SKY BRIGHTNESS ABOVE ZAGREB 2012.-2017. / University of Zagreb, Andreić / 2018 / Rudarsko-geološko-naftni zbornik",
+   "crossref: STM-Based Hydrophone Sensors. / SARCOS RESEARCH CORP SALT LAKE CITY UT / 1991 / ",
+   "crossref: STM-Based Hydrophone Sensors / SARCOS RESEARCH CORP SALT LAKE CITY UT / 1991 / ",
+   "crossref: Reproduction of night sky brightness variations in urban areas of Japan caused by aerosols, artificial ground-based light, and surface reflectance / Sano, Iwabuchi / 2026 / "
+  ],
+  "failed": [
+   "openalex",
+   "semanticscholar"
+  ],
+  "unrecorded": 0
+ },
+ {
+  "paper": "astro-ph.IM_2612.16208.pdf",
+  "n": 69,
+  "judgement": "false alarm",
+  "verdict": "metadata_error",
+  "raw": "[69] Melchiorri M, Mari Rivero I, Florio P, Schiavina M, Krasnodebska K, Politis P, Uhl J, Pesaresi M, Maffenini L, Sulis P, Crippa M, Guizzardi D, Pisoni E, Belis C, Oom D, Branco A, Mwaniki D, Githira D, Kochulem E, Tommasi P, Carioli A, Ehrlich D, Kemper T, Dijkstra L. Stats in the City - the GHSL Urban Centre Database 2025. Technical Report JRC139768, Publications Office of the European Union, Luxembourg, 2024, doi:10.2760/3046391.",
+  "parsed": {
+   "title": "Stats in the City - the GHSL Urban Centre Database 2025",
+   "authors": [
+    "Melchiorri",
+    "Mari Rivero",
+    "Florio",
+    "Schiavina",
+    "Krasnodebska",
+    "Politis",
+    "Uhl",
+    "Pesaresi",
+    "Maffenini",
+    "Sulis",
+    "Crippa",
+    "Guizzardi",
+    "Pisoni",
+    "Belis",
+    "Oom",
+    "Branco",
+    "Mwaniki",
+    "Githira",
+    "Kochulem",
+    "Tommasi",
+    "Carioli",
+    "Ehrlich",
+    "Kemper",
+    "Dijkstra"
+   ],
+   "year": 2024,
+   "venue": "Technical Report JRC139768, Publications Office of the European Union, Luxembourg",
+   "kind": "report",
+   "dois": [
+    "10.2760/3046391"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "Stats in the City - the GHSL Urban Centre Database 2025",
+    "found": "Stats in the city: the GHSL urban centre database 2025: public release GHS-UCDB R2024",
+    "score": 0.93,
+    "note": "subtitle differs"
+   },
+   {
+    "field": "identifier",
+    "status": "match",
+    "cited": "doi:10.2760/3046391",
+    "found": "10.2760/3046391"
+   },
+   {
+    "field": "authors",
+    "status": "mismatch",
+    "cited": "Melchiorri, Mari Rivero, Florio, Schiavina, Krasnodebska, Politis, Uhl, Pesaresi, Maffenini, Sulis, Crippa, Guizzardi, Pisoni, Belis, Oom, Branco, Mwaniki, Githira, Kochulem, Tommasi, Carioli, Ehrlich, Kemper, Dijkstra",
+    "found": "Centre",
+    "note": "24 cited author(s) not on the paper"
+   },
+   {
+    "field": "year",
+    "status": "match",
+    "cited": "2024",
+    "found": "2024"
+   },
+   {
+    "field": "venue",
+    "status": "na",
+    "cited": "Technical Report JRC139768, Publications Office of the European Union, Luxembourg"
+   }
+  ],
+  "issues": [
+   "Author list does not match the published work: Melchiorri, Mari Rivero, Florio, Schiavina, Krasnodebska, Politis, Uhl, Pesaresi, Maffenini, Sulis, Crippa, Guizzardi, Pisoni, Belis, Oom, Branco, Mwaniki, Githira, Kochulem, Tommasi, Carioli, Ehrlich, Kemper, Dijkstra not among its authors"
+  ],
+  "match": {
+   "title": "Stats in the city: the GHSL urban centre database 2025: public release GHS-UCDB R2024",
+   "authors": [
+    [
+     "Centre",
+     "Joint Research"
+    ]
+   ],
+   "years": [
+    2024
+   ],
+   "aliases": [],
+   "type": "report",
+   "source": "openalex",
+   "doi": "10.2760/3046391"
+  },
+  "candidates": [
+   "openalex: Stats in the city: the GHSL urban centre database 2025: public release GHS-UCDB R2024 / Centre / 2024 / ",
+   "crossref: Advances on the Global Human Settlement Layer by joint assessment of Earth Observation and population survey data / Pesaresi, Schiavina, Politis / 2024 / International Journal of Digital Earth",
+   "crossref: The Multi-temporal and Multi-dimensional Global Urban Centre Database to Delineate and Analyse World Cities / Melchiorri, Freire, Schiavina / 2024 / Scientific Data",
+   "crossref: Reply to: Global gridded population datasets systematically underrepresent rural population / Uhl, Thomson, Sorichetta / 2025 / ",
+   "crossref: Human settlement dynamics of the Arctic: insights from remote sensing and census observations / Carioli, Uhl, Maffenini / 2026 / Applied Geography"
+  ],
+  "failed": [
+   "openalex"
+  ],
+  "unrecorded": 0
+ },
+ {
+  "paper": "cs.LG_2612.17319.pdf",
+  "n": 14,
+  "judgement": "new",
+  "verdict": "metadata_error",
+  "raw": "Simran Kaur, Narutatsu Ri, Yinghui He, Liam Fowl, and Sanjeev Arora. Rethinking on-policy self-distillation for thinking models. In Advances in Neural Information Processing Systems (NeurIPS), 2026. URL https://arxiv.org/abs/2607.05184.",
+  "parsed": {
+   "title": "Rethinking on-policy self-distillation for thinking models",
+   "authors": [
+    "Kaur",
+    "Ri",
+    "He",
+    "Fowl",
+    "Arora"
+   ],
+   "year": 2026,
+   "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+   "kind": "article",
+   "dois": [],
+   "arxiv": [
+    "2607.05184"
+   ]
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "Rethinking on-policy self-distillation for thinking models",
+    "found": "Rethinking On-Policy Self-Distillation for Thinking Models",
+    "score": 1
+   },
+   {
+    "field": "identifier",
+    "status": "match",
+    "cited": "arXiv:2607.05184",
+    "found": "10.48550/arxiv.2607.05184"
+   },
+   {
+    "field": "authors",
+    "status": "match",
+    "cited": "Kaur, Ri, He, Fowl, Arora",
+    "found": "Kaur, Ri, He, Fowl, Arora"
+   },
+   {
+    "field": "year",
+    "status": "match",
+    "cited": "2026",
+    "found": "2026/2026"
+   },
+   {
+    "field": "venue",
+    "status": "mismatch",
+    "cited": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "found": "arXiv.org",
+    "note": "publication status unconfirmed"
+   }
+  ],
+  "issues": [
+   "Only a preprint was found; publication in “Advances in Neural Information Processing Systems (NeurIPS)” could not be confirmed"
+  ],
+  "match": {
+   "title": "Rethinking On-Policy Self-Distillation for Thinking Models",
+   "authors": [
+    [
+     "Kaur",
+     "Simran"
+    ],
+    [
+     "Ri",
+     "N."
+    ],
+    [
+     "He",
+     "Ying-Hui"
+    ],
+    [
+     "Fowl",
+     "Liam H."
+    ],
+    [
+     "Arora",
+     "Sanjeev"
+    ]
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "venue": "arXiv.org",
+   "aliases": [
+    "arXiv.org",
+    "arXiv.org",
+    "ArXiv",
+    "ArXiv"
+   ],
+   "type": "JournalArticle",
+   "source": "semanticscholar",
+   "doi": "10.48550/arxiv.2607.05184"
+  },
+  "candidates": [
+   "datacite: Rethinking On-Policy Self-Distillation for Thinking Models / Kaur, Ri, He / 2026 / arXiv",
+   "semanticscholar: Rethinking On-Policy Self-Distillation for Thinking Models / Kaur, Ri, He / 2026/2026 / arXiv.org",
+   "crossref: Training Language Models to Reason Efficiently / Arora, Zanette / 2025 / Advances in Neural Information Processing Systems 38",
+   "crossref: Can Models Learn Skill Composition from Examples? / Zhao, Kaur, Yu / 2024 / Advances in Neural Information Processing Systems 37",
+   "crossref: Dataset Distillation for Pre-Trained Self-Supervised Vision Models / Cazenavette, Torralba, Sitzmann / 2025 / Advances in Neural Information Processing Systems 38"
+  ],
+  "failed": [],
+  "unrecorded": 0
+ },
+ {
+  "paper": "math.AG_2612.17021.pdf",
+  "n": 29,
+  "judgement": "real error",
+  "verdict": "id_mismatch",
+  "raw": "[Gai17] Dennis Gaitsgory. “A “Strange” Functional Equation for Eisenstein Series and Miraculous Duality on the Moduli Stack of Bundles”. In: Annales scientifiques de l’École Normale Supérieure 50.5 (2017), pp. 1123-1162. issn: 1873-2151. doi: 10.24033/asens.2641.",
+  "parsed": {
+   "title": "A “Strange” Functional Equation for Eisenstein Series and Miraculous Duality on the Moduli Stack of Bundles",
+   "authors": [
+    "Gaitsgory"
+   ],
+   "year": 2017,
+   "venue": "Annales scientifiques de l’École Normale Supérieure",
+   "kind": "article",
+   "dois": [
+    "10.24033/asens.2641"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "A “Strange” Functional Equation for Eisenstein Series and Miraculous Duality on the Moduli Stack of Bundles",
+    "found": "A ‘strange' functional equation for Eisenstein series and miraculous duality on the moduli stack of bundles",
+    "score": 1
+   },
+   {
+    "field": "identifier",
+    "status": "mismatch",
+    "cited": "doi:10.24033/asens.2641",
+    "found": "Algebraization Techniques and Rigid-Analytic Artin-Grothendieck Vanishing",
+    "note": "identifier resolves to a different work"
+   },
+   {
+    "field": "authors",
+    "status": "match",
+    "cited": "Gaitsgory",
+    "found": "GAITSGORY"
+   },
+   {
+    "field": "year",
+    "status": "minor",
+    "cited": "2017",
+    "found": "2018"
+   },
+   {
+    "field": "venue",
+    "status": "match",
+    "cited": "Annales scientifiques de l’École Normale Supérieure",
+    "found": "Annales Scientifiques de l'École Normale Supérieure"
+   }
+  ],
+  "issues": [
+   "doi:10.24033/asens.2641 points to a different work: “Algebraization Techniques and Rigid-Analytic Artin-Grothendieck Vanishing”"
+  ],
+  "match": {
+   "title": "A ‘strange' functional equation for Eisenstein series and miraculous duality on the moduli stack of bundles",
+   "authors": [
+    [
+     "GAITSGORY",
+     "Dennis"
+    ]
+   ],
+   "years": [
+    2018
+   ],
+   "venue": "Annales Scientifiques de l'École Normale Supérieure",
+   "aliases": [
+    "Annales Scientifiques de l'École Normale Supérieure",
+    "asens"
+   ],
+   "type": "journal-article",
+   "source": "crossref",
+   "doi": "10.24033/asens.2341"
+  },
+  "candidates": [
+   "crossref: A ‘strange' functional equation for Eisenstein series and miraculous duality on the moduli stack of bundles / GAITSGORY / 2018 / Annales Scientifiques de l'École Normale Supérieure",
+   "crossref: Congruence modules related to Eisenstein series / OHTA / 2003 / Annales Scientifiques de l’École Normale Supérieure",
+   "crossref: Moduli of metaplectic bundles on curves and Theta-sheaves / LYSENKO / 2006 / Annales Scientifiques de l’École Normale Supérieure",
+   "crossref: On moduli of G-bundles on a curve for exceptional G / SORGER / 1999 / Annales Scientifiques de l’École Normale Supérieure",
+   "crossref: The line bundles on the moduli of parabolic G-bundles over curves and their sections / LASZLO, SORGER / 1997 / Annales Scientifiques de l’École Normale Supérieure"
+  ],
+  "failed": [],
+  "unrecorded": 0
+ },
+ {
+  "paper": "physics.comp-ph_2612.17116.pdf",
+  "n": 51,
+  "judgement": "uncertain",
+  "verdict": "not_found",
+  "raw": "A. Reinauer and C. Holm, “Replication Data and Scripts for: Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics,” DaRUS, version 1, doi:10.18419/DARUS-6732 (2026).",
+  "parsed": {
+   "title": "Replication Data and Scripts for: Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics",
+   "authors": [
+    "Reinauer",
+    "Holm"
+   ],
+   "venue": "DaRUS, version 1",
+   "kind": "article",
+   "dois": [
+    "10.18419/darus-6732(2026"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "identifier",
+    "status": "mismatch",
+    "cited": "doi:10.18419/darus-6732(2026",
+    "note": "identifier not found"
+   }
+  ],
+  "issues": [
+   "doi:10.18419/darus-6732(2026 does not resolve to any record"
+  ],
+  "match": {
+   "title": "Electroviscoelasticity of Liquid/Liquid Interfaces",
+   "authors": [],
+   "years": [
+    2001
+   ],
+   "venue": "Interfacial Electrokinetics and Electrophoresis",
+   "aliases": [
+    "Interfacial Electrokinetics and Electrophoresis"
+   ],
+   "type": "book-chapter",
+   "source": "crossref",
+   "doi": "10.1201/9781482294668-22"
+  },
+  "candidates": [
+   "crossref: Electroviscoelasticity of Liquid/Liquid Interfaces /  / 2001 / Interfacial Electrokinetics and Electrophoresis",
+   "crossref: A lattice Boltzmann approach for modeling coupled evaporation/precipitation processes in porous media / Reinauer, Oberer, Schlaich / 2025 / ",
+   "crossref: A lattice Boltzmann approach for modeling coupled evaporation/precipitation processes in porous media / Reinauer, Oberer, Schlaich / 2025 / ",
+   "crossref: - Mesoscale Computational Techniques in Interfacial Science: Lattice Boltzmann Method /  / 2015 / Computational Methods for Complex Liquid-Fluid Interfaces",
+   "crossref: - Mesoscale Lattice Boltzmann Model of Dispersions Stabilized by Surfactants /  / 2015 / Computational Methods for Complex Liquid-Fluid Interfaces"
+  ],
+  "failed": [
+   "openalex",
+   "semanticscholar"
+  ],
+  "unrecorded": 0
+ },
+ {
+  "paper": "cond-mat.mtrl-sci_2612.16970.pdf",
+  "n": 13,
+  "judgement": "real error",
+  "verdict": "metadata_error",
+  "raw": "[14] A. Cortijo, Y. Ferreirós, K. Landsteiner, and M. A. H. Vozmediano, Hall viscosity from elastic gauge fields in Dirac crystals, 2D Mater. 3, 011002 (2016).",
+  "parsed": {
+   "title": "Hall viscosity from elastic gauge fields in Dirac crystals",
+   "authors": [
+    "Cortijo",
+    "Ferreirós",
+    "Landsteiner",
+    "Vozmediano"
+   ],
+   "year": 2016,
+   "venue": "2D Mater.",
+   "kind": "article",
+   "dois": [],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "mismatch",
+    "cited": "Hall viscosity from elastic gauge fields in Dirac crystals",
+    "found": "Visco elasticity in 2D materials",
+    "note": "title of the version at the cited volume and page"
+   },
+   {
+    "field": "authors",
+    "status": "match",
+    "cited": "Cortijo, Ferreirós, Landsteiner, Vozmediano",
+    "found": "Cortijo, Ferreirós, Landsteiner, Vozmediano"
+   },
+   {
+    "field": "year",
+    "status": "minor",
+    "cited": "2016",
+    "found": "2015"
+   },
+   {
+    "field": "venue",
+    "status": "na",
+    "cited": "2D Mater.",
+    "note": "This record lists a publisher."
+   }
+  ],
+  "issues": [
+   "The cited title belongs to the preprint. The published version at 2D Mater. 3, 011002 is titled “Visco elasticity in 2D materials”"
+  ],
+  "match": {
+   "title": "Hall viscosity from elastic gauge fields in Dirac crystals",
+   "authors": [
+    [
+     "Cortijo",
+     "Alberto"
+    ],
+    [
+     "Ferreirós",
+     "Yago"
+    ],
+    [
+     "Landsteiner",
+     "Karl"
+    ],
+    [
+     "Vozmediano",
+     "María A. H."
+    ]
+   ],
+   "years": [
+    2015
+   ],
+   "venue": "arXiv",
+   "aliases": [
+    "arXiv"
+   ],
+   "type": "Text",
+   "source": "datacite",
+   "doi": "10.48550/arxiv.1506.05136"
+  },
+  "candidates": [
+   "datacite: Hall viscosity from elastic gauge fields in Dirac crystals / Cortijo, Ferreirós, Landsteiner / 2015 / arXiv",
+   "crossref: Elastic Gauge Fields in Weyl Semimetals / Cortijo, Ferreirós, Landsteiner / 2015 / Physical Review Letters",
+   "crossref: Visco elasticity in 2D materials / Cortijo, Ferreirós, Landsteiner / 2016 / 2D Materials",
+   "semanticscholar: Hall viscosity from elastic gauge fields in graphene and other weyl crystals / Vozmediano / 2015 / ",
+   "crossref: Elastic gauge fields and Hall viscosity of Dirac magnons / Ferreiros, Vozmediano / 2018 / Physical Review B"
+  ],
+  "failed": [
+   "openalex",
+   "crossref"
+  ],
+  "unrecorded": 0
+ },
+ {
+  "paper": "cond-mat.mtrl-sci_2612.16970.pdf",
+  "n": 15,
+  "judgement": "real error",
+  "verdict": "metadata_error",
+  "raw": "[16] T. Kimura, Hall and spin Hall viscosity ratio in 2d topological insulators, J. Phys. Soc. Jpn. 90, 064705 (2021).",
+  "parsed": {
+   "title": "Hall and spin Hall viscosity ratio in 2d topological insulators",
+   "authors": [
+    "Kimura"
+   ],
+   "year": 2021,
+   "venue": "J. Phys. Soc. Jpn.",
+   "kind": "article",
+   "dois": [],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "mismatch",
+    "cited": "Hall and spin Hall viscosity ratio in 2d topological insulators",
+    "found": "Hall and Spin Hall Viscosity in 2d Topological Systems",
+    "score": 0.7936507936507937
+   }
+  ],
+  "issues": [
+   "Closest real work has a different title: “Hall and Spin Hall Viscosity in 2d Topological Systems”"
+  ],
+  "match": {
+   "title": "Hall and Spin Hall Viscosity in 2d Topological Systems",
+   "authors": [
+    [
+     "Kimura",
+     "Taro"
+    ]
+   ],
+   "years": [
+    2021
+   ],
+   "venue": "Journal of the Physical Society of Japan",
+   "aliases": [
+    "Journal of the Physical Society of Japan",
+    "J. Phys. Soc. Jpn."
+   ],
+   "type": "journal-article",
+   "source": "crossref",
+   "doi": "10.7566/jpsj.90.064705"
+  },
+  "candidates": [
+   "crossref: Hall and Spin Hall Viscosity in 2d Topological Systems / Kimura / 2021 / Journal of the Physical Society of Japan",
+   "crossref: Spin Hall Effect in Topological Insulators / Hai / 2020 / Journal of the Magnetics Society of Japan",
+   "crossref: Quantum spin Hall effect and topological insulators / Murakami, Yokoyama / 2017 / Oxford Scholarship Online",
+   "crossref: Theory of Magnetic-Texture-Induced Anomalous Hall Effect on the Surface of Topological Insulators / Yamaguchi, Yamakage / 2021 / Journal of the Physical Society of Japan",
+   "crossref: Topological insulators in silicene: Quantum hall, quantum spin hall and quantum anomalous hall effects / Ezawa / 2013 / AIP Conference Proceedings"
+  ],
+  "failed": [
+   "openalex",
+   "datacite",
+   "semanticscholar",
+   "europepmc",
+   "crossref"
+  ],
+  "unrecorded": 0
+ },
+ {
+  "paper": "plos_10_1371_journal_pone_0363660.pdf",
+  "n": 11,
+  "judgement": "false alarm",
+  "verdict": "metadata_error",
+  "raw": "11. P JJ, Manju SL, Ethiraj KR, Elias G. Safer anti-inflammatory therapy through dual COX-2/5-LOX inhibitors: A structure-based approach. Eur J Pharm Sci. 2018;121:356-81. https://doi.org/10.1016/j.ejps.2018.06.003 PMID: 29883727",
+  "parsed": {
+   "title": "Eur J Pharm Sci. 2018;121:356-81",
+   "authors": [
+    "JJ",
+    "Manju",
+    "Ethiraj",
+    "approach"
+   ],
+   "year": 2018,
+   "kind": "article",
+   "dois": [
+    "10.1016/j.ejps.2018.06.003"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "Eur J Pharm Sci. 2018;121:356-81",
+    "found": "Safer anti-inflammatory therapy through dual COX-2/5-LOX inhibitors: A structure-based approach",
+    "score": 1
+   },
+   {
+    "field": "identifier",
+    "status": "match",
+    "cited": "doi:10.1016/j.ejps.2018.06.003",
+    "found": "10.1016/j.ejps.2018.06.003"
+   },
+   {
+    "field": "authors",
+    "status": "mismatch",
+    "cited": "JJ, Manju, Ethiraj, Elias",
+    "found": "P, Manju, Ethiraj, Elias",
+    "note": "1 cited author(s) not on the paper"
+   },
+   {
+    "field": "year",
+    "status": "match",
+    "cited": "2018",
+    "found": "2018"
+   }
+  ],
+  "issues": [
+   "Author list does not match the published work: JJ not among its authors"
+  ],
+  "match": {
+   "title": "Safer anti-inflammatory therapy through dual COX-2/5-LOX inhibitors: A structure-based approach",
+   "authors": [
+    [
+     "P",
+     "Jaismy Jacob"
+    ],
+    [
+     "Manju",
+     "S.L."
+    ],
+    [
+     "Ethiraj",
+     "K.R."
+    ],
+    [
+     "Elias",
+     "Geetha"
+    ]
+   ],
+   "years": [
+    2018
+   ],
+   "venue": "European Journal of Pharmaceutical Sciences",
+   "aliases": [
+    "European Journal of Pharmaceutical Sciences",
+    "European Journal of Pharmaceutical Sciences"
+   ],
+   "type": "journal-article",
+   "source": "crossref",
+   "doi": "10.1016/j.ejps.2018.06.003"
+  },
+  "candidates": [
+   "crossref: Safer anti-inflammatory therapy through dual COX-2/5-LOX inhibitors: A structure-based approach / P, Manju, Ethiraj / 2018 / European Journal of Pharmaceutical Sciences",
+   "europepmc: Safer anti-inflammatory therapy through dual COX-2/5-LOX inhibitors: A structure-based approach / P, Manju, Ethiraj / 2018 / European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+   "crossref: Identification and development of thiazole leads as COX-2/5-LOX inhibitors through in-vitro and in-vivo biological evaluation for anti-inflammatory activity / Jacob P, Manju / 2020 / Bioorganic Chemistry",
+   "crossref: Dual LOX/COX inhibitors: potential novel anti-cancer drugs / Vijayakrishnan / 2009 / Irish Journal of Medical Science",
+   "crossref: Novel Coumarin-Indole Hybrids as Dual COX-2 and 5-LOX Inhibitors: In Silico Analysis and Molecular Docking Studies / S, Nair / 2025 / International Journal of Pharmaceutical Sciences Review and Research"
+  ],
+  "failed": [
+   "openalex"
+  ],
+  "unrecorded": 0
+ },
+ {
+  "paper": "plos_10_1371_journal_pone_0363660.pdf",
+  "n": 38,
+  "judgement": "real error",
+  "verdict": "metadata_error",
+  "raw": "38. Matin MM, Matin P, Rahman M d R, Ben Hadda T, Almalki FA, Mahmud S. Triazoles and their derivatives: Chemistry, synthesis, and therapeutic applications. Front Mol Biosci. 2022;9:864286. https://doi.org/10.3389/fmolb.2022.864286",
+  "parsed": {
+   "title": "Triazoles and their derivatives: Chemistry, synthesis, and therapeutic applications",
+   "authors": [
+    "Matin",
+    "Matin",
+    "Rahman",
+    "Ben Hadda",
+    "Almalki",
+    "Mahmud"
+   ],
+   "year": 2022,
+   "venue": "Front Mol Biosci",
+   "kind": "article",
+   "dois": [
+    "10.3389/fmolb.2022.864286"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "Triazoles and their derivatives: Chemistry, synthesis, and therapeutic applications",
+    "found": "Triazoles and Their Derivatives: Chemistry, Synthesis, and Therapeutic Applications",
+    "score": 1
+   },
+   {
+    "field": "identifier",
+    "status": "match",
+    "cited": "doi:10.3389/fmolb.2022.864286",
+    "found": "10.3389/fmolb.2022.864286"
+   },
+   {
+    "field": "authors",
+    "status": "mismatch",
+    "cited": "Matin, Matin, Rahman, Ben Hadda, Almalki, Mahmud",
+    "found": "Matin, Matin, Rahman, Ben Hadda, Almalki, Mahmud, Ghoneim, Alruwaily, …",
+    "note": "3 author(s) omitted"
+   },
+   {
+    "field": "year",
+    "status": "match",
+    "cited": "2022",
+    "found": "2022"
+   },
+   {
+    "field": "venue",
+    "status": "match",
+    "cited": "Front Mol Biosci",
+    "found": "Frontiers in Molecular Biosciences"
+   }
+  ],
+  "issues": [
+   "Incomplete author list: 3 of 9 authors omitted without “et al.”"
+  ],
+  "match": {
+   "title": "Triazoles and Their Derivatives: Chemistry, Synthesis, and Therapeutic Applications",
+   "authors": [
+    [
+     "Matin",
+     "Mohammed M."
+    ],
+    [
+     "Matin",
+     "Priyanka"
+    ],
+    [
+     "Rahman",
+     "Md. Rezaur"
+    ],
+    [
+     "Ben Hadda",
+     "Taibi"
+    ],
+    [
+     "Almalki",
+     "Faisal A."
+    ],
+    [
+     "Mahmud",
+     "Shafi"
+    ],
+    [
+     "Ghoneim",
+     "Mohammed M."
+    ],
+    [
+     "Alruwaily",
+     "Maha"
+    ],
+    [
+     "Alshehri",
+     "Sultan"
+    ]
+   ],
+   "years": [
+    2022
+   ],
+   "venue": "Frontiers in Molecular Biosciences",
+   "aliases": [
+    "Frontiers in Molecular Biosciences",
+    "Front. Mol. Biosci."
+   ],
+   "type": "journal-article",
+   "source": "crossref",
+   "doi": "10.3389/fmolb.2022.864286"
+  },
+  "candidates": [
+   "crossref: Triazoles and Their Derivatives: Chemistry, Synthesis, and Therapeutic Applications / Matin, Matin, Rahman / 2022 / Frontiers in Molecular Biosciences",
+   "crossref: Novel Galactopyranoside Esters: Synthesis, Mechanism, In Vitro Antimicrobial Evaluation and Molecular Docking Studies / Matin, Hanee, Alam / 2022 / Molecules",
+   "crossref: Synthesis, antimicrobial, molecular docking and molecular dynamics studies of lauroyl thymidine analogs against SARS-CoV-2: POM study and identification of the pharmacophore sites / Anowar Hosen, Sultana Munia, Al-Ghorbani / 2022 / Bioorganic Chemistry",
+   "crossref: Synthesis of Protected D-Glucopyranosides as Mucormycosis Inhibitors: DFT, Docking, ADMET, and SAR Studies / Matin, Nayeem, Matin / 2022 / Egyptian Journal of Chemistry",
+   "crossref: Ankur: Bangla online character recognition / Mahmud, Rahman, Rahman / 2014 / 5th Brunei International Conference on Engineering and Technology (BICET 2014)"
+  ],
+  "failed": [],
+  "unrecorded": 0
+ },
+ {
+  "paper": "plos_10_1371_journal_pone_0364468.pdf",
+  "n": 12,
+  "judgement": "real error",
+  "verdict": "id_mismatch",
+  "raw": "12. Lwanga SK, Lemeshow S. Sample size determination in health studies: a practical manual. 1991. https://doi.org/10.4324/9781315771113-22",
+  "parsed": {
+   "title": "Sample size determination in health studies: a practical manual",
+   "authors": [
+    "Lwanga",
+    "Lemeshow"
+   ],
+   "year": 1991,
+   "venue": "1991",
+   "kind": "article",
+   "dois": [
+    "10.4324/9781315771113-22"
+   ],
+   "arxiv": []
+  },
+  "checks": [
+   {
+    "field": "title",
+    "status": "match",
+    "cited": "Sample size determination in health studies: a practical manual",
+    "found": "Sample Size Determination in Health Studies: A Practical Manual.",
+    "score": 1
+   },
+   {
+    "field": "identifier",
+    "status": "mismatch",
+    "cited": "doi:10.4324/9781315771113-22",
+    "found": "Case-control studies",
+    "note": "identifier resolves to a different work"
+   },
+   {
+    "field": "authors",
+    "status": "mismatch",
+    "cited": "Lwanga, Lemeshow",
+    "found": "Lachenbruch, Lwanga, Lemeshow",
+    "note": "1 author(s) omitted"
+   },
+   {
+    "field": "year",
+    "status": "match",
+    "cited": "1991",
+    "found": "1991"
+   },
+   {
+    "field": "venue",
+    "status": "na",
+    "cited": "1991",
+    "found": "Journal of the American Statistical Association"
+   }
+  ],
+  "issues": [
+   "Incomplete author list: 1 of 3 authors omitted without “et al.”",
+   "doi:10.4324/9781315771113-22 points to a different work: “Case-control studies”"
+  ],
+  "match": {
+   "title": "Sample Size Determination in Health Studies: A Practical Manual.",
+   "authors": [
+    [
+     "Lachenbruch",
+     "P. A."
+    ],
+    [
+     "Lwanga",
+     "S. K."
+    ],
+    [
+     "Lemeshow",
+     "S."
+    ]
+   ],
+   "years": [
+    1991
+   ],
+   "venue": "Journal of the American Statistical Association",
+   "aliases": [
+    "Journal of the American Statistical Association",
+    "Journal of the American Statistical Association"
+   ],
+   "type": "journal-article",
+   "source": "crossref",
+   "doi": "10.2307/2290547"
+  },
+  "candidates": [
+   "crossref: Sample Size Determination in Health Studies: A Practical Manual. / Lachenbruch, Lwanga, Lemeshow / 1991 / Journal of the American Statistical Association",
+   "crossref: Adequacy of Sample Size in Health Studies. / Ogston, Lemeshow, Hosmer / 1991 / Biometrics",
+   "crossref: Book Review: Sample Size Determination in Health Studies a Practical Manual / Long / 1991 / Health Services Management Research",
+   "crossref: Case-control studies /  / 2014 / Introduction to Research Methods and Data Analysis in the Health Sciences",
+   "crossref: Lemeshow, St., Hosmer, D. W., Klar, J., Lwanga, St. K.: Adequacy of Sample Size in Health Studies. J. Wiley & Sons, Chichester — New York 1990, 239 S., £ 17,50, ISBN 0–471–92517–9 / Enderlein / 1991/2007 / Biometrical Journal"
+  ],
+  "failed": [],
+  "unrecorded": 0
+ }
+]

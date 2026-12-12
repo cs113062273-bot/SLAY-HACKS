@@ -11,10 +11,10 @@ Veracite
 A free citation-integrity audit that runs in your browser. It catches fabricated and misattributed references and checks whether each cited work supports the claim, showing the evidence each time.
 
 ## Try it
-- **Live demo:** https://cs113062273-bot.github.io/SLAY-HACKS/. No account, no install, no API key. Choose a recorded audit, upload a PDF, Word file or BibTeX file, or enter an arXiv ID.
+- **Live app:** https://cs113062273-bot.github.io/SLAY-HACKS/. No account, no install, no API key. Upload a PDF, Word, BibTeX, text or Markdown file, paste a reference list, or import an arXiv paper by ID.
 - **Source:** https://github.com/cs113062273-bot/SLAY-HACKS
-- Validated on desktop Chrome. The first full audit downloads 136 MB of models once; **Quick check** skips it.
-- For a fast first check, choose **Investigate this citation** to open the identifier mismatch. Choose **Attention Is All You Need**, then **Check claim support**, to inspect the local AI and its evidence. The first full audit can take several minutes.
+- Validated on desktop Chrome. The **References** scope checks the bibliography. **References + claims** also downloads 136 MB of models once and checks claim support on the device.
+- For a first look, open **Import arXiv**, enter `1706.03762` and choose **References + claims**. A full audit of a long paper can take several minutes because free indexes are rate-limited.
 
 ---
 
@@ -37,7 +37,7 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). Veracite:
 5. **Checks claim support.** The browser retrieves passages from the resolved work and sends whole passages to the local verifier. The report shows the manuscript page, the passages the model read and direct links to the cited PDF pages when available.
 6. **Supports a complete review.** Compare the manuscript and published record, approve individual bibliography changes and move through flagged references. Export every entry, including retraction notes where applicable, plus the full audit record.
 
-There are two modes: **Quick check** (references only) and **Full audit** (references, then claim support). Results stream in as they arrive.
+There are two scopes: **References** and **References + claims**. Results stream in as they arrive, and a references-only audit can check claims later.
 
 ## How we built it
 
@@ -57,13 +57,25 @@ There are two modes: **Quick check** (references only) and **Full audit** (refer
 | Claim review workflow, local browser test | 5 of 5 passages linked to their starting PDF pages, with the same evidence in the JSON export | *Attention Is All You Need*, citation [34], in the recorded index snapshot |
 | Claim effect direction, 2,020 held-out assertions | Supported precision 76.8%, with 331 of 335 baseline Supported entailments retained when replaying the shipped main-clause rule on saved scores | 69.5% from the same model and same expert-selected passages before the probe. Claims were constructed from human-annotated study prompts. |
 | Manuscript review with 50 references | Both scripted routes made the same publisher-confirmed correction and preserved all 50 entries. Veracite took 8 actions, the record-by-record route took 52 | Original ResNet manuscript with recorded lookups and a checked software citation |
-| Fourth frozen PDF audit, 14 papers | 469/589 capped extraction, 373/469 verified, 7 correct flags and 18 false alarms (3.84%) | Prospective run, manual review of every flag |
-| Blind test 2: 14 more papers from 12 further fields, after the fixes | 465 references: 77.8% verified, 7 real errors, 54 false alarms (11.6% of references), 2 uncertain flags; 0/41 sampled misses | n/a |
-| Blind test 3: 14 more papers from 12 further fields plus PLOS ONE, code frozen | every PDF yielded its reference list; 964 of 969 entries found; **81.1% verified**; 1 real error, 2 uncertain, 98 false alarms (**10.2%** of references; median paper 3.7%); 0/42 sampled misses; field accuracy on 70 sampled references: year 100%, venue 91%, authors 89%, title 86% | n/a |
+| Seventh frozen PDF audit, 14 previously unseen papers | 717/727 bibliography entries recovered, 626/717 verified, 5 real errors and 39 false alarms (5.4% of extracted references); 0/42 sampled misses | Prospective run at a frozen commit, every flag reviewed by hand |
+
+Seven frozen audits, each on 14 newly selected PDFs, track how the full pipeline behaves on papers nobody has looked at:
+
+| Audit | Entries recovered | Verified | False alarms ÷ extracted |
+|---|---:|---:|---:|
+| 1 | n/a | 79.7% | 13.7% |
+| 2 | n/a | 77.8% | 11.6% |
+| 3 (Nov 21) | 964/969 | 81.1% | 10.2% |
+| 4 (Dec 1) | 469/589 | 79.5% | 3.8% |
+| 5 (Dec 2, stopped after 10 papers) | 503 extracted | 77.1% | 11.7% |
+| 6 (Dec 4) | 783/786 | 90.2% | 3.3% |
+| 7 (Dec 12) | 717/727 | 87.3% | 5.4% |
+
+The registered false-alarm target is 2%, and no round has met it yet.
 
 ## Challenges we ran into
 
-- **PDF layout changes what gets checked.** We ran four frozen audits and reviewed every flag. The fourth audit exposed two bibliography failures that clean reference strings could never exercise. One list used titleless, mostly single-line entries, and the other document had independently numbered main and supplementary lists. The repaired parser recovers 87 entries in the first paper and the 43 main entries in the second.
+- **PDF layout changes what gets checked.** We ran seven frozen audits and reviewed every flag. Each one exposed layouts that clean reference strings never exercise: titleless single-line entries, independently numbered main and supplementary lists, paired reference columns, DOIs wrapped across lines and spaced arXiv identifiers. The last two audits recovered 99.6% and 98.6% of main-bibliography entries. Most remaining false alarms come from reading the reference correctly, not from searching for it.
 - **Free APIs fail in interesting ways.** Crossref's throttle responses carry no CORS headers, so they look like network errors. OpenAlex's anonymous allowance is a daily dollar budget. A service-worker reload on first visit interrupted IndexedDB and made every lookup hang. Each one is now handled, and a reference whose indexes did not answer is shown as *unchecked*, never as fabricated.
 - **Shrinking a 700 MB model to run in a browser tab.** Dynamic int8 quantization destroyed DeBERTa (macro-F1 .49 → .11), because it quantizes activations inside the disentangled attention. 4-bit weight-only quantization kept accuracy intact.
 - **Being honest with ourselves.** A retrained verifier looked clearly better on our dev set (+.10 macro-F1, statistically significant), but failed our preset cross-field selection rule. We briefly shipped it and also scored the test split, where it was worse. We restored the model required by the original selection rule and disclose the extra test exposure in the README. No further model selection uses that test.
@@ -71,7 +83,7 @@ There are two modes: **Quick check** (references only) and **Full audit** (refer
 ## Accomplishments that we're proud of
 
 - Two false alarms among 71 genuine entries on the public benchmark used during development. Five published checkers flagged between 20 and 53 of those entries.
-- Four frozen PDF audits of 56 papers and 2,533 extracted entries, with a human judgement and source link for every flag.
+- Seven frozen PDF audits of 94 papers, with a human judgement and primary-record link for every flag.
 - The strongest system without a paid LLM on the held-out HALLMARK test, ahead of every LLM evaluated on its own.
 - Claim checking with evidence, running privately on the reader's own laptop.
 - A production privacy audit of a three-reference DOCX with two claim tasks: zero non-GET requests and no matches for five contiguous seven-word body windows in observed requests. Bibliographic metadata reaches public indexes; the audit's scope is documented in `VALIDATION.md`.
@@ -90,11 +102,11 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 ## Limitations (disclosed)
 
 - Claim support is weakest on subtle misrepresentation ("not substantiated"), a class where GPT-4 also fails. That is why the interface never states that verdict.
-- The fourth frozen audit recorded 3.84% false alarms, above the 2% target. It also missed the main bibliography in two papers. The parser repair has since recovered those lists in development checks. A new independent run is needed to estimate its end-to-end false-alarm rate.
+- The seventh frozen audit recorded 5.4% false alarms (39 of 717 extracted references), above the 2% target. Most were reading errors in PDF layout, author boundaries and publication-version dates. Fixes made after an audit are measured only on development data until a new frozen audit runs.
 - Separately numbered supplementary bibliographies are not included in the main-bibliography audit.
 - Papers that cite with superscript numbers (common in AIP physics journals) get reference checks but no claim checks.
 - Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable*, and is reported that way.
-- Sample papers replay index responses recorded on 2026-11-19 so the demo is fast and repeatable. Each sample uses an isolated cache. Uploads use live indexes and may reuse actual prior lookup responses from that browser, never the recorded sample snapshot.
+- Audits use live public indexes. Free-tier rate limits slow long bibliographies, and a reference whose indexes did not answer is reported as unchecked.
 - Training uses SciFact as auxiliary data. SciFact lists CC BY 4.0 for its annotations and ODC-By 1.0 for corpus abstracts. [Upstream license](https://github.com/allenai/scifact/blob/master/LICENSE.md)
 
 ## Built with

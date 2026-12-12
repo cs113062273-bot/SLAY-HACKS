@@ -10,7 +10,7 @@ Built for SLAY HACKS 2026.
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |
 | HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
-| Sixth independent PDF audit (14 previously unseen papers) | **783/786** main-bibliography entries recovered, **706/783** verified, **26/783** confirmed false alarms. |
+| Seventh frozen PDF audit (14 previously unseen papers) | **717/727** main-bibliography entries recovered, **626/717** verified, **39/717** confirmed false alarms |
 | Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
 
 ## The problem
@@ -41,7 +41,8 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
 ## Results
 
 - The **Zenodo reference benchmark** was used during development. The **HALLMARK test** is the historical one-shot held-out result on its recorded commit.
-- In the **sixth independent PDF audit**, desktop-scale documents yielded 783 of 786 actual bibliography entries. Manual review found five real errors, 26 false alarms and one unresolved flag. The observed false-alarm share was 3.32%, above the registered 2% target. The December revision addresses the dominant parsing and identifier issues and has its own development results. [PDF audit protocols, results and reviews](docs/EVALUATION.md)
+- Seven frozen audits of previously unseen PDFs, each selected by a rule committed before the papers were opened, track live performance. The share of extracted references wrongly flagged fell from 13.7% in the first round to between 3.3% and 5.4% in the three latest completed rounds. No round has met the registered 2% target.
+- In the **seventh audit** (December 12), 14 PDFs yielded 717 of 727 bibliography entries and 626 were verified. Manual review found five real errors, 39 false alarms and one unresolved flag. The false alarms came mostly from PDF layout and identifier extraction, author boundaries and publication-version dates. On the same, now spent, papers the corrected version raises 12 flags instead of 45, keeping all five real errors; this is a development result, not an independent estimate. [PDF audit protocols, results and reviews](docs/EVALUATION.md)
 
 ### Reference verification: same 104 references the five leading tools were evaluated on
 

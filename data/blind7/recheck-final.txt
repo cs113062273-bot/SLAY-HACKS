@@ -1,0 +1,89 @@
+
+=== astro-ph.SR_2612.17111.pdf: refs 90 → 90, flags 3 → 0
+  #1 fixed          id_mismatch → verified  Barnes, W., Stansby, D., Murphy, N., et al. 2025, wtbarnes/fiasco: v0.4.0, v0.4.0 Zenodo, 
+  #2 fixed          metadata_error → unverifiable  Dere, K. 2013, ChiantiPy: Python package for the CHIANTI atomic database„ Astrophysics Sou
+  #3 fixed          metadata_error → verified_minor  Torrence, C., & Compo, G. P. 1998, Bulletin of the American Meteorological Society, 79, 61
+
+=== astro-ph.IM_2612.16208.pdf: refs 101 → 101, flags 14 → 4
+  #4 fixed          metadata_error → verified  [2] Oberth H. Wege zur Raumschiffahrt. München & Berlin: R. Oldenbourg, 1929.
+  #5 fixed          not_found → unchecked  [13] Ehricke KA. Contributions of Space Reflector Technology to Food Production, Local Wea
+  #6 STILL FALSE    metadata_error → metadata_error  [21] Starovoytov EI, Poklad MN. Problems in the Earth’s surface orbital illumination syste
+      now: Incomplete author list: 2 of 4 authors omitted without “et al.”
+  #7 STILL FALSE    metadata_error → metadata_error  [39] Oderinwale T, McInnes CR. Economic feasibility of alternative technological concepts 
+      now: Published in “IET Conference Proceedings”, not “11th International Conference on Renewable Power Generation (RPG”
+  #8 fixed          metadata_error → unverifiable  [41] Viale A, Cȩlik O, Oderinwale T, Sulbhewar LN, Bailet G, McInnes CR. Towards the comme
+  #9 STILL FALSE    not_found → metadata_error  [47] Sidick E, Nowack B, Semmelhack T. Night Sky Brightness Caused by Orbital Reflectors. 
+      now: Title differs from the published title (published “ssc25”, published “p2”)
+  #10 fixed          metadata_error → verified  [57] Mortari D, Wilkins MP, Bruccoleri C. The Flower Constellations. The Journal of the As
+  #11 fixed          metadata_error → unverifiable  [68] Mari Rivero I, Melchiorri M, Florio P, Schiavina M, Goch K, Politis P, Uhl JH, Pesare
+  #12 STILL FALSE    metadata_error → metadata_error  [69] Melchiorri M, Mari Rivero I, Florio P, Schiavina M, Krasnodebska K, Politis P, Uhl J,
+      now: Author list does not match the published work: Melchiorri, Mari Rivero, Florio, Schiavina, Krasnodebska, Politis, Uhl, Pesaresi, Maffenini, Sulis, Crippa, Guizzardi, Pisoni, Belis, Oom, Branco, Mwaniki, Githira, Kochulem
+  #13 fixed          metadata_error → unverifiable  [70] Schiavina M, Freire S, Carioli A, MacManus K. GHS-POP R2023A - GHS population grid mu
+  #14 fixed          metadata_error → verified  [73] Stephens GL. Radiation profiles in extended water clouds. II: Parameterization scheme
+  #15 fixed          metadata_error → verified  [76] Hersbach H, Bell B, Berrisford P, Hirahara S, Horányi A, Muñoz-Sabater J, Nicolas J, 
+  #16 fixed          not_found → unverifiable  [78] NFPA. NFPA 101: Life Safety Code. Code, National Fire Protection Association, Quincy,
+  #17 fixed          metadata_error → verified  [85] Kidder SQ, Vonder Haar TH. On the use of satellites in Molniya orbits for meteorologi
+
+=== astro-ph.GA_2612.17300.pdf: refs 74 → 75, flags 2 → 0
+  #18 fixed          id_mismatch → verified_minor  Abdurro’uf, Accetta, K., Aerts, C., et al. 2022, ApJS, 259, Astropy Collaboration, Price-W
+  #19 fixed          id_mismatch → verified_minor  McKinney, W. 2010, in Proceedings of the 9th Python in Science Conference, 56-61, doi: 10.
+
+=== cs.CE_2612.16807.pdf: refs 31 → 31, flags 1 → 0
+  #20 fixed          metadata_error → verified  21. Johnson ME, Moore LM, Ylvisaker D. Minimax and maximin distance designs. Journal of St
+
+=== cs.CG_2612.14988.pdf: refs 21 → 22, flags 2 → 0
+  #21 fixed          metadata_error → verified  [8] Manuel Caroli and Monique Teillaud. Computing 3D Periodic Triangulations. In Lecture N
+  #22 fixed          not_found → unchecked  [16] David Eppstein. Hyperbolic geometry, Möbius transformations, and geometric optimizati
+
+=== cs.LG_2612.17319.pdf: refs 38 → 38, flags 5 → 1
+  #23 fixed          metadata_error → verified  Jonas Hübotter, Frederike Lübeck, Lejs Deen Behric, Anton Baumann, Marco Bagatella, Daniel
+  #24 fixed          metadata_error → verified  Jeonghye Kim, Xufang Luo, Minbeom Kim, Sangmook Lee, Dohyung Kim, Jiwon Jeon, Dongsheng Li
+  #25 fixed          not_found → verified  Bill Yuchen Lin, Ronan Le Bras, and Yejin Choi. Zebralogic: Benchmarking the logical reaso
+  #26 fixed          metadata_error → verified  Idan Shenfeld, Mehul Damani, Jonas Hübotter, and Pulkit Agrawal. Self-Distillation Enables
+  #27 fixed          metadata_error → verified  Siyan Zhao, Zhihui Xie, Mengchen Liu, Jing Huang, Guan Pang, Feiyu Chen, and Aditya Grover
+  NEW FLAG [14] metadata_error  Simran Kaur, Narutatsu Ri, Yinghui He, Liam Fowl, and Sanjeev Arora. Rethinking on-policy self-distillation for thinking models. In Advances in Neural Information Processing Systems (NeurIPS), 2026. U
+      Only a preprint was found; publication in “Advances in Neural Information Processing Systems (NeurIPS)” could not be confirmed
+      rec: Rethinking On-Policy Self-Distillation for Thinking Models / Kaur, Ri, He, Fowl / 2026/2026 / arXiv.org / 10.48550/arxiv.2607.05184
+
+=== math.AG_2612.17021.pdf: refs 74 → 74, flags 5 → 1
+  #28 fixed          metadata_error → verified  [DW16] Vladimir Drinfeld and Jonathan Wang. “On a Strange Invariant Bilinear Form on the S
+  #29 real kept      id_mismatch → id_mismatch  [Gai17] Dennis Gaitsgory. “A “Strange” Functional Equation for Eisenstein Series and Mirac
+      now: doi:10.24033/asens.2641 points to a different work: “Algebraization Techniques and Rigid-Analytic Artin-Grothendieck Vanishing”
+  #30 fixed          metadata_error → verified  [Kap96] M. M. Kapranov. Eisenstein Series and Quantum Affine Algebras. Nov. 1996. doi: 10.
+  #31 fixed          metadata_error → verified  [SS20] Francesco Sala and Olivier Schiffmann. “Cohomological Hall Algebra of Higgs Sheaves
+  #32 fixed          metadata_error → verified  [Sch09] Olivier Schiffmann. Lectures on Hall Algebras. Oct. 2009. doi: 10 . 48550 / arXiv 
+
+=== math.GT_2612.14207.pdf: refs 17 → 17, flags 1 → 0
+  #33 fixed          metadata_error → verified  [Uek26b] , Modular knots obey the Chebotarev law for three inequivalent orderings, preprin
+
+=== cond-mat.quant-gas_2612.16534.pdf: refs 71 → 71, flags 3 → 0
+  #34 fixed          metadata_error → verified  [19] U. Seifert, Stochastic Thermodynamics (Cambridge University Press, 2025).
+  #35 fixed          not_found → unchecked  [70] B. I. Stepanov, Universal relation between the absorption spectra and luminescence sp
+  #36 fixed          metadata_error → verified  [73] J. Johansen, B. J. De Salvo, K. Patel, and C. Chin, Testing universality of Efimov ph
+
+=== physics.data-an_2612.12617.pdf: refs 10 → 10, flags 1 → 0
+  #37 fixed          not_found → verified_minor  3) Y. Nakatani, H. Aratani, H. Fujiwara, T. Mori, A. Tsuruta, S. Tachibana, T. Yamaguchi, 
+
+=== physics.comp-ph_2612.17116.pdf: refs 58 → 58, flags 1 → 1
+  #38 uncertain kept not_found → not_found  A. Reinauer and C. Holm, “Replication Data and Scripts for: Strong ion partitioning at dif
+      now: doi:10.18419/darus-6732(2026 does not resolve to any record
+
+=== cond-mat.mtrl-sci_2612.16970.pdf: refs 50 → 50, flags 2 → 2
+  #39 real kept      metadata_error → metadata_error  [14] A. Cortijo, Y. Ferreirós, K. Landsteiner, and M. A. H. Vozmediano, Hall viscosity fro
+      now: The cited title belongs to the preprint. The published version at 2D Mater. 3, 011002 is titled “Visco elasticity in 2D materials”
+  #40 real kept      metadata_error → metadata_error  [16] T. Kimura, Hall and spin Hall viscosity ratio in 2d topological insulators, J. Phys. 
+      now: Closest real work has a different title: “Hall and Spin Hall Viscosity in 2d Topological Systems”
+
+=== plos_10_1371_journal_pone_0363660.pdf: refs 58 → 58, flags 4 → 2
+  #41 fixed          metadata_error → verified_minor  8. Lewis RA, Austen KF, Soberman RJ. Leukotrienes and other products of the 5-lipoxygenase
+  #42 STILL FALSE    metadata_error → metadata_error  11. P JJ, Manju SL, Ethiraj KR, Elias G. Safer anti-inflammatory therapy through dual COX-
+      now: Author list does not match the published work: JJ not among its authors
+  #43 real kept      metadata_error → metadata_error  38. Matin MM, Matin P, Rahman M d R, Ben Hadda T, Almalki FA, Mahmud S. Triazoles and thei
+      now: Incomplete author list: 3 of 9 authors omitted without “et al.”
+  #44 fixed          metadata_error → verified  53. Chatzipieris FP, Petsas E, Lambrinidis G, Vassiliou S, Chasapis CT. Recent advances in
+
+=== plos_10_1371_journal_pone_0364468.pdf: refs 24 → 24, flags 1 → 1
+  #45 real kept      id_mismatch → id_mismatch  12. Lwanga SK, Lemeshow S. Sample size determination in health studies: a practical manual
+      now: Incomplete author list: 1 of 3 authors omitted without “et al.” | doi:10.4324/9781315771113-22 points to a different work: “Case-control studies”
+blind7 re-check with the current core: refs 719, flags now 12; judged false alarms fixed 34/39; judged real errors still flagged 5/5; uncertain still flagged 1/1; new flags to judge 1; of the fixes, 3 only became unchecked/unanswered; 0 new flags had a failed or unrecorded lookup
+verdicts: id_mismatch 2, metadata_error 9, not_found 1, unchecked 10, unverifiable 42, verified 443, verified_minor 212
