@@ -1,0 +1,702 @@
+[
+ {
+  "n": 0,
+  "cue": true,
+  "claim": "A high number of hACE2 transgene insertions were reported for these mice, resulting in severe illness following SARS-CoV-2 infection, and a high mortality rate.",
+  "parts_gold": []
+ },
+ {
+  "n": 1,
+  "cue": true,
+  "claim": "Among the other vaccines, 86% record of vaccine efficiency was noted for the Sinovac Biotech (Sinovac, Beijing, China) vaccine; and the Sinopharm (Sinopharm, Beijing, China) whole-virus vaccines (Heinz and Stiasny; Forni et al. ; Wadman and Cohen ).",
+  "parts_gold": []
+ },
+ {
+  "n": 2,
+  "cue": true,
+  "claim": "previous studies suggesting that the ATF4/ATF6α branches of the UPR play an important role in early events such as apoptosis partly through C/EBP homologous protein (CHOP) induction, while XBP1 is mostly involved in the induction of EMT",
+  "parts_gold": [
+   "Previous studies suggest that the ATF4/ATF6α branches of the UPR play an important role in early events such as apoptosis partly through C/EBP homologous protein (CHOP) induction.",
+   "Previous studies suggest that XBP1 is mostly involved in the induction of EMT."
+  ]
+ },
+ {
+  "n": 3,
+  "cue": true,
+  "claim": "As noted for the primary BNT162b2 series, local reactions and systemic symptoms were more frequent in persons 55 years or younger than in older individuals",
+  "parts_gold": []
+ },
+ {
+  "n": 4,
+  "cue": true,
+  "claim": "Within the World Mental Health Survey Initiative a 12-month prevalence of major depressive disorders of 5.5% in high-income countries and 5.9% in middle and low income countries was reported.",
+  "parts_gold": []
+ },
+ {
+  "n": 5,
+  "cue": true,
+  "claim": "TNBS intestinal damage was characterized by reduced expression of the intestinal trefoil factor (TFF)-3, a bioactive peptide involved in epithelial protection and repair, and the mucin MUC-2, the primary constituent of the mucus layer in the colon.",
+  "parts_gold": []
+ },
+ {
+  "n": 6,
+  "cue": true,
+  "claim": "For example, Menni et al. recruited participants at the mean age of 50 y, and most of them were above 55 y.",
+  "parts_gold": [
+   "Menni et al. recruited participants at the mean age of 50 y.",
+   "Most of the participants recruited by Menni et al. were above 55 y."
+  ]
+ },
+ {
+  "n": 7,
+  "cue": true,
+  "claim": "Dysregulated activity of the founding father of mammalian caspases, interleukin (IL)-1β-converting enzyme and later renamed caspase-1, has been linked to inflammatory bowel diseases (Villani et al.,; Dupaul-Chicoine et al., ; Zaki et al., )",
+  "parts_gold": []
+ },
+ {
+  "n": 8,
+  "cue": true,
+  "claim": "Further studies show that the graph metrics and network structures of brain connectivity are altered in brain disorders (Collin et al.,; Deco and Kringelbach, ; Hong et al., ; Korgaonkar et al., ; van den Heuvel and Fornito, ; Fornito and Bullmore, ; Fornito et al., ; Gong and He, ; Wheeler et al., ).",
+  "parts_gold": []
+ },
+ {
+  "n": 9,
+  "cue": true,
+  "claim": "Infected individuals incubate the disease first and are not infectious in this state, denoted by E(t), and after an incubation time, they become infectious.",
+  "parts_gold": [
+   "Infected individuals incubate the disease first.",
+   "Infected individuals are not infectious in the incubation state, denoted by E(t).",
+   "After an incubation time, infected individuals become infectious."
+  ]
+ },
+ {
+  "n": 10,
+  "cue": true,
+  "claim": "multiple earlier experimental and simulation studies have collectively demonstrated that the SARS-CoV-2 RBD (RBD ) has a higher ACE2-binding affinity than the SARS-CoV RBD (RBD )",
+  "parts_gold": []
+ },
+ {
+  "n": 11,
+  "cue": true,
+  "claim": "Studies indicated that Escherichia–Shigella, Buchnera and Prevotella_9 were belonged to conditional pathogen (Peleg et al. ; Hamilton et al. ).",
+  "parts_gold": []
+ },
+ {
+  "n": 12,
+  "cue": true,
+  "claim": "Recent studies have identified subpopulations of Treg cells with distinct expression of additional transcription factors such as T-bet, IRF4, Bcl6, and PPARγ (Koch et al., ; Zheng et al., ; Linterman et al., ).",
+  "parts_gold": []
+ },
+ {
+  "n": 13,
+  "cue": true,
+  "claim": "Pathological changes like hyaline membrane formation, type-2 pneumocyte hyperplasia, interstitial fibroblastic proliferation and alveolar lumen edema have been reported in human and non-human primates, while in hamster and ACE2 mice, type-2 pneumocyte hyperplasia, hyaline membrane formation and alveolar wall thickening was reported.",
+  "parts_gold": [
+   "Pathological changes like hyaline membrane formation, type-2 pneumocyte hyperplasia, interstitial fibroblastic proliferation and alveolar lumen edema have been reported in human and non-human primates.",
+   "In hamster and ACE2 mice, type-2 pneumocyte hyperplasia, hyaline membrane formation and alveolar wall thickening was reported."
+  ]
+ },
+ {
+  "n": 14,
+  "cue": true,
+  "claim": "a strong association between severe hypoglycaemia and an increased risk of death was shown in the Action to Control Cardiovascular Risk in Diabetes study.",
+  "parts_gold": []
+ },
+ {
+  "n": 15,
+  "cue": true,
+  "claim": "Among these mutations, the N501Y substitution, identified in all B.1.1.7, B.1.351 and P.1 variants, enhances transmissibility (; Tegally et al., )",
+  "parts_gold": []
+ },
+ {
+  "n": 16,
+  "cue": true,
+  "claim": "While cells with defect in BRCA1 alone were susceptible to PARPi, an additional loss of 53BP1 allowed a partial ATM-dependent HR repair (Aly and Ganesan, ), making these cells resistant to PARPi (Cao et al.,; Bunting et al., ; Brandsma and Gent, ; Oplustilova et al., ).",
+  "parts_gold": [
+   "Cells with defect in BRCA1 alone were susceptible to PARPi.",
+   "In cells with defect in BRCA1, an additional loss of 53BP1 allowed a partial ATM-dependent HR repair, making these cells resistant to PARPi."
+  ]
+ },
+ {
+  "n": 17,
+  "cue": true,
+  "claim": "In an observational study that was done in the United Kingdom to report side effects following vaccination with Pfizer and AstraZeneca vaccines among general population, Pain at the injection site was identified in less than half of the participants and it is more common among women.",
+  "parts_gold": [
+   "In an observational study that was done in the United Kingdom to report side effects following vaccination with Pfizer and AstraZeneca vaccines among general population, pain at the injection site was identified in less than half of the participants.",
+   "In an observational study that was done in the United Kingdom to report side effects following vaccination with Pfizer and AstraZeneca vaccines among general population, pain at the injection site is more common among women."
+  ]
+ },
+ {
+  "n": 18,
+  "cue": true,
+  "claim": "Modest weight loss—5 –10% of initial body weight has been shown to have a beneficial effect on cardiovascular risk factors associated with obesity and to improve risk factor clustering, such as improvements in blood pressure, and cholesterol.",
+  "parts_gold": [
+   "Modest weight loss—5 –10% of initial body weight has been shown to have a beneficial effect on cardiovascular risk factors associated with obesity.",
+   "Modest weight loss—5 –10% of initial body weight has been shown to improve risk factor clustering, such as improvements in blood pressure, and cholesterol."
+  ]
+ },
+ {
+  "n": 19,
+  "cue": true,
+  "claim": "These results are consistent with deep mutagenesis studies and suggest that N501Y is optimally positioned for interactions with ACE2.",
+  "parts_gold": [
+   "These results are consistent with deep mutagenesis studies.",
+   "These results suggest that N501Y is optimally positioned for interactions with ACE2."
+  ]
+ },
+ {
+  "n": 20,
+  "cue": true,
+  "claim": "Recently, it was shown that when caspase-8 is inhibited or deleted, TNFα induces necroptosis, a programmed form of necrotic cell death, which may be crucial for non-apoptotic liver injury (Liedtke and Trautwein ; Feoktistova et al.; O’Donnell et al. ; Duprez et al. ).",
+  "parts_gold": []
+ },
+ {
+  "n": 21,
+  "cue": true,
+  "claim": "Another interesting and alternative approach is to build machine-learning and artificial-intelligence techniques on top of epidemiological models to allow model predictions and forecasting.",
+  "parts_gold": []
+ },
+ {
+  "n": 22,
+  "cue": true,
+  "claim": "Recent case-control and epidemiological evidence confirms that PD is positively correlated with lifetime use of the pesticide, rotenone (ROT; ).",
+  "parts_gold": []
+ },
+ {
+  "n": 23,
+  "cue": true,
+  "claim": "An altered microbiota in the intestine can lead to altered immune functions of hosts, and also increase the risk of disease.",
+  "parts_gold": [
+   "An altered microbiota in the intestine can lead to altered immune functions of hosts.",
+   "An altered microbiota in the intestine can also increase the risk of disease."
+  ]
+ },
+ {
+  "n": 24,
+  "cue": true,
+  "claim": "It is well established that hypoxic stress is a feature of most solid tumors and is associated with poor clinical outcomes in various cancer types.",
+  "parts_gold": [
+   "It is well established that hypoxic stress is a feature of most solid tumors.",
+   "It is well established that hypoxic stress is associated with poor clinical outcomes in various cancer types."
+  ]
+ },
+ {
+  "n": 25,
+  "cue": true,
+  "claim": "MaAsLin was used for adjustment of covariates when determining the significance of OTUs contributing to a specific variable, while accounting for potentially confounding covariates.",
+  "parts_gold": []
+ },
+ {
+  "n": 26,
+  "cue": true,
+  "claim": "XBP1, the substrate of sensors for stress (e.g., IRE1), assembles a transcription complex with HIF1α, which promotes CD44, particularly CD44v6 expression in triple-negative breast cancers (Krishnamachary et al.,;",
+  "parts_gold": []
+ },
+ {
+  "n": 27,
+  "cue": true,
+  "claim": "there have been several claims on the side effects of COVID-19 vaccines and previous studies have highlighted the issue of safety as a fundamental factor influencing decision to get vaccinated",
+  "parts_gold": [
+   "There have been several claims on the side effects of COVID-19 vaccines.",
+   "Previous studies have highlighted the issue of safety as a fundamental factor influencing decision to get vaccinated."
+  ]
+ },
+ {
+  "n": 28,
+  "cue": true,
+  "claim": "Stress-induced cytokines, including type I and II IFNs and G-CSF, all promote dormant HSCs to enter an active cell cycle mode (;",
+  "parts_gold": []
+ },
+ {
+  "n": 29,
+  "cue": true,
+  "claim": "These anti-viral agents, such as RNA polymerase and protease enzymes, functioned by blocking viral genomic replication; however, they showed limited benefit in the severely ill population.",
+  "parts_gold": [
+   "These anti-viral agents, such as RNA polymerase and protease enzymes, functioned by blocking viral genomic replication.",
+   "These anti-viral agents showed limited benefit in the severely ill population."
+  ]
+ },
+ {
+  "n": 30,
+  "cue": true,
+  "claim": "Recent studies have shown that hESC-derived cardiomyocytes and cardiovascular progenitors are able to halt the deterioration of cardiac function and improve experimentally induced diminished heart function in rodent and monkey models",
+  "parts_gold": [
+   "Recent studies have shown that hESC-derived cardiomyocytes and cardiovascular progenitors are able to halt the deterioration of cardiac function in rodent and monkey models.",
+   "Recent studies have shown that hESC-derived cardiomyocytes and cardiovascular progenitors are able to improve experimentally induced diminished heart function in rodent and monkey models."
+  ]
+ },
+ {
+  "n": 31,
+  "cue": true,
+  "claim": "channelrhodopsin-2 (ChR2) in striatal neurons that express D -like dopamine receptors, i.e., neurons that give rise to the striatonigral (direct) pathway (Kravitz et al.,; Wall et al., )",
+  "parts_gold": []
+ },
+ {
+  "n": 32,
+  "cue": true,
+  "claim": "Severe hypoglycaemia is associated with lower productivity, reduced quality of life, and a higher risk of anxiety, depression and mortality.",
+  "parts_gold": []
+ },
+ {
+  "n": 33,
+  "cue": true,
+  "claim": "Taking a hybrid approach combining homology modeling, protein–protein docking and MD, and the available experimental data, a full-length, palmitoylated, and fully glycosylated spike is modeled.",
+  "parts_gold": []
+ },
+ {
+  "n": 34,
+  "cue": true,
+  "claim": "Instances of diabetes have increased and it is expected that there will be over 472 million people with diabetes worldwide by the year 2030.",
+  "parts_gold": [
+   "Instances of diabetes have increased.",
+   "It is expected that there will be over 472 million people with diabetes worldwide by the year 2030."
+  ]
+ },
+ {
+  "n": 35,
+  "cue": true,
+  "claim": "diabetes was present in only 6% of participants, whereas recent data suggest that 25% of adults over the age of 65 in the USA have it.",
+  "parts_gold": [
+   "Diabetes was present in only 6% of participants.",
+   "Recent data suggest that 25% of adults over the age of 65 in the USA have diabetes."
+  ]
+ },
+ {
+  "n": 36,
+  "cue": true,
+  "claim": "PKR can control the inflammasome and is involved in the general process of innate immunity and inflammation.",
+  "parts_gold": [
+   "PKR can control the inflammasome.",
+   "PKR is involved in the general process of innate immunity and inflammation."
+  ]
+ },
+ {
+  "n": 37,
+  "cue": true,
+  "claim": "Perhaps consistent with this, breast cancers expressing higher levels of the epithelium-promoting miR-200 family that represses the CDH1-suppressing EMP drivers ZEB1 and ZEB2 have poorer outcomes; however, this appeared to be due to mechanisms additional to E-cadherin regulation.",
+  "parts_gold": [
+   "Breast cancers expressing higher levels of the epithelium-promoting miR-200 family that represses the CDH1-suppressing EMP drivers ZEB1 and ZEB2 have poorer outcomes.",
+   "The poorer outcomes of breast cancers expressing higher levels of the miR-200 family appeared to be due to mechanisms additional to E-cadherin regulation."
+  ]
+ },
+ {
+  "n": 38,
+  "cue": true,
+  "claim": "the receptor-binding motif (RBM), the region of RBD that interacts directly with ACE2 and is most lightly glycosylated (;",
+  "parts_gold": []
+ },
+ {
+  "n": 39,
+  "cue": true,
+  "claim": "TGF-β and Wnt signaling pathways whose activation is complex and known to promote EMT in different carcinomas including ovarian and breast cancer (,",
+  "parts_gold": []
+ },
+ {
+  "n": 40,
+  "cue": true,
+  "claim": "the effect of changes in the type of glycosylation at positions N234, N165 and N343, see, while the rest of the glycan shield is represented consistently with a stable recombinant S prefusion trimer (S ).,17",
+  "parts_gold": []
+ },
+ {
+  "n": 41,
+  "cue": true,
+  "claim": "altered expression of ECM molecules also deregulates the behavior of stromal cells and promotes tumor-associated angiogenesis and inflammation, leading to the generation of a tumorigenic microenvironment.",
+  "parts_gold": [
+   "Altered expression of ECM molecules also deregulates the behavior of stromal cells.",
+   "Altered expression of ECM molecules promotes tumor-associated angiogenesis and inflammation, leading to the generation of a tumorigenic microenvironment."
+  ]
+ },
+ {
+  "n": 42,
+  "cue": true,
+  "claim": "However, it has been reported that a majority of striatal neurons are activated during movement (DeLong, ; Costa et al., ) and that both pathways are co-activated during movement initiation (; Isomura et al., ).",
+  "parts_gold": [
+   "It has been reported that a majority of striatal neurons are activated during movement.",
+   "It has been reported that both pathways are co-activated during movement initiation."
+  ]
+ },
+ {
+  "n": 43,
+  "cue": true,
+  "claim": "EMT involves the dedifferentiation of cancer cells and is induced by upregulation of the mesenchymal transcription factors TWIST, SLUG and SNAIL in conjunction with downregulation of epithelial transcription factors FOXA1 and GATA3.",
+  "parts_gold": [
+   "EMT involves the dedifferentiation of cancer cells.",
+   "EMT is induced by upregulation of the mesenchymal transcription factors TWIST, SLUG and SNAIL in conjunction with downregulation of epithelial transcription factors FOXA1 and GATA3."
+  ]
+ },
+ {
+  "n": 44,
+  "cue": true,
+  "claim": "Both Comirnaty and Spikevax vaccines are administered to children and adults 12 years of age or older and have shown excellent safety and efficacy in phase 3 trials.",
+  "parts_gold": [
+   "Both Comirnaty and Spikevax vaccines are administered to children and adults 12 years of age or older.",
+   "Both Comirnaty and Spikevax vaccines have shown excellent safety and efficacy in phase 3 trials."
+  ]
+ },
+ {
+  "n": 45,
+  "cue": true,
+  "claim": "remdesivir has been shown to reduce recovery time in hospitalized patients with COVID-19 and supplemental oxygen with respect to placebo patients (rate ratio [RR] 1.45; 95% confidence interval [CI] 1.18–1.79).",
+  "parts_gold": []
+ },
+ {
+  "n": 46,
+  "cue": true,
+  "claim": "In addition, upon tissue damage, Nlrp3 inflammasome-dependent production of IL-18 was shown to be required for tissue repair and protection from colitis and colitis-associated colorectal cancer (; Dupaul-Chicoine et al., ; Saleh and Trinchieri, ; Zaki et al., )",
+  "parts_gold": []
+ },
+ {
+  "n": 47,
+  "cue": true,
+  "claim": "Similarly, DA-9803-treated microglia exhibited shortening of their processes and an increase in the cell body diameter (Fig. ), potentially suggesting a transition to a phagocytic state",
+  "parts_gold": []
+ },
+ {
+  "n": 48,
+  "cue": true,
+  "claim": "In the past century, the incidence of chronic age-related diseases, particularly obesity and type 2 diabetes, has increased dramatically [] and it has been suggested that adipose tissue might have a central role in these pathologies.",
+  "parts_gold": [
+   "In the past century, the incidence of chronic age-related diseases, particularly obesity and type 2 diabetes, has increased dramatically.",
+   "It has been suggested that adipose tissue might have a central role in chronic age-related diseases, particularly obesity and type 2 diabetes."
+  ]
+ },
+ {
+  "n": 49,
+  "cue": true,
+  "claim": "TNFR1 activation may also lead to apoptosis; however, the deficiency of caspase-8, a Fas-associated protein with death domain (FADD) [], FLICE-like inhibitory protein [] and cellular inhibitor of apoptosis proteins (CIAPs) 1 and 2 [] induce necroptosis.",
+  "parts_gold": [
+   "TNFR1 activation may also lead to apoptosis.",
+   "The deficiency of caspase-8, a Fas-associated protein with death domain (FADD), FLICE-like inhibitory protein and cellular inhibitor of apoptosis proteins (CIAPs) 1 and 2 induce necroptosis."
+  ]
+ },
+ {
+  "n": 50,
+  "cue": true,
+  "claim": "53BP1 limits HR by posing a barrier for the DSB end resection machinery to approach the break sites, a function that is specifically antagonized by BRCA1 under HR-permissive conditions during the S and G2 phases, causing the relocalization of 53BP1 to the periphery of IRIF (Cao et al.,; Bunting et al., ; Chapman et al., ; Karanam et al., ).",
+  "parts_gold": []
+ },
+ {
+  "n": 51,
+  "cue": true,
+  "claim": "local and systemic reactions within 1 week after vaccination were mild and were similar to those observed in previous studies that evaluated the safety of the BNT162b2 primary series",
+  "parts_gold": [
+   "Local and systemic reactions within 1 week after vaccination were mild.",
+   "Local and systemic reactions within 1 week after vaccination were similar to those observed in previous studies that evaluated the safety of the BNT162b2 primary series."
+  ]
+ },
+ {
+  "n": 52,
+  "cue": true,
+  "claim": "Pathophysiological speaking, high-dose heparin in this setting may not only be ineffective, but it may also be harmful, possibly contributing to the described hemorrhagic component of microangiopathy.",
+  "parts_gold": [
+   "Pathophysiological speaking, high-dose heparin in this setting may be ineffective.",
+   "Pathophysiological speaking, high-dose heparin in this setting may be harmful, possibly contributing to the described hemorrhagic component of microangiopathy."
+  ]
+ },
+ {
+  "n": 53,
+  "cue": true,
+  "claim": "Stem cell “therapies” have shown promises in the animal studies (Orlic et al., ; Miyahara et al.,; Noseda et al., ).",
+  "parts_gold": []
+ },
+ {
+  "n": 54,
+  "cue": true,
+  "claim": "studies investigating efficacy of COVID-19 vaccines in NHPs showed complete or near complete protection of the lower respiratory tract, but nasal shedding was still observed",
+  "parts_gold": [
+   "Studies investigating efficacy of COVID-19 vaccines in NHPs showed complete or near complete protection of the lower respiratory tract.",
+   "In studies investigating efficacy of COVID-19 vaccines in NHPs, nasal shedding was still observed."
+  ]
+ },
+ {
+  "n": 55,
+  "cue": true,
+  "claim": "Caloric restriction also promotes build-up of sirtuins and FOXO and inhibition of TOR, ultimately improving mitochondrial function and promoting longevity.",
+  "parts_gold": []
+ },
+ {
+  "n": 56,
+  "cue": true,
+  "claim": "The next most globally cited article was the paper published by Beigel JH et al., titled ‘Remdesivir for the treatment of COVID-19—Final Report’, published in 2020 by the New England Journal of Medicine, which also appeared to be the most frequently globally cited article; the article was cited 2458 times.",
+  "parts_gold": [
+   "The next most globally cited article was the paper published by Beigel JH et al., titled ‘Remdesivir for the treatment of COVID-19—Final Report’, published in 2020 by the New England Journal of Medicine, which also appeared to be the most frequently globally cited article.",
+   "The paper published by Beigel JH et al., titled ‘Remdesivir for the treatment of COVID-19—Final Report’, was cited 2458 times."
+  ]
+ },
+ {
+  "n": 57,
+  "cue": true,
+  "claim": "In addition to competing against themselves, control antibodies representing the four major structurally defined classes of anti-RBD antibodies were also included: C837 (Class 1), C882 (Class 2), C908 (Class 3), and C022 (Class 1/4; ).",
+  "parts_gold": []
+ },
+ {
+  "n": 58,
+  "cue": true,
+  "claim": "This one-to-one sequence and structure relationship is also not true in many RNA viruses because they may exist in a quasispecies state where sequence space is sampled by high levels of replication error (Holmes,; Marz et al., ).",
+  "parts_gold": []
+ },
+ {
+  "n": 59,
+  "cue": true,
+  "claim": "K18-hACE2 transgenic mice, which express hACE2 under an epithelial cytokeratin promoter, and are more susceptible to SARS-CoV-2 infection",
+  "parts_gold": []
+ },
+ {
+  "n": 60,
+  "cue": true,
+  "claim": "LTFU was high, but comparable to several other African HIV-cohort studies",
+  "parts_gold": [
+   "LTFU was high.",
+   "LTFU was comparable to several other African HIV-cohort studies."
+  ]
+ },
+ {
+  "n": 61,
+  "cue": true,
+  "claim": "overweight and obesity are associated with increased morbidity and mortality",
+  "parts_gold": []
+ },
+ {
+  "n": 62,
+  "cue": true,
+  "claim": "Elevated levels of glutamate, released from microglia, may cause abnormal stunted dendritic morphology, microtubule disruption, and damage of postsynaptic glutamatergic components making microglial glutamate synthesis or release a potential therapeutic target for RTT (Maezawa and Jin,;",
+  "parts_gold": []
+ },
+ {
+  "n": 63,
+  "cue": true,
+  "claim": "Accumulating evidence suggest that lncRNAs act as miR sponges and inhibit miR functions.",
+  "parts_gold": [
+   "Accumulating evidence suggest that lncRNAs act as miR sponges.",
+   "Accumulating evidence suggest that lncRNAs inhibit miR functions."
+  ]
+ },
+ {
+  "n": 64,
+  "cue": true,
+  "claim": "Research by Chen et al. indicated that XBP1 also plays a pivotal role in tumorigenesis and progression of a human breast cancer subtype and is activated in triple-negative breast cancer.",
+  "parts_gold": [
+   "Research by Chen et al. indicated that XBP1 also plays a pivotal role in tumorigenesis and progression of a human breast cancer subtype.",
+   "Research by Chen et al. indicated that XBP1 is activated in triple-negative breast cancer."
+  ]
+ },
+ {
+  "n": 65,
+  "cue": true,
+  "claim": "Patients receiving remdesivir had a shorter time to recovery (defined as meeting the criteria for the top 3 categories on an 8-point ordinal scale) compared with those receiving placebo (median time to recovery, 10 [95% CI, 9–11] vs 15 [95% CI, 13–18] days; rate ratio for recovery, 1.29 [95% CI, 1.12–1.49]; P <.001).",
+  "parts_gold": []
+ },
+ {
+  "n": 66,
+  "cue": true,
+  "claim": "Pharmacologic and/or genetic manipulation of these pathways increases longevity to varying degrees, suggesting the feasibility of drugs that increase lifespan in the absence of caloric restriction (;",
+  "parts_gold": []
+ },
+ {
+  "n": 67,
+  "cue": true,
+  "claim": "The most common vaccine side effects in our studied population included pain at the injection site, fatigue, body pain and headache were similar to the most common side effects reported after injection of Pfizer-BioNTech and the Oxford-AstraZeneca.",
+  "parts_gold": []
+ },
+ {
+  "n": 68,
+  "cue": true,
+  "claim": "inactivated vaccines or viral vector vaccines have also been available in certain countries and areas",
+  "parts_gold": []
+ },
+ {
+  "n": 69,
+  "cue": true,
+  "claim": "The structures of PTPN18-HER2-pY1248, pY1112 and pY1196 were determined by molecular replacement with Phaser",
+  "parts_gold": []
+ },
+ {
+  "n": 70,
+  "cue": false,
+  "claim": "Furthermore, severe inflammatory response, critical illness, and underlying traditional risk factors may all predispose to thrombotic events, similar to prior coronavirus outbreaks.",
+  "parts_gold": []
+ },
+ {
+  "n": 71,
+  "cue": false,
+  "claim": "Post-mortem brain studies have suggested an elevated prevalence of mitochondrial dysfunction in ASD.",
+  "parts_gold": []
+ },
+ {
+  "n": 72,
+  "cue": false,
+  "claim": "recent exciting results have implicated microglia as the primary site of defects in Rett's syndrome, a model of autism spectrum disorders (ASD), and Hoxb8-deficiency, a model of obsessive compulsive disorder (Chen et al., )",
+  "parts_gold": []
+ },
+ {
+  "n": 73,
+  "cue": false,
+  "claim": "the Look AHEAD cohort, which showed that a modest weight loss of 2%–5% was associated with significant improvement in A1c (1.80% (95% CI 1.44–2.24)), and other CVD risk factors",
+  "parts_gold": []
+ },
+ {
+  "n": 74,
+  "cue": false,
+  "claim": "miR-200 overexpression abrogated resistance to cyclophosphamide, a drug commonly used in breast cancer",
+  "parts_gold": []
+ },
+ {
+  "n": 75,
+  "cue": false,
+  "claim": "In general, the prevalence of depression is high (approximately 11-15%) worldwide",
+  "parts_gold": []
+ },
+ {
+  "n": 76,
+  "cue": false,
+  "claim": "The hippocampus, as the advanced negative control centre of the HPAA, not only suppresses the stress response of the HPAA but also restores the excessive stress state of the HPAA to baseline levels through governing the negative regulation of the hypothalamus.",
+  "parts_gold": [
+   "The hippocampus, as the advanced negative control centre of the HPAA, suppresses the stress response of the HPAA.",
+   "The hippocampus, as the advanced negative control centre of the HPAA, restores the excessive stress state of the HPAA to baseline levels through governing the negative regulation of the hypothalamus."
+  ]
+ },
+ {
+  "n": 77,
+  "cue": false,
+  "claim": "GLP-1As reduced severe hypoglycemia which usually associate with increasing of CV events",
+  "parts_gold": []
+ },
+ {
+  "n": 78,
+  "cue": false,
+  "claim": "we obtained from ref., RNA-seq samples from normal and SARS-CoV-2-infected A549 lung alveolar cells as well as A549 cells supplemented with ACE2 (A549-ACE2)",
+  "parts_gold": []
+ },
+ {
+  "n": 79,
+  "cue": false,
+  "claim": "However, DMO can be far more common in certain populations, with age-standardised prevalence approaching 15% in patients with type 1 diabetes and 20% in those who have had diabetes for ≥20 years.",
+  "parts_gold": []
+ },
+ {
+  "n": 80,
+  "cue": false,
+  "claim": "lifetime prevalence estimates were found to be significantly higher in high- than in low- to middle-income countries overall",
+  "parts_gold": []
+ },
+ {
+  "n": 81,
+  "cue": false,
+  "claim": "It was previously shown that SARS-CoV-2 infection of K18-hACE2 mice manifests as progressive and widespread viral pneumonia with perivascular and pan-alveolar inflammation, immune cell infiltration, edema, lung consolidation and distinctive vascular system injury that were apparent even three weeks after infection (in surviving animals).",
+  "parts_gold": []
+ },
+ {
+  "n": 82,
+  "cue": false,
+  "claim": "Furthermore, the efficacy of VTE prophylaxis in patients with COVID-19 is poorly documented.",
+  "parts_gold": []
+ },
+ {
+  "n": 83,
+  "cue": false,
+  "claim": "Further, racial/ethnic disparities in HIV health outcomes are marked, with African-American/Black and Hispanic PLWH (AABH-PLWH), who are primarily from lower socioeconomic status backgrounds, evidencing higher rates of morbidity and earlier mortality than their White peers",
+  "parts_gold": []
+ },
+ {
+  "n": 84,
+  "cue": false,
+  "claim": "In principle, the damaged heart could be regenerated by transplanting cardiomyocytes differentiated in vitro from a variety of cellular sources such as endogenous cardiac stem/progenitor cells [], embryonic stem cells",
+  "parts_gold": []
+ },
+ {
+  "n": 85,
+  "cue": false,
+  "claim": "The genetic structure of virus population during ART is generally stable [], arguing against ongoing cycles of HIV-1 replication, although recent data have challenged this assumption,",
+  "parts_gold": []
+ },
+ {
+  "n": 86,
+  "cue": false,
+  "claim": "Population-based studies have highlighted the global prevalence of these diseases, with the pooled prevalence of AMD and late AMD at 8.69 and 0.37%, respectively [], DME prevalence at 7%",
+  "parts_gold": []
+ },
+ {
+  "n": 87,
+  "cue": false,
+  "claim": "Depression is also very common in the general population with a lifetime prevalence of 8 to 12 percent.",
+  "parts_gold": []
+ },
+ {
+  "n": 88,
+  "cue": false,
+  "claim": "Other reported mechanisms of function recovery include post-treatment restorative acquired mutations in previously dysfunctional repair genes (,",
+  "parts_gold": []
+ },
+ {
+  "n": 89,
+  "cue": false,
+  "claim": "10 to 20% of the population experiencing a major depressive disorder/depressive episode during their lives",
+  "parts_gold": []
+ },
+ {
+  "n": 90,
+  "cue": false,
+  "claim": "Several studies have also illustrated the importance of the gut microbiome in the development of other diseases, including type 1 diabetes, metabolic syndrome, rheumatoid arthritis, and ankylosing spondylitis.",
+  "parts_gold": []
+ },
+ {
+  "n": 91,
+  "cue": false,
+  "claim": "event rates in similar patient populations from other published studies.",
+  "parts_gold": []
+ },
+ {
+  "n": 92,
+  "cue": false,
+  "claim": "The existing studies suggest that modest, sustained weight loss can have long-term benefits on biochemical disease risk indicators.",
+  "parts_gold": []
+ },
+ {
+  "n": 93,
+  "cue": false,
+  "claim": "Patients with elderly-onset type 2 diabetes have better glycemic control and lower rates of microvascular complications than elderly subjects with adult-onset diabetes.",
+  "parts_gold": []
+ },
+ {
+  "n": 94,
+  "cue": false,
+  "claim": "Other reports also show less frequent emergence of AEs after vaccination in cancer patients than in healthy subjects.",
+  "parts_gold": []
+ },
+ {
+  "n": 95,
+  "cue": false,
+  "claim": "There are three main general theories of aging: genetic mutation, wear and tear (both proposed in the 1950s by Denham Harman []), and accumulated functional impairments in multiple tissues in the body",
+  "parts_gold": []
+ },
+ {
+  "n": 96,
+  "cue": false,
+  "claim": "Virus replication was detectable in nasal washes, saliva, urine, and feces until the 8th day post infection (dpi), usually peaking on the 3rd dpi and in some studies, declined gradually and completely disappeared by the 14th dpi.",
+  "parts_gold": [
+   "Virus replication was detectable in nasal washes, saliva, urine, and feces until the 8th day post infection (dpi), usually peaking on the 3rd dpi.",
+   "In some studies, virus replication declined gradually and completely disappeared by the 14th dpi."
+  ]
+ },
+ {
+  "n": 97,
+  "cue": false,
+  "claim": "IBD (ulcerative colitis-UC and Crohn's Disease-CD) are chronic idiopathic diseases, prone to relapse in the digestive tract, and considered at the moment to be a result of the interaction between intestinal microbiome and intestinal immune system.",
+  "parts_gold": [
+   "IBD (ulcerative colitis-UC and Crohn's Disease-CD) are chronic idiopathic diseases, prone to relapse in the digestive tract.",
+   "IBD (ulcerative colitis-UC and Crohn's Disease-CD) are considered at the moment to be a result of the interaction between intestinal microbiome and intestinal immune system."
+  ]
+ },
+ {
+  "n": 98,
+  "cue": false,
+  "claim": "In the next few months, trials that were conducted to evaluate the safety and efficacy of the COVID-19 vaccines found the mRNA vaccines to be 94–95% effective in the general population.",
+  "parts_gold": []
+ },
+ {
+  "n": 99,
+  "cue": false,
+  "claim": "It has been suggested that SARS-Cov-2 in severe forms of the disease induces an excessive inflammatory state via cytokine storm combined with endothelial injury and pulmonary vascular microthrombosis, which could considerably increase the risk for VTE, mainly PE.1 –10",
+  "parts_gold": []
+ }
+]
