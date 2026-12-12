@@ -41,7 +41,7 @@ try {
   if (shots) {
     mkdirSync(shots, { recursive: true });
     await page.goto(base);
-    await page.waitForSelector('.sample');
+    await page.waitForSelector('#input-tab-file');
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: join(shots, 'landing.png') });
   }
@@ -101,7 +101,7 @@ try {
   const cited = bibliography.find((entry) => /end-to-end memory networks/i.test(entry.fields.title ?? ''));
   assert.ok(cited?.fields.author && cited.fields.year === '2015' && cited.fields.note);
   await page.click('button::-p-text(New audit)');
-  await page.click('.mode button::-p-text(Quick check)');
+  await page.click('.mode input[value="quick"]');
   await (await page.waitForSelector<HTMLInputElement>('#file-input'))!.uploadFile(manuscript);
   const local = await page.waitForFunction(() => {
     const url = (window as any).__veracite()?.manuscriptUrl;

@@ -2,6 +2,13 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 12 desktop audit workspace
+
+- The homepage opens on the manuscript intake with upload, paste and arXiv import. The audit scope appears before submission. The evaluation strip reports the sixth audit with its measured denominators.
+- The report puts an actionable review queue next to the manuscript and published record. The workspace keeps its selection in sync with searches and filters. Reviewed references leave the attention queue. Claim details put source passages alongside the manuscript sentence and expose source links and model scores.
+- Pasted text may contain arXiv links as citations. Only a standalone arXiv ID or URL opens a public PDF.
+- Headless desktop verification at 1280×720 and 1440×900 checked input recovery, keyboard navigation, the review queue and JSON export. A pasted list returned two verified records and one correct identifier conflict. Live arXiv import returned 23 references on 2612.02343v1. Uploading 2612.02341v1 produced 64 references and 41 citing sentences. Its claim stage rendered five actual abstract passages with an Inconclusive label. The preview and captures are local. No sample responses were requested during these checks.
+
 ## December 4 sixth independent PDF audit
 
 - Frozen execution and manual review are complete. The run processed 14/14 PDFs. Separate main-bibliography identity recall was 783/786 (99.62%) and verified coverage was 706/783 (90.17%). The audit failed the registered 2% false-alarm ceiling with 26/783 (3.32%). The 32 alerts comprise five real errors, 26 false alarms and one unresolved case, for 15.63% precision. One of 42 verified samples contained a wrong thesis degree. The raw run, separate manual adjudications, source identity map, allowance history and reproducible summary are in `data/blind6/`.

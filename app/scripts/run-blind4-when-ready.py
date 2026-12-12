@@ -1,4 +1,4 @@
-"""Wait for the free OpenAlex reset, then run the selected frozen audit once (BLIND_SET=4, 5 or 6).
+"""Wait for free OpenAlex allowance, then run the selected frozen audit once (BLIND_SET=4, 5, 6 or 7).
 
 Run inside the detached freeze worktree after selection. Does not schedule a system task or buy quota.
 Progress/headers go to stdout; the machine must stay awake. Existing results/lock are never overwritten.
@@ -15,8 +15,8 @@ import urllib.request
 
 APP = Path(__file__).resolve().parents[1]
 SET = os.environ.get('BLIND_SET', '4')
-if SET not in ('4', '5', '6'):
-    raise RuntimeError('This runner supports blind sets 4–6')
+if SET not in ('4', '5', '6', '7'):
+    raise RuntimeError('This runner supports blind sets 4–7')
 DATA = Path(os.environ.get('VERACITE_DATA_ROOT', str(APP.parent / 'data'))) / f'blind{SET}'
 
 
@@ -51,7 +51,8 @@ while time.time() < deadline:
         output.write(json.dumps({'at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'status': status, 'headers': headers}) + '\n')
     remaining = float(headers.get('x-ratelimit-remaining-usd', '0'))
     prepaid = float(headers.get('x-ratelimit-prepaid-remaining-usd', '0'))
-    if status == 200 and prepaid == 0 and (remaining > 0 if SET == '4' else remaining >= .09):
+    minimum_free = .08 if SET == '7' else .09
+    if status == 200 and prepaid == 0 and (remaining > 0 if SET == '4' else remaining >= minimum_free):
         ready = True
         break
     delay = min(12 * 3600, max(60, int(headers.get('x-ratelimit-reset', '600')) + 10)) if status == 429 else 600

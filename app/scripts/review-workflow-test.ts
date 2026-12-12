@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import type { Citance } from '../src/core/doc';
+import { findCitations, type Citance } from '../src/core/doc';
 import type { RefResult, Verdict, WorkRecord } from '../src/core/types';
 import { parseBibtex } from '../src/core/bibtex';
 import { compareClaimEffects } from '../src/core/claimAlignment';
@@ -40,6 +40,15 @@ const plain = docFromText('[1] J. Doe. A historical report. Journal of Studies (
 const plainExport = parseBibtex(correctedBibtex({ ...state, doc: plain, results: [] }));
 assert.equal(plainExport.length, plain.references.length);
 assert.ok(plainExport.every((r) => r.fields.note && r.fields.author && r.fields.title && r.fields.year));
+
+const ambiguous = [
+  { ...plain.references[0], label: undefined, year: 2003, raw: 'Doe, J. 2003a. First paper.' },
+  { ...plain.references[0], label: undefined, year: 2003, raw: 'Doe, J. 2003b. Second paper.' },
+];
+const linked = findCitations(['Doe (2003b) reported the result.', 'Doe (2003) described a different finding.', 'Doe (2003c) discusses another question.'], ambiguous);
+assert.deepEqual(linked.citances.map((c) => [c.sentenceIndex, c.refIndices]), [[0, [1]]]);
+const duplicateLabels = ambiguous.map((r) => ({ ...r, label: '1' }));
+assert.equal(findCitations(['The result from [1] differs.'], duplicateLabels).citances.length, 0);
 
 const citance: Citance = {
   id: 0, sentenceIndex: 0, refIndices: [0], kind: 'claim', marker: '[1]',

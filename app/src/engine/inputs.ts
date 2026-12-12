@@ -95,7 +95,7 @@ export function docFromText(text: string): Doc {
 }
 
 export function parseArxivInput(s: string): string | null {
-  const m = s.trim().match(/^(?:arxiv:\s*)?(\d{4}\.\d{4,5}(?:v\d+)?)$|arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5}(?:v\d+)?)/i);
+  const m = s.trim().match(/^(?:arxiv:\s*)?(\d{4}\.\d{4,5}(?:v\d+)?)$|^(?:https?:\/\/)?(?:www\.)?arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5}(?:v\d+)?)(?:\.pdf)?(?:[?#][^\s]*)?$/i);
   return m ? (m[1] ?? m[2]) : null;
 }
 

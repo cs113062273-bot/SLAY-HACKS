@@ -10,11 +10,11 @@ const bad: string[] = [];
 page.on('pageerror', (e) => errs.push(String(e).slice(0, 200)));
 page.on('response', (r) => r.status() >= 400 && new URL(r.url()).origin === new URL(base).origin && bad.push(`${r.status()} ${r.url()}`));
 await page.goto(base, { waitUntil: 'networkidle2' });
-await page.waitForSelector('.mode button');
+await page.waitForSelector('.mode input[type="radio"]');
 // the COI service worker reloads the page once on first visit
 await new Promise((r) => setTimeout(r, 3000));
 const coi = await page.evaluate(() => (globalThis as any).crossOriginIsolated as boolean);
-await page.click('.mode button:nth-child(1)'); // full audit
+await page.click('.mode input[value="full"]'); // full audit
 await page.goto(`${base}#${process.env.SAMPLE ?? "sample-attention"}`);
 await page.reload();
 const t0 = Date.now();

@@ -45,16 +45,16 @@ async function fresh(): Promise<Page> {
   const page = await browser.newPage();
   watch(page);
   await page.goto(base, { waitUntil: 'networkidle2' });
-  await page.waitForSelector('.mode button');
+  await page.waitForSelector('.mode input[type="radio"]');
   return page;
 }
 
 // 0. first visit: the COI service worker reloads once; then choose Quick check (remembered)
 let page = await fresh();
 await new Promise((r) => setTimeout(r, 3000));
-await page.waitForSelector('.mode button');
+await page.waitForSelector('.mode input[type="radio"]');
 const coi = await page.evaluate(() => (globalThis as any).crossOriginIsolated as boolean);
-await page.click('.mode button:nth-child(2)');
+await page.click('.mode input[value="quick"]');
 await page.close();
 
 const cases: [string, (p: Page) => Promise<void>, number][] = [
@@ -65,6 +65,7 @@ const cases: [string, (p: Page) => Promise<void>, number][] = [
   ['upload-docx', async (p) => (await p.$('#file-input'))!.uploadFile(data('inputs/test.docx')), 4],
   ['upload-bib', async (p) => (await p.$('#file-input'))!.uploadFile(data('inputs/sample.bib')), 4],
   ['paste', async (p) => {
+    await p.click('#input-tab-paste');
     await p.$eval('#paste-input', (el) => {
       const set = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value')!.set!;
       set.call(el, 'References\n[1] Diederik P. Kingma and Jimmy Ba. Adam: A method for stochastic optimization. In ICLR, 2015.\n[2] Maria Lindqvist and Arjun Patel. Quantum-inspired gradient routing for sparse transformers. Nature Machine Intelligence, 4(2):112-125, 2022.');
@@ -74,6 +75,7 @@ const cases: [string, (p: Page) => Promise<void>, number][] = [
     await (b as any).click();
   }, 4],
   ['arxiv-id', async (p) => {
+    await p.click('#input-tab-arxiv');
     await p.type('#arxiv-input', '1706.03762');
     await p.keyboard.press('Enter');
   }, 8],

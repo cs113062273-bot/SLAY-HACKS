@@ -10,9 +10,16 @@ const OLD_ARXIV = String.raw`(?:astro-ph|cond-mat|gr-qc|hep-(?:ex|lat|ph|th)|mat
  * fragment, so ordinary words after a DOI are never glued on.
  */
 export function joinSpacedIds(s: string): string {
+  s = s.replace(/\bh\s*t\s*t\s*p(?:\s*s)?(?=\s*:\s*\/\s*\/)/gi, (m) => m.replace(/\s+/g, ''));
   s = s.replace(/\bhttps?\s*:\s*\/\s*\/\s*/gi, (m) => m.replace(/\s+/g, ''));
   s = s.replace(/(https?:\/\/(?:dx\.)?doi)\s*\.\s*org\s*\/\s*/gi, '$1.org/')
     .replace(/(https?:\/\/[^\s<>"]+\/)\s+(?=(?:[\w.-]+\/)*[a-f\d]{24,}[-\w.]*\b)/gi, '$1');
+  // Old arXiv categories have a fixed vocabulary. A wrap at their hyphen can drop it.
+  s = s.replace(/(\barxiv\s*:\s*|arxiv\.org\/(?:abs|pdf)\/)(astro|cond|gr|hep|math|nucl|quant)(ph|mat|qc|ex|lat|th)\/([0-9]{7})/gi,
+    (original, prefix: string, a: string, b: string, number: string) => {
+      const id = `${a.toLowerCase()}-${b.toLowerCase()}/${number}`;
+      return new RegExp(`^${OLD_ARXIV}$`, 'i').test(id) ? prefix + id : original;
+    });
   return s.replace(/(\bdoi\s*:?\s*|https?:\/\/(?:dx\.)?doi\.org\/\s*)(1\s?0\s?\.[\s\S]+?)(\s+(?:arXiv|PMID|PMCID)\s*:[\s\S]*|\s+PMID\s+\d{5,9})?\s*\.?\s*$/i, (all, marker: string, tail: string, nextId?: string) => {
     // "doi:10.18653/v1/D16-1250. URL https://…" is a DOI followed by a URL, not one DOI split by the text layer
     if (!/\s/.test(tail) || /[,;[\]"“”]|:\/\/|\b(?:arxiv|pmid|pmcid|url|www|available|accessed|retrieved)\b/i.test(tail)) return all;
@@ -104,6 +111,15 @@ export function doiAlternatives(doi: string, raw: string): string[] {
     const cont = raw.slice(at + doi.length).match(/^\.?\s([0-9a-z][\w.\-/()]*?\d[\w\-/()]*)(?=[.,;]?(?:\s|$))/i);
     if (cont) alts.push(`${doi}.${stripTrailingPunct(cont[1])}`.toLowerCase());
   }
+  // Ebook chapter DOIs often use an ISBN followed by an underscore and a chapter number.
+  // Recover a lost underscore only from a digit group visibly separated in the citation.
+  for (const match of raw.matchAll(/\b(10\.\d{4,9}\/)\s*(97[\d\s-]{10,27}?)\s+(\d{1,3})(?=[.,;)]?(?:\s|$))/g)) {
+    const isbn = match[2].replace(/\D/g, '');
+    if (isbn.length !== 13 || [...isbn].reduce((sum, digit, index) => sum + Number(digit) * (index % 2 ? 3 : 1), 0) % 10) continue;
+    if (doi === `${match[1]}${match[2].replace(/\s+/g, '')}${match[3]}`) {
+      alts.push(`${match[1]}${match[2].replace(/\s+/g, '')}_${match[3]}`);
+    }
+  }
   return [...new Set(alts)].filter((a) => a !== doi && /^10\.\d{4,9}\/./.test(a));
 }
 
@@ -194,7 +210,7 @@ export function parseAuthors(text: string): { authors: Person[]; etAl: boolean }
   const etAl = /\bet\.?\s*al\b|\bal\.?,?\s*et\b|\band (?:others|coauthors)\b|\.\.\.|…/i.test(t);
   t = t
     .replace(/\(eds?\.?\)|\beds?\.\s*$|,?\s*\beditors?\.?\s*$/gi, '')
-    .replace(/,?\s*(?:and\s+|&\s*)?(?:et\.?\s*al\.?|al\.?,?\s*et\.?),?/gi, ',') // keep the separator: "Doe, K., et al., Lee, M."
+    .replace(/,?\s*(?:and\s+|&\s*)?(?:\bet\.?\s*al\b\.?|\bal\.?,?\s*et\b\.?),?/gi, ',') // Do not split surnames such as Vialette.
     .replace(/,?\s*\band (?:others|coauthors)\b|…|\.\.\./gi, '') // AMS: "Irbah, A., and Coauthors"
     .replace(/^\s*(?:by)\s+/i, '')
     .trim()
@@ -311,7 +327,7 @@ const APS_TITLED = new RegExp(String.raw`^(.{8,300}?),\s+${JOURNAL_TAIL}`, 'u');
 const APS_BOOK = /^(.{8,300}?)\s\(([^()]{3,120}?),\s*((?:1[89]|20)\d\d)\)/u;
 const journalLike = (j: string) => {
   const words = j.trim().split(/\s+/).filter((w) => /\p{L}/u.test(w));
-  return words.length > 0 && words.filter((w) => /^\p{Lu}/u.test(w) || /^(?:of|and|the|for|in|on|der|des|für|de|du|la|del|di)$/.test(w)).length / words.length >= 0.8;
+  return words.length > 0 && words.filter((w) => /^(?:[dl]['’])?\p{Lu}/u.test(w) || /^(?:of|and|the|for|in|on|der|des|für|de|du|la|del|di)$/.test(w)).length / words.length >= 0.8;
 };
 
 export function parseReference(input: string): ParsedRef {
@@ -342,7 +358,7 @@ export function parseReference(input: string): ParsedRef {
     // APA "Smith, J., Doe, K., . . . Lee, M." — only after a comma or an initial, not inside a title ("science: . . .Error")
     .replace(/(?:,\s*|(?<=\b\p{Lu}\.)\s*)(?:(?:\.\s?){3}|…)\s*(?=&|\p{Lu})/gu, ', et al., ')
     .replace(/\.\s?\.\s?\./g, '…') // any other ellipsis is part of a title and must not end a segment
-    .replace(/\b(?:doi|DOI)\s*:?\s*10\.\S+/g, ' ')
+    .replace(/\bdoi\s*:?\s*(?:10\.\S+|(?=https?:\/\/))/gi, ' ')
     .replace(URL_RE, ' ')
     .replace(/\b(?:url|URL|Available (?:at|from)|Retrieved from|Accessed|\(visited on [^)]*\))\s*:?/g, ' ')
     .replace(/(?:,\s*)?\b(?:in\s+)?(?:arxiv\s+preprint|corr|arxiv)\b[\s,:]*(?:arxiv)?[\s,:]*(?:abs\/)?\d{4}\.[\dXx?_]{3,5}(?:v\d+)?(?:\s*\[[^\]]*\])?/gi, '. arXiv. ')
@@ -490,7 +506,8 @@ export function parseReference(input: string): ParsedRef {
   // and with an unquoted title: "G. Kresse and D. Joubert, From ultrasoft …, Phys. Rev. B 59, 1758 (1999)."
   // or a book: "H.-P. Breuer and F. Petruccione, The Theory of Open Quantum Systems (Oxford University Press, 2007)."
   const apsBody = body.replace(/(\bet al\.)\s+\((?:[A-Z][A-Z0-9 -]*|[\p{L}\d -]+ [Cc]ollaboration)\)(?=,)/u, '$1');
-  const head = q || springerAuthors ? null : apsBody.match(APS_HEAD);
+  const apsHead = springerAuthors ? null : apsBody.match(APS_HEAD);
+  const head = q && /^[“"‘«]/.test(apsHead?.[2] ?? '') ? null : apsHead;
   if (head) {
     const rest = head[2];
     const nt = rest.match(APS_NOTITLE);
@@ -553,10 +570,11 @@ export function parseReference(input: string): ParsedRef {
   }
 
   // AAS and MNRAS can cite an article by journal, volume and locator alone. Removing a DOI can leave a final comma.
-  const authorYear = !q && body.match(/^(.{2,6000}?)(?:,\s*|(?<=\.)\s+)(1[89]\d\d|20[0-3]\d)[a-z]?,\s+(.+)$/u);
+  const authorYear = q ? null : body.match(/^(.{2,6000}?)(?:,\s*|(?<=\.)\s+)(1[89]\d\d|20[0-3]\d)[a-z]?,\s+(.+)$/u);
   const astronomyTail = authorYear && authorLikeness(authorYear[1]) >= 0.7 ? authorYear[3].replace(/[.,\s]+$/, '') : '';
-  const coordinates = astronomyTail.match(/^(\p{L}[^,]{1,79}),\s*(\d{1,4}),\s*([A-Z]{0,2}\d{1,7}(?:[-–]\d{1,7})?)$/u);
-  const journalCitation = coordinates && journalLike(coordinates[1]) ? coordinates : null;
+  const coordinates = astronomyTail.match(/^(\p{L}[^,]{1,79}),\s*(\d{1,4})(?:,\s*([A-Za-z]{0,6}\d{1,7}[A-Za-z]?(?:-\d{1,7})?))?$/u);
+  const journalCitation = coordinates && (journalLike(coordinates[1]) || /^[a-z]{3,10}$/.test(coordinates[1]))
+    && (coordinates[3] || dois.length || /,\s*$/.test(authorYear?.[3] ?? '')) ? coordinates : null;
   const astronomyPreprint = arxivIds.length > 0 && /^arXiv e-prints[.,]\s*arXiv$/i.test(astronomyTail);
   const astronomyChapter = astronomyTail.match(/^in\s+(.+?),\s*vol\.?\s*(\d{1,6}),\s*(?:.+,\s*)?([A-Z]{0,2}\d{1,7}[A-Z]?(?:-\d{1,7})?)(?:[.,]\s*arXiv)?$/i);
   if (authorYear && (journalCitation || astronomyPreprint || astronomyChapter)) {

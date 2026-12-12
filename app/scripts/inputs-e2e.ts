@@ -13,7 +13,7 @@ async function run(name: string, act: (p: puppeteer.Page) => Promise<void>, minu
   const errs: string[] = [];
   page.on('pageerror', (e) => errs.push(String(e).slice(0, 200)));
   await page.goto(base);
-  await page.waitForSelector('#paste-input');
+  await page.waitForSelector('#input-tab-file');
   const t0 = Date.now();
   await act(page);
   let st: any = null;
@@ -33,6 +33,7 @@ async function run(name: string, act: (p: puppeteer.Page) => Promise<void>, minu
   await page.close();
 }
 await run('paste', async (p) => {
+  await p.click('#input-tab-paste');
   await p.$eval('#paste-input', (el, v) => {
     const set = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value')!.set!;
     set.call(el, v);
@@ -42,6 +43,7 @@ await run('paste', async (p) => {
   await (btn as any).click();
 });
 await run('arxiv-url', async (p) => {
+  await p.click('#input-tab-arxiv');
   await p.type('#arxiv-input', 'https://arxiv.org/abs/1810.04805');
   await p.keyboard.press('Enter');
 }, 10);

@@ -1,245 +1,183 @@
-import { useRef, useState } from 'react';
-import { analyze, saveMode, savedMode, type Mode } from '../engine/session';
+import { useEffect, useRef, useState } from 'react';
+import { parseArxivInput } from '../engine/inputs';
+import { analyze, reset, saveMode, savedMode, useSession, type Mode } from '../engine/session';
 import { Brand } from './Brand';
 import { SettingsButton } from './Settings';
+import { Tabs } from './Tabs';
 
-const SAMPLES = [
-  {
-    title: 'NeurIPS 2025 preprint with fabricated references',
-    note: 'arXiv 2510.21310v1 · 65 references · audited in Badalova & Mayr (2026)',
-    run: () => analyze({ kind: 'sample', url: 'https://arxiv.org/pdf/2510.21310v1', name: 'arXiv 2510.21310v1', seed: `${import.meta.env.BASE_URL}samples/neurips.seed.json` }),
-  },
-  {
-    title: 'Attention Is All You Need',
-    note: 'arXiv 1706.03762 · 40 references · a clean control',
-    run: () => analyze({ kind: 'sample', url: 'https://arxiv.org/pdf/1706.03762', name: 'Attention Is All You Need (arXiv 1706.03762)', seed: `${import.meta.env.BASE_URL}samples/attention.seed.json` }),
-  },
-  {
-    title: 'Reference list with planted errors',
-    note: '12 references · real fabrication patterns from NeurIPS 2025',
-    run: (focusReference?: number) => analyze({ kind: 'sample', url: `${import.meta.env.BASE_URL}samples/planted.txt`, name: 'Reference list with planted errors', seed: `${import.meta.env.BASE_URL}samples/planted.seed.json`, focusReference }, 'quick'),
-  },
-];
+const repo = 'https://github.com/cs113062273-bot/SLAY-HACKS';
 
-/** Every number: source, version and conditions in the note; reproducible with app/scripts/bench-*.ts and ml/eval_shipped.py (README). */
-const BENCH: { name: string; what: string; metric: string; bars: { label: string; v: number; ours?: boolean }[]; note: string }[] = [
-  {
-    name: 'Reference verification',
-    what: '104 manually verified references (33 problematic) on which five published checkers were evaluated.',
-    metric: 'F1',
-    bars: [
-      { label: 'Veracite', v: 0.971, ours: true },
-      { label: 'Hallucinator (best of 5)', v: 0.644 },
-    ],
-    note: 'Badalova & Mayr 2026, Zenodo 10.5281/zenodo.21457492. The fourth frozen PDF audit flagged 18 of 469 extracted entries in error (3.84%).',
-  },
-  {
-    name: 'Hallucinated-citation detection',
-    what: 'HALLMARK v1.2 test_public: 825 citations, 14 fabrication types. Historical held-out run.',
-    metric: 'F1',
-    bars: [
-      { label: 'Paid agent cascade', v: 0.986 },
-      { label: 'Veracite (no LLM)', v: 0.959, ours: true },
-      { label: 'Claude Sonnet 4.6', v: 0.916 },
-    ],
-    note: 'Reizinger et al. 2026; baselines from the paper. Cascade = bibtex-updater + Claude Sonnet 4.6 agent. OpenAlex quota ran out during our run.',
-  },
-];
+const inputs = [
+  { value: 'file', label: 'Upload file' },
+  { value: 'paste', label: 'Paste text' },
+  { value: 'arxiv', label: 'Import arXiv' },
+] as const;
 
-/** Deep links: #sample-planted, #sample-neurips, #sample-attention, #arxiv-2510.21310v1 */
-export function runFromHash(): boolean {
-  const h = location.hash.slice(1);
-  const s = { 'sample-neurips': 0, 'sample-attention': 1, 'sample-planted': 2 }[h];
-  if (s !== undefined) {
-    SAMPLES[s].run();
-    return true;
-  }
-  const ax = h.match(/^arxiv-(\d{4}\.\d{4,5}(?:v\d+)?)$/);
-  if (ax) {
-    analyze({ kind: 'arxiv', id: ax[1] });
-    return true;
-  }
-  return false;
-}
+const modes = [
+  { value: 'quick', label: 'References', detail: 'Compare with scholarly records' },
+  { value: 'full', label: 'References + claims', detail: 'Read cited evidence · 136 MB on first use' },
+] as const;
 
 export function Landing() {
+  const phase = useSession((s) => s.phase);
+  const error = useSession((s) => s.error);
+  const inputName = useSession((s) => s.inputName);
+  const readProgress = useSession((s) => s.readProgress);
+  const [method, setMethod] = useState<(typeof inputs)[number]['value']>('file');
+  const [mode, setMode] = useState<Mode>(savedMode);
   const [over, setOver] = useState(false);
   const [text, setText] = useState('');
   const [arxiv, setArxiv] = useState('');
+  const [inputError, setInputError] = useState('');
   const file = useRef<HTMLInputElement>(null);
-  const [mode, setModeState] = useState<Mode>(savedMode);
-  const pickMode = (m: Mode) => {
-    saveMode(m);
-    setModeState(m);
-  };
+  const notice = useRef<HTMLDivElement>(null);
+  const active = phase === 'reading';
 
-  const onFiles = (fs: FileList | null) => {
-    const f = fs?.[0];
-    if (f) analyze({ kind: 'file', file: f });
-  };
+  useEffect(() => {
+    if (phase === 'reading' || phase === 'error') notice.current?.focus({ preventScroll: true });
+  }, [phase]);
+
+  function selectMethod(next: typeof method) {
+    setMethod(next);
+    setInputError('');
+    if (phase === 'error') reset();
+  }
+
+  function onFiles(files: FileList | null) {
+    const picked = files?.[0];
+    if (!picked) return;
+    if (!/\.(pdf|docx|bib|txt|md)$/i.test(picked.name) && picked.type !== 'application/pdf') {
+      setInputError('Choose a PDF, DOCX, BibTeX, TXT or Markdown file.');
+      return;
+    }
+    setInputError('');
+    analyze({ kind: 'file', file: picked }, mode);
+  }
+
+  function importArxiv() {
+    const id = parseArxivInput(arxiv);
+    if (!id) {
+      setInputError('Enter an arXiv ID such as 1706.03762 or paste its abstract or PDF URL.');
+      return;
+    }
+    setInputError('');
+    analyze({ kind: 'arxiv', id }, mode);
+  }
+
+  function cancel() {
+    reset();
+    requestAnimationFrame(() => document.getElementById(`input-tab-${method}`)?.focus());
+  }
 
   return (
     <div className="landing">
-      <header className="topbar">
-        <Brand />
-        <div className="spacer" />
-        <SettingsButton />
+      <a className="skip-link" href="#manuscript">Skip to audit</a>
+      <header className="topbar landing-bar">
+        <div className="page-width">
+          <Brand />
+          <nav aria-label="Product">
+            <a href="#benchmarks">Evaluation</a>
+            <SettingsButton />
+          </nav>
+        </div>
       </header>
       <main>
-        <section className="hero" aria-labelledby="audit-heading">
+        <section className="hero page-width" aria-labelledby="audit-heading">
           <div className="hero-intro">
-            <p className="hero-domain">Independent citation audit</p>
-            <h1 id="audit-heading">One identifier.<br />Two different papers.</h1>
-            <p className="lede">
-              Check what your manuscript cites, then trace its claims to the evidence. Your manuscript stays on your device.
-            </p>
-            <div className="hero-actions">
-              <button className="btn primary" onClick={() => SAMPLES[2].run(3)}>Investigate this citation</button>
-              <a className="btn hero-upload" href="#manuscript">Audit a manuscript</a>
+            <h1 id="audit-heading">Follow citations<br />to the <em>source.</em></h1>
+            <p className="lede">Verify a paper’s references and read the evidence behind its claims.</p>
+            <div className="audit-scope">
+              <div><span className="scope-icon scope-record" aria-hidden="true" /><div><strong>Verify the reference</strong><p>Compare the cited work with its published record.</p></div></div>
+              <div><span className="scope-icon scope-evidence" aria-hidden="true" /><div><strong>Read the evidence</strong><p>Compare each checked claim with cited passages.</p></div></div>
             </div>
-            <a href="#benchmarks" className="hero-score"><strong>.959</strong> F1 on the historical HALLMARK test</a>
           </div>
-          <figure className="evidence-case">
-            <figcaption>
-              <span>Reference audit</span>
-              <span className="chip v-id_mismatch">Wrong identifier</span>
-            </figcaption>
-            <div className="case-id"><a href="https://arxiv.org/abs/2107.13586" target="_blank" rel="noreferrer">arXiv:2107.13586 ↗</a><span>Identifier as cited</span></div>
-            <div className="case-papers">
-              <div>
-                <span>Manuscript reference</span>
-                <h2>Efficient Few-Shot Learning with EFL</h2>
-                <p>Wang et al. · 2021</p>
+          <section className="intake" id="manuscript" aria-labelledby="intake-heading" tabIndex={-1}>
+            <header className="intake-header">
+              <h2 id="intake-heading">Audit a manuscript</h2>
+            </header>
+            <fieldset className="mode" disabled={active}>
+              <legend>Audit scope</legend>
+              <div className="mode-options">
+                {modes.map((option) => (
+                  <label key={option.value}>
+                    <input type="radio" name="mode" value={option.value} checked={mode === option.value} onChange={() => { setMode(option.value); saveMode(option.value); }} />
+                    <span><b>{option.label}</b><small>{option.detail}</small></span>
+                  </label>
+                ))}
               </div>
-              <div>
-                <span>Resolved publication</span>
-                <h2>Pre-train, Prompt, and Predict</h2>
-                <p>Liu et al. · 2021</p>
+            </fieldset>
+            <Tabs id="input" label="Manuscript input" options={inputs} value={method} onChange={selectMethod} disabled={active} />
+            <div className="input-panels" hidden={active}>
+              <div role="tabpanel" id="input-panel-file" aria-labelledby="input-tab-file" hidden={method !== 'file'}>
+                <div className={`drop${over ? ' over' : ''}`}
+                  onDragOver={(event) => { event.preventDefault(); setOver(true); }}
+                  onDragLeave={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOver(false); }}
+                  onDrop={(event) => { event.preventDefault(); setOver(false); onFiles(event.dataTransfer.files); }}>
+                  <div className="upload-illustration" aria-hidden="true"><span /></div>
+                  <strong>Drop your manuscript here</strong>
+                  <span className="file-formats">PDF, DOCX, BibTeX, TXT or Markdown</span>
+                  <button type="button" className="btn primary" onClick={() => file.current?.click()}>Choose a file <span aria-hidden="true">↗</span></button>
+                  <input ref={file} id="file-input" type="file" accept=".pdf,.docx,.bib,.txt,.md,application/pdf" hidden
+                    onChange={(event) => { onFiles(event.target.files); event.target.value = ''; }} />
+                </div>
               </div>
+              <form role="tabpanel" id="input-panel-paste" aria-labelledby="input-tab-paste" hidden={method !== 'paste'}
+                onSubmit={(event) => { event.preventDefault(); if (text.trim()) analyze({ kind: 'text', text }, mode); }}>
+                <label htmlFor="paste-input">Manuscript or references</label>
+                <textarea id="paste-input" name="manuscript" placeholder="Paste a manuscript with its bibliography, a reference list or BibTeX…" value={text}
+                  onChange={(event) => { setText(event.target.value); if (phase === 'error') reset(); }} spellCheck={false} required />
+                <div className="input-actions"><button type="submit" className="btn primary" disabled={!text.trim()}>Audit pasted text <span aria-hidden="true">↗</span></button></div>
+              </form>
+              <form role="tabpanel" id="input-panel-arxiv" aria-labelledby="input-tab-arxiv" hidden={method !== 'arxiv'}
+                onSubmit={(event) => { event.preventDefault(); importArxiv(); }}>
+                <label htmlFor="arxiv-input">arXiv ID or URL</label>
+                <input id="arxiv-input" name="arxiv" autoComplete="off" spellCheck={false} placeholder="e.g. 1706.03762" value={arxiv}
+                  aria-invalid={!!inputError || undefined} aria-describedby={inputError ? 'input-error' : undefined}
+                  onChange={(event) => { setArxiv(event.target.value); setInputError(''); if (phase === 'error') reset(); }} required />
+                <p>Veracite fetches the public PDF from arXiv.</p>
+                <div className="input-actions"><button type="submit" className="btn primary" disabled={!arxiv.trim()}>Fetch &amp; audit <span aria-hidden="true">↗</span></button></div>
+              </form>
+              {inputError && <p className="input-error" id="input-error" role="alert">{inputError}</p>}
             </div>
-            <dl className="case-diff">
-              <div><dt>Identifier</dt><dd>Resolves</dd></div>
-              <div className="conflict"><dt>Title</dt><dd>Mismatch</dd></div>
-              <div className="conflict"><dt>Authors</dt><dd>Mismatch</dd></div>
-              <div><dt>Year</dt><dd>Matches</dd></div>
+            {active && (
+              <div className="reading-notice" tabIndex={-1} ref={notice}>
+                <div role="status">
+                  <strong>Reading manuscript…</strong>
+                  <p>{inputName}</p>
+                </div>
+                <progress aria-label="Reading manuscript" value={readProgress > 0 ? readProgress : undefined} max={1} />
+                <button type="button" className="btn" onClick={cancel}>Cancel</button>
+              </div>
+            )}
+            {phase === 'error' && !inputError && (
+              <div className="input-error audit-error" tabIndex={-1} ref={notice} role="alert">
+                <strong>Couldn’t start the audit</strong>
+                <p>{error}</p>
+              </div>
+            )}
+            <footer className="intake-note">Your manuscript stays on this device. Citation details are sent to scholarly indexes.</footer>
+          </section>
+        </section>
+        <section className="evaluation" id="benchmarks" aria-labelledby="evaluation-heading">
+          <div className="page-width">
+            <div className="evaluation-heading">
+              <div>
+                <h2 id="evaluation-heading">Measured on real papers</h2>
+                <p>14 previously unseen PDFs in the latest frozen evaluation</p>
+              </div>
+              <a href={`${repo}/blob/main/docs/EVALUATION.md#sixth-independent-pdf-audit-december-4-2026-taiwan-time`} target="_blank" rel="noreferrer">Read the evaluation <span aria-hidden="true">↗</span></a>
+            </div>
+            <dl className="evaluation-metrics">
+              <div><dt>References recovered</dt><dd><strong>99.6%</strong><span>783 of 786 bibliography entries</span></dd></div>
+              <div><dt>References verified</dt><dd><strong>90.2%</strong><span>706 of 783 extracted references</span></dd></div>
+              <div><dt>False alarms</dt><dd><strong>3.3%</strong><span>26 of 783 extracted references</span></dd></div>
             </dl>
-            <p className="case-caption">Recorded case from a NeurIPS 2025 paper.</p>
-          </figure>
-        </section>
-        <section className="intake-area" id="manuscript" aria-labelledby="intake-heading">
-          <div className="intake-intro">
-            <h2 id="intake-heading">Audit a manuscript</h2>
-            <p>Review the bibliography first. Run claim checks when you’re ready to read the source evidence.</p>
-            <div className="samples">
-              <h3>Sample audits</h3>
-              {SAMPLES.slice(0, 2).map((s) => (
-                <button key={s.title} className="sample" onClick={() => s.run()}>
-                  <b>{s.title}</b>
-                  <small>{s.note}</small>
-                  <span className="go">Open</span>
-                </button>
-              ))}
-            </div>
-          </div>
-          <div className="intake">
-            <div className="mode" role="radiogroup" aria-label="Audit depth">
-              {(
-                [
-                  ['quick', 'Quick check', 'References only, fastest. Claim support stays one click away.'],
-                  ['full', 'Full audit', 'References and claim support. Downloads 136 MB of models once.'],
-                ] as const
-              ).map(([m, label, help]) => (
-                <button key={m} role="radio" aria-checked={mode === m} className={mode === m ? 'on' : ''} onClick={() => pickMode(m)}>
-                  <b>{label}</b>
-                  <small>{help}</small>
-                </button>
-              ))}
-            </div>
-            <div
-              className={`drop${over ? ' over' : ''}`}
-              role="button"
-              tabIndex={0}
-              onClick={() => file.current?.click()}
-              onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && file.current?.click()}
-              onDragOver={(e) => {
-                e.preventDefault();
-                setOver(true);
-              }}
-              onDragLeave={() => setOver(false)}
-              onDrop={(e) => {
-                e.preventDefault();
-                setOver(false);
-                onFiles(e.dataTransfer.files);
-              }}
-            >
-              <strong>Drop a paper to audit</strong>
-              <span>PDF, Word (.docx), BibTeX (.bib) or plain text. The file stays on your device.</span>
-              <input ref={file} id="file-input" type="file" accept=".pdf,.docx,.bib,.txt,.md,application/pdf" hidden onChange={(e) => onFiles(e.target.files)} />
-            </div>
-            <div className="intake-row">
-              <input id="arxiv-input" placeholder="arXiv ID or URL, e.g. 2510.21310" value={arxiv} onChange={(e) => setArxiv(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && arxiv.trim() && analyze({ kind: 'text', text: arxiv })} />
-              <button className="btn" disabled={!arxiv.trim()} onClick={() => analyze({ kind: 'text', text: arxiv })}>
-                Fetch &amp; audit
-              </button>
-            </div>
-            <textarea id="paste-input" placeholder="…or paste a reference list, a BibTeX file, or a whole paper with its References section." value={text} onChange={(e) => setText(e.target.value)} />
-            <div className="intake-row">
-              <div style={{ flex: 1 }} />
-              <button className="btn primary" disabled={!text.trim()} onClick={() => analyze({ kind: 'text', text })}>
-                Audit pasted text
-              </button>
-            </div>
-          </div>
-        </section>
-        <section className="how">
-          <div>
-            <div className="eyebrow">Read</div>
-            <h3>Layout-aware parsing</h3>
-            <p>Reads two-column PDFs and connects numbered and author–year citations to their bibliography entries.</p>
-          </div>
-          <div>
-            <div className="eyebrow">Resolve</div>
-            <h3>Scholarly indexes</h3>
-            <p>Crossref, OpenAlex, Semantic Scholar, DataCite, Europe PMC and INSPIRE-HEP, plus GitHub and Hugging Face for software and models.</p>
-          </div>
-          <div>
-            <div className="eyebrow">Cross-verify</div>
-            <h3>Field by field</h3>
-            <p>Title, every author, year, venue and identifier must point to the same record. That is what catches hijacked DOIs and swapped authors.</p>
-          </div>
-          <div>
-            <div className="eyebrow">Ground</div>
-            <h3>Claim support</h3>
-            <p>Inspect the passages the local AI read and jump to the cited PDF page when available.</p>
-          </div>
-        </section>
-        <section className="bench" id="benchmarks">
-          <div className="eyebrow">Measured on public benchmarks</div>
-          <div className="bench-grid">
-            {BENCH.map((b) => (
-              <div key={b.name} className="bench-row">
-                <div className="bench-name">
-                  <b>{b.name}</b>
-                  <small>{b.what}</small>
-                </div>
-                <div className="bench-bars" role="img" aria-label={`${b.metric}: ${b.bars.map((x) => `${x.label} ${x.v.toFixed(3)}`).join(', ')}`}>
-                  {b.bars.map((x) => (
-                    <div key={x.label} className="bench-bar">
-                      <span>{x.label}</span>
-                      <i style={{ width: `${x.v * 100}%` }} className={x.ours ? 'ours' : undefined} />
-                      <em className="num">{x.v.toFixed(2)}</em>
-                    </div>
-                  ))}
-                  <small className="bench-note">{b.note}</small>
-                </div>
-                <div className="bench-metric">{b.metric}</div>
-              </div>
-            ))}
           </div>
         </section>
       </main>
-      <footer className="footer">
-        <span>Document parsing and claim inference run locally. Reference details are sent to scholarly indexes.</span>
+      <footer className="footer page-width">
+        <Brand />
+        <a href={repo} target="_blank" rel="noreferrer">Source code <span aria-hidden="true">↗</span></a>
       </footer>
     </div>
   );

@@ -11,9 +11,9 @@ try {
     if (live && /api\.crossref\.org|api\.datacite\.org|api\.openalex\.org|api\.semanticscholar\.org|www\.ebi\.ac\.uk/.test(new URL(r.url()).hostname)) requests.push(r.url());
   });
   await page.goto(base, { waitUntil: 'networkidle2' });
-  await page.waitForSelector('.mode button');
+  await page.waitForSelector('.mode input[type="radio"]');
   await new Promise((r) => setTimeout(r, 2000));
-  await page.click('.mode button:nth-child(2)');
+  await page.click('.mode input[value="quick"]');
   await page.goto(`${base}#sample-attention`);
   await page.reload();
   await page.waitForFunction(() => (globalThis as any).__veracite?.().phase === 'done', { timeout: 180000 });
@@ -23,8 +23,8 @@ try {
   });
   assert.equal(sample.refs, 40);
   assert.ok(sample.replayed);
-  await page.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'New audit')!.click());
-  await page.waitForSelector('#paste-input');
+  await page.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.textContent?.includes('New audit'))!.click());
+  await page.click('#input-tab-paste');
   live = true;
   await page.$eval('#paste-input', (el, raw) => {
     Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value')!.set!.call(el, `References\n${raw}`);

@@ -47,13 +47,14 @@ async function assisted() {
     });
   });
   await page.goto(base);
-  await page.waitForSelector('#paste-input');
+  await page.waitForSelector('#input-tab-file');
   await page.evaluate(() => document.fonts.ready);
   if (shots) {
     mkdirSync(shots, { recursive: true });
     await page.screenshot({ path: join(shots, 'landing.png') });
   }
   const start = performance.now();
+  await page.click('#input-tab-paste');
   await page.focus('#paste-input');
   await page.keyboard.sendCharacter(bibliography);
   await clickText(page, 'Audit pasted text');
@@ -81,11 +82,6 @@ async function assisted() {
   assert.deepEqual(errors, []);
   const result = { ms: Math.round(performance.now() - start), actions: actions + 3, findings, corrections: 1, unintendedEdits: 0, entries: parseBibtex(exported).length };
   if (shots) {
-    await clickText(page, 'New audit');
-    await clickText(page, 'Investigate this citation');
-    await page.waitForSelector('.identifier-conflict-title');
-    assert.match(await page.$eval('.citation-comparison section:first-child', (el) => el.textContent!), /few-shot learning with EFL/i);
-    assert.match(await page.$eval('.citation-comparison section:last-child', (el) => el.textContent!), /Pre-train, Prompt, and Predict/i);
     await page.screenshot({ path: join(shots, 'review.png') });
   }
   await page.close();

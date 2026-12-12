@@ -1,5 +1,9 @@
 # SLAY HACKS 2026: research notes (gathered 2026-11-18)
 
+## December 12 schedule check
+
+The official [Devpost schedule](https://slayy-hacks.devpost.com/details/dates) shows December 25, 2026 at 17:00 EST for submissions (December 26 at 06:00 in Taiwan), judging December 26–30 EST, and results December 31 at 18:00 EST (January 1 at 07:00 in Taiwan). The event banner agrees with the schedule. The [rules body](https://slayy-hacks.devpost.com/rules) still names December 7 and refers entrants to the displayed submission deadline. Preserve this distinction. The two rubric versions also remain visible.
+
 ## December 2 schedule recheck
 
 The Devpost schedule lists December 25 at 17:00 EST, or December 26 at 06:00 in Taiwan. The rules text still names December 7 and directs entrants to the deadline on the submission page. The earlier date remains the internal readiness target while the official pages differ. [Schedule](https://slayy-hacks.devpost.com/details/dates), [Rules](https://slayy-hacks.devpost.com/rules)

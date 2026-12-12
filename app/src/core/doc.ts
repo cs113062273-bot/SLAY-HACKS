@@ -105,7 +105,11 @@ function attachLabels(lines: Line[]): Line[] {
 
 /** Drop running headers/footers and page numbers (text repeated on many pages at the same y). */
 function dropFurniture(lines: Line[], nPages: number): Line[] {
-  if (nPages < 3) return lines.filter((l) => !/^\s*\d{1,3}\s*$/.test(l.text));
+  const isPageNumber = (line: Line) => /^\s*\d{1,3}\s*$/.test(line.text) && !lines.some((prev) =>
+    prev.page === line.page && prev.y < line.y && line.y - prev.y <= line.size * 1.8
+    && line.x >= prev.x - line.size * 0.5 && line.x <= prev.x + line.size * 2
+    && /\b(?:18|19|20)\d\d[a-z]?,\s+[^,]+,\s*\d{1,4},\s*$/.test(prev.text));
+  if (nPages < 3) return lines.filter((l) => !isPageNumber(l));
   const key = (l: Line) => fold(l.text).replace(/\d+/g, '#');
   const counts = new Map<string, number>();
   const topByPage = new Map<number, number>();
@@ -115,7 +119,7 @@ function dropFurniture(lines: Line[], nPages: number): Line[] {
     topByPage.set(l.page, Math.min(l.y, topByPage.get(l.page) ?? Infinity));
   }
   return lines.filter((l) => {
-    if (/^\s*\d{1,3}\s*$/.test(l.text)) return false;
+    if (isPageNumber(l)) return false;
     const k = key(l);
     if (!/[a-z]{3}/.test(k)) return true; // never drop on repetition alone unless it has words ("2006." ≠ page number)
     const c = counts.get(k) ?? 0;
@@ -442,29 +446,28 @@ function authorYearKeys(refs: ParsedRef[]): AYKey[] {
   const keys: AYKey[] = [];
   refs.forEach((r, idx) => {
     const fam = r.authors[0]?.family;
-    const y = r.raw.match(/\b(1[89]\d\d|20[0-3]\d)([a-z])?\b/);
     if (!fam || !r.year) return;
     const suffix = r.raw.match(new RegExp(`\\b${r.year}([a-z])\\b`))?.[1] ?? '';
     keys.push({ fam: foldName(fam), year: `${r.year}${suffix}`, idx });
-    void y;
   });
   return keys;
 }
 
 export function findCitations(sentences: string[], refs: ParsedRef[]): { citances: Citance[]; style: Doc['style'] } {
   const citances: Citance[] = [];
-  const labelToIdx = new Map<string, number>();
+  const labelToIdx = new Map<string, number | undefined>();
   refs.forEach((r, i) => {
-    if (r.label) labelToIdx.set(r.label, i);
+    if (r.label) labelToIdx.set(r.label, labelToIdx.has(r.label) ? undefined : i);
   });
   const numericLabels = refs.filter((r) => r.label && /^\d+$/.test(r.label)).length > refs.length * 0.5;
   const ay = authorYearKeys(refs);
   const lookupAY = (surname: string, year: string): number | undefined => {
     const f = foldName(surname);
-    const exact = ay.find((k) => k.year === year && k.fam === f);
-    if (exact) return exact.idx;
-    const loose = ay.find((k) => k.year.slice(0, 4) === year.slice(0, 4) && (k.fam === f || (f.length > 4 && (k.fam.startsWith(f) || f.startsWith(k.fam)))));
-    return loose?.idx;
+    const exact = ay.filter((k) => k.year === year && k.fam === f);
+    if (exact.length) return exact.length === 1 ? exact[0].idx : undefined;
+    const compatible = ay.filter((k) => (year.length > 4 ? k.year === year : k.year.slice(0, 4) === year)
+      && (k.fam === f || (f.length > 4 && (k.fam.startsWith(f) || f.startsWith(k.fam)))));
+    return compatible.length === 1 ? compatible[0].idx : undefined;
   };
   let id = 0;
   let nNum = 0;

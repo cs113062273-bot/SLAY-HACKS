@@ -21,16 +21,16 @@ const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const clickRow = (i: number) => page.evaluate((k) => (document.querySelectorAll('.list .row')[k] as HTMLElement).click(), i);
 const open = async (hash: string, mode: 'full' | 'quick') => {
   await page.goto(base);
-  await page.waitForSelector('.mode button');
-  await page.click(`.mode button:nth-child(${mode === 'full' ? 1 : 2})`);
+  await page.waitForSelector('.mode input[type="radio"]');
+  await page.click(`.mode input[value="${mode}"]`);
   await page.goto(`${base}#${hash}`);
   await page.reload();
 };
 
 // 1. landing
 await page.goto(base);
-await page.waitForSelector('.mode button');
-await page.click('.mode button:nth-child(1)');
+await page.waitForSelector('.mode input[type="radio"]');
+await page.click('.mode input[value="full"]');
 await pause(800);
 await page.screenshot({ path: `${out}/1-landing.png` });
 
@@ -90,7 +90,7 @@ if (rev >= 0) {
 }
 
 // 8. dark mode
-await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'dark' }]);
+await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
 await clickRow(sup);
 await pause(600);
 await page.screenshot({ path: `${out}/8-dark.png` });

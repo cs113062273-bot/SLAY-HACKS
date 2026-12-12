@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import './styles.css';
 import App from './App';
 
-import { runFromHash } from './ui/Landing';
+import { runFromHash } from './engine/links';
 
 if (location.hash.startsWith('#ml-selftest')) {
   // diagnostics: load both models and run one embedding and one verification
