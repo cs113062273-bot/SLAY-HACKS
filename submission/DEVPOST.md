@@ -1,6 +1,6 @@
 # BibWarden: Devpost submission text
 
-Paste each section into the matching Devpost field.
+Paste the project name and tagline into their fields, and everything from "The problem" down into "About the project". The sections follow the order Problem → Product → Innovation → Evidence.
 
 ---
 
@@ -18,49 +18,63 @@ A free citation-integrity audit that runs in your browser. It catches fabricated
 
 ---
 
-## Inspiration
+## The problem
 
-In early 2026, about 1 in 277 PubMed Central papers cited at least one reference that does not exist, ten times the 2023 rate (Topaz et al., *The Lancet*). One hundred fabricated citations passed peer review into 53 papers accepted at NeurIPS 2025, each read by three to five expert reviewers. None of these were obvious fakes. Every one combined several deceptions: real authors on an invented title, or a valid arXiv ID that leads to a different paper.
+In early 2026, about 1 in 277 PubMed Central papers cited at least one reference that does not exist, ten times the 2023 rate (Topaz et al., *The Lancet*). One hundred fabricated citations passed peer review into 53 papers accepted at NeurIPS 2025, each read by three to five expert reviewers. None were obvious fakes. Each combined several deceptions, such as real authors on an invented title or a valid arXiv ID that leads to a different paper.
 
-We looked at the tools researchers and teachers actually have. On a public benchmark of 104 hand-verified references, the five best-known checkers wrongly flag between 20 and 53 of the 71 genuine ones (Badalova & Mayr, 2026). A tool that cries wolf that often gets ignored. And none of them asks the second question a reviewer cares about: **does the cited paper actually say what the sentence claims?** About 39% of citations in an annotated biomedical corpus get that wrong (Sarol et al., 2024).
+The tools people have do not fix this. On a public benchmark of 104 hand-verified references, the five best-known checkers wrongly flag between 20 and 53 of the 71 genuine ones (Badalova & Mayr, 2026). A tool that cries wolf that often gets ignored. None of them asks the second question a reviewer cares about: **does the cited paper actually say what the sentence claims?** About 39% of citations in an annotated biomedical corpus get that wrong (Sarol et al., 2024).
 
-We wanted a tool a supervisor, reviewer or student could open in a browser tab before submitting, without uploading a manuscript anywhere and without paying for it.
+We wanted a tool that a supervisor, reviewer or student could open in a browser tab before submitting, without uploading the manuscript anywhere and without paying for it.
 
-## What it does
+## The product
 
 Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden:
 
-1. **Reads the document.** It parses two-column PDFs, finds the reference list and links every in-text citation, numeric or author–year, to its entry.
+1. **Reads the document.** It parses two-column PDFs, finds the reference list and links every in-text citation (numeric, author–year or superscript) to its entry.
 2. **Checks every reference against the scholarly record**: Crossref, OpenAlex, Semantic Scholar, DataCite and Europe PMC (INSPIRE-HEP for physics), plus GitHub and Hugging Face for software and models.
-3. **Cross-verifies field by field.** The title, every author, year, venue and identifier must all point to *the same* record. This is what catches a hijacked DOI, swapped co-authors, a preprint cited as a journal paper, a near-miss title or a retracted work.
-4. **Grades every flag by its evidence.** *Confirmed error* means independent fields (title plus volume and page, DOI or year) tie the record to the citation and the wrong value is printed in it. *Possible issue* means a record differs but could reflect PDF reading or an index variant. *Not located* means no index holds the work. Nothing is hidden; the queue starts with confirmed errors.
-5. **Separates "unverifiable" from "fabricated".** Websites, standards, software and old books that no index covers are labelled as such and never counted as fabrications.
-6. **Checks claim support.** The browser retrieves passages from the resolved work and sends whole passages to the local verifier. The report shows the manuscript page, the passages the model read and direct links to the cited PDF pages when available. If only an abstract is open, attach your own PDF of the cited paper and the claim is rechecked on it locally. Compound sentences are split into their assertions. Each part is retrieved and verified on its own, and an unsupported part removes the Supported label. In a pre-registered replication on HealthVer this cut false Supported labels from 72 to 64 of 300 at no significant cost; real citing sentences rarely split.
-7. **Supports a complete review.** Compare the manuscript and published record, approve individual bibliography changes and move through flagged references. Export every entry, including retraction notes where applicable, plus the full audit record.
+3. **Grades every flag by its evidence**:
+   - **Confirmed error:** independent fields tie the record to the citation, and the wrong value is printed in it.
+   - **Possible issue:** a record differs, but the difference could come from PDF reading or an index variant.
+   - **Not located:** no index holds the work.
 
-There are two scopes: **References** and **References + claims**. Results stream in as they arrive, and a references-only audit can check claims later.
+   The review queue starts with confirmed errors.
+4. **Separates "unverifiable" from "fabricated".** Websites, standards, software and old books that no index covers are labelled as unverifiable. A reference whose indexes did not answer stays *unchecked* and can be retried. Neither is counted as a fabrication.
+5. **Checks claim support.** For each citing sentence, it finds the part of the sentence that each citation marker covers and splits compound assertions. It retrieves passages from the cited work and runs a local verifier on each part. The report shows the manuscript page, the passages the model read and links to the cited PDF pages. If only an abstract is open, you can attach your own PDF of the cited paper. BibWarden checks from its first pages that it is the cited work before using it.
+6. **Supports a complete review.** You can compare the manuscript with the published record, approve individual bibliography fixes and export the corrected bibliography plus a full audit record (JSON or Markdown).
+
+## What's new
+
+- **It cross-verifies field by field.** Other checkers ask "does a paper with this title exist?" BibWarden aligns every candidate record back onto the raw reference string. The title, each author, year, venue and identifier must all point to *the same* work. This is what catches a hijacked DOI, swapped co-authors, a preprint cited as a journal paper, a near-miss title or a retracted work. It also recognizes when a difference is legitimate, such as an arXiv version's title or an online-first year.
+- **Every flag carries its evidence grade.** A flag is never just "not found". The confirmed tier is reserved for cases where independent fields agree, so the strongest accusations are the best supported ones.
+- **It checks claims scoped to their citation, on your laptop.** A sentence like "X does A [1], while Y does B [2]" is checked as two claims: A against [1] and B against [2]. A 102 MB fine-tuned DeBERTa verifier runs in WebAssembly in the tab. The manuscript text never leaves the device; only bibliographic metadata is sent to public indexes.
+- **It works for anyone, at no cost.** It is a static site with no server, account or API key, and it stays inside every free API tier.
 
 ## How we built it
 
-- **Fully client-side.** A static React 19 + TypeScript site (Vite). There is no server, database or account. Browser and Node evaluations share the same TypeScript core; frozen commits and separate current regressions make the results reproducible.
-- **PDF understanding.** pdf.js text runs are rebuilt into lines with column-gutter detection, rotated-text filtering and running-header removal. A reference parser handles numbered, author–year, Vancouver, Springer and economics styles, hyphenated initials and DOIs broken across lines.
-- **Resolution and verification.** Tiered lookups start with identifiers and Crossref, then move to rate-limited indexes only when needed. Each candidate record is aligned back onto the raw reference string, field by field, and the record that agrees with the most cited fields wins. Per-host concurrency, backoff, `Retry-After`, a circuit breaker and IndexedDB caching keep it inside every free tier.
-- **Claim support model.** We started from DeBERTa-v3-base (NLI) and fine-tuned it on Citation-Integrity and SciFact, with the number of evidence passages randomised so that short abstracts don't break it. We then pruned the vocabulary (128k → 45k pieces) and applied 4-bit weight-only quantization: 102 MB, with dev accuracy unchanged. It runs in ONNX Runtime WebAssembly, multi-threaded through a small cross-origin-isolation service worker. No GPU is needed.
-- **Evidence retrieval.** BM25 plus e5-small-v2 embeddings, combined with reciprocal rank fusion, over the abstract or the open-access full text. On Citation-Integrity dev it reaches R@5 .36, against .31 for the paper's BM25 + MonoT5.
-- **Calibrated output.** The model's "not accurate" class alone is close to chance, so the interface never shows it as a verdict. Thresholds were set using Citation-Integrity dev and SemanticCite: *Supported* at P(accurate) ≥ .5 (calibration precision .93 on SemanticCite across 8 fields) and *Needs review* at P(not accurate or unrelated) ≥ .98. SemanticCite also informed model selection, so this is not an independent new-paper estimate. Every other claim is labelled *Inconclusive*, and the evidence is still shown.
+- **Client-side only.** The app is a static React 19 + TypeScript site built with Vite. Browser and Node evaluations share the same TypeScript core.
+- **PDF understanding.** pdf.js text runs are rebuilt into lines, with column-gutter detection, rotated-text filtering and running-header removal. Superscript citation numbers are recognized from type size and baseline. A reference parser handles numbered, author–year, Vancouver, Springer, AIP and economics styles, as well as DOIs broken across lines.
+- **Resolution.** Lookups are tiered: identifiers and Crossref come first, and rate-limited indexes are used only when needed. Per-host concurrency, backoff, `Retry-After`, a circuit breaker and IndexedDB caching keep the app within every free tier.
+- **Claim model.** We fine-tuned DeBERTa-v3-base (NLI) on Citation-Integrity and SciFact. During training, the number of evidence passages was randomized so that short abstracts do not break the model. We pruned the vocabulary (128k → 45k pieces) and quantized the weights to 4 bits, which kept dev accuracy unchanged. The model runs on ONNX Runtime WebAssembly, multi-threaded through a small cross-origin-isolation service worker.
+- **Retrieval.** BM25 and e5-small-v2 embeddings are combined with reciprocal rank fusion. On Citation-Integrity dev this reaches R@5 .36, against .31 for the paper's BM25 + MonoT5. In a pre-registered comparison, sentence windows, neighbor expansion and simply reading more passages all did worse, so the simpler method stays.
 
-## Results (all reproducible from the repository)
+## Responsible AI
+
+- **The model never accuses anyone.** Its "not accurate" class alone is close to chance, so the interface never shows it as a verdict. *Supported* requires P(accurate) ≥ .5, and *Needs review* requires P(not accurate or unrelated) ≥ .98. Every other claim is labelled *Inconclusive*, and the evidence is shown either way.
+- **People decide.** BibWarden shows the evidence and the user approves every bibliography change. Nothing is rewritten automatically.
+- **Privacy is by design, and it has been audited.** A production audit found zero non-GET requests, and no request contained any of five sampled seven-word body passages. The audit's scope is documented in `VALIDATION.md`.
+- **The evaluation is honest.** Rules were committed before each experiment. Frozen audits are never edited, later fixes are labelled as development results, and a model that failed its preset selection rule was withdrawn even though it looked better on dev.
+
+## Evidence (all reproducible from the repository)
 
 | Benchmark | BibWarden | Best comparison |
 |---|---|---|
 | 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | Hallucinator F1 .644 (28 of 71 flagged) |
 | HALLMARK v1.2 test, 825 citations, historical held-out run | **F1 .959**, no LLM | Claude Sonnet 4.6 alone .916; paid agent cascade .986 |
-| Claim review workflow, local browser test | 5 of 5 passages linked to their starting PDF pages, with the same evidence in the JSON export | *Attention Is All You Need*, citation [34], in the recorded index snapshot |
-| Claim effect direction, 2,020 held-out assertions | Supported precision 76.8%, with 331 of 335 baseline Supported entailments retained when replaying the shipped main-clause rule on saved scores | 69.5% from the same model and same expert-selected passages before the probe. Claims were constructed from human-annotated study prompts. |
-| Manuscript review with 50 references | Both scripted routes made the same publisher-confirmed correction and preserved all 50 entries. BibWarden took 8 actions, the record-by-record route took 52 | Original ResNet manuscript with recorded lookups and a checked software citation |
 | Seventh frozen PDF audit, 14 previously unseen papers | 717/727 bibliography entries recovered, 626/717 verified, 5 real errors and 39 false alarms (5.4% of extracted references); 0/42 sampled misses | Prospective run at a frozen commit, every flag reviewed by hand |
+| Claim effect direction, 2,020 held-out assertions | Supported precision 76.8%; 331 of 335 Supported entailments kept | 69.5% from the same model and passages before the direction probe |
+| Manuscript review with 50 references | Same publisher-confirmed correction, all 50 entries preserved, 8 actions | 52 actions checking record by record |
 
-Seven frozen audits, each on 14 newly selected PDFs, track how the full pipeline behaves on papers nobody has looked at:
+Seven frozen audits, each on 14 newly selected PDFs, track how the full pipeline behaves on papers nobody had looked at:
 
 | Audit | Entries recovered | Verified | False alarms ÷ extracted |
 |---|---:|---:|---:|
@@ -72,42 +86,32 @@ Seven frozen audits, each on 14 newly selected PDFs, track how the full pipeline
 | 6 (Dec 4) | 783/786 | 90.2% | 3.3% |
 | 7 (Dec 12) | 717/727 | 87.3% | 5.4% |
 
-The registered false-alarm target is 2%, and no round has met it yet.
+The registered false-alarm target is 2%. No round has met it yet.
 
 ## Challenges we ran into
 
-- **PDF layout changes what gets checked.** We ran seven frozen audits and reviewed every flag. Each one exposed layouts that clean reference strings never exercise: titleless single-line entries, independently numbered main and supplementary lists, paired reference columns, DOIs wrapped across lines and spaced arXiv identifiers. The last two audits recovered 99.6% and 98.6% of main-bibliography entries. Most remaining false alarms come from reading the reference correctly, not from searching for it.
-- **Free APIs fail in interesting ways.** Crossref's throttle responses carry no CORS headers, so they look like network errors. OpenAlex's anonymous allowance is a daily dollar budget. A service-worker reload on first visit interrupted IndexedDB and made every lookup hang. Each one is now handled, and a reference whose indexes did not answer is shown as *unchecked*, never as fabricated.
-- **Shrinking a 700 MB model to run in a browser tab.** Dynamic int8 quantization destroyed DeBERTa (macro-F1 .49 → .11), because it quantizes activations inside the disentangled attention. 4-bit weight-only quantization kept accuracy intact.
-- **Being honest with ourselves.** A retrained verifier looked clearly better on our dev set (+.10 macro-F1, statistically significant), but failed our preset cross-field selection rule. We briefly shipped it and also scored the test split, where it was worse. We restored the model required by the original selection rule and disclose the extra test exposure in the README. No further model selection uses that test.
-
-## Accomplishments that we're proud of
-
-- Two false alarms among 71 genuine entries on the public benchmark used during development. Five published checkers flagged between 20 and 53 of those entries.
-- Seven frozen PDF audits of 94 papers, with a human judgement and primary-record link for every flag.
-- The strongest system without a paid LLM on the held-out HALLMARK test, ahead of every LLM evaluated on its own.
-- Claim checking with evidence, running privately on the reader's own laptop.
-- A production privacy audit of a three-reference DOCX with two claim tasks: zero non-GET requests and no matches for five contiguous seven-word body windows in observed requests. Bibliographic metadata reaches public indexes; the audit's scope is documented in `VALIDATION.md`.
+- **PDF layout changes what gets checked.** Each frozen audit exposed layouts that clean reference strings never exercise: titleless single-line entries, separately numbered supplementary lists, paired reference columns, DOIs wrapped across lines and superscript citations. Most remaining false alarms come from reading the reference out of the PDF, not from searching for it.
+- **Free APIs fail in unexpected ways.** Crossref's throttle responses carry no CORS headers, so they look like network errors. OpenAlex's anonymous allowance is a daily dollar budget. A service-worker reload on first visit interrupted IndexedDB. Each is now handled, and an unanswered lookup is reported as *unchecked*, never as fabricated.
+- **Fitting a 700 MB model into a browser tab.** Dynamic int8 quantization destroyed DeBERTa (macro-F1 .49 → .11), because it quantizes activations inside the disentangled attention. 4-bit weight-only quantization kept accuracy intact.
+- **Being honest with ourselves.** A retrained verifier looked clearly better on our dev set (+.10 macro-F1, statistically significant) but failed our preset cross-field selection rule. We briefly shipped it and also scored the test split, where it was worse. We restored the model the original rule required and disclose the extra test exposure in the README.
 
 ## What we learned
 
-Precision matters more than recall for a tool like this: one wrong accusation costs more trust than one missed typo. The hardest part of citation checking is not search but deciding *when two records are the same work*, and before that, reading the reference correctly out of a PDF. A small dev set stops predicting held-out results sooner than you expect, and only a frozen blind test on papers nobody has looked at tells you how the tool behaves for a stranger.
+Precision matters more than recall for a tool like this: one wrong accusation costs more trust than one missed typo. The hard part of citation checking is not search but deciding *when two records are the same work*, and before that, reading the reference correctly out of a PDF. For claim checking, giving the verifier more text did not help: it saw the right sentence more often but judged worse. A small dev set stops predicting held-out results sooner than you expect. Only a frozen test on papers nobody has looked at shows how the tool behaves for a stranger.
 
 ## What's next
 
-- Per-sentence claim checks against full text for more publishers through Europe PMC and Unpaywall.
+- Claim checks against full text for more publishers, through Europe PMC and Unpaywall.
 - A reviewer mode that audits a batch of submissions and exports one table.
-- Independent field-accuracy evaluation of the newly added REVTeX and AMS parser support.
 - A browser extension for Overleaf and Google Docs.
 
 ## Limitations (disclosed)
 
 - Claim support is weakest on subtle misrepresentation ("not substantiated"), a class where GPT-4 also fails. That is why the interface never states that verdict.
-- The seventh frozen audit recorded 5.4% false alarms (39 of 717 extracted references), above the 2% target. Most were reading errors in PDF layout, author boundaries and publication-version dates. Fixes made after an audit are measured only on development data until a new frozen audit runs.
+- The seventh frozen audit recorded 5.4% false alarms (39 of 717 extracted references), above the 2% target. Most were reading errors: PDF layout, author boundaries and publication-version dates. Fixes made after an audit are measured only on development data until a new frozen audit runs.
 - Separately numbered supplementary bibliographies are not included in the main-bibliography audit.
-- Superscript citation numbers (AIP, ACS, Nature styles) are read from the PDF's type size and position, but only when the paper uses no other citation style and the numbers form a citation sequence. On development PDFs this gave 5 superscript-citing papers claim checks (25–50 citing sentences each, up from none) and changed no other paper; it has not yet been tested on independent papers.
-- Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable*, and is reported that way.
-- Audits use live public indexes. Free-tier rate limits slow long bibliographies, and a reference whose indexes did not answer is reported as unchecked.
+- Superscript citations are read only when the paper uses no other citation style and the numbers form a citation sequence. On development PDFs this added claim checks for 5 papers without changing others. It has not yet been tested on independent papers.
+- Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable* and is reported that way. Free-tier rate limits slow long bibliographies.
 - Training uses SciFact as auxiliary data. SciFact lists CC BY 4.0 for its annotations and ODC-By 1.0 for corpus abstracts. [Upstream license](https://github.com/allenai/scifact/blob/master/LICENSE.md)
 
 ## Built with
