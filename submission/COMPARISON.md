@@ -59,7 +59,7 @@ With corrected labels and the same top-five retrieved passages, Veracite reached
 These three systems put an LLM in the verification loop:
 
 - **CiteCheck** (arXiv:2605.27700): candidates from scholarly sources, then a structured LLM verifier; labels Exact / Minor / Major. Reports 88.7 macro-F1 on its own 982-citation physics benchmark with controlled corruptions. No public tool is linked from the paper page.
-- **CiteAudit** includes claim extraction, evidence retrieval, passage matching and calibrated judgment in a multi-agent verification pipeline. [Paper](https://arxiv.org/abs/2602.23452)
+- **CiteAudit v3** benchmarks fabricated references and uses a multi-agent workflow for metadata extraction, memory lookup, web retrieval and judgment. It supplies a comparison for reference verification. [Paper](https://arxiv.org/abs/2602.23452v3)
 - **Hallucination Detector on AtomGPT.org** (arXiv:2607.09774): LLM field extraction plus Semantic Scholar retrieval, scoring title, authors and venue; a web tool. Its abstract reports that it flags "the great majority" of the NeurIPS 2025 hallucinated citations, without numbers.
 
 **Manusights** documents per-citation support labels, some based on open-access full text. **CiteSight** documents claim review with local source files, including a CLI and checks that in-text markers map to bibliography entries. Veracite combines field-by-field identity verification, local browser inference and direct PDF page links for the passages read. The three products have not been scored on a shared dataset. [Manusights sample report](https://manusights.com/downloads/manusights-sample-ai-report.pdf), [CiteSight repository](https://github.com/michael-borck/cite-sight)

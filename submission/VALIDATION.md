@@ -14,6 +14,8 @@ The production build of `054ec1d` passed locally. Fresh headless Chrome used pub
 
 The parser development corpus retained 1,833 of 1,839 capped entries across 37 unique PDFs. Accuracy and coverage on independent papers are reported with their own protocols. [Evaluation](../docs/EVALUATION.md)
 
+GitHub Pages deployed `5d5a96d`, whose application source is the frozen `054ec1d` candidate. A fresh headless Chrome run on the public URL passed the same five inputs, all three exports and the automatic browser model check. The DOCX's one claim received Supported against five passages from the cited public full text. Nine body-text windows were checked, with zero observed leaks, non-GET requests, browser page errors or failed same-origin assets. [Pages workflow](https://github.com/cs113062273-bot/SLAY-HACKS/actions/runs/48917048501) · [Production observations](../data/production-dec12.json)
+
 ## Desktop acceptance of the latest claim evidence workspace
 
 On December 2, 2026, fresh Chrome sessions at 1440 × 1000 opened the deployed `c5a6c87` application. The homepage opened the recorded identifier mismatch in the review workspace, which showed the manuscript reference and the resolved publication side by side. The cited arXiv link opened its public record. [Homepage](shots/desktop-homepage.png), [Review workspace](shots/desktop-review-workspace.png), [Open arXiv record](https://arxiv.org/abs/2107.13586)

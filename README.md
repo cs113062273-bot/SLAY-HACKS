@@ -187,4 +187,4 @@ The browser and Node evaluations share the same TypeScript core. Historical froz
 
 ## Data and licenses
 
-Datasets include the Badalova & Mayr reference set, HALLMARK, Citation-Integrity and SciFact. The SciFact upstream license lists CC BY 4.0 for claims and evidence annotations and ODC-By 1.0 for corpus abstracts. Metadata comes from Crossref, DataCite, OpenAlex, Semantic Scholar, Europe PMC and INSPIRE-HEP. [SciFact license](https://github.com/allenai/scifact/blob/master/LICENSE.md)
+Datasets include the Badalova & Mayr reference set, HALLMARK, Citation-Integrity and SciFact. The SciFact upstream license lists CC BY 4.0 for claims and evidence annotations and ODC-By 1.0 for corpus abstracts. Metadata comes from Crossref, DataCite, OpenAlex, Semantic Scholar, Europe PMC and INSPIRE-HEP. [SciFact license](https://github.com/allenai/scifact/blob/master/LICENSE.md) · [Bundled model, runtime and font notices](app/public/THIRD-PARTY-NOTICES.txt)

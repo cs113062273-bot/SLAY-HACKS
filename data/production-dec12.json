@@ -1,0 +1,93 @@
+{
+  "url": "https://cs113062273-bot.github.io/SLAY-HACKS/",
+  "pagesCommit": "5d5a96d283a3c6ff2b1dd6c6c642cd6610a628a5",
+  "applicationFreeze": "054ec1df163cb01a425aa8f7a4ba6d9da17874df",
+  "bundle": "assets/index-BORs-OZC.js",
+  "method": "Fresh headless Chrome, five live inputs, public reference records; no sample response requests.",
+  "result": {
+    "bibtex": {
+      "phase": "done",
+      "references": 1,
+      "citations": 0,
+      "verdicts": {
+        "verified": 1
+      },
+      "mode": "quick",
+      "claimPhase": "idle",
+      "claims": []
+    },
+    "exports": [
+      "Markdown",
+      "BibTeX",
+      "JSON"
+    ],
+    "paste": {
+      "phase": "done",
+      "references": 2,
+      "citations": 0,
+      "verdicts": {
+        "id_mismatch": 1,
+        "verified": 1
+      },
+      "mode": "quick",
+      "claimPhase": "idle",
+      "claims": []
+    },
+    "arxiv": {
+      "phase": "done",
+      "references": 23,
+      "citations": 17,
+      "verdicts": {
+        "verified": 19,
+        "verified_minor": 4
+      },
+      "mode": "quick",
+      "claimPhase": "idle",
+      "claims": []
+    },
+    "pdf": {
+      "phase": "done",
+      "references": 23,
+      "citations": 17,
+      "verdicts": {
+        "verified": 19,
+        "verified_minor": 4
+      },
+      "mode": "quick",
+      "claimPhase": "idle",
+      "claims": []
+    },
+    "docx": {
+      "phase": "done",
+      "references": 1,
+      "citations": 1,
+      "verdicts": {
+        "verified": 1
+      },
+      "mode": "full",
+      "claimPhase": "loading-model",
+      "claims": [
+        {
+          "status": "queued",
+          "passages": 0
+        }
+      ]
+    },
+    "claims": [
+      {
+        "status": "done",
+        "label": "supported",
+        "passages": 5,
+        "source": "https://openalex.org/W2194775991",
+        "kind": "abstract"
+      }
+    ],
+    "privacy": {
+      "bodyWindowsChecked": 9,
+      "nonGet": 0,
+      "noAppErrors": true
+    }
+  },
+  "errors": [],
+  "failedAssets": []
+}
