@@ -225,6 +225,19 @@ a:hover {
   color: var(--muted);
   background: var(--muted-wash);
 }
+/* alert tiers: how strongly a flag is supported */
+.a-confirmed {
+  color: var(--bad);
+  background: var(--bad-wash);
+}
+.a-possible {
+  color: var(--warn);
+  background: var(--warn-wash);
+}
+.a-not_located {
+  color: var(--muted);
+  background: var(--muted-wash);
+}
 .s-supported {
   color: var(--ok);
   background: var(--ok-wash);
@@ -279,7 +292,7 @@ a:hover {
 .landing-bar nav a,
 .footer a { color: var(--ink-2); font-weight: 500; }
 .landing-bar .btn { border-color: var(--rule); }
-.skip-link { position: fixed; inset: 12px auto auto 16px; z-index: 100; padding: 8px 14px; background: var(--sheet); transform: translateY(-150%); }
+.skip-link { position: fixed; inset: 12px auto auto 16px; z-index: 100; padding: 8px 14px; background: var(--sheet); transform: translateY(calc(-100% - 24px)); }
 .skip-link:focus { transform: none; }
 
 .hero {
@@ -308,6 +321,24 @@ a:hover {
 .audit-scope > div { display: flex; align-items: center; gap: 14px; }
 .audit-scope strong { font-size: 15px; }
 .audit-scope p { margin: 1px 0 0; color: var(--ink-2); font-size: 14px; }
+.finding-preview {
+  max-width: 470px;
+  margin: 34px 0 0;
+  padding: 16px 18px 14px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--bad);
+  border-radius: 10px;
+  background: var(--sheet);
+}
+.finding-preview figcaption { display: flex; align-items: center; gap: 10px; font-size: var(--t-xs); color: var(--ink-3); }
+.finding-preview .cite { margin: 10px 0 12px; font-size: 15px; line-height: 1.45; color: var(--ink); }
+.finding-preview mark { background: var(--bad-wash); color: var(--bad); font-weight: 600; padding: 0 2px; border-radius: 3px; }
+.finding-preview dl { display: grid; gap: 6px; margin: 0 0 12px; font-size: 13.5px; }
+.finding-preview dl > div { display: grid; grid-template-columns: 150px 1fr; gap: 10px; }
+.finding-preview dt { color: var(--ink-3); }
+.finding-preview dd { margin: 0; color: var(--ink-2); }
+.finding-preview dd mark { background: var(--ok-wash); color: var(--ok); }
+.finding-preview .linkbtn { font-size: 14px; font-weight: 600; }
 .scope-icon { position: relative; flex: 0 0 38px; height: 38px; border-radius: 9px; background: var(--accent-wash); color: var(--accent); }
 .scope-icon::before, .scope-icon::after { content: ''; position: absolute; }
 .scope-record::before { inset: 10px 12px; border: 1.5px solid currentColor; border-radius: 2px; }
@@ -419,7 +450,7 @@ a:hover {
 .evaluation h2 { font: 600 24px / 1.15 var(--f-cite); }
 .evaluation p { margin: 3px 0 0; color: var(--ink-2); font-size: var(--t-sm); }
 .evaluation a { font-weight: 500; }
-.evaluation-metrics { display: grid; grid-template-columns: repeat(3, 1fr); margin: 20px 0 0; }
+.evaluation-metrics { display: grid; grid-template-columns: repeat(4, 1fr); margin: 20px 0 0; }
 .evaluation-metrics > div { padding: 0 22px; border-left: 1px solid var(--rule); }
 .evaluation-metrics > div:first-child { padding-left: 0; border: 0; }
 .evaluation-metrics dt { font-weight: 500; }
@@ -502,6 +533,26 @@ a:hover {
 .ledger-line { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
 .ledger-state { color: var(--ink-2); font-size: var(--t-xs); white-space: nowrap; }
 .ledger .attention .linkbtn { font-weight: 600; }
+.alert-tiers { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 2px; font-size: var(--t-sm); }
+.alert-tiers .linkbtn { font-weight: 500; }
+.alert-tiers .linkbtn b { font-weight: 700; margin-right: 2px; }
+.alert-tiers .tier-confirmed { color: var(--bad); }
+.alert-tiers .tier-possible { color: var(--warn); }
+.alert-tiers .tier-not_located { color: var(--ink-2); }
+.alert-tiers .linkbtn[aria-pressed='true'] { text-decoration: underline; text-underline-offset: 3px; }
+.alert-basis { margin: 10px 0 14px; padding: 8px 12px; border-left: 3px solid var(--rule-2); font-size: var(--t-sm); color: var(--ink-2); }
+.alert-basis.tier-confirmed { border-left-color: var(--bad); color: var(--ink); }
+.alert-basis.tier-possible { border-left-color: var(--warn); }
+.own-source { display: flex; align-items: center; gap: 12px; margin: 4px 0 10px; padding: 10px 12px; background: var(--wash); border-radius: 8px; font-size: var(--t-sm); color: var(--ink-2); }
+.own-source p { margin: 0; flex: 1; }
+.own-source .btn { flex: none; }
+.claim-parts ul { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 6px; }
+.claim-parts li { display: flex; gap: 12px; align-items: baseline; padding: 8px 12px; border-radius: 8px; background: var(--wash); border-left: 3px solid var(--rule-2); }
+.claim-parts li.part-supported { border-left-color: var(--ok); }
+.claim-parts li.part-open { border-left-color: var(--warn); }
+.claim-parts .cite { flex: 1; }
+.claim-parts .part-score { font-weight: 600; color: var(--ink-2); }
+.parts-note { margin: 4px 0 0; font-size: var(--t-sm); color: var(--ink-2); }
 .ledger .retry { display: inline-block; margin-top: 3px; font-size: var(--t-sm); }
 .bar {
   display: flex;
@@ -622,6 +673,7 @@ a:hover {
 .queue-view select { flex: 0 0 auto; max-width: 50%; background: var(--sheet); }
 .active-filter { display: flex; justify-content: space-between; gap: 8px; padding: 7px 12px; background: var(--accent-wash); color: var(--accent); font-size: var(--t-sm); }
 .queue-empty { padding: 14px 16px; margin: 0; font-size: var(--t-sm); color: var(--ink-2); }
+.claim-start p { margin: 0 0 10px; }
 .detail-placeholder { align-content: center; min-height: 70%; text-align: center; }
 .detail-placeholder h2, .detail-title { font: 600 29px / 1.15 var(--f-cite); letter-spacing: -.035em; }
 .detail-placeholder p { color: var(--ink-2); margin: 7px auto 0; max-width: 42ch; }

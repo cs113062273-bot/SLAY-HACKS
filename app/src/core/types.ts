@@ -60,6 +60,8 @@ export interface WorkRecord {
   pages?: string;
   abstract?: string;
   pdfUrl?: string;
+  /** A software DOI explicitly tied to a repository tag by the registry. */
+  softwareRelease?: { repository: string; version: string };
   isRetracted?: boolean;
   updates?: { type: string; doi?: string; label?: string }[];
   /** notices that update this work (retraction, correction…), when the source embeds them (Crossref `updated-by`) */
@@ -73,6 +75,7 @@ export type SourceName =
   | 'datacite'
   | 'europepmc'
   | 'inspire'
+  | 'pmlr'
   | 'github'
   | 'huggingface'
   | 'pubmed';
@@ -99,12 +102,27 @@ export type Verdict =
   | 'unchecked' // the indexes needed to judge it did not respond (outage, rate limit): never flagged
   | 'retracted';
 
+/**
+ * How strongly a flag is supported. confirmed: independent fields tie the record to the citation and the
+ * disputed value is printed in the reference. possible: the difference could come from parsing, versions or
+ * index metadata. not_located: no index holds the work, which alone does not show that it is wrong.
+ */
+export type AlertTier = 'confirmed' | 'possible' | 'not_located';
+
+export interface AlertEvidence {
+  tier: AlertTier;
+  /** one sentence: what agrees, and what differs */
+  basis: string;
+}
+
 export interface RefResult {
   index: number;
   parsed: ParsedRef;
   verdict: Verdict;
   /** 0–1 confidence that the reference is genuine and accurately cited */
   confidence: number;
+  /** evidence strength of a flag (flagged verdicts only) */
+  alert?: AlertEvidence;
   match?: WorkRecord;
   checks: FieldCheck[];
   issues: string[];

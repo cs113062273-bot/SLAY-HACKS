@@ -22,9 +22,11 @@ export interface ClaimCheck {
   label?: SupportLabel;
   modelLabel?: SupportLabel;
   effectProbe?: { opposite: string; support: number };
+  /** the separate assertions of a compound sentence, each scored on the same passages (shown, not used for the label) */
+  parts?: { text: string; support: number }[];
   probs?: Record<string, number>;
   evidence: Evidence[];
-  sourceKind?: 'abstract' | 'full text';
+  sourceKind?: 'abstract' | 'full text' | 'your PDF';
   sourceUrl?: string;
   note?: string;
   /** within 'review': the cited text looks unrelated to the claim (NEI dominates) */
@@ -62,6 +64,8 @@ export interface State {
   claimSelection?: 'single' | 'batch';
   reviewed: Record<number, boolean>;
   approvedFields: Record<number, Record<string, string>>;
+  /** the reader's own PDF of a cited work, by reference index: text extracted locally, never uploaded or cached */
+  userSources: Record<number, { name: string; sentences: string[]; pages: number[] }>;
   claimPhase: 'idle' | 'loading-model' | 'running' | 'done' | 'unavailable';
   modelProgress: number;
   error?: string;
@@ -73,7 +77,7 @@ export interface State {
 }
 
 const initial: State = {
-  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, eligibleClaims: undefined, claimSelection: undefined,
+  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, userSources: {}, eligibleClaims: undefined, claimSelection: undefined,
   claimPhase: 'idle', modelProgress: 0, sourceStatus: {},
   inputName: undefined, focusReference: undefined, manuscriptUrl: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
 };
@@ -115,6 +119,7 @@ const HOST_SOURCE: Record<string, SourceName> = {
   'api.datacite.org': 'datacite',
   'www.ebi.ac.uk': 'europepmc',
   'inspirehep.net': 'inspire',
+  'proceedings.mlr.press': 'pmlr',
   'api.github.com': 'github',
   'huggingface.co': 'huggingface',
 };
@@ -290,12 +295,12 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
 }
 
 /** Claim-support stage: runs after a full audit, or on request after a quick check. */
-export async function runClaimAudit(selected?: Pick<ClaimCheck, 'citanceId' | 'refIndex'>) {
+export async function runClaimAudit(selected?: { refIndex: number; citanceId?: number }) {
   const ctx = claimCtx;
   const s = getState();
   if (!ctx || ctx.my !== runId || !s.doc || s.phase !== 'done' || s.claimPhase === 'running' || s.claimPhase === 'loading-model') return;
   if (!selected && s.claimSelection === 'batch') return;
-  if (selected && s.claims.some((c) => c.citanceId === selected.citanceId && c.refIndex === selected.refIndex)) return;
+  if (selected?.citanceId !== undefined && s.claims.some((c) => c.citanceId === selected.citanceId && c.refIndex === selected.refIndex)) return;
   set({ mode: selected ? s.mode : 'full', claimSelection: selected ? s.claimSelection ?? 'single' : 'batch', claimPhase: 'loading-model' });
   const mod = await ctx.mod;
   if (ctx.my !== runId) return;
@@ -304,6 +309,24 @@ export async function runClaimAudit(selected?: Pick<ClaimCheck, 'citanceId' | 'r
     return;
   }
   await mod.runClaimChecks(ctx.my, () => runId, getState, set, ctx.http, selected);
+}
+
+/**
+ * Check one reference's claims against the reader's own copy of the cited work. The PDF is read in this browser;
+ * its text is neither uploaded nor stored. Returns the number of passages read.
+ */
+export async function attachSourcePdf(refIndex: number, file: File): Promise<number> {
+  const s = getState();
+  if (!s.doc || s.phase !== 'done' || s.claimPhase === 'running' || s.claimPhase === 'loading-model') throw new Error('Wait until the current checks finish.');
+  const d = await docFromPdf(await file.arrayBuffer());
+  const keep = d.sentences.flatMap((x, i) => (x.length > 30 && x.length < 600 ? [i] : []));
+  if (keep.length < 5) throw new Error('No readable text was found in this PDF.');
+  set((st) => ({
+    userSources: { ...st.userSources, [refIndex]: { name: file.name, sentences: keep.map((i) => d.sentences[i]), pages: keep.map((i) => d.sentencePages?.[i] ?? 0) } },
+    claims: st.claims.filter((c) => c.refIndex !== refIndex),
+  }));
+  await runClaimAudit({ refIndex });
+  return keep.length;
 }
 
 /** Re-run references that could not be checked (index outage or rate limit). */

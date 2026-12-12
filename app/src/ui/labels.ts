@@ -1,4 +1,4 @@
-import type { Verdict } from '../core/types';
+import type { AlertTier, RefResult, Verdict } from '../core/types';
 import type { SupportLabel } from '../engine/session';
 
 export const VERDICT: Record<Verdict | 'pending', { label: string; short: string; help: string; color: string }> = {
@@ -23,6 +23,19 @@ export const SUPPORT: Record<SupportLabel | 'none', { label: string; help: strin
   mention: { label: 'Mention', help: 'The sentence names or gives the work as an example; it does not attribute a finding to it.' },
   none: { label: 'No source text', help: 'No abstract or open-access full text was available.' },
 };
+
+/** How strongly each flag is supported: the review queue lists confirmed errors first. */
+export const ALERT: Record<AlertTier, { label: string; plural: string; short: string; help: string }> = {
+  confirmed: { label: 'Confirmed error', plural: 'confirmed errors', short: 'Confirmed', help: 'Other cited fields tie the record to this reference, and the differing detail is printed in it.' },
+  possible: { label: 'Possible issue', plural: 'to check', short: 'Check', help: 'The difference may come from how the reference was read, another version of the work or the index record. Compare before changing anything.' },
+  not_located: { label: 'Not located', plural: 'not located', short: 'Not located', help: 'No index holds a matching work. Software, reports, theses and very recent work are often missing from indexes.' },
+};
+export const ALERT_ORDER: AlertTier[] = ['confirmed', 'possible', 'not_located'];
+
+export function alertTier(r: RefResult): AlertTier | undefined {
+  if (!isProblem(r.verdict)) return undefined;
+  return r.alert?.tier ?? (r.verdict === 'not_found' || r.verdict === 'fabricated' ? 'not_located' : 'possible');
+}
 
 export function isProblem(v: Verdict) {
   return v === 'fabricated' || v === 'id_mismatch' || v === 'not_found' || v === 'metadata_error' || v === 'retracted';

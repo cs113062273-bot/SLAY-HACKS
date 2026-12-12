@@ -59,13 +59,17 @@ export function orderLines(lines: Line[], pageWidths: Map<number, number>): Line
     const mid = W / 2;
     const narrow = L.filter((l) => l.w < W * 0.47);
     const right = narrow.filter((l) => l.x > mid - W * 0.02);
-    const twoCol = narrow.length > L.length * 0.6 && right.length > L.length * 0.2;
+    const centeredReferenceHead = (l: Line) => REF_HEAD.test(l.text.trim()) && Math.abs(l.x + l.w / 2 - mid) <= l.size;
+    const refHead = L.find(centeredReferenceHead);
+    const pairedRefColumns = refHead && right.filter((r) => r.y > refHead.y && narrow.some((l) =>
+      l.x + l.w < mid && Math.abs(l.y - r.y) < r.size * 0.5)).length >= 2;
+    const twoCol = pairedRefColumns || (narrow.length > L.length * 0.6 && right.length > L.length * 0.2);
     if (!twoCol) {
       out.push(...L.sort((a, b) => a.y - b.y || a.x - b.x).map((l) => ({ ...l, col: 0 })));
       continue;
     }
     // full-width blocks (title, abstract spanning both columns) split the page into bands
-    const full = L.filter((l) => l.w >= W * 0.55 || (REF_HEAD.test(l.text.trim()) && Math.abs(l.x + l.w / 2 - mid) <= l.size)).sort((a, b) => a.y - b.y);
+    const full = L.filter((l) => l.w >= W * 0.55 || centeredReferenceHead(l)).sort((a, b) => a.y - b.y);
     const separators = new Set(full);
     const bands: [number, number][] = [];
     let start = -Infinity;
@@ -205,14 +209,14 @@ function findReferenceRangeFrom(lines: Line[], from: number): number {
 /** Labels of numbered reference lists: "[1]", "1. ", and AIP's label glued to the first initial ("24P. Kunert"). */
 const LABEL_RES = [/^\s*\[(\d{1,4})\]/, /^\s*(\d{1,3})\.\s/, /^\s*(\d{1,3}) ?(?=\p{Lu}\.)/u];
 
+// The first line of an author–year entry can omit the comma between surname and initials (MNRAS).
+const AY_START = /^(?:(?:(?:van|von|de|der|den|da|di|du|la|le)\s)*\p{Lu}[\p{L}'’-]+(?:\s\p{Lu}[\p{L}'’-]+)?,?\s\p{Lu}\.(?:\s?-?\p{Lu}\.)*,?\s|(?:[\p{Lu}\d][\p{L}\d.+-]*\s+){1,6}(?:Collaboration|Consortium),\s)/u;
+
 /**
  * Journals that set back matter (Funding, Conflict of interest, Publisher's note) in the column beside the start of
  * the reference list (Frontiers, some MDPI layouts) end the list early. If the numbering continues after the back
  * matter, skip that block and keep collecting.
  */
-// The first line of an author–year entry can omit the comma between surname and initials (MNRAS).
-const AY_START = /^(?:(?:van|von|de|der|den|da|di|du|la|le)\s)*\p{Lu}[\p{L}'’-]+(?:\s\p{Lu}[\p{L}'’-]+)?,?\s\p{Lu}\.(?:\s?-?\p{Lu}\.)*,?\s/u;
-
 function continueAcrossBackMatter(lines: Line[], range: [number, number]): Line[] {
   const out = lines.slice(range[0], range[1]);
   let end = range[1];
@@ -313,8 +317,12 @@ export function splitEntries(lines: Line[]): string[] {
   };
   // a word broken at a line end: "regular-" + "ization" → "regularization"; a compound name keeps its hyphen:
   // "Hutsebaut-" + "Buysse" → "Hutsebaut-Buysse"
-  const join = (a: string, b: string) =>
-    a.endsWith('-') && /^\p{Ll}/u.test(b) ? a.slice(0, -1) + b : a.endsWith('-') && /\p{L}{2}-$/u.test(a) && /^\p{Lu}\p{Ll}/u.test(b) ? a + b : a + (a ? ' ' : '') + b;
+  const join = (a: string, b: string) => {
+    if (/\b10\.\d{4,9}\/\S*[-\/]$/.test(a) && /^[\w.-]+(?:[.,;\s]|$)/.test(b)) return a + b;
+    if (a.endsWith('-') && /^\p{Ll}/u.test(b)) return a.slice(0, -1) + b;
+    if (/\p{L}{2}-$/u.test(a) && /^\p{Lu}\p{Ll}/u.test(b)) return a + b;
+    return a + (a ? ' ' : '') + b;
+  };
 
   if (numbered >= Math.max(3, lines.length * 0.15)) {
     // dominant label style, and labels must be sequential ("2024. Association…" is not entry 2024)
@@ -367,6 +375,7 @@ export function splitEntries(lines: Line[]): string[] {
     if (hanging) starts = l.x - m <= l.size * 0.6;
     else if (prev && prev.page === l.page && prev.col === l.col) starts = l.y - prev.y > g * 1.25;
     else starts = !!prev && /[.]\s*$/.test(prev.text) && /^\p{Lu}[\p{L}'-]+,?\s/u.test(l.text);
+    if (!starts && l.x - m <= l.size * 0.6 && AY_START.test(l.text) && /\b(?:doi:\s*10\.|arxiv:)\S+\s*$/i.test(cur)) starts = true;
     if (starts && cur) push();
     cur = join(cur, l.text.trim());
   }
@@ -595,7 +604,7 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
   const range = findReferenceRange(lines);
   const bodyLines = range ? lines.slice(0, range[0] - 1) : lines;
   const refLines = range ? continueAcrossBackMatter(lines, range).filter((l) => !REF_HEAD.test(l.text.trim())) : [];
-  const rawReferences = trimLastEntry(keepReferenceLike(splitEntries(refLines).map(stripBackrefs).map(cleanRefString)));
+  const rawReferences = keepReferenceLike(trimLastEntry(splitEntries(refLines).map(stripBackrefs).map(cleanRefString)));
   const references = rawReferences.map(parseReference);
   const refPages = locatePages(refLines, rawReferences);
   // body text: join lines, fix hyphenation

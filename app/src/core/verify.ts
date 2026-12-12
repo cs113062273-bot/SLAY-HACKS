@@ -12,6 +12,7 @@ import {
   crossrefDoi,
   crossrefUpdates,
   dataciteDoi,
+  dataciteSearch,
   doiRegistered,
   europePmcByPmid,
   europePmcSearch,
@@ -19,12 +20,15 @@ import {
   inspireSearch,
   openalexDoi,
   openalexSearch,
+  pmlrByUrl,
+  PMLR_ARTICLE,
   s2Match,
   s2Paper,
   s2Search,
 } from './sources';
 import { contentTokens, expandAcronyms, fold, foldName, fuzzyFind, nameSim, ratio, titleSim, tokens } from './text';
-import type { FieldCheck, ParsedRef, Person, RefResult, SourceName, Verdict, WorkRecord } from './types';
+import { FLAGGED_VERDICTS } from './types';
+import type { AlertEvidence, FieldCheck, ParsedRef, Person, RefResult, SourceName, Verdict, WorkRecord } from './types';
 
 /* ------------------------------ venues ------------------------------ */
 
@@ -272,6 +276,12 @@ function nonLatin(s: string): boolean {
   return letters.length >= 4 && latin.length / letters.length < 0.5;
 }
 
+function matchesSoftwareRelease(p: ParsedRef, rec: WorkRecord): boolean {
+  if (!rec.softwareRelease || !rec.doi || !p.dois.includes(rec.doi)) return false;
+  const cited = p.raw.match(/\b([\w.-]+\/[\w.-]+):\s*v?(\d+\.\d+(?:\.\d+)*(?:[-+][\w.-]+)?)/i);
+  return cited?.[1].toLowerCase() === rec.softwareRelease.repository && cited[2] === rec.softwareRelease.version;
+}
+
 /** A journal item whose title is the cited book's title: a book review, which proves the book exists but not its details. */
 export function isBookReview(p: ParsedRef, rec: WorkRecord): boolean {
   if (p.kind !== 'book') return false;
@@ -347,6 +357,7 @@ export function align(p: ParsedRef, rec: WorkRecord): Alignment {
   // (only when the parse is trustworthy: a 'title' that is really an author list means the split failed)
   if (ff && ffScore > t1 && p.venue && p.title && authorLikeness(p.title) < 0.5 && fuzzyFind(rec.title, p.venue).score >= ff.score - 0.03) ffScore = 0;
   let title = Math.max(t1, ffScore);
+  if (matchesSoftwareRelease(p, rec)) title = 1;
   // the DOI's record carries the title in another script (Cyrillic, CJK…), the reference a translation
   if (!p.titleOmitted && title < 0.9 && rec.doi && p.dois.includes(rec.doi) && nonLatin(rec.title) && !nonLatin(p.title ?? p.clean)) title = 0.9;
   // the cited DOI resolves here and the record's whole title is written in the reference: the title split failed
@@ -432,7 +443,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
   const until = ctx.budgetMs ? Date.now() + ctx.budgetMs : Infinity;
   const failed = new Set<SourceName>();
   const queried = new Set<SourceName>();
-  const use = new Set<SourceName>(ctx.sources ?? ['crossref', 'openalex', 'semanticscholar', 'datacite', 'europepmc', 'inspire', 'github', 'huggingface']);
+  const use = new Set<SourceName>(ctx.sources ?? ['crossref', 'openalex', 'semanticscholar', 'datacite', 'europepmc', 'inspire', 'github', 'huggingface', 'pmlr']);
   // high-energy physics and astrophysics: INSPIRE-HEP holds journal versions and collaboration author lists
   const physics = use.has('inspire') && PHYSICS_RE.test(p.raw);
   const issues: string[] = [];
@@ -484,11 +495,17 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     const record = await europePmcByPmid(http, p.pmid!);
     return record ? [record] : [];
   }, failed, queried, until));
+  const proceedingsUrl = p.urls.find((url) => PMLR_ARTICLE.test(url));
+  if (proceedingsUrl && use.has('pmlr')) searchJobs.push(safe('pmlr', async () => {
+    const record = await pmlrByUrl(http, proceedingsUrl);
+    return record ? [record] : [];
+  }, failed, queried, until));
   let software: WorkRecord | null | undefined;
   const swJob = (async () => {
     for (const u of p.urls) {
-      if (!use.has('github') && /github/.test(u)) continue;
-      const src = /github/.test(u) ? 'github' : 'huggingface';
+      const src = /^(?:https?:\/\/)?(?:www\.)?github\.com\//i.test(u) ? 'github'
+        : /^(?:https?:\/\/)?(?:www\.)?huggingface\.co\//i.test(u) ? 'huggingface' : undefined;
+      if (!src || !use.has(src)) continue;
       let r = await safe(src, () => checkSoftwareUrl(http, u), failed, queried, until);
       if (r === null) {
         // a URL broken at a line end: "…/technical-tim eline"
@@ -527,6 +544,8 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     if (use.has('semanticscholar')) tierB.push(safe('semanticscholar', () => s2Match(http, q), failed, queried, until));
     if (use.has('openalex')) tierB.push(safe('openalex', () => openalexSearch(http, q, 5), failed, queried, until));
     if (physics && p.title && p.title.length > 12) tierB.push(safe('inspire', () => inspireSearch(http, p.title!, 3), failed, queried, until));
+    // arXiv papers are all registered at DataCite, which answers title and author queries without a tight quota
+    if (use.has('datacite') && p.title && p.authors[0]?.family && !p.dois.length && !p.arxivIds.length) tierB.push(safe('datacite', () => dataciteSearch(http, p.title!, p.authors[0].family), failed, queried, until));
     const more = (await Promise.all(tierB)).flat().filter((x): x is WorkRecord => !!x);
     cands = dedupe([...cands, ...more]);
     aligned = cands.map((c) => align(p, c)).sort((a, b) => b.overall - a.overall);
@@ -555,10 +574,28 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     best = pickBest(aligned, p);
   }
 
+  /* 2b'. no candidate agrees on title, an author and year (a same-titled work by others, or only a later version): ask
+     with the first author's name before reporting a wrong author list, title or year */
+  const firstFamily = p.authors[0]?.family;
+  if (!resolvedTitleless && best && best.title >= 0.85 && p.title && firstFamily && !p.dois.length && !p.arxivIds.length
+    && !aligned.some((a) => (a.title >= 0.95 && a.authors.matched > 0 && (a.yearDiff ?? 0) <= 1) || matchesJournalCoordinates(p, a))) {
+    const byAuthor = `${p.title} ${firstFamily}`;
+    const extra: Promise<WorkRecord[] | null>[] = [];
+    if (use.has('datacite') && !queried.has('datacite')) extra.push(safe('datacite', () => dataciteSearch(http, p.title!, firstFamily), failed, queried, until));
+    if (use.has('crossref')) extra.push(safe('crossref', () => crossrefBibliographic(http, byAuthor, 5), failed, queried, until));
+    if (use.has('semanticscholar')) extra.push(safe('semanticscholar', () => s2Search(http, byAuthor, 5), failed, queried, Math.min(until, Date.now() + 8000)));
+    const more = (await Promise.all(extra)).flat().filter((x): x is WorkRecord => !!x);
+    if (more.length) {
+      cands = dedupe([...cands, ...more]);
+      aligned = cands.map((c) => align(p, c)).sort((a, b) => b.overall - a.overall);
+      best = pickBest(aligned, p);
+    }
+  }
+
   /* 2c. enrich: a strong match from Crossref/DataCite lacks venue aliases for ML conferences → ask S2 by id */
   const citedPub = !!p.venue && !PREPRINT_RE.test(p.venue) && (citedConf || /proceedings|journal|transactions|conference|symposium|workshop|meeting|congress|letters|review/i.test(p.venue));
   const needVenue = citedPub && best && canonVenues(best.rec.venue, ...best.rec.venueAliases).size === 0 && (!best.rec.venue || PREPRINT_RE.test(best.rec.venue));
-  if (best && best.title >= 0.85 && use.has('semanticscholar') && needVenue && !aligned.some((a) => a.rec.source === 'semanticscholar' && a.title >= 0.85)) {
+  if (best && best.title >= 0.85 && use.has('semanticscholar') && needVenue && !aligned.some((a) => a.rec.source === 'semanticscholar' && a.title >= 0.85 && (a.authors.matched > 0 || !p.authors.length))) {
     const id = best.rec.arxivId ? `arXiv:${best.rec.arxivId}` : best.rec.doi ? `DOI:${best.rec.doi}` : null;
     if (id) {
       const r = await safe('semanticscholar', () => s2Paper(http, id), failed, queried, until);
@@ -613,6 +650,12 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
         checks.push({ field: 'identifier', status: 'minor', cited: id, found: glued.rec.doi, note: 'characters after the DOI were run into it (page number or version?)' });
         continue;
       }
+      // a hyphen added or lost at a line break ("j.freerad-biomed" for "j.freeradbiomed", "0262x" for "0262-x")
+      const unhyphenated = cut ? aligned.find((x) => x.title >= 0.9 && !!x.rec.doi && x.rec.doi.toLowerCase() !== cut && x.rec.doi.toLowerCase().replace(/-/g, '') === cut.replace(/-/g, '')) : undefined;
+      if (unhyphenated) {
+        checks.push({ field: 'identifier', status: 'minor', cited: id, found: unhyphenated.rec.doi, note: 'DOI hyphenation differs, probably at a line break' });
+        continue;
+      }
       if (id.startsWith('doi:') && registered === null) {
         checks.push({ field: 'identifier', status: 'na', cited: id, note: 'DOI registry did not respond' });
         continue;
@@ -655,7 +698,9 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'Registered volume and first locator both differ' });
     } else if (!tOk && !(p.title === undefined && aOk) && !titleInText && !alternateTitle) {
       idProblems.push(`${id} points to a different work: “${rec.title}”`);
-      checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, note: 'identifier resolves to a different work' });
+      // (unrelated: no shared title words and no cited author among the record's authors)
+      const unrelated = !!p.title && overlap === 0 && a.authors.cited.length > 0 && a.authors.matched === 0;
+      checks.push({ field: 'identifier', status: 'mismatch', cited: id, found: rec.title, score: a.title, note: unrelated ? 'identifier resolves to an unrelated work: no title word or cited author in common' : 'identifier resolves to a different work' });
     } else {
       checks.push({ field: 'identifier', status: 'match', cited: id, found: rec.doi ?? rec.arxivId,
         note: !tOk && alternateTitle ? 'Another scholarly index confirms the cited title under this DOI' : undefined });
@@ -683,13 +728,15 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     const r = a.rec;
     let major = 0;
     let minor = 0;
+    let authorsUnconfirmed = false;
     // title
-    let td = p.title && titleSim(p.title, r.title) >= 0.85 ? titleDiff(p.title, r.title) : null;
+    const exactRelease = matchesSoftwareRelease(p, r);
+    let td = !exactRelease && p.title && titleSim(p.title, r.title) >= 0.85 ? titleDiff(p.title, r.title) : null;
     if (td && (td.kind === 'word' || td.kind === 'omission')) td = anchoredTitleDiff(p, r, td);
     // A title the reference puts in quotes is a reliable parse. If it shares little with the record, which was found only
     // because its title appears elsewhere in the string (a URL, a note), the cited title itself is wrong.
     const quoted = !!p.title && (/^[“"‘'�]/.test(p.title) || p.raw.includes(`“${p.title}`) || p.raw.includes(`"${p.title}`));
-    if (!td && quoted && titleSim(p.title!, r.title) < 0.5 && tokens(p.title!).length >= 4 && !nonLatin(r.title) && !LANG_TAG_RE.test(p.raw) && !TRANSLATED_TITLE_RE.test(p.raw)) {
+    if (!exactRelease && !td && quoted && titleSim(p.title!, r.title) < 0.5 && tokens(p.title!).length >= 4 && !nonLatin(r.title) && !LANG_TAG_RE.test(p.raw) && !TRANSLATED_TITLE_RE.test(p.raw)) {
       major++;
       issues.push(`The quoted title is not the title of the work it otherwise matches (“${r.title}”)`);
       checks.unshift({ field: 'title', status: 'mismatch', cited: p.title, found: r.title, score: titleSim(p.title!, r.title), note: 'quoted title differs entirely' });
@@ -699,7 +746,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       checks.unshift({ field: 'title', status: 'mismatch', cited: p.title, found: r.title, score: a.title, note: `words differ: ${td.words.join(', ')}` });
     } else {
       const ok = (a.title >= 0.95 || (!!td && td.kind !== 'word')) && td?.kind !== 'omission';
-      checks.unshift({ field: 'title', status: ok ? 'match' : 'minor', cited: p.title, found: r.title, score: a.title, note: td?.kind === 'subtitle' ? 'subtitle differs' : td?.kind === 'omission' ? td.words[0] : undefined });
+      checks.unshift({ field: 'title', status: ok ? 'match' : 'minor', cited: p.title, found: r.title, score: a.title, note: exactRelease ? 'Repository and release match the DOI registration' : td?.kind === 'subtitle' ? 'subtitle differs' : td?.kind === 'omission' ? td.words[0] : undefined });
       if (!ok) minor++;
     }
     // authors
@@ -726,6 +773,12 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       const lastMatchedPos = Math.max(-1, ...au.cited.map((c, k) => (au.unmatched.includes(c) ? -1 : k)));
       const extrasTrail = au.unmatched.every((c) => au.cited.indexOf(c) > lastMatchedPos);
       const recordIncomplete = au.matched >= recPeople && au.firstOk && um <= 3 && extrasTrail && recPeople >= 1;
+      const partialRegistry = a.title >= 0.95 && (a.yearDiff ?? 9) <= 1 && au.matched >= recPeople
+        && ((r.doi && p.dois.includes(r.doi) && /^(?:dataset|report)$/i.test(r.type ?? '') && recPeople >= 1)
+          || (r.source === 'semanticscholar' && !r.doi && !p.dois.length && citedN >= 6 && recPeople >= 2
+            && recPeople <= citedN / 2 && aligned.every((x) => x === a || x.title < 0.95)));
+      const groupRegistry = !!r.doi && p.dois.includes(r.doi) && a.title >= 0.95
+        && /^(?:dataset|report)$/i.test(r.type ?? '') && !recPeople;
       // another edition of a book is indexed (different year): co-authors join or leave between editions
       const otherEdition = bookLike && !!p.year && r.years.length > 0 && !r.years.includes(p.year) && um <= 1 && au.firstOk;
       // one cited name in a long list that is plainly another person: the record's author in that very position is
@@ -733,12 +786,18 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       const k1 = um === 1 ? au.cited.indexOf(au.unmatched[0]) : -1;
       const atK = k1 >= 0 ? r.authors[k1] : undefined;
       const substituted = um === 1 && citedN > 5 && citedN === recPeople && !!atK && au.missing.includes(atK) && /^[\p{Lu}][\p{Ll}'’-]{2,}$/u.test(au.unmatched[0].family) && nameSim(au.unmatched[0].family, atK.family) < 0.5;
+      // another index lists exactly the cited authors for the same work (Crossref can append a journal editor)
+      const indexListsCitedAuthors = aligned.some((x) => x !== a && x.title >= 0.95 && (!r.doi || !x.rec.doi || x.rec.doi === r.doi)
+        && x.authors.matched === citedN && !x.authors.unmatched.length && !x.authors.omitted && x.rec.authors.length === citedN);
       const authorMajor = !recordIncomplete && !otherEdition && (um >= 2 || (um === 1 && (citedN <= 5 || !au.firstOk || substituted)) || (!au.firstOk && citedN >= 1 && au.matched === 0));
-      if (authorMajor) {
+      if ((partialRegistry && um > 0) || groupRegistry) {
+        authorsUnconfirmed = true;
+        checks.push({ field: 'authors', status: 'na', cited: au.cited.map((x) => x.family).join(', '), found: r.authors.slice(0, 8).map((x) => x.family).join(', '), note: 'This record confirms the work but lists only part of the cited authorship.' });
+      } else if (authorMajor) {
         major++;
         issues.push(`Author list does not match the published work: ${au.unmatched.map((x) => x.family).join(', ') || 'first author'} not among its authors`);
         checks.push({ field: 'authors', status: 'mismatch', cited: au.cited.map((x) => x.family).join(', '), found: r.authors.slice(0, 8).map((x) => x.family).join(', ') + (r.authors.length > 8 ? ', …' : ''), note: `${um} cited author(s) not on the paper` });
-      } else if ((omittedEff >= 2 || (omittedEff >= 1 && (citedN === 1 || interiorOmission) && omittedEff / r.authors.length >= 0.25)) && citedN < r.authors.length && (r.authors.length <= 10 || (citedN <= 3 && omittedEff >= 3 && !/collaborat|consortium|group|team/i.test(p.raw))) && !r.authorsTruncated && !p.etAl && !bookLike) {
+      } else if (!indexListsCitedAuthors && (omittedEff >= 2 || (omittedEff >= 1 && (citedN === 1 || interiorOmission) && omittedEff / r.authors.length >= 0.25)) && citedN < r.authors.length && (r.authors.length <= 10 || (citedN <= 3 && omittedEff >= 3 && !/collaborat|consortium|group|team/i.test(p.raw))) && !r.authorsTruncated && !p.etAl && !bookLike) {
         major++;
         issues.push(`Incomplete author list: ${au.omitted} of ${r.authors.length} authors omitted without “et al.”`);
         checks.push({ field: 'authors', status: 'mismatch', cited: au.cited.map((x) => x.family).join(', '), found: r.authors.slice(0, 8).map((x) => x.family).join(', ') + (r.authors.length > 8 ? ', …' : ''), note: `${au.omitted} author(s) omitted` });
@@ -764,8 +823,11 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       // Semantic Scholar and OpenAlex date a paper that first appeared on arXiv by that first version, even when
       // they list its journal (JMLR has no DOIs): with no DOI-bearing record, a later cited year can be the journal's
       const firstVersionDated = aligned.filter((x) => x.title >= 0.85).every((x) => !x.rec.doi && (x.rec.source === 'semanticscholar' || x.rec.source === 'openalex' || x.rec.source === 'datacite') && (!!x.rec.arxivId || PREPRINT_RE.test(x.rec.venue ?? '') || x.rec.source === 'datacite'));
-      const tol = onlyPreprints || PREPRINT_RE.test(p.raw) ? 2 : 1;
+      // only aggregators hold the cited DOI (the DOI registry did not return it): their year can be the preprint's
+      const aggregatorDated = aligned.filter((x) => x.title >= 0.85).every((x) => (x.rec.source === 'semanticscholar' || x.rec.source === 'openalex') && !!x.rec.doi && p.dois.includes(x.rec.doi));
       const recMin = Math.min(...r.years);
+      // arXiv revision dates are exact: the two-year preprint allowance counts from the first version only
+      const tol = (onlyPreprints || PREPRINT_RE.test(p.raw)) && !(r.source === 'datacite' && r.years.length > 1 && !!p.year && Math.abs(p.year - recMin) > 2) ? 2 : 1;
       const recMax = Math.max(...r.years);
       // a book cited by a later edition or reprint, or an old work whose only record is a modern reprint/digitization
       // (an explicit "2nd ed." / "revised edition" says the cited year is that edition's, whatever the record dates)
@@ -779,9 +841,13 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       const edition = !!p.year && ((bookLike && (p.year > recMax || p.year < recMin)) || p.year <= recMin - 10 || explicitEdition || archivalProceedings);
       // cited as published in a journal or proceedings, but the indexes hold only the earlier preprint: the cited
       // (later) year is the publication's, a few years after the preprint
-      const preprintLag = (onlyPreprints || firstVersionDated) && !!p.year && p.year > recMax && p.year - recMax <= 5 && !!p.venue && !PREPRINT_RE.test(p.venue) && !notYetPublished(p) && venueTokens(p.venue).some((t) => t.length >= 3);
+      const preprintLag = (onlyPreprints || firstVersionDated || (aggregatorDated && p.year! - recMax <= 3)) && !!p.year && p.year > recMax && p.year - recMax <= 5 && !!p.venue && !PREPRINT_RE.test(p.venue) && !notYetPublished(p) && venueTokens(p.venue).some((t) => t.length >= 3);
       if (a.yearDiff > tol && p.kind === 'book' && /chapter|article|section/i.test(r.type ?? '')) otherItem = true;
-      if (a.yearDiff > tol && (edition || laterVersion || preprintLag)) {
+      // a record under the cited DOI gives the cited year (the best-aligned record is another index's copy)
+      const doiRecordYear = !!p.year && aligned.some((x) => !!x.rec.doi && p.dois.includes(x.rec.doi) && x.title >= 0.85 && x.rec.years.includes(p.year!));
+      if (a.yearDiff > tol && doiRecordYear) {
+        checks.push({ field: 'year', status: 'match', cited: String(p.year), found: r.years.join('/'), note: 'The DOI registration gives the cited year.' });
+      } else if (a.yearDiff > tol && (edition || laterVersion || preprintLag)) {
         minor++;
         checks.push({ field: 'year', status: 'minor', cited: String(p.year), found: r.years.join('/'), note: preprintLag && !edition && !laterVersion ? 'only the earlier preprint is indexed; the cited year is presumably that of the publication' : laterVersion && !edition ? 'the index holds the later journal version of this proceedings paper' : p.year! > recMax ? 'later edition or reprint' : 'the index dates a later reprint or digitized edition' });
       } else if (a.yearDiff > tol) {
@@ -808,12 +874,17 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       const vj = venueGeneralCheck(p, venueRecords);
       const printedSeries = r.type === 'book-chapter' && r.doi && p.dois.includes(r.doi) && p.clean.match(/\bpp?\.\s+\d+(?:-\d+)?\.\s+([^,;]+)[,;]/i)?.[1];
       const indexNamesSeries = !!printedSeries && /\b(?:series|notes|studies)\b/i.test(r.venue ?? '') && venueGeneralCheck({ ...p, raw: printedSeries, venue: printedSeries }, [r]) === 'match';
+      const proceedingsSeries = r.type === 'proceedings-article' && r.doi && p.dois.includes(r.doi)
+        && r.venue && /\bconference proceedings$/i.test(r.venue)
+        && fold(p.raw).includes(`${fold(r.venue)} `);
       const laterReprint = !!p.year && !!r.doi && a.title >= 0.95 && au.firstOk && venueRecords.some((x) =>
         x.doi === r.doi && x.type === 'book-chapter' && x.years.length > 0 && Math.min(...x.years) - p.year! >= 10);
       if (laterReprint && vj === 'mismatch') {
         checks.push({ field: 'venue', status: 'na', cited: p.venue, found: namedVenue, note: 'The index gives the venue of a later reprint.' });
       } else if (indexNamesSeries && vj === 'mismatch') {
         checks.push({ field: 'venue', status: 'na', cited: p.venue, found: r.venue, note: 'The index confirms the cited series. The book title is unavailable in the record.' });
+      } else if (proceedingsSeries && vj === 'mismatch') {
+        checks.push({ field: 'venue', status: 'na', cited: p.venue, found: r.venue, note: 'The index lists the cited proceedings series. It does not give the conference name.' });
       } else if (vj === 'mismatch' && laterVersion) {
         minor++;
         checks.push({ field: 'venue', status: 'minor', cited: p.venue, found: r.venue, note: 'the index holds the later journal version of this proceedings paper' });
@@ -849,20 +920,53 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     // a broad index that knows the work but lists no venue means "unknown", not "preprint only"
     const venueUnknown = strongRecs.some((x) => (x.rec.source === 'semanticscholar' || x.rec.source === 'openalex' || x.rec.source === 'crossref') && !x.rec.venue);
     const s2orOaAnswered = (queried.has('semanticscholar') && !failed.has('semanticscholar')) || (queried.has('openalex') && !failed.has('openalex'));
-    if (citedPublished && strongRecs.length && !anyPublished && anyPreprint && !venueUnknown && s2orOaAnswered && !a.venueConflict) {
+    const publicationUnconfirmed = citedPublished && strongRecs.length > 0 && !anyPublished && anyPreprint && !venueUnknown && s2orOaAnswered && !a.venueConflict;
+    // Volume and pages, or a proceedings page, point to a publication the indexes may not hold yet. A venue name alone
+    // on a preprint is the usual form of a wrong or invented venue.
+    const citedCoordinates = (!!p.pages && !!p.volume) || /proceedings\.mlr\.press|openreview\.net\/forum|aclanthology\.org/i.test(p.raw.replace(/\s+/g, ''));
+    const otherFirstAuthor = au.cited.length > 1 && r.authors.length > 1 && foldName(au.cited[0].family) !== foldName(r.authors[0].family);
+    if (publicationUnconfirmed && (!citedCoordinates || otherFirstAuthor)) {
       major++;
-      issues.push(`Only a preprint was found; publication in “${p.venue}” could not be confirmed`);
-      checks.push({ field: 'venue', status: 'mismatch', cited: p.venue, found: r.venue ?? 'preprint', note: 'publication status unconfirmed' });
+      issues.push(otherFirstAuthor
+        ? `Only a preprint with a different first author (${r.authors[0]?.family ?? 'unknown'}) was found; publication in “${p.venue}” could not be confirmed`
+        : `Only a preprint was found; publication in “${p.venue}” could not be confirmed`);
+      const priorVenue = checks.findIndex((check) => check.field === 'venue');
+      const venueCheck: FieldCheck = { field: 'venue', status: 'mismatch', cited: p.venue, found: r.venue ?? 'preprint', note: 'publication status unconfirmed' };
+      if (priorVenue >= 0) checks[priorVenue] = venueCheck;
+      else checks.push(venueCheck);
+    } else if (publicationUnconfirmed) {
+      issues.push(`Work located as a preprint. Publication in “${p.venue}” could not be confirmed.`);
+      const priorVenue = checks.findIndex((check) => check.field === 'venue');
+      const venueCheck: FieldCheck = { field: 'venue', status: 'na', cited: p.venue, found: r.venue ?? 'preprint', note: 'Publication status unconfirmed' };
+      if (priorVenue >= 0) checks[priorVenue] = venueCheck;
+      else checks.push(venueCheck);
+    }
+
+    // the cited title is the preprint's, while the cited volume and page identify a published version with another title
+    const citedLocator = firstLocator(p.pages);
+    const preprintMatch = r.source === 'datacite' || !r.venue || PREPRINT_RE.test(r.venue);
+    const publishedVersion = preprintMatch && !!p.volume && !!citedLocator && !!p.venue && !PREPRINT_RE.test(p.venue)
+      ? aligned.find((x) => x.rec !== r && x.rec.volume === p.volume && firstLocator(x.rec.pages) === citedLocator
+        && x.authors.firstOk && !x.authors.unmatched.length && x.title < 0.85 && (x.yearDiff ?? 9) <= 1)
+      : undefined;
+    if (publishedVersion) {
+      major++;
+      issues.push(`The cited title belongs to the preprint. The published version at ${p.venue} ${p.volume}, ${p.pages} is titled “${publishedVersion.rec.title}”`);
+      const titleCheck: FieldCheck = { field: 'title', status: 'mismatch', cited: p.title, found: publishedVersion.rec.title, note: 'title of the version at the cited volume and page' };
+      const priorTitle = checks.findIndex((check) => check.field === 'title');
+      if (priorTitle >= 0) checks[priorTitle] = titleCheck;
+      else checks.unshift(titleCheck);
     }
 
     if (idProblems.some((x) => x.includes('different work'))) verdict = 'id_mismatch';
-    else verdict = major ? 'metadata_error' : minor ? 'verified_minor' : 'verified';
+    else verdict = major ? 'metadata_error' : authorsUnconfirmed || publicationUnconfirmed ? 'unverifiable' : minor ? 'verified_minor' : 'verified';
+    if (verdict === 'unverifiable' && authorsUnconfirmed) issues.push('Work located. Check the linked source to confirm the complete author list.');
     if (otherItem && verdict === 'metadata_error') {
       verdict = 'unverifiable';
       issues.length = 0;
       issues.push(`Book: only a related ${r.type ?? 'record'} (“${r.title}”, ${r.year ?? 'n.d.'}) is indexed, not the book itself; check manually`);
     }
-    confidence = major ? 0.35 : Math.min(0.99, 0.6 + a.title * 0.25 + a.authors.score * 0.14);
+    confidence = major ? 0.35 : verdict === 'unverifiable' ? 0.5 : Math.min(0.99, 0.6 + a.title * 0.25 + a.authors.score * 0.14);
 
     // a same-titled scholarly record by other authors does not disprove a cited web page / dataset / tool
     const webUrl = p.urls.some((u) => !/doi\.org|arxiv\.org/i.test(u));
@@ -937,7 +1041,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       issues.push(...idProblems);
     } else {
       // GitHub and Hugging Face only cover software and models: their silence says nothing about a paper
-      const answered = [...queried].filter((s) => !failed.has(s) && s !== 'github' && s !== 'huggingface');
+      const answered = [...queried].filter((s) => !failed.has(s) && s !== 'github' && s !== 'huggingface' && s !== 'pmlr');
       const broadDown = ['semanticscholar', 'openalex'].every((s) => !queried.has(s as SourceName) || failed.has(s as SourceName)) && ['semanticscholar', 'openalex'].some((s) => queried.has(s as SourceName));
       // (an arXiv ID alone does not help: arXiv records are looked up through the same broad indexes)
       // a DOI that no index answered for is not negative evidence either: only a positively wrong identifier is
@@ -1015,6 +1119,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     parsed: p,
     verdict,
     confidence,
+    alert: FLAGGED_VERDICTS.includes(verdict) ? alertEvidence(p, verdict, checks, issues, best, aligned) : undefined,
     // (a reference without a title is matched by first author, year, volume and page: show that record too)
     match: best && (best.title >= 0.6 || verdict === 'verified' || matchedTitleless || (!p.title && verdict === 'verified_minor')) ? best.rec : undefined,
     checks,
@@ -1024,6 +1129,106 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     sourcesFailed: [...failed],
     suggestedFix: best && best.title >= 0.85 && verdict !== 'verified' && !review ? formatReference(best.rec) : undefined,
   };
+}
+
+/* --------------------------- alert evidence --------------------------- */
+
+const REGISTRY_SOURCES = new Set<SourceName>(['crossref', 'datacite', 'europepmc', 'inspire']);
+
+/**
+ * Grade a flag by its evidence. A flag is "confirmed" only when fields other than the disputed one tie the record
+ * to the citation (title, year, volume and page, identifier) and the disputed value is printed as such in the
+ * reference, so that neither a parsing slip nor a version or index difference explains it. Everything else that
+ * found a record is "possible"; a reference no index holds is "not_located".
+ */
+export function alertEvidence(p: ParsedRef, verdict: Verdict, checks: FieldCheck[], issues: string[], best: Alignment | undefined, aligned: Alignment[]): AlertEvidence {
+  if (verdict === 'retracted') return { tier: 'confirmed', basis: 'The publisher or index records a retraction of this work.' };
+  if (p.placeholders.length) return { tier: 'confirmed', basis: `The reference contains unfinished text (${p.placeholders[0]}).` };
+  if (verdict === 'not_found' || verdict === 'fabricated') return { tier: 'not_located', basis: 'No index holds a matching work. Absence from the indexes alone does not show the reference is wrong.' };
+  const possible = (why: string): AlertEvidence => ({ tier: 'possible', basis: why });
+  if (!best) {
+    const unrelated = checks.find((c) => c.field === 'identifier' && c.status === 'mismatch' && c.note?.startsWith('identifier resolves to an unrelated work'));
+    const id = unrelated?.cited?.replace(/^(?:doi|arxiv):/i, '');
+    // with several printed identifiers one may be a companion record, or two references were read as one
+    if (unrelated && id && new Set([...p.dois, ...p.arxivIds].map((x) => x.toLowerCase())).size === 1 && fold(p.raw.replace(/\s+/g, ' ')).includes(fold(id))) return { tier: 'confirmed', basis: `The printed identifier ${unrelated.cited} resolves to “${unrelated.found}”, which shares no title word or author with this reference.` };
+    return possible('The difference rests on a weak or partial record match.');
+  }
+  const r = best.rec;
+  const au = best.authors;
+  const raw = p.raw.replace(/\s+/g, ' ');
+  const citedLoc = firstLocator(p.pages);
+  const coords = !!p.volume && !!r.volume && p.volume === r.volume && !!citedLoc && citedLoc === firstLocator(r.pages);
+  const doi = !!r.doi && p.dois.some((d) => d.toLowerCase() === r.doi!.toLowerCase());
+  const arxiv = !!r.arxivId && p.arxivIds.some((id) => id.replace(/v\d+$/, '') === r.arxivId!.replace(/v\d+$/, ''));
+  const title = best.title >= 0.95 && !!p.title;
+  const year = best.yearDiff === 0;
+  const authorsAgree = au.cited.length > 0 && au.firstOk && !au.unmatched.length && au.matched >= Math.min(2, au.cited.length);
+  const anchorNames = (xs: [boolean, string][]) => xs.filter(([ok]) => ok).map(([, n]) => n);
+  const listed = (names: string[]) => names.length <= 1 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
+  // another record of the same work that does not repeat the difference undermines it
+  const sameWork = aligned.filter((x) => x !== best && x.title >= 0.95 && x.authors.firstOk);
+  const bad = new Set(checks.filter((c) => c.status === 'mismatch').map((c) => c.field));
+  const supports: AlertEvidence[] = [];
+  // a reference that prints several identifiers may pair a companion record (data, erratum) with the work, or be two references read as one
+  const singleId = new Set([...p.dois, ...p.arxivIds].map((x) => x.toLowerCase())).size === 1;
+
+  // the cited identifier resolves to another work, while the cited title and authors identify the intended one
+  if (bad.has('identifier') && issues.some((i) => i.includes('different work'))) {
+    const printed = [...p.dois, ...p.arxivIds].some((id) => fold(raw).includes(fold(id)) && issues.some((i) => i.toLowerCase().includes(id.toLowerCase())));
+    const intended = title && au.firstOk && !au.unmatched.length && !!r.doi && !doi && !arxiv;
+    if (printed && intended && singleId) supports.push({ tier: 'confirmed', basis: `The printed identifier resolves to a different work. The cited title and authors match “${r.title}”, which has its own identifier.` });
+  }
+  // the printed identifier resolves to a work that shares no title word and no author with the citation
+  const unrelatedId = checks.find((c) => c.field === 'identifier' && c.status === 'mismatch' && c.note?.startsWith('identifier resolves to an unrelated work'));
+  if (unrelatedId?.cited) {
+    const id = unrelatedId.cited.replace(/^(?:doi|arxiv):/i, '');
+    if (singleId && fold(raw).includes(fold(id))) supports.push({ tier: 'confirmed', basis: `The printed identifier ${unrelatedId.cited} resolves to “${unrelatedId.found}”, which shares no title word or author with this reference.` });
+  }
+  // authors left out without "et al.", confirmed by the full title and another field, by an index that registers authorship
+  if (bad.has('authors') && issues.some((i) => i.startsWith('Incomplete author list'))) {
+    const anchors = anchorNames([[coords, 'volume and page'], [doi, 'DOI'], [year, 'year']]);
+    const noEllipsis = !/\bet\.?\s*al\b|\bothers\b|…|\.\s?\.\s?\./i.test(p.authorsText ?? raw.slice(0, 200));
+    const otherRecordsAgree = sameWork.every((x) => x.authors.omitted > 0 || x.rec.authors.length >= r.authors.length);
+    // the left-out names must be people written in the reference's script, not an organisation or a transliteration
+    const omittedPeople = au.missing.length > 0 && au.missing.every((x) => /^\p{Script=Latin}[\p{Script=Latin}\p{M}'’ -]+$/u.test(x.family) && !isGroupName(x) && !/["“”«»]/.test(x.family));
+    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
+      supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the registered record, which lists ${r.authors.length} authors; the reference names ${au.cited.length} without “et al.”` });
+  }
+  // a named co-author replaced by another person: same number of authors, the rest in place
+  if (bad.has('authors') && issues.some((i) => i.startsWith('Author list does not match'))) {
+    const anchors = anchorNames([[coords, 'volume and page'], [doi, 'DOI'], [year, 'year']]);
+    const people = r.authors.filter((x) => !isGroupName(x));
+    const properNames = au.unmatched.every((x) => /^\p{Lu}[\p{Ll}'’-]{2,}(?:[\s-]\p{Lu}[\p{Ll}'’-]+)*$/u.test(x.family) && !fold(`${r.title} ${r.venue ?? ''} ${p.title ?? ''} ${p.venue ?? ''}`).split(/\s+/).includes(fold(x.family)) && fold(raw).includes(fold(x.family)));
+    if (title && anchors.length && au.firstOk && au.unmatched.length >= 1 && au.unmatched.length <= 2 && au.cited.length === people.length && au.missing.length === au.unmatched.length && properNames)
+      supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the record; ${au.unmatched.map((x) => x.family).join(', ')} is cited where the record lists ${au.missing.map((x) => x.family).join(', ')}.` });
+  }
+  // a year that the matching volume and page (or DOI) place elsewhere
+  if (bad.has('year')) {
+    const span = r.years.length ? Math.max(...r.years) - Math.min(...r.years) : 0;
+    // an earlier cited year can be the online-first date of a later issue; a later one, or one far earlier, cannot
+    const recYears = r.years;
+    const impossible = !!p.year && recYears.length > 0 && (p.year > Math.max(...recYears) || Math.min(...recYears) - p.year >= 3);
+    if (title && authorsAgree && (coords || doi) && span <= 1 && (best.yearDiff ?? 0) >= 2 && impossible)
+      supports.push({ tier: 'confirmed', basis: `Title, authors and ${coords ? 'volume and page' : 'DOI'} match a record dated ${r.years.join('/')}, not ${p.year}.` });
+  }
+  // a journal that the record contradicts with its own volume as well
+  if (bad.has('venue') && !issues.some((i) => i.startsWith('Only a preprint') || i.startsWith('Venue mismatch'))) {
+    const volumeConflict = !!p.volume && !!r.volume && p.volume !== r.volume;
+    if (p.kind === 'article' && !/(?:^|[\s.;\]])(?:dataset|data set|software|code)\s*:/i.test(raw) && title && authorsAgree && volumeConflict && REGISTRY_SOURCES.has(r.source) && !PREPRINT_RE.test(r.venue ?? ''))
+      supports.push({ tier: 'confirmed', basis: `Title and authors match the registered record in ${r.venue}, volume ${r.volume}; the reference gives ${p.venue}, volume ${p.volume}.` });
+  }
+  // a preprint title attached to the coordinates of a differently titled published article
+  if (bad.has('title') && issues.some((i) => i.startsWith('The cited title belongs to the preprint')))
+    supports.push({ tier: 'confirmed', basis: 'The cited volume and page identify a published article by the same authors under another title.' });
+
+  if (supports.length) return supports[0];
+  const why = bad.has('venue') ? 'Venue names vary between indexes, versions and abbreviations; compare with the source before changing it.'
+    : bad.has('authors') ? 'The author difference may come from how the list was read from the PDF or from the index record; compare with the source.'
+      : bad.has('identifier') ? 'The identifier may have been broken across lines or belong to another version; open it to compare.'
+        : bad.has('year') ? 'The year may belong to another version or edition; compare with the source.'
+          : bad.has('title') ? 'The title differs from the closest record; it may be another version or a different work.'
+            : 'The difference has not been confirmed by independent fields.';
+  return possible(why);
 }
 
 /** A same-titled record with no author in common and a distant year is a different work (generic titles). */
@@ -1359,7 +1564,7 @@ export function kindLabel(k: ParsedRef['kind']): string {
 }
 
 export function sourceLabel(s: SourceName): string {
-  return { crossref: 'Crossref', openalex: 'OpenAlex', semanticscholar: 'Semantic Scholar', datacite: 'DataCite', europepmc: 'Europe PMC', inspire: 'INSPIRE-HEP', github: 'GitHub', huggingface: 'Hugging Face', pubmed: 'PubMed' }[s];
+  return { crossref: 'Crossref', openalex: 'OpenAlex', semanticscholar: 'Semantic Scholar', datacite: 'DataCite', europepmc: 'Europe PMC', inspire: 'INSPIRE-HEP', github: 'GitHub', huggingface: 'Hugging Face', pubmed: 'PubMed', pmlr: 'PMLR proceedings' }[s];
 }
 
 export function formatReference(r: WorkRecord): string {

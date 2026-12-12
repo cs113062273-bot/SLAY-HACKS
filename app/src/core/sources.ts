@@ -4,6 +4,7 @@ import { decodeEntities } from './parse';
 import type { Person, WorkRecord } from './types';
 
 const enc = encodeURIComponent;
+export const PMLR_ARTICLE = /^https?:\/\/proceedings\.mlr\.press\/(v\d+)\/([\w-]+)\.html$/i;
 
 function splitFullName(name: string): Person {
   const n = name.trim().replace(/\s+/g, ' ');
@@ -18,8 +19,9 @@ function splitFullName(name: string): Person {
   return { family: toks.slice(i).join(' '), given: toks.slice(0, i).join(' ') };
 }
 
-function stripTags(s?: string): string | undefined {
-  return s === undefined ? undefined : decodeEntities(s.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+function stripTags(s?: string | null): string | undefined {
+  const text = s?.replace(/<[^>]+>/g, ' ');
+  return text === undefined ? undefined : decodeEntities(text).replace(/\s+/g, ' ').trim();
 }
 
 const TEX_SYMBOL: Record<string, string> = { rightarrow: '→', to: '→', leftarrow: '←', pm: '±', mp: '∓', times: '×', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', Delta: 'Δ', epsilon: 'ε', eta: 'η', theta: 'θ', kappa: 'κ', lambda: 'λ', Lambda: 'Λ', mu: 'μ', nu: 'ν', xi: 'ξ', Xi: 'Ξ', pi: 'π', rho: 'ρ', sigma: 'σ', Sigma: 'Σ', tau: 'τ', phi: 'φ', Phi: 'Φ', chi: 'χ', psi: 'ψ', omega: 'ω', Omega: 'Ω', ell: 'ℓ', infty: '∞', prime: '′' };
@@ -41,6 +43,34 @@ function yearsFromParts(...parts: any[]): number[] {
     if (typeof y === 'number') ys.push(y);
   }
   return [...new Set(ys)];
+}
+
+/** Read the publisher's citation metadata for an explicitly cited PMLR article. */
+export async function pmlrByUrl(http: Http, citedUrl: string): Promise<WorkRecord | null> {
+  const match = citedUrl.match(PMLR_ARTICLE);
+  if (!match) return null;
+  const [, volume, slug] = match;
+  const url = `https://proceedings.mlr.press/${volume}/${slug}.html`;
+  const html = await http.get<string>(url, { as: 'text' });
+  if (typeof html !== 'string') return null;
+  const metadata = new Map<string, string[]>();
+  for (const [, key, content] of html.matchAll(/<meta\s+name="citation_(\w+)"\s+content="([^"]*)"/gi)) {
+    const value = decodeEntities(content).trim();
+    if (value) metadata.set(key, [...(metadata.get(key) ?? []), value]);
+  }
+  const title = metadata.get('title')?.[0];
+  const authors = (metadata.get('author') ?? []).map(splitFullName);
+  const year = Number(metadata.get('publication_date')?.[0]?.slice(0, 4));
+  const venue = metadata.get('conference_title')?.[0];
+  const start = metadata.get('firstpage')?.[0];
+  const end = metadata.get('lastpage')?.[0];
+  if (!title || !authors.length || !year || !venue) return null;
+  return {
+    source: 'pmlr', sourceId: `${volume}/${slug}`, url, title, authors, year, years: [year],
+    venue, venueAliases: ['Proceedings of Machine Learning Research'], venueType: 'conference',
+    type: 'proceedings-article', volume: volume.slice(1), pages: start && end ? `${start}-${end}` : start,
+    pdfUrl: metadata.get('pdf_url')?.[0],
+  };
 }
 
 /* ------------------------------ Crossref ------------------------------ */
@@ -97,9 +127,18 @@ export async function crossrefUpdates(http: Http, doi: string): Promise<{ type: 
 
 export function fromDatacite(d: any): WorkRecord {
   const a = d.attributes ?? d;
-  // publication year only: DataCite 'dates' include later update/version dates
-  const years = [a.publicationYear].filter((y: any) => Number.isFinite(y));
   const arx = (a.identifiers ?? []).find((i: any) => i.identifierType === 'arXiv')?.identifier ?? (a.doi?.match(/arxiv\.(.+)$/i)?.[1] as string | undefined);
+  // arXiv deposits the submission date of each named revision. Ignore administrative updates.
+  const revisions: number[] = arx ? (a.dates ?? [])
+    .filter((d: { dateType?: string; dateInformation?: string }) => d.dateType === 'Submitted' && /^v\d+$/.test(d.dateInformation ?? ''))
+    .map((d: { date?: string }) => Number(d.date?.slice(0, 4)))
+    .filter((y: number) => y >= 1800) : [];
+  const years = [a.publicationYear, ...revisions].filter((y: unknown): y is number => Number.isFinite(y));
+  const version = typeof a.version === 'string' ? a.version.trim().replace(/^v(?=\d)/i, '') : undefined;
+  const repository = a.types?.resourceTypeGeneral === 'Software' && version && (a.relatedIdentifiers ?? [])
+    .filter((relation: { relatedIdentifierType?: string }) => relation.relatedIdentifierType === 'URL')
+    .map((relation: { relatedIdentifier: string }) => relation.relatedIdentifier?.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/(?:tree|releases\/tag)\/v?([^/?#]+)\/?$/i))
+    .find((link: RegExpMatchArray | null) => link?.[2] === version)?.[1];
   return {
     source: 'datacite',
     sourceId: a.doi,
@@ -116,12 +155,22 @@ export function fromDatacite(d: any): WorkRecord {
     arxivId: arx,
     abstract: a.descriptions?.find((x: any) => x.descriptionType === 'Abstract')?.description,
     pdfUrl: arx ? `https://arxiv.org/pdf/${arx}` : undefined,
+    softwareRelease: repository && version ? { repository: repository.toLowerCase(), version } : undefined,
   };
 }
 
 export async function dataciteDoi(http: Http, doi: string): Promise<WorkRecord | null> {
   const j = await http.get(`https://api.datacite.org/dois/${enc(doi)}`);
   return j?.data ? fromDatacite(j.data) : null;
+}
+
+/** Title and first-author search over DataCite, which registers every arXiv paper. */
+export async function dataciteSearch(http: Http, title: string, family: string, n = 5): Promise<WorkRecord[]> {
+  const words = title.replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\b(?:AND|OR|NOT|TO)\b/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 200);
+  const name = family.replace(/[^\p{L}\s'-]/gu, '').trim();
+  if (!words || !name) return [];
+  const j = await http.get(`https://api.datacite.org/dois?query=${enc(`titles.title:(${words}) AND creators.familyName:"${name}"`)}&page[size]=${n}`);
+  return (j?.data ?? []).map(fromDatacite);
 }
 
 /** Is the DOI registered at all (any agency: mEDRA, JaLC, CNKI, KISTI…)? doi.org's handle API answers with CORS. */

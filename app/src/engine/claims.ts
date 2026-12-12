@@ -4,6 +4,7 @@
  */
 import { bm25, rrf } from '../core/bm25';
 import { ambiguousEffect, mainClauseOppositeEffect } from '../core/claimProbe';
+import { claimParts } from '../core/claimParts';
 import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
@@ -13,7 +14,7 @@ import { assessClaim, CLAIM_CONFIG } from './claimConfig';
 import { planClaimChecks, type SelectedClaim } from './claimPlan';
 
 interface Source {
-  kind: 'abstract' | 'full text';
+  kind: 'abstract' | 'full text' | 'your PDF';
   sentences: string[];
   url?: string;
   pages?: number[];
@@ -30,7 +31,9 @@ export function matchedArxivId(r: RefResult): string | undefined {
   return r.parsed.raw.match(new RegExp(`\\b${literal}v\\d+\\b`, 'i'))?.[0] ?? id;
 }
 
-async function getSource(r: RefResult, http: Http): Promise<Source | null> {
+async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; pages: number[] }): Promise<Source | null> {
+  // 0. the reader's own copy of the cited work, read in this browser and never uploaded
+  if (own) return { kind: 'your PDF', sentences: own.sentences, pages: own.pages };
   const m = r.match;
   if (!m) return null;
   const arx = matchedArxivId(r);
@@ -149,7 +152,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       if (active < 3) run();
       else queue.push(run);
     });
-  for (const ri of refs) sources.set(ri, limited(() => my === current() ? getSource(results[ri]!, http) : Promise.resolve(null)));
+  for (const ri of refs) sources.set(ri, limited(() => my === current() ? getSource(results[ri]!, http, st.userSources[ri]) : Promise.resolve(null)));
 
   await modelLoad;
   // process each reference's claims as soon as its source text arrives (a slow download never blocks the rest)
@@ -221,9 +224,16 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
           effectProbe = { opposite, support: check.probs[0] };
         }
       }
+      // each assertion of a compound sentence, scored on the same passages; displayed for the reader only
+      let parts: ClaimCheck['parts'];
+      const split = claimParts(claim);
+      if (split.length && my === current()) {
+        const scored = await Promise.all(split.map((text) => ml.verifyPassages(text, ranked.slice(0, count)).catch(() => undefined)));
+        if (scored.every((x) => x?.probs && x.count === count)) parts = split.map((text, k) => ({ text, support: scored[k]!.probs![0] }));
+      }
       update(i, {
         status: 'done', evidence: used, probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, modelLabel,
-        label: effectProbe ? 'unclear' : label, effectProbe,
+        label: effectProbe ? 'unclear' : label, effectProbe, parts,
         note: effectProbe ? 'The verifier scored the opposite effect higher on these same passages.'
           : bound ? 'The retrieved passages need review at the study or measurement level.' : undefined,
         unrelated: !bound && label === 'review' && p[2] > p[1],

@@ -1,0 +1,982 @@
+{
+ "rule": "blind set 7: first recent primary-category arXiv paper per category with a >=10-entry .bbl; two newest PLOS ONE research articles; parser not used in selection",
+ "freezeCommit": "054ec1df163cb01a425aa8f7a4ba6d9da17874df",
+ "queriedAt": "2026-12-12T02:01:32.854361+00:00",
+ "picked": [
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.SR",
+   "id": "2612.17111v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17111v1",
+   "title": "Probing Dynamics in a Pseudostreamer and Implications for the Solar Wind Origin in Large-Scale Coronal Structures",
+   "file": "astro-ph.SR_2612.17111.pdf",
+   "truthRefs": 90,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.IM",
+   "id": "2612.16208v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.16208v1",
+   "title": "Sunlight as a service? Designing terminator constellations of solar reflectors for lighting and energy",
+   "file": "astro-ph.IM_2612.16208.pdf",
+   "truthRefs": 101,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.GA",
+   "id": "2612.17300v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17300v1",
+   "title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
+   "file": "astro-ph.GA_2612.17300.pdf",
+   "truthRefs": 75,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CE",
+   "id": "2612.16807v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.16807v1",
+   "title": "Bifurcation-Stable Pole-Zero Surrogate Modeling of Resonant Electromagnetic Systems using Vector Fitting and Gaussian Process Regression",
+   "file": "cs.CE_2612.16807.pdf",
+   "truthRefs": 31,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CG",
+   "id": "2612.14988v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.14988v1",
+   "title": "Bowyer-Watson algorithm for Delaunay triangulation on hyperbolic surfaces",
+   "file": "cs.CG_2612.14988.pdf",
+   "truthRefs": 22,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.LG",
+   "id": "2612.17319v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17319v1",
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+   "file": "cs.LG_2612.17319.pdf",
+   "truthRefs": 38,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.AG",
+   "id": "2612.17021v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17021v1",
+   "title": "Eisenstein sheaves, Hall categories, and Canonical bases",
+   "file": "math.AG_2612.17021.pdf",
+   "truthRefs": 77,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.GT",
+   "id": "2612.14207v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.14207v1",
+   "title": "Chebotarev links are stably Chebotarev",
+   "file": "math.GT_2612.14207.pdf",
+   "truthRefs": 17,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16534v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.16534v1",
+   "title": "The Tasaki-Crooks fluctuation theorem for the heavy Fermi polaron",
+   "file": "cond-mat.quant-gas_2612.16534.pdf",
+   "truthRefs": 75,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.data-an",
+   "id": "2612.12617v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.12617v1",
+   "title": "Bayesian Estimation of Band-Dispersion Parameters from Angle-Resolved Photoemission Spectroscopy Data",
+   "file": "physics.data-an_2612.12617.pdf",
+   "truthRefs": 10,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.comp-ph",
+   "id": "2612.17116v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17116v1",
+   "title": "Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics",
+   "file": "physics.comp-ph_2612.17116.pdf",
+   "truthRefs": 58,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.16970v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.16970v1",
+   "title": "Charge and spin Hall viscosities of light-driven monolayer jacutingaite Pt$_2$HgSe$_3$: Dirac-mass resolution beyond the Hall conductivity",
+   "file": "cond-mat.mtrl-sci_2612.16970.pdf",
+   "truthRefs": 51,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0363660",
+   "title": "Synthesis and biological evaluation of phenolic 1,2,3-triazole derivatives as potential anti-inflammatory agents targeting COX-2 and 5-LOX",
+   "published": "2026-12-11T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0363660.pdf",
+   "truthRefs": 58
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0364468",
+   "title": "Effects of integrated community-based childcare and economic empowerment interventions on the well-being of low-income women in urban Ethiopia: A quasi-experimental study",
+   "published": "2026-12-11T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0364468.pdf",
+   "truthRefs": 24
+  }
+ ],
+ "skipped": [
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17311",
+   "title": "Unlocking HST&#39;s Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17161",
+   "title": "Three-dimensional hydrodynamical simulations of an eccentric main-sequence star merger: implications for blue straggler formation",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17156",
+   "title": "Circular orbits despite strong kicks: tidal and mass-transfer evolution of OB-star--black-hole binaries",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17138",
+   "title": "Wide ultracool companions to white dwarfs in Euclid DR1",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.17110",
+   "title": "Identifying Expert Labelling for Rubin Difference Detectives",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16920",
+   "title": "A Comparative Study of Deep Learning Strategies to Mitigate Simulation-Data Discrepancy in Imaging Atmospheric Cherenkov Telescope Observations: A Case Study with the CTAO LST-1",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16735",
+   "title": "HiPERPOL: a polarimetry module for HiPERCAM on the GTC",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16677",
+   "title": "The Bi-O edge wavefront sensor: laboratory validation",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.17053",
+   "title": "Reduced order modeling of parameterized problems with discontinuities via spline-based learning",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15690",
+   "title": "Approximating Minimum Spanning Trees of Unit Grid Segments",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.16880",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15227",
+   "title": "Optimal Tournament Dilation and Sparse Oriented Spanners",
+   "reason": ".bbl has 2 entries"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15139",
+   "title": "Superlinear Strong Epsilon-Nets for Three-Dimensional Euclidean Balls and Axis-Parallel Ellipses",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15058",
+   "title": "Tractability of the Strong and Weak Graph Distance Under Novel Parameterizations",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17279",
+   "title": "Nonvarying and varying strata of Abelian differentials",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17202",
+   "title": "On the gonality of unicuspidal monomial curves",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17090",
+   "title": "Cluster realization of $q$-Painlev\\&#39;e symmetries revisited",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17045",
+   "title": "On the cohomology of the Quot schemes of zero-dimensional quotients on curves",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.17198",
+   "title": "Contractible Fillings, Exotic Embeddings of Homology Three-Spheres, and Braided Surface Bundles",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16880",
+   "title": "Universal Families of Curves and Shortest Path Embeddings on Surfaces",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16760",
+   "title": "There are Vassiliev $1$-cocycles in $\\mathbb{R}^3$ beyond Teiblum--Turchin",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16684",
+   "title": "Simple Hilbert Length Rigidity for Hitchin Representations",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16549",
+   "title": "A New Table of Prime Non-Split Links and Their Geometric Classification",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16314",
+   "title": "A Kirby Calculus for Cyclic 3-Orbifolds with Link Singular Set",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16159",
+   "title": "Stable rational cohomology of block diffeomorphisms in dimension four",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15934",
+   "title": "The switch pair of link diagrams",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15771",
+   "title": "Handlebodies for Akhmedov&#39;s Fake Quadrics",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15758",
+   "title": "State-Sum Combinatorics and Inductive Khovanov Homology for a Family of Pretzel Links",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.17279",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.17042",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16806",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15233",
+   "title": "Kirk invariants and finite quandle state-sums",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16934",
+   "title": "Quantum metrology with time-reversed interactions in Rydberg atom arrays",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16648",
+   "title": "Fine Structures in Bragg Scattering",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.17304",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.17205",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.16632",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.16384",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.15122",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.14782",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.14440",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.13568",
+   "title": "Subset contraction and shape evolution in Brownian particle systems with singular attraction",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.16166",
+   "title": "Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.15979",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.15955",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.15892",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.12087",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.08991",
+   "title": "What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.10760",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.10372",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.09863",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.06837",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.06476",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17327",
+   "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17301",
+   "title": "Optimal Estimator for the Trispectrum Amplitude Given a Model in the Isotropic Basis",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17194",
+   "title": "Phantom Dark Energy from Evolving Dark Matter Mass in light of Cosmological Data",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17108",
+   "title": "Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16569",
+   "title": "Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16183",
+   "title": "Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16179",
+   "title": "platypus: Cosmological Field Level Inference and Rapid Mock Generation for the Ly$\\alpha$ Forest",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16156",
+   "title": "Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16093",
+   "title": "Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15935",
+   "title": "Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$\\alpha$ Forest Likelihood",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15859",
+   "title": "Can peculiar flows drive apparent phantom dark energy?",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15681",
+   "title": "The ESPRESSO Redshift Drift Experiment. II. High-Fidelity Template of QSO J212540.96-171951.32&#39;s Lyman-{\\alpha} forest",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15665",
+   "title": "Lensing Anomalies from Wave Dark Matter in Galaxy Clusters",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15647",
+   "title": "The Cooling Curve is All You Need: An Effective Framework for Weakly Dissipative Self-Interacting Dark Matter and Dissipation-Accelerated Core Collapse",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17302",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17281",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17280",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17097",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16062",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16024",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15885",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15833",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15678",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15671",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15669",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15663",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15658",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15653",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15648",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15642",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16939",
+   "title": "Every transcendental entire function defines $\\mathbb{Z}$ over the real field",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16929",
+   "title": "Nonuniqueness of Substitutional Necessity",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16133",
+   "title": "Ideals Dichotomies in the Solovay Model",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.15720",
+   "title": "A short note on the pseudofiniteness of regular graphs",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16651",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16606",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16604",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14981",
+   "title": "A Note on Dangerous Digraphs without Finitary Yablo Minors",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14673",
+   "title": "Triple representation of hoops with a Wajsberg-retract",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14263",
+   "title": "Shelah&#39;s bounds at $\\aleph_\\omega$",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14261",
+   "title": "PCF and Fodor&#39;s Lemma on Products of Regular Cardinals",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14132",
+   "title": "Local Stability in Infinitary Real-Valued Logic",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13995",
+   "title": "Structural theory of trees: III. Operations on trees. Preservation properties",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13960",
+   "title": "On the nonuniversality of Turing equivalence",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.15138",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14963",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14818",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14133",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13457",
+   "title": "The field of rational numbers has finite existential rank",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13318",
+   "title": "Functions with the Baire property on Ellentuck cubes",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11836",
+   "title": "The Borel complexity of conjugacy for minimal compact systems",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11834",
+   "title": "Algebraic Model Building and Approximated Strong Completeness in Continuous Propositional Logic",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11825",
+   "title": "An ETCS Foundation for large sets over New Foundations with Ur-elements",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11815",
+   "title": "Weak choice and diameter thresholds for minimal subcovers in real trees",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11812",
+   "title": "Borel graphings of Polish group actions",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11796",
+   "title": "Weak algebraizability for logics of indicative conditionals",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11794",
+   "title": "A Fatou--Bieberbach Definition of the Reals That Does Not Come from Exponential Quotients",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13409",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13383",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.12482",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17276",
+   "title": "Global well-posedness and scattering for defocusing nonlinear Schr\\&#34;odinger equations on $\\mathbb{R}^2$ at almost critical regularity",
+   "reason": ".bbl has 9 entries"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17233",
+   "title": "Inverse electromagnetic scattering in chiral media: shape reconstruction, junction localization and impedance identification",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17226",
+   "title": "Self-similar solutions and asymptotic behaviour for anisotropic diffusion in the mixed regime",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17187",
+   "title": "Kirchhoff-type elliptic problems with critical growth: existence and asymptotic behavior",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17183",
+   "title": "High-Contrast Thermoelastic Resonances",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17170",
+   "title": "Revisiting the Borderline Between Visibility and Invisibility in the Calder\\&#39;on Problem",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17133",
+   "title": "Infinitely many solutions for a nonhomogeneous Kirchhoff problem with vanishing coefficients and a nonnegative source",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17043",
+   "title": "Energy-Guided Functional Flow Matching for Soliton Generation",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17022",
+   "title": "Global existence and uniform bounds for reaction-diffusion systems with super-exponential nonlinearities on bounded domains",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16998",
+   "title": "Hearing the Shape of an Ellipse from the First Two Eigenvalues",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16957",
+   "title": "A uniform sharp upper bound for the nodal measure of Robin eigenfunctions in $C^{1,1}$ domains",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16955",
+   "title": "Global regular solutions and their large-time behaviour in one-dimensional thermoelasticity with temperature-dependent heat conductivity and nonlinear thermal stress",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16896",
+   "title": "The Lame equation on a circle and applications to singular limit eigenvalue problems",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16891",
+   "title": "Sharp Power Concavity for Fractional Torsion and Poisson Problems in Bounded Convex Domains",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16872",
+   "title": "Ground states of the Kohn-Sham energy with prescribed occupation numbers",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16858",
+   "title": "Rigidity Results for Leray&#39;s Self-Similar Solutions of the Navier-Stokes Equations in Morrey Spaces",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16779",
+   "title": "Uniqueness and convexity of liquid drops in the large mass regime",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16749",
+   "title": "Sharp Gagliardo--Nirenberg inequalities under curvature--dimension conditions",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16748",
+   "title": "$C^{1,\\alpha}$-Regularity of the Planar Orthotropic p-Laplacian Equation",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16693",
+   "title": "On minima of conducting Riesz drops in higher dimensions",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16692",
+   "title": "The sharp quantitative fractional isocapacitary inequality",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16656",
+   "title": "Two positive normalized solutions of critical Kirchhoff equations on bounded star-shaped domains",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16649",
+   "title": "Improvement of flatness for stationary nonlocal minimal surfaces",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16582",
+   "title": "A class of degenerate parabolic equations withdegenerate boundaries and their application toobservability",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16563",
+   "title": "Infinitely many sign-changing solutions for a nonlinear Neumann problem with critical exponents",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16562",
+   "title": "Reverse Faber-Krahn inequalities for the Hermite operator with negative Robin parameter",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16556",
+   "title": "First-order commutator estimates for K\\&#34;all\\&#39;en--Lehmann type kernels",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16543",
+   "title": "Boundary Observability for a Class of Degenerate Parabolic Equations with Mixed Dirichlet-NeumannBoundary Conditions via Separation of Variables",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16470",
+   "title": "On the instability of rotating jets and the stability of rotating drops for incompressible fluids with surface tension",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16460",
+   "title": "Quasi-periodic traveling waves for the quasi-geostrophic equation on the beta plane",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17268",
+   "title": "Metallic Thermoelectrics: Scattering back to the metal age",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17224",
+   "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17190",
+   "title": "Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17082",
+   "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+   "reason": "no .bbl"
+  }
+ ],
+ "selectionComplete": true
+}

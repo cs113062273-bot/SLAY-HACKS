@@ -1,18 +1,16 @@
 # Veracite
 
-**Citation integrity audit that runs in your browser.** Drop in a paper, thesis or BibTeX file. Veracite checks every reference against the scholarly record, catches fabricated, hijacked and misattributed citations, and tests whether each cited work supports the sentence that cites it. Every flag comes with its evidence.
+**Citation integrity audit that runs in your browser.** Upload a manuscript, paste references or import an arXiv PDF. Compare cited details with the published record, check claims against source passages and approve specific bibliography corrections.
 
 Built for SLAY HACKS 2026.
 
 **Try it:** [cs113062273-bot.github.io/SLAY-HACKS](https://cs113062273-bot.github.io/SLAY-HACKS/). No account, install or API key. Validated on desktop Chrome. Deployed from `main` by GitHub Actions; production acceptance evidence is in `submission/VALIDATION.md`. Local setup is below.
 
-[Desktop homepage](submission/shots/desktop-homepage.png) · [Citation review workspace](submission/shots/desktop-review-workspace.png) · [Effect-direction evidence](submission/shots/desktop-effect-direction.png)
-
 | At a glance | |
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |
 | HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
-| Four frozen PDF audits (56 papers, 2,533 extracted entries) | Round 4 measured 79.6% capped extraction, 79.5% verified coverage and 3.84% false alarms. A later parser repair recovered the two largest bibliography losses. |
+| Seventh frozen PDF audit (14 previously unseen papers) | **717/727** main-bibliography entries recovered, **626/717** verified, **39/717** confirmed false alarms |
 | Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
 
 ## The problem
@@ -27,7 +25,7 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
 
 ## What Veracite does
 
-1. **Reads the document.** It does layout-aware PDF parsing (two-column pages, running headers, appendices), isolates the reference section and splits it into entries. It links every in-text marker, numeric (`[3–7]`) or author–year (`Smith et al., 2020`), to its entry. DOCX, BibTeX, plain text and arXiv IDs are also accepted.
+1. **Reads the document.** It parses two-column PDFs, isolates the reference list and links numeric or author–year citations to identifiable bibliography entries. It also accepts DOCX, BibTeX, plain text and arXiv IDs.
 2. **Resolves each reference** against Crossref, DataCite, Semantic Scholar, OpenAlex and Europe PMC (and INSPIRE-HEP for physics and astronomy), plus GitHub and Hugging Face for software and models. Lookups are tiered: identifiers and Crossref first, and rate-limited indexes only when needed.
 3. **Cross-verifies field by field.** Title, every author, year, venue and identifier must point to the *same* record. The candidate record is aligned back onto the raw reference string, so a weak parse doesn't break verification. This catches:
    - fabricated works
@@ -37,17 +35,16 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
    - preprints cited as published
    - near-miss titles, incomplete author lists, placeholder text and future dates
    - retracted works (Crossref update notices, OpenAlex)
-4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available.
+
+   Each flag is graded by its evidence. A **Confirmed error** has independent fields (full title plus volume and page, DOI or year) tying the record to the citation, and the disputed value is printed in the reference. Retractions, placeholder text and an identifier that resolves to an unrelated work also count as confirmed. A **Possible issue** has a record but that independent agreement is missing, so it may come from PDF reading or an index variant. **Not located** means no index holds the work. Tiers order and explain the queue; no flag is hidden. On the 268 flags reviewed in earlier audits, offline replay puts 12 of 21 real errors and none of the false alarms in the confirmed tier. The rules were written on those flags, so this is a development figure; the eighth audit protocol measures it on unseen papers.
+4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available. When only the abstract is available, you can attach your own copy of the cited paper ("Check against my PDF"); it is parsed in the browser and the claim is rechecked on its full text. A compound citing sentence is also split into its separate assertions, each scored on the same passages, so a half-supported sentence shows which half lacks support.
 5. **Review and export.** Compare the manuscript and scholarly record, review issues in priority order, and choose which supported field changes to include in the bibliography. A BibTeX upload keeps its original keys and entries. The export labels retracted entries for manual replacement and the JSON records unfinished checks.
 
 ## Results
 
-Two kinds of evidence are kept apart:
-
-- **Public benchmarks** supply clean reference strings, and some of them were used during development. On them Veracite has the best F1 of the evaluated free tools.
-- **Blind audits of real PDFs.** Four frozen runs cover 56 papers and 2,533 extracted references. In round 4 (`5155430`), manual review classified 7 of 25 flags as real errors and 18 as false alarms. The run lost an 87-entry titleless bibliography and switched to a supplement in a paper with 43 main entries. The repaired parser recovered both lists in development checks. End-to-end results for the repaired candidate await a new held-out audit. [Evaluation and review evidence](docs/EVALUATION.md)
-
-Provenance: Zenodo and HALLMARK dev are rechecked on the current core after every change. HALLMARK test .959 is a historical held-out run. The claim-model results concern the retained model described below.
+- The **Zenodo reference benchmark** was used during development. The **HALLMARK test** is the historical one-shot held-out result on its recorded commit.
+- Seven frozen audits of previously unseen PDFs, each selected by a rule committed before the papers were opened, track live performance. The share of extracted references wrongly flagged fell from 13.7% in the first round to between 3.3% and 5.4% in the three latest completed rounds. No round has met the registered 2% target.
+- In the **seventh audit** (December 12), 14 PDFs yielded 717 of 727 bibliography entries and 626 were verified. Manual review found five real errors, 39 false alarms and one unresolved flag. The false alarms came mostly from PDF layout and identifier extraction, author boundaries and publication-version dates. On the same, now spent, papers the corrected version raises 12 flags instead of 45, keeping all five real errors; this is a development result, not an independent estimate. [PDF audit protocols, results and reviews](docs/EVALUATION.md)
 
 ### Reference verification: same 104 references the five leading tools were evaluated on
 
@@ -94,7 +91,7 @@ Per type: perfect on fabricated DOIs, future dates, hybrid fabrications, merged 
 | Misses in a random sample of verified references | 0 / 42 | 0 / 41 | 0 / 42 |
 | Field accuracy, 70 sampled references (blind 3) | | | segmentation 98.6%, year 100%, venue 91%, authors 89%, title 86% |
 
-Extraction is no longer the bottleneck. The remaining false alarms concentrate in two physics papers whose citation conventions the verifier did not know. One is particle physics: 52 false alarms in 150 references, from "JHEP", LaTeX in arXiv titles and collaboration names. The other is astrophysics: 18 in 164. The other twelve papers together have 28 false alarms in 650 references (4.3%). Real errors were rare in these papers, so flag precision is low, and the miss samples bound recall only loosely.
+In this round, finding the entries was no longer the bottleneck. The remaining false alarms concentrate in two physics papers whose citation conventions the verifier did not know. One is particle physics: 52 false alarms in 150 references, from "JHEP", LaTeX in arXiv titles and collaboration names. The other is astrophysics: 18 in 164. The other twelve papers together have 28 false alarms in 650 references (4.3%). Real errors were rare in these papers, so flag precision is low, and the miss samples bound recall only loosely.
 
 After this round, general fixes were made for the dominant causes (journal abbreviations such as JHEP and ApJ, LaTeX in index titles, collaboration names, spaced DOIs, pre-2007 arXiv identifiers, laboratory report numbers, math symbols scattered by the PDF text layer). Re-checked offline against recorded index responses, so that rate limits cannot masquerade as fixes, they leave the public benchmarks unchanged (Zenodo F1 .971, HALLMARK dev F1 .986) and keep every judged real error flagged. On the round-3 papers, flags fall from 101 to 45 and false alarms from 10.2% to about 4.4% of references, while the one real error stays flagged. A later systemic pass (evidence anchored on the raw reference text, notation and version variants, record choice, INSPIRE-HEP for physics) brings the three spent sets to 49 flags instead of 116, about 1.0%, 1.5% and 1.45% false alarms, with 57 more references verified, unchecked unchanged and every real error kept; on 1,499 references with injected errors (DOI, author, year, title, venue, invented title) F1 rose from .933 to .951 with 4 false alarms in 707 correct references. These sets were used to write the fixes, so this is development progress, not an independent result; details in [docs/EVALUATION.md](docs/EVALUATION.md).
 
@@ -193,4 +190,4 @@ The browser and Node evaluations share the same TypeScript core. Historical froz
 
 ## Data and licenses
 
-Datasets include the Badalova & Mayr reference set, HALLMARK, Citation-Integrity and SciFact. The SciFact upstream license lists CC BY 4.0 for claims and evidence annotations and ODC-By 1.0 for corpus abstracts. Metadata comes from Crossref, DataCite, OpenAlex, Semantic Scholar, Europe PMC and INSPIRE-HEP. [SciFact license](https://github.com/allenai/scifact/blob/master/LICENSE.md)
+Datasets include the Badalova & Mayr reference set, HALLMARK, Citation-Integrity and SciFact. The SciFact upstream license lists CC BY 4.0 for claims and evidence annotations and ODC-By 1.0 for corpus abstracts. Metadata comes from Crossref, DataCite, OpenAlex, Semantic Scholar, Europe PMC and INSPIRE-HEP. [SciFact license](https://github.com/allenai/scifact/blob/master/LICENSE.md) · [Bundled model, runtime and font notices](app/public/THIRD-PARTY-NOTICES.txt)
