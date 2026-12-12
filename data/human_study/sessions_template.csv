@@ -1,0 +1,2 @@
+participant,sequence,paper,condition,first_actionable_s,errors_found,false_corrections,confidence_1to7,technical_failure,notes
+P00,A-tool/B-manual,A,tool,,,,,no,example row - delete before the first session

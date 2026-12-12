@@ -47,7 +47,7 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 
 - [x] Run paper-preflight 1.0.0 on the same data (HALLMARK v1.2.3, Zenodo 104, the eighth-audit papers) for a same-scorer comparison, at zero cost with no email or keys set. Approved December 12; scheduled after the eighth audit so it cannot spend that run's OpenAlex allowance.
 - [ ] Name: "Veracite" collides with veracite.ch and the VeraCite CLI. Keep or rename before submission.
-- [ ] Human efficiency study (time to first actionable error, with and without the tool) needs participants; protocol can be drafted on request.
+- [ ] Human efficiency study (time to first actionable error, with and without the tool): protocol drafted in docs/HUMAN_STUDY.md; needs participants recruited by the owner.
 - [ ] Demo video recording: owner says not yet (December 12); the core still has open work.
 
 ## Current acceptance gates (November 22)

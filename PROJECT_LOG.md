@@ -22,10 +22,11 @@ Read this first in any new session. Details are in research/competition_and_land
   - COMPARISON adds paper-preflight (Zenodo P .725 R .879 from its own report) and Google Antigravity Citation Checker with caveats.
   - HALLMARK v1.2.3 test_public is vendored in `data/hallmark-v1.2.3/` for a one-shot test after the freeze.
 - Parser: alphabetic keys followed by a longer author list, Vancouver names with middle initials, and `spp`/`subsp` abbreviations (4 regression assertions).
-- Owner decisions pending:
-  - running paper-preflight as a same-data comparator (the auto-mode classifier blocked it without approval);
-  - the name collision with veracite.ch and the VeraCite CLI;
-  - a human efficiency study (needs participants).
+- Owner decisions (December 12 re-review):
+  - paper-preflight as a same-data comparator: approved at zero cost (no email or API keys). It runs after the blind8 run and the HALLMARK one-shot, because all three share the anonymous OpenAlex quota. Installed in `.runs/preflight/venv` (1.0.0).
+  - rename: recommended once a new name is checked for collisions; candidates go to the owner, no rename without a decision.
+  - human efficiency study: recommended. Protocol drafted in `docs/HUMAN_STUDY.md` (within-subject, counterbalanced, two development papers, time to first actionable error), with `data/human_study/sessions_template.csv` and `app/scripts/analyze-human-study.py` (sign test). Needs real participants; no human result is claimed until they exist.
+  - demo video: not yet.
 - Freeze `6b9e7b2` pushed; Pages deployed and the live landing was checked headless. Detached worktree `.runs/blind8` (data and app/node_modules junctions to this workspace, original data as `data-snapshot`, PROTOCOL staged to clear the CRLF stat mismatch). A hidden Git Bash process runs `.runs/blind8/run-blind8-chain.sh`: `pick-blind4.py` (BLIND_SET=8, writes `data/blind8/selection.log`), then `run-blind4-when-ready.py` (writes `run.log`/`run.err`; waits for the 08:00 Taipei OpenAlex reset with ≥0.09 USD free and zero prepaid, then runs `blind-test.ts` once). Never rerun if `results.json` or `run.lock` exist; find the processes by command line.
 - Blind8 selection finished at 17:15 Taipei: 14 papers picked, 319 skipped (`selectionComplete: true`, freeze `6b9e7b2`). The waiter is idle until the 08:00 reset.
 - After the blind8 run: adjudicate with the tier hidden (`review-blind3.py flags|fields`, `merge-blind3-reviews.py`, `summarize-blind3.py` with BLIND_SET=8), then add the tier precision and recall. Only after that, run the one-shot HALLMARK v1.2.3 test (`bench-hallmark.ts --data ../data/hallmark-v1.2.3`), so it cannot spend the audit's OpenAlex allowance.
