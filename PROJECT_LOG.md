@@ -23,6 +23,7 @@ Read this first in any new session. Details are in research/competition_and_land
 - **Controlled test, now split** (`eval-same-finding.ts`; dev+train developed, test reported apart, called development, not independent): reversed direction still accepted dev+train 28 words-only → 21 first version → 15 now; test 19 → 14 → 13 (weak generalisation). Originals 236→233→232 (dev+train), 66→61→61 (test). Natural accurate claims flagged "Opposite effect" against own evidence: 7/2,881 (was 4), contradicted 3/116 (was 1); false ones mostly miR-200 multi-clause sentences.
 - **Natural repair rerun** (Zhang & Abernethy, 238 with abstracts): 0 rewrites again, nothing new to verify; 107/118 partial/unsupported have no source wording to support the claim at all (wrong-paper citations, not misstatements). Documented in CLAIM_REPAIR.md.
 - repair-e2e 4/4 unchanged, trail-e2e passes, build passes. HALLMARK/preflight waiter (task bcxkf3mhw) waits for the 00:00 UTC OpenAlex reset.
+- Live (Pages, after f1f197e): repair-e2e identical to local; trail-e2e passes through the revised manuscript (`… 7 years [9].`). Its Word step imports `/src/ui/exporters.ts` and runs only on the dev server, so the Word revision is checked locally only.
 
 ## December 13 (evening): approved citation changes reach the manuscript; shared study-result test
 
