@@ -32,6 +32,7 @@ Read this first in any new session. Details are in research/competition_and_land
   - A first noun rule caused "48% do not increase" (train-589); a percent rule fixed it.
   - Final: 1 correction on 93 (train-605, partly valid: wrong 47% removed; the source says 48%, and the second half is not in the abstract), 0 on 124 controls, Zhang still 0 with no facet changes. Verifier labels 40/93 misstatements supported (detection limit). Documented as development evidence in CLAIM_REPAIR.md; README/DEVPOST updated.
   - Regression: controlled test dev+train direction 15→16 and originals 232→233 (the same HIV sentence, explained in CITATION_TRAIL.md), test unchanged. Natural opposite-effect flags on accurate claims 7→6 of 2,881. Trail re-score unchanged. Build, repair-e2e 4/4, trail-e2e and docx-e2e (with FAIL_ONCE) pass locally.
+  - Live after `e45e937` (bundle index-DMied_He.js): repair-e2e identical to local (4/4, approved 3). docx-e2e 4 runs (2 with FAIL_ONCE): 3 applied the Lindström change, 1 trail ended unresolved (cause not logged; docx-e2e now prints origin status). Logs in `.runs/final-1213/`.
 
 ## December 13 (night): third review (95/100) follow-up
 
