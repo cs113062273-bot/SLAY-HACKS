@@ -16,6 +16,8 @@ export interface Line {
   size: number;
   bold?: boolean;
   col?: number;
+  /** the text with numeric superscripts marked ⟦…⟧ (only when the line has any) */
+  supText?: string;
 }
 
 export interface Citance {
@@ -25,6 +27,8 @@ export interface Citance {
   /** the claim with citation markers removed (normalized for verification) */
   claim: string;
   marker: string;
+  /** character offset of this marker occurrence in `sentence` */
+  offset?: number;
   refIndices: number[];
   /** index into Doc.sentences */
   sentenceIndex: number;
@@ -34,6 +38,8 @@ export interface Citance {
 
 export interface Doc {
   title?: string;
+  /** raw text of the first two pages (PDF input only) */
+  frontText?: string;
   sentences: string[];
   /** Physical PDF page on which each body sentence starts (PDF input only). */
   sentencePages?: number[];
@@ -343,7 +349,9 @@ export function splitEntries(lines: Line[]): string[] {
       if (m && (expect === 0 || n === expect + 1 || (n > expect && n <= expect + 3))) {
         if (cur) push();
         expect = n;
-        if (glued) text = text.replace(re, '');
+        // keep the printed number as a plain label ("12 H. Fraenkel…"): the parser records it, so superscript citations
+        // in the text can be resolved
+        if (glued) text = text.replace(re, `${n} `);
       }
       cur = join(cur, text.trim());
     }
@@ -482,13 +490,13 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
   let nNum = 0;
   let nAY = 0;
   sentences.forEach((s, si) => {
-    const found: { marker: string; idx: number[] }[] = [];
+    const found: { marker: string; idx: number[]; at: number }[] = [];
     if (numericLabels) {
       for (const m of s.matchAll(/\[(\d{1,4}(?:\s*[-–,;]\s*\d{1,4})*)\]/g)) {
         const nums = expandNumeric(m[1]);
         const idx = nums.map((n) => labelToIdx.get(String(n))).filter((x): x is number => x !== undefined);
         if (idx.length) {
-          found.push({ marker: m[0], idx });
+          found.push({ marker: m[0], idx, at: m.index ?? s.indexOf(m[0]) });
           nNum++;
         }
       }
@@ -510,7 +518,7 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
           }
         }
         if (idx.length) {
-          found.push({ marker: m[0], idx });
+          found.push({ marker: m[0], idx, at: m.index ?? s.indexOf(m[0]) });
           nAY++;
         }
       }
@@ -518,14 +526,14 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
       for (const m of s.matchAll(/(\p{Lu}[\p{L}'’-]+)(?:\s+(?:et al\.?|and\s+\p{Lu}[\p{L}'’-]+|&\s+\p{Lu}[\p{L}'’-]+))?\s*\(((?:1[89]|20)\d\d[a-z]?)\)/gu)) {
         const i = lookupAY(m[1], m[2]);
         if (i !== undefined) {
-          found.push({ marker: m[0], idx: [i] });
+          found.push({ marker: m[0], idx: [i], at: m.index ?? s.indexOf(m[0]) });
           nAY++;
         }
       }
     }
     for (const f of found) {
       const idx = [...new Set(f.idx)];
-      citances.push({ id: id++, sentence: s, claim: normalizeClaim(s), marker: f.marker, refIndices: idx, sentenceIndex: si, kind: citeKind(s, f.marker, idx.map((i) => refs[i]?.title ?? '')) });
+      citances.push({ id: id++, sentence: s, claim: normalizeClaim(s), marker: f.marker, offset: f.at, refIndices: idx, sentenceIndex: si, kind: citeKind(s, f.marker, idx.map((i) => refs[i]?.title ?? ''), f.at) });
     }
   });
   return { citances, style: nNum > nAY ? 'numeric' : nAY ? 'author-year' : 'unknown' };
@@ -534,8 +542,8 @@ export function findCitations(sentences: string[], refs: ParsedRef[]): { citance
 const MENTION_CUE = /(?:such as|e\.g\.,?|for example,?|see(?: also)?|cf\.|including|like|i\.e\.,?|namely|via|using|with|and|or)\s*$/i;
 
 /** Does the marker merely name or exemplify the cited work (rather than attribute a claim to it)? */
-export function citeKind(sentence: string, marker: string, titles: string[]): 'claim' | 'mention' {
-  const k = sentence.indexOf(marker);
+export function citeKind(sentence: string, marker: string, titles: string[], at?: number): 'claim' | 'mention' {
+  const k = at ?? sentence.indexOf(marker);
   if (k < 0) return 'claim';
   const before = sentence.slice(Math.max(0, k - 80), k).trim();
   const after = sentence.slice(k + marker.length, k + marker.length + 12);
@@ -607,35 +615,66 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
   const rawReferences = keepReferenceLike(trimLastEntry(splitEntries(refLines).map(stripBackrefs).map(cleanRefString)));
   const references = rawReferences.map(parseReference);
   const refPages = locatePages(refLines, rawReferences);
-  // body text: join lines, fix hyphenation
-  let body = '';
-  const pageStarts: { offset: number; page: number }[] = [];
   const bodySize = median(bodyLines.map((l) => l.size));
-  for (const l of bodyLines) {
-    if (l.size < bodySize * 0.9) continue; // footnotes, captions in small type (8–9 pt in a 10 pt body)
-    const t0 = l.text.trim();
-    // section headings end the current sentence and are not part of any claim
-    if (t0.length < 90 && (l.size > bodySize * 1.12 || (l.bold && /^(?:\d+(?:\.\d+)*|[A-Z]|[IVX]+)\.?\s+\p{Lu}/u.test(t0))) && !/[.,;:]$/.test(t0)) {
-      if (body && !/[.!?]$/.test(body)) body += '.';
-      continue;
+  // body text: join lines, fix hyphenation. With `sup`, numeric superscripts become bracket markers ("growth³⁻⁵" →
+  // "growth [3–5]") so that papers citing with superscripts get claim checks too.
+  const readBody = (sup: boolean) => {
+    let body = '';
+    const pageStarts: { offset: number; page: number }[] = [];
+    for (const l of bodyLines) {
+      if (l.size < bodySize * 0.9) continue; // footnotes, captions in small type (8–9 pt in a 10 pt body)
+      const t0 = (sup && l.supText ? l.supText.replace(/⟦([^⟧]*)⟧/g, ' [$1]') : l.text).trim();
+      // section headings end the current sentence and are not part of any claim
+      if (t0.length < 90 && (l.size > bodySize * 1.12 || (l.bold && /^(?:\d+(?:\.\d+)*|[A-Z]|[IVX]+)\.?\s+\p{Lu}/u.test(t0))) && !/[.,;:]$/.test(t0)) {
+        if (body && !/[.!?]$/.test(body)) body += '.';
+        continue;
+      }
+      const t = t0.replace(/\s+/g, ' ');
+      if (!t) continue;
+      const joined = body.endsWith('-') && /^\p{Ll}/u.test(t);
+      const offset = joined ? body.length - 1 : body.length + Number(body.length > 0);
+      if (pageStarts.at(-1)?.page !== l.page) pageStarts.push({ offset, page: l.page });
+      body = (joined ? body.slice(0, -1) : body ? body + ' ' : '') + t;
     }
-    const t = t0.replace(/\s+/g, ' ');
-    if (!t) continue;
-    const joined = body.endsWith('-') && /^\p{Ll}/u.test(t);
-    const offset = joined ? body.length - 1 : body.length + Number(body.length > 0);
-    if (pageStarts.at(-1)?.page !== l.page) pageStarts.push({ offset, page: l.page });
-    body = (joined ? body.slice(0, -1) : body ? body + ' ' : '') + t;
+    const sentences = splitSentences(body);
+    let from = 0;
+    let pageIndex = 0;
+    const sentencePages = sentences.map((sentence) => {
+      const start = body.indexOf(sentence, from);
+      from = start + sentence.length;
+      while (pageStarts[pageIndex + 1]?.offset <= start) pageIndex++;
+      return pageStarts[pageIndex].page;
+    });
+    return { body, sentences, sentencePages, ...findCitations(sentences, references) };
+  };
+  let read = readBody(false);
+  // superscript citations: only when the body has (almost) no other citations and the superscripts read as a
+  // numbered citation sequence (at least five numbers, first cited in rising order, reaching half the list); a paper
+  // with bracket or author-year citations is read exactly as before. A list without printed labels is numbered in order.
+  const supLines = bodyLines.filter((l) => l.supText && l.size >= bodySize * 0.9);
+  if (read.citances.length < 3 && supLines.length && references.length >= 5) {
+    const seq = supLines.flatMap((l) => [...l.supText!.matchAll(/⟦([^⟧]*)⟧/g)].flatMap((m) => expandNumeric(m[1])));
+    const seen = new Set<number>();
+    let max = 0;
+    let rising = 0;
+    for (const n of seq) {
+      if (seen.has(n)) continue;
+      if (n <= max + 3) rising++;
+      seen.add(n);
+      max = Math.max(max, n);
+    }
+    const unlabeled = references.every((r) => !r.label);
+    const numbered = references.filter((r) => r.label && /^\d+$/.test(r.label)).length > references.length * 0.5;
+    // (positional numbering needs the counts to agree; printed labels resolve exactly, so a missed entry costs one marker)
+    const fits = unlabeled ? max <= references.length : max <= references.length * 1.2 + 2;
+    if ((numbered || unlabeled) && seen.size >= 5 && rising >= seen.size * 0.8 && fits && max >= references.length * 0.5) {
+      if (unlabeled) references.forEach((r, i) => (r.label = String(i + 1)));
+      const withSup = readBody(true);
+      if (withSup.citances.length >= 3) read = withSup;
+      else if (unlabeled) references.forEach((r) => delete r.label);
+    }
   }
-  const sentences = splitSentences(body);
-  let from = 0;
-  let pageIndex = 0;
-  const sentencePages = sentences.map((sentence) => {
-    const start = body.indexOf(sentence, from);
-    from = start + sentence.length;
-    while (pageStarts[pageIndex + 1]?.offset <= start) pageIndex++;
-    return pageStarts[pageIndex].page;
-  });
-  const { citances, style } = findCitations(sentences, references);
+  const { body, sentences, sentencePages, citances, style } = read;
   // the largest line on page 1, joined with the lines of the same size right below it (titles often wrap)
   const p1 = lines.filter((l) => l.page === 1);
   const top = [...p1].sort((a, b) => b.size - a.size)[0];
@@ -649,7 +688,9 @@ export function buildDoc(linesIn: Line[], pageWidths: Map<number, number>): Doc 
     }
   }
   title = title?.replace(/[\s∗*†‡§¶]+$/u, '');
-  return { title, sentences, sentencePages, references, rawReferences, refPages, citances, style, stats: { pages: nPages, words: body.split(/\s+/).length } };
+  // the first two pages as printed, margins included (title, authors, DOI, arXiv stamp): used to identify a source PDF
+  const frontText = linesIn.filter((l) => l.page <= 2).map((l) => l.text).join(' ');
+  return { title, sentences, sentencePages, references, rawReferences, refPages, citances, style, frontText, stats: { pages: nPages, words: body.split(/\s+/).length } };
 }
 
 /** The page each entry starts on: find its opening words in the reference lines, in order. */

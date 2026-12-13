@@ -15,7 +15,7 @@ const inputs = [
 
 const modes = [
   { value: 'quick', label: 'References', detail: 'Compare with scholarly records' },
-  { value: 'full', label: 'References + claims', detail: 'Read cited evidence · 136 MB on first use' },
+  { value: 'full', label: 'References + claims', detail: 'Check claims, propose fixes · 136 MB once' },
 ] as const;
 
 export function Landing() {
@@ -84,16 +84,17 @@ export function Landing() {
       <main>
         <section className="hero page-width" aria-labelledby="audit-heading">
           <div className="hero-intro">
-            <h1 id="audit-heading">Follow citations<br />to the <em>source.</em></h1>
-            <p className="lede">Verify a paper’s references and read the evidence behind its claims.</p>
-            <figure className="finding-preview" aria-labelledby="finding-caption">
-              <figcaption id="finding-caption"><span className="chip a-confirmed">Confirmed error</span><span>Flagged in the seventh frozen audit, checked against the publisher record</span></figcaption>
-              <p className="cite">Gaitsgory, D. “A ‘Strange’ Functional Equation for Eisenstein Series and Miraculous Duality on the Moduli Stack of Bundles”. <i>Ann. Sci. ÉNS</i> 50.5 (2017). doi: 10.24033/asens.<mark>2641</mark></p>
+            <h1 id="audit-heading">Make every citation<br />say what the <em>source</em> says.</h1>
+            <p className="lede">BibWarden checks each reference and citing sentence against the cited paper, then proposes a correction built from the paper’s own words.</p>
+            <figure className="finding-preview repair-preview" aria-labelledby="finding-caption">
+              <figcaption id="finding-caption"><span className="chip issue-chip tone-warn">Overstated effect</span><span>Sample manuscript, checked against Freedman et al., <i>N Engl J Med</i> 2012</span></figcaption>
+              <p className="cite before">Drinking coffee <mark>reduces</mark> mortality <mark>by 30%</mark> in <mark>all adults</mark> [1].</p>
+              <p className="cite after">Drinking coffee <ins>is associated with lower</ins> mortality in adults <ins>aged 50 to 71 years</ins> [1].</p>
               <dl>
-                <div><dt>Printed DOI resolves to</dt><dd>Algebraization Techniques and Rigid-Analytic Artin–Grothendieck Vanishing</dd></div>
-                <div><dt>Correct DOI</dt><dd className="mono">10.24033/asens.<mark>2341</mark></dd></div>
+                <div><dt>Source says</dt><dd className="cite">“a significant <b>inverse association</b> between coffee consumption and mortality” · “<b>50 to 71 years of age</b>” · no 30% figure</dd></div>
+                <div><dt>Verifier support</dt><dd><span className="num">3%</span> as written → <span className="num ok">82%</span> corrected</dd></div>
               </dl>
-              <a className="linkbtn" href="#sample-planted">Open a sample report</a>
+              <a className="linkbtn" href="#sample-claims">Open the sample manuscript</a>
             </figure>
           </div>
           <section className="intake" id="manuscript" aria-labelledby="intake-heading" tabIndex={-1}>
@@ -139,7 +140,7 @@ export function Landing() {
                 <input id="arxiv-input" name="arxiv" autoComplete="off" spellCheck={false} placeholder="e.g. 1706.03762" value={arxiv}
                   aria-invalid={!!inputError || undefined} aria-describedby={inputError ? 'input-error' : undefined}
                   onChange={(event) => { setArxiv(event.target.value); setInputError(''); if (phase === 'error') reset(); }} required />
-                <p>Veracite fetches the public PDF from arXiv.</p>
+                <p>BibWarden fetches the public PDF from arXiv.</p>
                 <div className="input-actions"><button type="submit" className="btn primary" disabled={!arxiv.trim()}>Fetch &amp; audit <span aria-hidden="true">↗</span></button></div>
               </form>
               {inputError && <p className="input-error" id="input-error" role="alert">{inputError}</p>}
@@ -168,15 +169,15 @@ export function Landing() {
             <div className="evaluation-heading">
               <div>
                 <h2 id="evaluation-heading">Measured results</h2>
-                <p>Public benchmarks and seven frozen audits of previously unseen PDFs</p>
+                <p>Public benchmarks and eight frozen audits of previously unseen PDFs</p>
               </div>
               <a href={`${repo}/blob/main/docs/EVALUATION.md`} target="_blank" rel="noreferrer">Read the evaluation <span aria-hidden="true">↗</span></a>
             </div>
             <dl className="evaluation-metrics">
               <div><dt>Reference benchmark</dt><dd><strong>.971 F1</strong><span>best of five published checkers: .644</span></dd></div>
               <div><dt>HALLMARK held-out test</dt><dd><strong>.959 F1</strong><span>825 citations, no language model</span></dd></div>
-              <div><dt>References recovered</dt><dd><strong>98.6%</strong><span>717 of 727 entries in 14 unseen PDFs</span></dd></div>
-              <div><dt>False alarms</dt><dd><strong>5.4%</strong><span>39 of 717 references in the same audit</span></dd></div>
+              <div><dt>References recovered</dt><dd><strong>99.2%</strong><span>772 of 778 entries in 14 unseen PDFs</span></dd></div>
+              <div><dt>False alarms</dt><dd><strong>4.5%</strong><span>35 of 772 references in the same audit</span></dd></div>
             </dl>
           </div>
         </section>

@@ -1,0 +1,1797 @@
+{
+ "rule": "blind set 8: first recent primary-category arXiv paper per category with a >=10-entry .bbl; two newest PLOS ONE research articles; parser not used in selection",
+ "freezeCommit": "6b9e7b2eef3fbb6c39efd81bf7111fc416baf22b",
+ "queriedAt": "2026-12-12T08:56:00.090616+00:00",
+ "picked": [
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.SR",
+   "id": "2612.17070v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17070v1",
+   "title": "When Starspots Masquerade as Cool Accretion: Reinterpreting Continuum Excess Emission and Accretion Rates in Young Stars",
+   "file": "astro-ph.SR_2612.17070.pdf",
+   "truthRefs": 79,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "astro-ph.GA",
+   "id": "2612.15977v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.15977v1",
+   "title": "The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey",
+   "file": "astro-ph.GA_2612.15977.pdf",
+   "truthRefs": 41,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CE",
+   "id": "2612.16415v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.16415v1",
+   "title": "Multi-Scale Frequency Domain Learning for High-Frequency Trading via Hierarchical Reinforcement Learning",
+   "file": "cs.CE_2612.16415.pdf",
+   "truthRefs": 33,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.CG",
+   "id": "2612.14520v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.14520v1",
+   "title": "Towards Characterizing Farthest Neighbor Graphs",
+   "file": "cs.CG_2612.14520.pdf",
+   "truthRefs": 18,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cs.LG",
+   "id": "2612.17260v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17260v1",
+   "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+   "file": "cs.LG_2612.17260.pdf",
+   "truthRefs": 63,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "math.AG",
+   "id": "2612.15717v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.15717v1",
+   "title": "Motivic spectra are logarithmic",
+   "file": "math.AG_2612.15717.pdf",
+   "truthRefs": 12,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.15457v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.15457v1",
+   "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+   "file": "cond-mat.quant-gas_2612.15457.pdf",
+   "truthRefs": 137,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.comp-ph",
+   "id": "2612.17003v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17003v1",
+   "title": "Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$",
+   "file": "physics.comp-ph_2612.17003.pdf",
+   "truthRefs": 71,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.16765v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.16765v1",
+   "title": "Quantification of ionic losses in perovskite solar cells by experimentally determining the &#34;ion-free&#34; voltage",
+   "file": "cond-mat.mtrl-sci_2612.16765.pdf",
+   "truthRefs": 18,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "stat.ML",
+   "id": "2612.17252v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17252v1",
+   "title": "Which SDE Does Bridge Matching Learn from Time Series?",
+   "file": "stat.ML_2612.17252.pdf",
+   "truthRefs": 62,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "quant-ph",
+   "id": "2612.17309v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17309v1",
+   "title": "Coherent-core simulation for quantum dynamics",
+   "file": "quant-ph_2612.17309.pdf",
+   "truthRefs": 47,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "arXiv",
+   "cat": "physics.chem-ph",
+   "id": "2612.17340v1",
+   "pdfUrl": "https://arxiv.org/pdf/2612.17340v1",
+   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+   "file": "physics.chem-ph_2612.17340.pdf",
+   "truthRefs": 120,
+   "truthMethod": "main .bbl, else largest .bbl"
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0358962",
+   "title": "Unmet needs and barriers to hydroxyurea initiation among children with sickle cell anaemia attending Mulago Sickle Cell Clinic, Kampala, Uganda: A mixed-methods study",
+   "published": "2026-12-11T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0358962.pdf",
+   "truthRefs": 27
+  },
+  {
+   "source": "PLOS ONE",
+   "id": "10.1371/journal.pone.0363281",
+   "title": "Stigma, resilience, and psychological outcomes for different types of HIV caregivers in rural China: A cross-sectional study",
+   "published": "2026-12-11T00:00:00Z",
+   "file": "plos_10_1371_journal_pone_0363281.pdf",
+   "truthRefs": 50
+  }
+ ],
+ "skipped": [
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17311",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17161",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17156",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17138",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.SR",
+   "id": "2612.17111",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.17110",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16920",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16735",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16677",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16208",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15801",
+   "title": "Space materials spectral BRDF database for RSO photometric analysis",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15671",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15663",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15637",
+   "title": "Bridging Imaging and Spectroscopy: A Probabilistic Multi-Modal Framework for Galaxy Property Inference",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15623",
+   "title": "The Brightness of Starlink Version 3 Satellites",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.17304",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.17280",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.17176",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.17117",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16995",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16940",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16870",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16860",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16610",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16226",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.16172",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15858",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15775",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15712",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15651",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.14579",
+   "title": "A Transformer for Wide-Field Star Identification and Astrometric Initialization",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.14110",
+   "title": "vortrace: Fast and Exact Projections through Voronoi Meshes",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.13838",
+   "title": "Machine learning methods for astronomical time series analysis",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15383",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.IM",
+   "id": "2612.15243",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17300",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17249",
+   "title": "Phase-Space Shells from the Milky Way&#39;s Last Major Merger",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17248",
+   "title": "A Global Census of the M81 Group Stellar Halo out to the Virial Radius with Euclid",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17222",
+   "title": "Stellar streams as a way to classify the tiniest satellites of the Milky Way",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17218",
+   "title": "A close look at a colliding starburst pair at cosmic noon with ALMA and JWST. I. Smooth and compact gaseous disks with signs of starburst-driven feedback",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17193",
+   "title": "Enclosed Dark Matter Mass and the Stellar Mass-to-Size Ratio in Nearby Galaxies",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17117",
+   "title": "GlycINN: Stellar Population Inference from Optical Spectra with Conditional Invertible Neural Networks",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.17017",
+   "title": "Star cluster initial mass functions and mass fractions above $z\\approx 1$",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16527",
+   "title": "Anisotropic escape of ultraviolet radiation from young star clusters in the local Universe",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16524",
+   "title": "The near infrared SED of young star clusters in the FEAST galaxies: an overview from SLUG",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16513",
+   "title": "The 86 GHz Ring-like Structure in M87 across Six Years of Global Millimeter VLBI Observations",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16503",
+   "title": "Gaia Data Release 4: Surface brightness profiles of galaxies and the host galaxies of quasars",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16428",
+   "title": "Testing Galaxy Gas Regulation with SKAO and the ALMA Wideband Sensitivity Upgrade: A Quantitative Case Study",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16387",
+   "title": "From Detection to Inference: Dust, Selection Effects, and Multiphase Gas in Dusty Star-Forming Galaxies",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16267",
+   "title": "Fullerenes in Orion with HEFE: Evidence for Top-Down Formation from Polycyclic Aromatic Hydrocarbons",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16140",
+   "title": "How Low Can You Go? Gaia Black Hole Companions Constrain the Binary Mass Ratio Distribution for Extremely Low Values of q",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "astro-ph.GA",
+   "id": "2612.16062",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.17053",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.16807",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CE",
+   "id": "2612.16639",
+   "title": "Does Finer Supervision Help? Global, Face-Wise and Multi-Task Graph Learning for CAD-Based Drawability Prediction",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15690",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.16880",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15227",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15139",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.15058",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.CG",
+   "id": "2612.14988",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.LG",
+   "id": "2612.17319",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.LG",
+   "id": "2612.17303",
+   "title": "Random Splits Overstate Knowledge Tracing",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17279",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17202",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17090",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17045",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.17021",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16949",
+   "title": "Tangent spaces of smooth Schubert varieties",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16788",
+   "title": "Twisted intersection cohomology of arrangement Schubert varieties",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16658",
+   "title": "A short exposition on $\\mathbb{A}^2$-fibrations and locally trivial $\\mathbb{A}^2$-forms",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16495",
+   "title": "Lower bounds for determinantal complexity via affine linear subspaces and Hessian rank loci",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16413",
+   "title": "Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16408",
+   "title": "The Specht property of the Burnside variety of exponent four",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16372",
+   "title": "Prime Fano fourfolds having a torus action with a fixed component of dimension at least two",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16086",
+   "title": "Numerical Classification and K-Stability of Weighted del Pezzo Surfaces",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16072",
+   "title": "Local Fundamental Group Schemes Of Frobenius-Split Varieties",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16061",
+   "title": "Computing a Chow Ring that is not generated by Chern Classes",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16028",
+   "title": "$\\mathbb{Q}$-Gorenstein smoothings of quotient-cusp singularities",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.16025",
+   "title": "Smoothing components of normal surface singularities and Koll\\&#39;ar&#39;s conjecture",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.15951",
+   "title": "Multidirectional Middle Convolution and Gauss--Manin Connections via Lie Algebra Cohomology",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.15917",
+   "title": "A purity theorem for normal schemes",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.AG",
+   "id": "2612.15810",
+   "title": "A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.17198",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16880",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16760",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16684",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16549",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16314",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16159",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15934",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15771",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15758",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.17279",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.17042",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.16806",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15233",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.14207",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.14189",
+   "title": "Topology of Kaliman modifications",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.14164",
+   "title": "An Algorithm to Recognize HS Presentations",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.14049",
+   "title": "Short homology bases of translation surfaces with one or two cone points",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.13936",
+   "title": "Khovanov homology obstructs smooth sliceness of the Conway knot",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15142",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.15031",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.14988",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.14366",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.14027",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.12971",
+   "title": "Infinitely many components of moduli spaces of positively curved metrics on homotopy spheres",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.12781",
+   "title": "Rigidity of linking forms of higher branched covers",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.12693",
+   "title": "A real hyperbolic convex cocompact group with a free subgroup without Cannon-Thurston map and another free subgroup with proper conjugation",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.11957",
+   "title": "From the bundle of cooriented lines to unexpected genus-one open books on Seifert fibered contact manifolds",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.13559",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "math.GT",
+   "id": "2612.11594",
+   "title": "Genus two surface subgroups in uniform lattices of $\\PSL_n(\\RR)$",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16934",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16648",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16534",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16516",
+   "title": "Bose polarons in one-dimensional lattice systems: spectral functions and entanglement spectra",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.15970",
+   "title": "When can the evolution of a finite-temperature Lieb-Liniger gas be approximated by Euler hydrodynamics?",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16447",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.16108",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.15682",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cond-mat.quant-gas",
+   "id": "2612.05679",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.17304",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.17205",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.16632",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.16384",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.15122",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.14782",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.14440",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.13568",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.12617",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.12432",
+   "title": "Statistical limits for the estimation of enantiomeric excess in digital chiral assays",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.13686",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.12508",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2610.09574",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.12076",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.06830",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.11179",
+   "title": "Unveiling Data Structure",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.08765",
+   "title": "Bantham : a set of small probabilistic forecasters for engineering time series",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.10766",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.10516",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.08512",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.08329",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.08241",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.08090",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.07989",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.07589",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.data-an",
+   "id": "2612.07499",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "physics.comp-ph",
+   "id": "2612.17116",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.16166",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.15979",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.15955",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.15892",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.12087",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.08991",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.10760",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.10372",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.09863",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.06837",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "q-fin.CP",
+   "id": "2612.06476",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17327",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17301",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17194",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17108",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16569",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16183",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16179",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16156",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16093",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15935",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15859",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15681",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15665",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15647",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17302",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17281",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17280",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.17097",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16062",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.16024",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15885",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15833",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15678",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15671",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15669",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15663",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15658",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15653",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15648",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "astro-ph.CO",
+   "id": "2612.15642",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16939",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16929",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16133",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.15720",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16651",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16606",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.16604",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14981",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14673",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14263",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14261",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14132",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13995",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13960",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.15138",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14963",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14818",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.14133",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13457",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13318",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11836",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11834",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11825",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11815",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11812",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11796",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.11794",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13409",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.13383",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.LO",
+   "id": "2612.12482",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17276",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17233",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17226",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17187",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17183",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17170",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17133",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17043",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.17022",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16998",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16957",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16955",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16896",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16891",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16872",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16858",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16779",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16749",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16748",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16693",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16692",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16656",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16649",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16582",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16563",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16562",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16556",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16543",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16470",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "math.AP",
+   "id": "2612.16460",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17268",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17224",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17190",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.17082",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cond-mat.mtrl-sci",
+   "id": "2612.16970",
+   "reason": "previously downloaded or selected"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.17274",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.17211",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.17091",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.17028",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16983",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16938",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16833",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16591",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16553",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16463",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16439",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.16030",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15953",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15882",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15795",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15787",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15746",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15707",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15570",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15567",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15564",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15558",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15553",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15541",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15537",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15523",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15519",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.15503",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.17331",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.SY",
+   "id": "2612.17195",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "stat.ML",
+   "id": "2612.17321",
+   "title": "A reliable AI-powered Kaplan-Meier estimator",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.17168",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.17073",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.17006",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16830",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16792",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16768",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16754",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16745",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16680",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16522",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16471",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16411",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16271",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16114",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15880",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15589",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15562",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16997",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.16074",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15946",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15877",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15532",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15241",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15234",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15135",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15052",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.15042",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.14926",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.14826",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "cs.NA",
+   "id": "2612.14804",
+   "reason": "not primary category"
+  },
+  {
+   "cat": "quant-ph",
+   "id": "2612.17325",
+   "title": "An efficient quantum Fourier transform over the symmetric group",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "quant-ph",
+   "id": "2612.17315",
+   "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
+   "reason": "no .bbl"
+  },
+  {
+   "cat": "quant-ph",
+   "id": "2612.17313",
+   "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
+   "reason": "no .bbl"
+  }
+ ],
+ "selectionComplete": true
+}

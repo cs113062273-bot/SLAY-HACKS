@@ -27,6 +27,8 @@ if (location.hash.startsWith('#ml-selftest')) {
     }
   });
 } else runFromHash();
+// in-page links to a sample ("Open a sample report") change only the hash
+window.addEventListener('hashchange', runFromHash);
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />

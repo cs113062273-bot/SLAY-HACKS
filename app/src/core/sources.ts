@@ -20,7 +20,8 @@ function splitFullName(name: string): Person {
 }
 
 function stripTags(s?: string | null): string | undefined {
-  const text = s?.replace(/<[^>]+>/g, ' ');
+  // only real tags ("P<0.001" is text), and section headings of structured abstracts ("<h4>Methods</h4>") go entirely
+  const text = s?.replace(/<(h[1-6]|b)>\s*(?:background|methods?|results?|conclusions?|objectives?|aims?|purpose|introduction|discussion|findings|interpretation|design|setting|participants|interventions?|main outcome measures?|importance|context|significance)[\s:.]*<\/\1>/gi, ' ').replace(/<\/?[a-zA-Z][^<>]*>/g, ' ');
   return text === undefined ? undefined : decodeEntities(text).replace(/\s+/g, ' ').trim();
 }
 
@@ -379,7 +380,8 @@ export async function europePmcByDoi(http: Http, doi: string): Promise<{ abstrac
 
 /** Open-access full text (JATS XML) from Europe PMC → body paragraphs as plain text. */
 export async function europePmcFullText(http: Http, pmcid: string): Promise<string[] | null> {
-  const xml = await http.get<string>(`https://www.ebi.ac.uk/europepmc/webservices/rest/${enc(pmcid)}/fullTextXML`, { as: 'text' });
+  // an article in PMC without open full text (author manuscripts) answers 500, not 404
+  const xml = await http.get<string>(`https://www.ebi.ac.uk/europepmc/webservices/rest/${enc(pmcid)}/fullTextXML`, { as: 'text', absentOn: [500] });
   if (!xml) return null;
   const body = xml.match(/<body[\s\S]*?<\/body>/)?.[0] ?? '';
   const paras = [...body.matchAll(/<p[\s>][\s\S]*?<\/p>/g)].map(([paragraph]) =>

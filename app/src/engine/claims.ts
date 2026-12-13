@@ -2,19 +2,30 @@
  * Claim-support stage: for every citing sentence, find the most relevant sentences in the cited work
  * (abstract, or full text when it is open access) and classify support with the in-browser verifier.
  */
-import { bm25, rrf } from '../core/bm25';
 import { ambiguousEffect, mainClauseOppositeEffect } from '../core/claimProbe';
-import { claimParts } from '../core/claimParts';
+import { claimParts, partsForMarker } from '../core/claimParts';
 import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
 import type { RefResult } from '../core/types';
-import { cache, type ClaimCheck, type Getter, type Setter } from './session';
-import { assessClaim, CLAIM_CONFIG } from './claimConfig';
+import { cache, type ClaimCheck, type ClaimPart, type Evidence, type Getter, type Setter } from './session';
+import { assessClaim, combineParts, jointFromParts, labelFromParts, type PartOnSource } from './claimConfig';
 import { planClaimChecks, type SelectedClaim } from './claimPlan';
+import { rankSentences } from './rank';
+import { alignClaim } from '../core/claimRepair';
+import { isBlocking, needsRepair, searchRepair } from './repair';
+
+/** claims repaired automatically after a run, most serious first; the rest on request */
+const AUTO_REPAIRS = 30;
+/** the latest run's repair runner, so a claim can be repaired on request after the run ends */
+let repairRunner: ((global: number) => Promise<void>) | null = null;
+export async function repairClaim(global: number) {
+  await repairRunner?.(global);
+}
 
 interface Source {
   kind: 'abstract' | 'full text' | 'your PDF';
+  identity?: 'confirmed' | 'likely' | 'unconfirmed';
   sentences: string[];
   url?: string;
   pages?: number[];
@@ -31,9 +42,9 @@ export function matchedArxivId(r: RefResult): string | undefined {
   return r.parsed.raw.match(new RegExp(`\\b${literal}v\\d+\\b`, 'i'))?.[0] ?? id;
 }
 
-async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; pages: number[] }): Promise<Source | null> {
+async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; pages: number[]; url?: string; identity?: { status: Source['identity'] } }): Promise<Source | null> {
   // 0. the reader's own copy of the cited work, read in this browser and never uploaded
-  if (own) return { kind: 'your PDF', sentences: own.sentences, pages: own.pages };
+  if (own) return { kind: 'your PDF', sentences: own.sentences, pages: own.pages, url: own.url, identity: own.identity?.status };
   const m = r.match;
   if (!m) return null;
   const arx = matchedArxivId(r);
@@ -95,12 +106,6 @@ async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; 
   return sents.length >= 2 ? { kind: 'abstract', url: abstractUrl ?? (m.doi ? `https://doi.org/${m.doi}` : undefined), sentences: sents } : null;
 }
 
-function cosine(a: number[], b: number[]): number {
-  let s = 0;
-  for (let i = 0; i < a.length; i++) s += a[i] * b[i];
-  return s;
-}
-
 export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http, selected?: SelectedClaim) {
   const st = get();
   const doc = st.doc!;
@@ -132,6 +137,9 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       if (my === current()) set({ claimPhase: 'unavailable' });
     });
   const ml = mlMod!; // only used while modelOk
+  /** what a repair needs for each claim of this run, by task index */
+  const repairInputs = new Map<number, { claim: string; src: Source; nRefs: number; passages: Evidence[] }>();
+  const context = (src: Source) => src.sentences.map((text, k) => ({ text, page: src.pages?.[k] }));
 
   // fetch sources (deduplicated by reference), 3 at a time, while the model downloads
   const refs = [...new Set(tasks.map((t) => t.refIndex))];
@@ -158,13 +166,17 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
   // process each reference's claims as soon as its source text arrives (a slow download never blocks the rest)
   const pending = new Map(refs.map((ri) => [ri, sources.get(ri)!.then((s) => ({ ri, s }), () => ({ ri, s: null as Source | null }))]));
   const order: { i: number; src: Source | null }[] = [];
+  const resolved = new Map<number, Source | null>();
   while (pending.size && my === current()) {
     const { ri, s } = await Promise.race(pending.values());
     pending.delete(ri);
+    resolved.set(ri, s);
     tasks.forEach((t, i) => t.refIndex === ri && order.push({ i, src: s }));
     await processBatch(order.splice(0));
   }
+  if (modelOk && my === current()) await jointChecks();
   if (my === current()) set({ claimPhase: modelOk ? 'done' : 'unavailable' });
+  if (modelOk && my === current()) await runRepairs();
 
   async function processBatch(batch: { i: number; src: Source | null }[]) {
     for (const { i, src } of batch) {
@@ -173,74 +185,209 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
     }
   }
 
+  /** hybrid retrieval: BM25 prefilter, then dense re-scoring of the candidates, fused by reciprocal rank (rank.ts) */
+  async function retrieve(text: string, src: Source) {
+    return rankSentences(text, src.sentences, modelOk ? (texts, query) => ml.embed(texts, query) : undefined, (src.vecs ??= new Map()));
+  }
+
+  function toEvidence(src: Source, order: (readonly [number, number])[]): Evidence[] {
+    return order.map(([sc, j]) => ({ text: src.sentences[j], score: sc, page: src.pages?.[j] }));
+  }
+
+  /** Retrieve passages for one text, verify it on them, then run the quantitative and effect-direction checks. */
+  async function verifyText(text: string, src: Source, nRefs: number) {
+    const order = await retrieve(text, src);
+    const evidence = toEvidence(src, order);
+    const ranked = order.map(([, j]) => ({ text: src.sentences[j], position: j }));
+    const { probs, count } = await ml.verifyPassages(text, ranked);
+    if (!probs) return { evidence };
+    const used = evidence.slice(0, count);
+    const { modelLabel, bound, label } = assessClaim(probs, nRefs, text, used);
+    const opposite = nRefs === 1 && label === 'supported' ? mainClauseOppositeEffect(text) : undefined;
+    let effectProbe: ClaimCheck['effectProbe'];
+    if (opposite && my === current()) {
+      const check = await ml.verifyPassages(opposite, ranked.slice(0, count)).catch(() => undefined);
+      if (check?.probs && check.count === count && ambiguousEffect(probs[0], check.probs[0])) effectProbe = { opposite, support: check.probs[0] };
+    }
+    return { evidence, used, probs, modelLabel, bound, label: (effectProbe ? 'unclear' : label) as ClaimCheck['label'] & string, effectProbe };
+  }
+
+  /** Attribution comes first: in a sentence citing several works, find the part(s) this citation covers. */
+  function attribute(t: ClaimCheck) {
+    const cit = doc.citances[t.citanceId];
+    const all = claimParts(cit.claim);
+    const mark = (c: typeof cit) => ({ at: c.offset ?? c.sentence.indexOf(c.marker), len: c.marker.length });
+    const inSentence = doc.citances.filter((c) => c.sentenceIndex === cit.sentenceIndex);
+    const own = inSentence.filter((c) => c.refIndices.includes(t.refIndex)).map(mark);
+    const others = inSentence.filter((c) => !c.refIndices.includes(t.refIndex)).map(mark);
+    const scoped = partsForMarker(all, cit.sentence, own, others);
+    if (all.length < 2 || scoped.length === all.length || !scoped.length) return { text: cit.claim, parts: scoped.length > 1 ? scoped : [] };
+    const scope: ClaimCheck['scope'] = scoped.length === 1
+      ? { text: scoped[0].text, attribution: scoped[0].shared ? 'shared' : 'part' }
+      : { text: scoped.map((x) => x.text).join(' '), attribution: 'parts' };
+    return { text: scope.text, scope, parts: scoped.length > 1 ? scoped : [] };
+  }
+
+
+  async function repairOne(i: number) {
+    const input = repairInputs.get(i);
+    const c = get().claims[i + existing.length];
+    if (!input || !c || c.repairState === 'running' || c.repair || my !== current()) return;
+    update(i, { repairState: 'running' });
+    try {
+      const repair = await searchRepair(input.claim, input.passages, context(input.src), c.probs?.ACCURATE ?? 0, async (text) => {
+        const r = await verifyText(text, input.src, input.nRefs);
+        return r.probs ? { label: r.label, support: r.probs[0], used: r.used! } : undefined;
+      }, { cancelled: () => my !== current() });
+      update(i, { repairState: 'done', repair });
+    } catch (e) {
+      console.warn('Claim repair failed:', e);
+      update(i, { repairState: undefined });
+    }
+  }
+
+  /** Repairs after the checks: contradictions and overstatements first, then claims the verifier did not support. */
+  async function runRepairs() {
+    const rank = (c: ClaimCheck) => (c.alignment?.facets.some((f) => f.status === 'conflict') ? 0 : c.alignment?.facets.some(isBlocking) ? 1 : c.label === 'review' ? 2 : 3);
+    const queued = [...repairInputs.keys()].filter((i) => get().claims[i + existing.length]?.repairState === 'queued')
+      .sort((a, b) => rank(get().claims[a + existing.length]) - rank(get().claims[b + existing.length]) || a - b);
+    for (const i of queued.slice(0, AUTO_REPAIRS)) {
+      if (my !== current()) return;
+      await repairOne(i);
+    }
+  }
+  repairRunner = async (global: number) => {
+    if (my !== current() || get().claimPhase !== 'done') return;
+    await repairOne(global - existing.length);
+  };
+
   async function processOne(i: number, src: Source | null) {
     const t = tasks[i];
-    const claim = doc.citances[t.citanceId].claim;
+    const cit = doc.citances[t.citanceId];
     if (!src) {
       update(i, { status: 'no_source', note: 'No abstract or open-access full text available' });
       return;
     }
-    if (doc.citances[t.citanceId].kind === 'mention') {
+    if (cit.kind === 'mention') {
       update(i, { status: 'done', label: 'mention', sourceKind: src.kind, evidence: [], note: 'Names or exemplifies the cited work; there is no claim to check' });
       return;
     }
-    update(i, { status: 'running', sourceKind: src.kind, sourceUrl: src.url });
-    // hybrid retrieval: BM25 prefilter, then dense re-scoring of the candidates, fused by reciprocal rank
-    const bmAll = bm25(claim, src.sentences);
-    const cand = bmAll.map((s, j) => [s, j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.prefilter).map(([, j]) => j);
-    let fused = cand.map((j) => bmAll[j]);
-    if (modelOk) {
-      try {
-        src.vecs ??= new Map();
-        const missing = cand.filter((j) => !src.vecs!.has(j));
-        if (missing.length) (await ml.embed(missing.map((j) => src.sentences[j]))).forEach((v, k) => src.vecs!.set(missing[k], v));
-        const [q] = await ml.embed([claim], true);
-        fused = rrf([cand.map((j) => bmAll[j]), cand.map((j) => cosine(src.vecs!.get(j)!, q))]);
-      } catch {
-        /* BM25 only */
-      }
-    }
-    const order = cand.map((j, k) => [fused[k], j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.topK);
-    const evidence = order.map(([s, j]) => ({ text: src.sentences[j], score: s, page: src.pages?.[j] }));
+    const identity = src.kind === 'your PDF' ? { sourceIdentity: src.identity } : {};
+    update(i, { status: 'running', sourceKind: src.kind, sourceUrl: src.url, ...identity });
+    const { text: claim, scope, parts: split } = attribute(t);
+    const nRefs = cit.refIndices.length;
     if (!modelOk) {
-      update(i, { status: 'done', evidence, note: 'Verifier model unavailable; showing retrieved evidence only' });
+      update(i, { status: 'done', evidence: toEvidence(src, await retrieve(claim, src)), scope, note: 'Verifier model unavailable; showing retrieved evidence only' });
       return;
     }
     try {
-      const ranked = order.map(([, j]) => ({ text: src.sentences[j], position: j }));
-      const { probs: p, count } = await ml.verifyPassages(claim, ranked);
-      if (!p) {
-        update(i, { status: 'done', label: 'unclear', evidence, note: 'The claim and its closest passage exceed the verifier’s input limit.' });
-        return;
+      const whole = await verifyText(claim, src, nRefs);
+      // atomic check: each assertion is retrieved and verified on its own passages, with its own quantitative and
+      // direction checks. A part that is not supported lowers a supported sentence; parts that are all supported raise
+      // it (see combineParts). A part that fails is reported as unchecked and never counts as support.
+      let parts: ClaimPart[] | undefined;
+      if (split.length > 1 && my === current()) {
+        parts = await Promise.all(split.map(async ({ text, shared }): Promise<ClaimPart> => {
+          try {
+            const r = await verifyText(text, src, nRefs);
+            if (!r.probs) return { text, shared, support: 0, status: 'too long', evidence: r.evidence.slice(0, 2) };
+            return { text, shared, support: r.probs[0], probs: r.probs, label: r.label, status: 'done', evidence: r.used!.slice(0, 2), bound: !!r.bound, opposite: r.effectProbe?.support };
+          } catch (e) {
+            console.warn('Claim part failed:', e);
+            return { text, shared, support: 0, status: 'failed' };
+          }
+        }));
       }
-      const used = evidence.slice(0, count);
-      const citedWorks = doc.citances[t.citanceId].refIndices.length;
-      const { modelLabel, bound, label } = assessClaim(p, citedWorks, claim, used);
-      const opposite = citedWorks === 1 && label === 'supported' ? mainClauseOppositeEffect(claim) : undefined;
-      let effectProbe: ClaimCheck['effectProbe'];
-      if (opposite && my === current()) {
-        const check = await ml.verifyPassages(opposite, ranked.slice(0, count)).catch(() => undefined);
-        if (check?.probs && check.count === count && ambiguousEffect(p[0], check.probs[0])) {
-          effectProbe = { opposite, support: check.probs[0] };
+      const scored = (parts ?? []).map((x, k) => ({ x, k })).filter(({ x }) => x.status === 'done');
+      let label: ClaimCheck['label'];
+      let basis: ClaimCheck['basis'] = 'whole';
+      let weakest: number | undefined;
+      if (!whole.probs) {
+        if (!scored.length) {
+          update(i, { status: 'done', label: 'unclear', evidence: whole.evidence, scope, parts, note: 'The claim and its closest passage exceed the verifier’s input limit.' });
+          return;
+        }
+        label = labelFromParts(scored.map(({ x }) => x.label!), split.length);
+        basis = 'parts';
+      } else if (whole.effectProbe) {
+        label = 'unclear';
+        basis = 'effect';
+      } else {
+        const atomic = combineParts(whole.label, scored.map(({ x }) => ({ probs: x.probs!, label: x.label })), nRefs, !!whole.bound, true, split.length);
+        label = atomic.label;
+        if (atomic.label !== whole.label) {
+          basis = 'parts';
+          weakest = atomic.weakest === undefined ? undefined : scored[atomic.weakest].k;
         }
       }
-      // each assertion of a compound sentence, scored on the same passages; displayed for the reader only
-      let parts: ClaimCheck['parts'];
-      const split = claimParts(claim);
-      if (split.length && my === current()) {
-        const scored = await Promise.all(split.map((text) => ml.verifyPassages(text, ranked.slice(0, count)).catch(() => undefined)));
-        if (scored.every((x) => x?.probs && x.count === count)) parts = split.map((text, k) => ({ text, support: scored[k]!.probs![0] }));
-      }
+      const open = (parts ?? []).filter((x) => x.status !== 'done').length;
+      // where the claim departs from the cited text; a repair is queued when it is not supported or departs
+      const passages = whole.used ?? whole.evidence;
+      const aligned = alignClaim(claim, passages, context(src));
+      const repairable = !!whole.probs && (!scope || scope.attribution === 'part') && needsRepair(label, aligned);
+      if (repairable) repairInputs.set(i, { claim, src, nRefs, passages });
+      const note = basis === 'effect' ? 'The verifier scored the opposite effect higher on these same passages.'
+        : !whole.probs ? `The whole sentence exceeds the verifier’s input limit, so the label follows its parts${open ? `; ${open} part${open > 1 ? 's' : ''} could not be checked` : ''}.`
+        : weakest !== undefined ? `The ${scope ? 'cited part' : 'sentence'} as a whole scores as supported, but one of its parts is not supported by the cited text: “${parts![weakest].text}”`
+        : basis === 'parts' ? `Each part of this ${scope ? 'cited text' : 'sentence'} is supported by its own passages in the cited text, although it did not score as supported as a whole.`
+        : whole.bound ? 'The retrieved passages need review at the study or measurement level.'
+        : scope?.attribution === 'part' ? 'This sentence cites several works; only the part this citation covers was checked against this source.'
+        : scope?.attribution === 'shared' ? 'This sentence cites several works and this part could belong to more than one of them; it was checked against this source.'
+        : open ? `${open} part${open > 1 ? 's' : ''} of this sentence could not be checked.` : undefined;
       update(i, {
-        status: 'done', evidence: used, probs: { ACCURATE: p[0], NOT_ACCURATE: p[1], NEI: p[2] }, modelLabel,
-        label: effectProbe ? 'unclear' : label, effectProbe, parts,
-        note: effectProbe ? 'The verifier scored the opposite effect higher on these same passages.'
-          : bound ? 'The retrieved passages need review at the study or measurement level.' : undefined,
-        unrelated: !bound && label === 'review' && p[2] > p[1],
+        status: 'done', evidence: whole.used ?? whole.evidence, modelLabel: whole.modelLabel, effectProbe: whole.effectProbe, parts, scope, basis,
+        probs: whole.probs ? { ACCURATE: whole.probs[0], NOT_ACCURATE: whole.probs[1], NEI: whole.probs[2] } : undefined,
+        label, wholeLabel: basis === 'parts' && whole.probs ? whole.label : undefined, note,
+        unrelated: !!whole.probs && !whole.bound && label === 'review' && whole.probs[2] > whole.probs[1],
+        alignment: { facets: aligned.facets, design: aligned.design }, repairState: repairable ? 'queued' : undefined,
       });
     } catch (e) {
       console.error('Claim verification failed:', e);
-      update(i, { status: 'done', evidence, note: `Verifier error: ${(e as Error).message}` });
+      let evidence: Evidence[] = [];
+      try {
+        evidence = toEvidence(src, await retrieve(claim, src));
+      } catch {
+        /* the error note is what matters */
+      }
+      update(i, { status: 'done', evidence, scope, note: `Verifier error: ${(e as Error).message}` });
+    }
+  }
+
+  /**
+   * Joint evidence: a sentence that cites several works with one marker ("[3, 4]") may be supported by them together
+   * even when no single source supports it, as when each work backs one of its assertions. Passages of different
+   * studies are never combined into one verifier input: that can stitch together support that no study gives (one
+   * finding in mice, another in patients). Instead the sentence is split into its assertions and each one is verified
+   * against each cited work alone. It counts as supported together only when every part is supported by some single
+   * work, and different works cover different parts. A sentence with one assertion gets no joint result.
+   */
+  async function jointChecks() {
+    const byCitance = new Map<number, number[]>();
+    tasks.forEach((t, i) => doc.citances[t.citanceId].refIndices.length > 1 && byCitance.set(t.citanceId, [...(byCitance.get(t.citanceId) ?? []), i]));
+    for (const [cid, idx] of byCitance) {
+      if (my !== current()) return;
+      const cit = doc.citances[cid];
+      const done = idx.filter((i) => get().claims[i + existing.length]?.status === 'done' && resolved.get(tasks[i].refIndex));
+      const labels = done.map((i) => get().claims[i + existing.length].label);
+      if (done.length < 2 || labels.includes('supported') || labels.includes('mention')) continue;
+      const split = claimParts(cit.claim);
+      if (split.length < 2) continue;
+      try {
+        const perPart = [];
+        for (const text of split) {
+          const results: PartOnSource<Evidence & { ref: number }>[] = [];
+          for (const i of done) {
+            const ref = tasks[i].refIndex;
+            const r = await verifyText(text, resolved.get(ref)!, 1);
+            if (r.probs && r.label) results.push({ ref, label: r.label, support: r.probs[0], evidence: r.used?.[0] && { ...r.used[0], ref } });
+          }
+          perPart.push({ text, results });
+        }
+        const joint = { refs: done.map((i) => tasks[i].refIndex), ...jointFromParts(perPart) };
+        for (const i of done) update(i, { joint });
+      } catch (e) {
+        console.warn('Joint check failed:', e);
+      }
     }
   }
 }

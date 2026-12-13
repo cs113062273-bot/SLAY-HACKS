@@ -6,7 +6,8 @@ import type { ClaimCheck } from './session';
 /** One claim, or (without citanceId) every claim citing one reference. */
 export type SelectedClaim = { refIndex: number; citanceId?: number };
 
-const MAX_TASKS = 400;
+/** claims checked per run; the report says how many remain and offers the next batch */
+export const MAX_TASKS = 400;
 
 /** Prose sentences only: equations, table rows and figure text extracted from PDFs are not claims. */
 function isProse(s: string): boolean {
@@ -32,8 +33,9 @@ export function planClaimChecks(citances: Citance[], results: (RefResult | null)
       });
     }
   }
-  const tasks = ranked.sort((a, b) => b.priority - a.priority).slice(0, MAX_TASKS)
+  // claims already checked are skipped before the batch limit, so each further run continues with the next batch
+  const open = ranked.sort((a, b) => b.priority - a.priority)
     .map(({ task }) => task)
     .filter((task) => !existing.some((c) => c.citanceId === task.citanceId && c.refIndex === task.refIndex));
-  return { eligible: ranked.length, tasks };
+  return { eligible: ranked.length, tasks: open.slice(0, MAX_TASKS), remaining: open.length };
 }

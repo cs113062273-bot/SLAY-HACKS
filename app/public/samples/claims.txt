@@ -1,0 +1,21 @@
+Preventing cardiovascular events: what the landmark studies show
+
+Prevention guidance is often summarized from a handful of landmark studies, and the summaries drift from what the studies found. Drinking coffee reduces mortality by 30% in all adults [1]. Vitamin D supplementation significantly reduces the incidence of invasive cancer [2]. In primary prevention, low-dose aspirin significantly reduced the risk of cardiovascular disease in older adults [3].
+
+Newer therapies have been tested in large outcome trials. Semaglutide reduced major adverse cardiovascular events in patients with type 2 diabetes [4]. Dapagliflozin lowered the risk of worsening heart failure or cardiovascular death in patients with heart failure and a reduced ejection fraction, with or without diabetes [5]. A Mediterranean diet supplemented with extra-virgin olive oil or nuts reduced the incidence of major cardiovascular events in persons at high cardiovascular risk [6]. More intensive lowering of LDL cholesterol produced further reductions in major vascular events [7].
+
+References
+
+[1] Freedman ND, Park Y, Abnet CC, Hollenbeck AR, Sinha R. Association of coffee drinking with total and cause-specific mortality. N Engl J Med. 2012;366(20):1891-1904. doi:10.1056/NEJMoa1112010
+
+[2] Manson JE, Cook NR, Lee IM, et al. Vitamin D supplements and prevention of cancer and cardiovascular disease. N Engl J Med. 2019;380(1):33-44. doi:10.1056/NEJMoa1809944
+
+[3] McNeil JJ, Wolfe R, Woods RL, et al. Effect of aspirin on cardiovascular events and bleeding in the healthy elderly. N Engl J Med. 2018;379(16):1509-1518. doi:10.1056/NEJMoa1805819
+
+[4] Lincoff AM, Brown-Frandsen K, Colhoun HM, et al. Semaglutide and cardiovascular outcomes in obesity without diabetes. N Engl J Med. 2023;389(24):2221-2232. doi:10.1056/NEJMoa2307563
+
+[5] McMurray JJV, Solomon SD, Inzucchi SE, et al. Dapagliflozin in patients with heart failure and reduced ejection fraction. N Engl J Med. 2019;381(21):1995-2008. doi:10.1056/NEJMoa1911303
+
+[6] Estruch R, Ros E, Salas-Salvadó J, et al. Primary prevention of cardiovascular disease with a Mediterranean diet. N Engl J Med. 2013;368(14):1279-1290. doi:10.1056/NEJMoa1200303
+
+[7] Cholesterol Treatment Trialists' (CTT) Collaboration. Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials. Lancet. 2010;376(9753):1670-1681. doi:10.1016/S0140-6736(05)67394-1

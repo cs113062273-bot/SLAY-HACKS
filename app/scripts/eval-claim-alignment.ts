@@ -3,19 +3,25 @@ import { bm25 } from '../src/core/bm25';
 import { compareClaimEffects } from '../src/core/claimAlignment';
 import { ambiguousEffect, mainClauseOppositeEffect, oppositeEffect } from '../src/core/claimProbe';
 import { splitSentences } from '../src/core/doc';
-import { assessClaim, CLAIM_CONFIG } from '../src/engine/claimConfig';
+import { assessClaim, CLAIM_CONFIG, combineParts } from '../src/engine/claimConfig';
+import { claimParts } from '../src/core/claimParts';
 
 type Example = {
   claim: string;
   passages: string[];
   probs?: number[];
+  label?: 'supported' | 'review' | 'unclear' | 'mention';
+  parts?: { probs: number[] }[];
   original?: number | null;
   alternate?: number | null;
   prose?: string;
 };
 const mode = process.argv[2];
 const examples: Example[] = JSON.parse(readFileSync(0, 'utf8'));
-const results = examples.map(({ claim, passages, probs, original, alternate, prose }) => {
+const results = examples.map(({ claim, passages, probs, original, alternate, prose, label, parts }) => {
+  if (mode === 'parts') return claimParts(claim);
+  // 'combine': downgrade only (the pre-registered rule); 'combine-up': downgrade and upgrade (Amendment 1)
+  if (mode === 'combine' || mode === 'combine-up') return combineParts(label!, parts ?? [], 1, false, mode === 'combine-up');
   if (mode === 'probe') return oppositeEffect(claim) ?? null;
   if (mode === 'main-probe') return mainClauseOppositeEffect(claim) ?? null;
   if (mode === 'probe-replay') {

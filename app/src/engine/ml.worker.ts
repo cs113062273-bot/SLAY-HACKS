@@ -2,12 +2,12 @@
 /**
  * In-browser ML worker (transformers.js, ONNX Runtime Web).
  * - embedder: e5-small-v2 sentence embeddings for evidence retrieval
- * - verifier: Veracite claim/evidence cross-encoder → [ACCURATE, NOT_ACCURATE, NEI]
+ * - verifier: BibWarden claim/evidence cross-encoder → [ACCURATE, NOT_ACCURATE, NEI]
  * Both are served with the site (public/models); nothing is fetched from a model hub.
  * Runs on WebGPU when available and falls back to WASM automatically if WebGPU fails at any point.
  */
 import { AutoModelForSequenceClassification, AutoTokenizer, env, pipeline } from '@huggingface/transformers';
-import type { RankedPassage } from './mlClient';
+import { chooseEvidence, type RankedPassage } from './rank';
 import { MODELS } from './models';
 
 env.useBrowserCache = true;
@@ -95,14 +95,11 @@ async function verify(pairs: { claim: string; evidence: string }[]): Promise<num
 }
 
 async function verifyPassages(claim: string, ranked: RankedPassage[]) {
-  // Keep the highest-ranked whole passages, in source order. The report can then show every passage the verifier read.
-  for (let count = ranked.length; count > 0; count--) {
-    const evidence = ranked.slice(0, count).sort((a, b) => a.position - b.position).map((p) => p.text).join(' ');
-    if (tok.encode(claim, { text_pair: evidence }).length > MODELS.verifier.maxLen) continue;
-    const [probs] = await verify([{ claim, evidence }]);
-    return { probs, count };
-  }
-  return { count: 0 };
+  // the highest-ranked whole passages that fit, in source order (rank.ts); the report shows every passage read
+  const chosen = chooseEvidence((c, e) => tok.encode(c, { text_pair: e }).length, claim, ranked, MODELS.verifier.maxLen);
+  if (!chosen) return { count: 0 };
+  const [probs] = await verify([{ claim, evidence: chosen.evidence }]);
+  return { probs, count: chosen.count };
 }
 
 // one operation at a time: concurrent GPU runs can fail buffer mapping

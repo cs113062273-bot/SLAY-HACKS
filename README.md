@@ -1,6 +1,6 @@
-# Veracite
+# BibWarden
 
-**Citation integrity audit that runs in your browser.** Upload a manuscript, paste references or import an arXiv PDF. Compare cited details with the published record, check claims against source passages and approve specific bibliography corrections.
+**Citation integrity audit that runs in your browser.** Upload a manuscript, paste references or import an arXiv PDF. BibWarden compares cited details with the published record and checks each citing sentence against the cited paper. When a sentence overstates or misreports its source, it proposes a correction written only in the source's own words and re-verified. You approve each change.
 
 Built for SLAY HACKS 2026.
 
@@ -10,8 +10,9 @@ Built for SLAY HACKS 2026.
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |
 | HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
-| Seventh frozen PDF audit (14 previously unseen papers) | **717/727** main-bibliography entries recovered, **626/717** verified, **39/717** confirmed false alarms |
+| Eighth frozen PDF audit (14 previously unseen papers) | **772/778** main-bibliography entries recovered, **716/772** verified, **35/772** false alarms (target 2%: failed) |
 | Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
+| Claim repair | Names the dimension a claim departs on (direction, causal certainty, population, scope, outcome, effect size). Proposes the minimal correction copied from the source and re-verified. On the planted sample: 4 of 4 distorted claims repaired, the correct claim untouched. On 201 natural unsupported citations: no rewrite invented ([details](docs/CLAIM_REPAIR.md)). |
 
 ## The problem
 
@@ -23,7 +24,7 @@ Large language models invent references, and the invented ones survive review:
 
 Existing checkers test whether a title exists. On a public benchmark of 104 manually verified references, the five checkers evaluated in that study falsely flag 20 to 53 of the 71 genuine references (Badalova & Mayr, arXiv:2607.22693). None of them checks whether the cited work says what the citing sentence claims.
 
-## What Veracite does
+## What BibWarden does
 
 1. **Reads the document.** It parses two-column PDFs, isolates the reference list and links numeric or author–year citations to identifiable bibliography entries. It also accepts DOCX, BibTeX, plain text and arXiv IDs.
 2. **Resolves each reference** against Crossref, DataCite, Semantic Scholar, OpenAlex and Europe PMC (and INSPIRE-HEP for physics and astronomy), plus GitHub and Hugging Face for software and models. Lookups are tiered: identifiers and Crossref first, and rate-limited indexes only when needed.
@@ -36,14 +37,16 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
    - near-miss titles, incomplete author lists, placeholder text and future dates
    - retracted works (Crossref update notices, OpenAlex)
 
-   Each flag is graded by its evidence. A **Confirmed error** has independent fields (full title plus volume and page, DOI or year) tying the record to the citation, and the disputed value is printed in the reference. Retractions, placeholder text and an identifier that resolves to an unrelated work also count as confirmed. A **Possible issue** has a record but that independent agreement is missing, so it may come from PDF reading or an index variant. **Not located** means no index holds the work. Tiers order and explain the queue; no flag is hidden. On the 268 flags reviewed in earlier audits, offline replay puts 12 of 21 real errors and none of the false alarms in the confirmed tier. The rules were written on those flags, so this is a development figure; the eighth audit protocol measures it on unseen papers.
-4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available. When only the abstract is available, you can attach your own copy of the cited paper ("Check against my PDF"); it is parsed in the browser and the claim is rechecked on its full text. A compound citing sentence is also split into its separate assertions, each scored on the same passages, so a half-supported sentence shows which half lacks support.
-5. **Review and export.** Compare the manuscript and scholarly record, review issues in priority order, and choose which supported field changes to include in the bibliography. A BibTeX upload keeps its original keys and entries. The export labels retracted entries for manual replacement and the JSON records unfinished checks.
+   Each flag is graded by its evidence. A **Confirmed error** has independent fields (full title plus volume and page, DOI or year) tying the record to the citation, and the disputed value is printed in the reference. Retractions, placeholder text and an identifier that resolves to an unrelated work also count as confirmed. A **Possible issue** has a record but that independent agreement is missing, so it may come from PDF reading or an index variant. **Not located** means no index holds the work. Tiers order and explain the queue; no flag is hidden. Earlier audits produced 268 reviewed flags. Re-checking them puts 15 of the 21 real errors and none of the 240 false alarms in the confirmed tier, and keeps 20 of the 21 real errors flagged in some tier. The rules were written on those flags, so this is a development figure. On the unseen papers of the eighth audit it did not hold: both confirmed flags were false alarms, and the single real error was graded possible.
+4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available. When only the abstract is available, you can attach your own copy of the cited paper ("Check against my PDF"); it is parsed in the browser and the claim is rechecked on its full text. A compound citing sentence is split into its separate assertions, and each is retrieved and verified on its own passages. A half-supported sentence loses its Supported label and the report names the unsupported half. On constructed compounds this cut false Supported labels with a pre-registered protocol, though author-written sentences rarely split ([details](docs/CLAIM_ALIGNMENT.md#atomic-check-of-compound-sentences-december-12)).
+5. **Repairs what the source contradicts.** For a claim that departs from its evidence, BibWarden finds which dimension departs: direction of effect, causal wording for an observational study, population, scope, outcome or an unprinted effect size. It then searches for the smallest rewrite that the verifier confirms. Edits can only delete words or copy phrases verbatim from the cited text, so every change points to a source sentence. If no grounded rewrite passes, none is offered. Approved corrections export as a revised manuscript and a correction log. Try **Open the sample manuscript** on the landing page ([method and results](docs/CLAIM_REPAIR.md)).
+6. **Review and export.** Compare the manuscript and scholarly record, review issues in priority order, and choose which supported field changes to include in the bibliography. A BibTeX upload keeps its original keys and entries. The export labels retracted entries for manual replacement and the JSON records unfinished checks.
 
 ## Results
 
 - The **Zenodo reference benchmark** was used during development. The **HALLMARK test** is the historical one-shot held-out result on its recorded commit.
-- Seven frozen audits of previously unseen PDFs, each selected by a rule committed before the papers were opened, track live performance. The share of extracted references wrongly flagged fell from 13.7% in the first round to between 3.3% and 5.4% in the three latest completed rounds. No round has met the registered 2% target.
+- Eight frozen audits of previously unseen PDFs, each selected by a rule committed before the papers were opened, track live performance. The share of extracted references wrongly flagged fell from 13.7% in the first round to between 3.3% and 5.4% in the four latest completed rounds. No round has met the registered 2% target.
+- In the **eighth audit** (December 13), 14 PDFs yielded 772 of 778 bibliography entries and 716 were verified, passing the recall and 90% coverage targets. Flags were judged with their evidence tier hidden. Of 36 flags, 1 was a real error and 35 were false alarms (4.5%): half were works the indexes did not hold or could not be reached for, mostly bare arXiv numbers in one physics paper; the rest were PDF reading errors and accepted 2026 papers not yet indexed as published. Both *confirmed* flags were false alarms, so the confirmed tier failed its 80% precision target on unseen papers (its false-alarm rate, 0.26%, met the 1% ceiling).
 - In the **seventh audit** (December 12), 14 PDFs yielded 717 of 727 bibliography entries and 626 were verified. Manual review found five real errors, 39 false alarms and one unresolved flag. The false alarms came mostly from PDF layout and identifier extraction, author boundaries and publication-version dates. On the same, now spent, papers the corrected version raises 12 flags instead of 45, keeping all five real errors; this is a development result, not an independent estimate. [PDF audit protocols, results and reviews](docs/EVALUATION.md)
 
 ### Reference verification: same 104 references the five leading tools were evaluated on
@@ -57,24 +60,24 @@ Badalova & Mayr (2026), Zenodo [10.5281/zenodo.21457492](https://doi.org/10.5281
 | Hallucinator | .879 | .606 | .509 | .644 |
 | HalRef | .727 | .254 | .312 | .436 |
 | RefChecker | .970 | .493 | .471 | .634 |
-| **Veracite** | **1.000** | **.972** | **.943** | **.971** |
+| **BibWarden** | **1.000** | **.972** | **.943** | **.971** |
 
 Reproduce: `cd app && npx tsx scripts/bench-refs.ts`. The two remaining false positives are a workshop poster that no index covers and one entry whose cited co-authors do not match the paper. This set was used during development, so the held-out result below is the fairer test.
 
 ### Historical held-out result: HALLMARK v1.2 `test_public` (scored once)
 
-HALLMARK (Reizinger et al., arXiv:2607.18360) has 825 test citations: 526 hallucinated across 14 types, and 299 valid. Veracite was developed on a stratified sample of `dev_public` and run on `test_public` once. Published results on the same split:
+HALLMARK (Reizinger et al., arXiv:2607.18360) has 825 test citations: 526 hallucinated across 14 types, and 299 valid. BibWarden was developed on a stratified sample of `dev_public` and run on `test_public` once. Published results on the same split:
 
 | System | Paid LLM | Detection rate | FPR | F1 |
 |---|---|---|---|---|
 | Cascade: bibtex-updater + Claude Sonnet 4.6 agent | yes | .990 | .033 | **.986** |
-| **Veracite** (in-browser, free indexes, no LLM) | no | .949 | .054 | **.959** |
+| **BibWarden** (in-browser, free indexes, no LLM) | no | .949 | .054 | **.959** |
 | Claude Sonnet 4.6 | yes | .919 | .158 | .916 |
 | Claude Opus 4.7 | yes | .895 | .184 | .895 |
 | bibtex-updater | no | .835 | .074 | .890 |
 | GPT-5.4 | yes | .774 | .221 | .815 |
 
-Among these evaluated systems, the historical Veracite run has the highest F1 without a paid LLM and exceeds each standalone LLM result. One paid agentic cascade scores higher. During this run, OpenAlex's free daily allowance was exhausted, so Veracite ran with one index fewer than usual.
+Among these evaluated systems, the historical BibWarden run has the highest F1 without a paid LLM and exceeds each standalone LLM result. One paid agentic cascade scores higher. During this run, OpenAlex's free daily allowance was exhausted, so BibWarden ran with one index fewer than usual.
 
 Per type: perfect on fabricated DOIs, future dates, hybrid fabrications, merged citations, placeholder authors, plausible fabrications and preprint-as-published. Weakest on nonexistent venues (26/37) and near-miss titles (34/40). Historical output: `data/hm_test.txt`. Later commits change the core, so running the test on the latest source would be a new experiment. Current regression uses `cd app && npx tsx scripts/bench-hallmark.ts --split dev_public --per-type 15 --valid 100`.
 
@@ -112,12 +115,12 @@ On 250 natural journal citations with abstract evidence, the main-predicate gate
 ## Responsible use
 
 - **Private by design.** Documents never leave the device. Only reference strings are sent to public scholarly indexes. Models run in the browser.
-- **Evidence, not verdicts.** Every flag shows the record it was compared with, the fields that differ and the sources consulted. "Not indexed" (websites, standards, software) is kept separate from "fabricated" to avoid accusing authors of what an index simply doesn't cover. When a major index doesn't respond, Veracite says so rather than calling a reference fabricated.
+- **Evidence, not verdicts.** Every flag shows the record it was compared with, the fields that differ and the sources consulted. "Not indexed" (websites, standards, software) is kept separate from "fabricated" to avoid accusing authors of what an index simply doesn't cover. When a major index doesn't respond, BibWarden says so rather than calling a reference fabricated.
 - **Honest about coverage.** Claim checks label whether they used the abstract or the full text. A claim the abstract doesn't support may still be supported in the full paper, and the interface says so.
 
 ## Network, privacy and cost
 
-Veracite is a static site. There is no Veracite server, account, database or required API key. `app/scripts/privacy-audit.ts` observes browser requests; the completed production check used a three-reference DOCX with two claim tasks (details in `submission/VALIDATION.md`).
+BibWarden is a static site. There is no BibWarden server, account, database or required API key. `app/scripts/privacy-audit.ts` observes browser requests; the completed production check used a three-reference DOCX with two claim tasks (details in `submission/VALIDATION.md`).
 
 | Host | What is sent | Why |
 |---|---|---|
@@ -161,7 +164,7 @@ npm run build      # static site in app/dist, deployable to any static host
 
 Deep links: `#sample-planted`, `#sample-neurips`, `#sample-attention`, `#arxiv-<id>`.
 
-Optional free API keys for OpenAlex and Semantic Scholar (Settings) make large reference lists faster. Veracite works without them.
+Optional free API keys for OpenAlex and Semantic Scholar (Settings) make large reference lists faster. BibWarden works without them.
 
 ### Training the claim verifier (optional)
 

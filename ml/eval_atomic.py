@@ -26,6 +26,9 @@ def app(mode, rows):
 
 def predictor():
     tokenizer = Tokenizer.from_file(str(MODEL / "tokenizer.json"))
+    # tokenizer.json truncates the evidence to 512 tokens; the browser measures the full length and drops whole
+    # passages until the pair fits (ml.worker.ts verifyPassages), so the length check below must see the full length
+    tokenizer.no_truncation()
     options = ort.SessionOptions()
     options.intra_op_num_threads = 4
     options.log_severity_level = 3

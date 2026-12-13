@@ -437,6 +437,26 @@ function dedupe(recs: WorkRecord[]): WorkRecord[] {
 
 /* ------------------------------ main ------------------------------ */
 
+/** The entry cites an arXiv ID, and the arXiv record of that ID carries the cited title (the published version may be
+ * retitled): the cited title belongs to a version of the same work. */
+type Aligned = ReturnType<typeof align>;
+function versionCarriesTitle(p: ParsedRef, a: Aligned, aligned: Aligned[]): boolean {
+  const base = (id: string) => id.toLowerCase().replace(/^arxiv:/, '').replace(/v\d+$/, '');
+  const cited = new Set(p.arxivIds.map(base));
+  if (!cited.size || !p.title) return false;
+  return aligned.some((x) => x !== a && x.title >= 0.95 && !!x.rec.arxivId && cited.has(base(x.rec.arxivId))
+    && x.authors.firstOk && (!a.rec.doi || !x.rec.doi || x.rec.doi.toLowerCase().startsWith('10.48550/') || x.rec.doi === a.rec.doi));
+}
+
+/** Shaped like a surname as printed: a capital, then lower-case letters (particles and hyphens allowed); not bare
+ * initials, not a lower-case fragment, not an organisation word. */
+const ORG_WORD = /^(?:centre|center|institute|institut|university|universit[àäé]|laboratory|lab|department|dept|group|team|consortium|collaboration|school|college|faculty|division|society|association|council|committee|agency|ministry|office|foundation|corporation|inc|ltd|gmbh)$/i;
+function surnameShaped(family: string): boolean {
+  const f = family.trim();
+  // (surnames set in capitals, "SMITH", count too; two capitals alone are initials)
+  return (/^(?:(?:van|von|de|der|den|del|della|di|da|du|la|le|dos|das|ten|ter|bin|al)\s+)*\p{Lu}[\p{L}'’-]*\p{Ll}[\p{L}'’ -]*$/u.test(f) || /^\p{Lu}{3,}(?:[-' ]\p{Lu}{2,})*$/u.test(f)) && !ORG_WORD.test(f);
+}
+
 export async function verifyReference(input: string | ParsedRef, ctx: VerifyContext, index = 0): Promise<RefResult> {
   const p = typeof input === 'string' ? parseReference(input) : input;
   const http = ctx.http;
@@ -740,6 +760,10 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       major++;
       issues.push(`The quoted title is not the title of the work it otherwise matches (“${r.title}”)`);
       checks.unshift({ field: 'title', status: 'mismatch', cited: p.title, found: r.title, score: titleSim(p.title!, r.title), note: 'quoted title differs entirely' });
+    } else if (td && td.kind === 'word' && versionCarriesTitle(p, a, aligned)) {
+      // the entry cites an arXiv version whose record carries the cited title: same work, the version's title
+      minor++;
+      checks.unshift({ field: 'title', status: 'minor', cited: p.title, found: r.title, score: a.title, note: 'the cited title is that of the arXiv version the entry cites' });
     } else if (td && td.kind === 'word') {
       major++;
       issues.push(`Title differs from the published title (${td.words.join(', ')})`);
@@ -767,11 +791,15 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     const lastCited = Math.max(-1, ...r.authors.map((x, k) => (citedF.has(foldName(x.family)) ? k : -1)));
     const interiorOmission = au.missing.some((m) => !inRaw.includes(m) && r.authors.indexOf(m) >= 0 && r.authors.indexOf(m) < lastCited);
     if (citedN && r.authors.length) {
-      const um = au.unmatched.length;
+      // a cited "author" that is not shaped like a surname ("dL", "JJ", "Centre", "chadron") is a reading of the PDF the
+      // parser was unsure of: it is not evidence that the citation names the wrong people
+      const unmatched = au.unmatched.filter((x) => surnameShaped(x.family) && !(x.family.length <= 2 && new RegExp(`(?:^|\s)${x.family}\.\s`, 'u').test(p.raw)));
+      const debris = au.unmatched.length - unmatched.length;
+      const um = unmatched.length;
       const recPeople = r.authors.filter((x) => !isGroupName(x)).length;
       // every record author is cited, and the extra cited names come after them: the index truncated its list
-      const lastMatchedPos = Math.max(-1, ...au.cited.map((c, k) => (au.unmatched.includes(c) ? -1 : k)));
-      const extrasTrail = au.unmatched.every((c) => au.cited.indexOf(c) > lastMatchedPos);
+      const lastMatchedPos = Math.max(-1, ...au.cited.map((c, k) => (unmatched.includes(c) ? -1 : k)));
+      const extrasTrail = unmatched.every((c) => au.cited.indexOf(c) > lastMatchedPos);
       const recordIncomplete = au.matched >= recPeople && au.firstOk && um <= 3 && extrasTrail && recPeople >= 1;
       const partialRegistry = a.title >= 0.95 && (a.yearDiff ?? 9) <= 1 && au.matched >= recPeople
         && ((r.doi && p.dois.includes(r.doi) && /^(?:dataset|report)$/i.test(r.type ?? '') && recPeople >= 1)
@@ -783,9 +811,9 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       const otherEdition = bookLike && !!p.year && r.years.length > 0 && !r.years.includes(p.year) && um <= 1 && au.firstOk;
       // one cited name in a long list that is plainly another person: the record's author in that very position is
       // unaccounted for and shares nothing with it (a typo or transliteration would stay similar)
-      const k1 = um === 1 ? au.cited.indexOf(au.unmatched[0]) : -1;
+      const k1 = um === 1 ? au.cited.indexOf(unmatched[0]) : -1;
       const atK = k1 >= 0 ? r.authors[k1] : undefined;
-      const substituted = um === 1 && citedN > 5 && citedN === recPeople && !!atK && au.missing.includes(atK) && /^[\p{Lu}][\p{Ll}'’-]{2,}$/u.test(au.unmatched[0].family) && nameSim(au.unmatched[0].family, atK.family) < 0.5;
+      const substituted = um === 1 && citedN > 5 && citedN === recPeople && !!atK && au.missing.includes(atK) && /^[\p{Lu}][\p{Ll}'’-]{2,}$/u.test(unmatched[0].family) && nameSim(unmatched[0].family, atK.family) < 0.5;
       // another index lists exactly the cited authors for the same work (Crossref can append a journal editor)
       const indexListsCitedAuthors = aligned.some((x) => x !== a && x.title >= 0.95 && (!r.doi || !x.rec.doi || x.rec.doi === r.doi)
         && x.authors.matched === citedN && !x.authors.unmatched.length && !x.authors.omitted && x.rec.authors.length === citedN);
@@ -795,8 +823,8 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
         checks.push({ field: 'authors', status: 'na', cited: au.cited.map((x) => x.family).join(', '), found: r.authors.slice(0, 8).map((x) => x.family).join(', '), note: 'This record confirms the work but lists only part of the cited authorship.' });
       } else if (authorMajor) {
         major++;
-        issues.push(`Author list does not match the published work: ${au.unmatched.map((x) => x.family).join(', ') || 'first author'} not among its authors`);
-        checks.push({ field: 'authors', status: 'mismatch', cited: au.cited.map((x) => x.family).join(', '), found: r.authors.slice(0, 8).map((x) => x.family).join(', ') + (r.authors.length > 8 ? ', …' : ''), note: `${um} cited author(s) not on the paper` });
+        issues.push(`Author list does not match the published work: ${unmatched.map((x) => x.family).join(', ') || 'first author'} not among its authors`);
+        checks.push({ field: 'authors', status: 'mismatch', cited: au.cited.map((x) => x.family).join(', '), found: r.authors.slice(0, 8).map((x) => x.family).join(', ') + (r.authors.length > 8 ? ', …' : ''), note: `${um} cited author(s) not on the paper${debris ? `; ${debris} further name(s) could not be read reliably from the PDF` : ''}` });
       } else if (!indexListsCitedAuthors && (omittedEff >= 2 || (omittedEff >= 1 && (citedN === 1 || interiorOmission) && omittedEff / r.authors.length >= 0.25)) && citedN < r.authors.length && (r.authors.length <= 10 || (citedN <= 3 && omittedEff >= 3 && !/collaborat|consortium|group|team/i.test(p.raw))) && !r.authorsTruncated && !p.etAl && !bookLike) {
         major++;
         issues.push(`Incomplete author list: ${au.omitted} of ${r.authors.length} authors omitted without “et al.”`);
@@ -845,8 +873,13 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       if (a.yearDiff > tol && p.kind === 'book' && /chapter|article|section/i.test(r.type ?? '')) otherItem = true;
       // a record under the cited DOI gives the cited year (the best-aligned record is another index's copy)
       const doiRecordYear = !!p.year && aligned.some((x) => !!x.rec.doi && p.dois.includes(x.rec.doi) && x.title >= 0.85 && x.rec.years.includes(p.year!));
+      // another index's record of the same work (same DOI) dates it to the cited year, e.g. online-first vs issue
+      const sameWorkYear = !!p.year && !!r.doi && aligned.some((x) => x !== a && x.rec.doi?.toLowerCase() === r.doi!.toLowerCase() && x.title >= 0.9 && x.rec.years.includes(p.year!));
       if (a.yearDiff > tol && doiRecordYear) {
         checks.push({ field: 'year', status: 'match', cited: String(p.year), found: r.years.join('/'), note: 'The DOI registration gives the cited year.' });
+      } else if (a.yearDiff > tol && sameWorkYear) {
+        minor++;
+        checks.push({ field: 'year', status: 'minor', cited: String(p.year), found: r.years.join('/'), note: 'Another index dates the same work (same DOI) to the cited year, e.g. its online-first date.' });
       } else if (a.yearDiff > tol && (edition || laterVersion || preprintLag)) {
         minor++;
         checks.push({ field: 'year', status: 'minor', cited: String(p.year), found: r.years.join('/'), note: preprintLag && !edition && !laterVersion ? 'only the earlier preprint is indexed; the cited year is presumably that of the publication' : laterVersion && !edition ? 'the index holds the later journal version of this proceedings paper' : p.year! > recMax ? 'later edition or reprint' : 'the index dates a later reprint or digitized edition' });
@@ -1065,11 +1098,12 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
       } else {
         // only call it fabricated when the broad-coverage indexes actually answered
         const majorDown = ['semanticscholar', 'openalex'].filter((s) => queried.has(s as SourceName) && failed.has(s as SourceName));
-        // "fabricated" is the harshest label: require both broad-coverage indexes to have answered
+        // "fabricated" is the harshest label: require both broad-coverage indexes to have answered. With one of them
+        // silent the check is incomplete, not negative: the reference stays retryable (unchecked), never "not found"
         const strong = answered.length >= 2 && majorDown.length === 0;
-        verdict = strong ? 'fabricated' : 'not_found';
-        confidence = strong ? 0.08 : 0.2;
-        if (majorDown.length) issues.push(`${majorDown.map((s) => sourceLabel(s as SourceName)).join(' and ')} did not respond; re-run later to confirm`);
+        verdict = strong ? 'fabricated' : majorDown.length ? 'unchecked' : 'not_found';
+        confidence = strong ? 0.08 : majorDown.length ? 0.5 : 0.2;
+        if (majorDown.length) issues.push(`${majorDown.map((s) => sourceLabel(s as SourceName)).join(' and ')} did not respond; retry to finish this check`);
         const near = aligned[0];
         issues.push(`No matching work in ${answered.map(sourceLabel).join(', ')}`);
         if (near && near.title >= 0.5) issues.push(`Nearest record: “${near.rec.title}” (${Math.round(near.title * 100)}% title similarity)`);
@@ -1191,7 +1225,9 @@ export function alertEvidence(p: ParsedRef, verdict: Verdict, checks: FieldCheck
     const otherRecordsAgree = sameWork.every((x) => x.authors.omitted > 0 || x.rec.authors.length >= r.authors.length);
     // the left-out names must be people written in the reference's script, not an organisation or a transliteration
     const omittedPeople = au.missing.length > 0 && au.missing.every((x) => /^\p{Script=Latin}[\p{Script=Latin}\p{M}'’ -]+$/u.test(x.family) && !isGroupName(x) && !/["“”«»]/.test(x.family));
-    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
+    // (a thesis has one author: a second name in its record is usually the supervisor or a committee member)
+    const thesis = p.kind === 'thesis' || /dissertation|thesis/i.test(r.type ?? '') || /\b(?:thesis|dissertation|ph\.?\s?d|doctoral)\b/i.test(raw) || (p.authors.length === 1 && /\buniversity\b|\bcollege\b/i.test(p.venue ?? raw) && !p.volume);
+    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !thesis && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
       supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the registered record, which lists ${r.authors.length} authors; the reference names ${au.cited.length} without “et al.”` });
   }
   // a named co-author replaced by another person: same number of authors, the rest in place

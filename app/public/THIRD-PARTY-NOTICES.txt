@@ -1,6 +1,6 @@
-Veracite bundles the following model, runtime and font assets.
+BibWarden bundles the following model, runtime and font assets.
 
-Veracite Verifier uses a fine-tuned and quantized DeBERTa-v3 checkpoint. The upstream model card declares MIT.
+BibWarden Verifier uses a fine-tuned and quantized DeBERTa-v3 checkpoint. The upstream model card declares MIT.
 
 https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
 
