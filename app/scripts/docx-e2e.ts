@@ -42,7 +42,8 @@ try {
     if (st && st.claimPhase === 'done' && st.claims && !st.busy) break;
     if (Date.now() - t0 > 900_000) throw new Error('timed out');
   }
-  const trails = await page.evaluate(() => (window as any).__veracite().claims.filter((c: any) => c.trail || c.trailState).map((c: any) => `[${c.refIndex + 1}] ${c.trailState} ${c.trail?.outcome ?? ''} ${(c.trail?.origins ?? []).map((o: any) => `${o.work?.first ?? '?'} ${o.work?.year ?? ''} ${o.status ?? ''} ${o.label ?? ''} same=${o.same}`).join('; ')}`));
+  console.log('bundle', await page.evaluate(() => document.querySelector<HTMLScriptElement>('script[type=module][src]')?.src ?? ''));
+  const trails = await page.evaluate(() => (window as any).__veracite().claims.filter((c: any) => c.trail || c.trailState).map((c: any) => `[${c.refIndex + 1}] ${c.sourceKind ?? ''} passage=${c.trail?.passageSupport?.toFixed(2) ?? ''} ${c.trailState} ${c.trail?.outcome ?? ''} ${(c.trail?.origins ?? []).map((o: any) => `${o.work?.first ?? '?'} ${o.work?.year ?? ''} ${o.status ?? ''} ${o.label ?? ''} same=${o.same}`).join('; ')}`));
   console.log('trails', JSON.stringify(trails));
   const cdp = await page.createCDPSession();
   await cdp.send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: resolve(dir) });
