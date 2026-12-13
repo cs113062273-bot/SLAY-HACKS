@@ -13,7 +13,7 @@ Built for SLAY HACKS 2026.
 | Eighth frozen PDF audit (14 previously unseen papers) | **772/778** main-bibliography entries recovered, **716/772** verified, **35/772** false alarms (target 2%: failed) |
 | Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
 | Citation trail | Reads the works the cited paper credits for the passage a claim rests on, and offers the original when it states the same finding ([method and results](docs/CITATION_TRAIL.md)). |
-| Claim repair | Names the dimension a claim departs on (direction, causal certainty, population, scope, outcome, effect size). Proposes the minimal correction copied from the source and re-verified. On the planted sample: 4 of 4 distorted claims repaired, the correct claim untouched. On 201 natural unsupported citations: no rewrite invented ([details](docs/CLAIM_REPAIR.md)). |
+| Claim repair | Names the dimension a claim departs on (direction, causal certainty, population, scope, outcome, effect size). Proposes the minimal correction copied from the source and re-verified. On the planted sample: 4 of 4 distorted claims repaired, the correct claim untouched. On natural citations it stays conservative: no rewrite on 201 unsupported Zhang & Abernethy citations, 1 partly valid correction on 93 expert-labelled Citation-Integrity misstatements, none on 124 accurate controls ([details](docs/CLAIM_REPAIR.md)). |
 
 ## The problem
 

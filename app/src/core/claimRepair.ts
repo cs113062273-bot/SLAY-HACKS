@@ -143,7 +143,13 @@ function verbPredicate(claim: string): Predicate | undefined {
     const before = claim.slice(Math.max(0, m.index! - 24), m.index!);
     if (/\b(?:a|an|the|of|with|and|in|to|by|for|than|not|no|never|n't|did|does|do|may|might|could|can|would|will|should|to)\s*$/i.test(before)) continue;
     if (/\b(?:who|which|that)\s*$/i.test(before)) continue;
-    const verb = m[2].toLowerCase();
+    // a change noun, not the predicate: "a significant increase", "a 47% increase", "significant increases in distress"
+    const form = m[2].toLowerCase();
+    if (!/(?:ed|s)$/.test(form) && /\b(?:a|an)\s+(?:[\p{L}\d%.,–-]+\s+){1,2}$/iu.test(before)) continue;
+    if (/\d\s*(?:%|percent|-fold)\s+$/i.test(before)) continue; // "48% increase among", "a 30% reduced risk"
+    if (!/ed$/.test(form) && /^\s+(?:in|of)\b(?!\s+(?:vitro|vivo|situ)\b)/i.test(claim.slice(m.index! + m[0].length))
+      && /\b(?:\p{L}+(?:ant|ent|al|ic|ive|ous)|large|small|marked|modest|further|greater|overall|sharp|slight|rapid|steady|similar|such|no|any|many|several|few|these|those|their|its|\d+(?:\.\d+)?%?)\s+$/iu.test(before)) continue;
+    const verb = form;
     const key = verb.replace(/^(led|leads?) to$/, 'lead to').replace(/^protect(?:s|ed)? against$/, 'protect against')
       .replace(/(?:es|ed|s)$/, '').replace(/^reduc$/, 'reduce').replace(/^decreas$/, 'decrease').replace(/^increas$/, 'increase')
       .replace(/^rais$/, 'raise').replace(/^improv$/, 'improve').replace(/^caus$/, 'cause').replace(/^eliminat$/, 'eliminate')
@@ -170,6 +176,11 @@ const MOD = '(?:(?!(?:in|among|for|of|with|the|a|an|and|or|to|who|this|that|thes
 const POP = new RegExp(`\\b(in|among|for)\\s+((?:all\\s+)?(?:[0-9][0-9,.]*\\s+)?${MOD}{0,3}?${HEAD}\\b(?:\\s+(?:with|without|who (?:were|are|had|have)|aged|older than|younger than|at (?:high|increased|low|elevated) [\\p{L} -]{0,30}?risk)\\b[^,.;:()]*)?)`, 'giu');
 const AGE = /\b(?:aged\s+(\d{2})\s*(?:to|-|–)\s*(\d{2})(?:\s+years)?|(\d{2})\s+to\s+(\d{2})\s+years of age|(\d{2})\s+years of age or older|aged\s+(\d{2})\s+years or older)\b/i;
 const QUANT = /(?:\s+by\s+(?:about\s+|approximately\s+|nearly\s+|almost\s+|over\s+|more than\s+)?|\b(?:a|an)\s+)?(\d+(?:\.\d+)?)\s*(%|percent\b|-fold\b|\s+fold\b)/gi;
+const CHANGE_NOUN = '(?:reduction|decrease|increase|rise|drop|decline|improvement|lower|higher|fewer|more|greater)\\b';
+/** "by 30%", or an article before the number and a change word after it ("a 30% reduction"). The article test alone would
+ * read "Child–Pugh A 19%", a class and a rate, as an amount of change. */
+const amountOfChange = (claim: string, m: RegExpMatchArray) => /^\s+by\b/i.test(m[0])
+  || (/^(?:a|an)\s/i.test(m[0]) && new RegExp(`^\\s*(?:relative\\s+|absolute\\s+)?${CHANGE_NOUN}`, 'i').test(claim.slice(m.index! + m[0].length)));
 export const RATIO = /\(?\b(hazard ratio|odds ratio|relative risk|risk ratio|HR|OR|RR)\b[,:=\s]+(\d+\.\d+)(?:[;,]\s*95%\s*(?:CI|confidence interval)(?:\s*\[CI\])?[,:\s]*\d+\.\d+\s*(?:to|-|–)\s*\d+\.\d+)?\)?/i;
 const ENDPOINTS = ['mortality', 'death', 'survival', 'hospitalization', 'hospitalisation', 'readmission', 'recurrence', 'relapse', 'remission', 'incidence', 'progression'];
 
@@ -316,10 +327,14 @@ export function alignClaim(claim: string, passages: SourceSentence[], context: S
     const value = m[1];
     const unit = /fold/i.test(m[2]) ? '-fold' : '%';
     const num = `(?<![\\d.])${value.replace('.', '\\.')}\\s*(?:%|percent|-fold|\\s+fold)`;
-    // an amount of change ("by 30%", "a 30% reduction") must be printed as an amount of change, not as a threshold or a rate
-    const re = /^\s+by\b|^(?:a|an)\s/i.test(m[0])
-      ? new RegExp(`\\bby\\s+(?:about\\s+|approximately\\s+|nearly\\s+)?${num}|${num}\\s+(?:relative\\s+|absolute\\s+)?(?:reduction|decrease|increase|lower|higher|improvement|fewer|more|greater)`, 'i')
-      : new RegExp(num, 'i');
+    // an amount of change ("by 30%", "a 30% reduction") must be printed as an amount of change, not as a threshold or a rate;
+    // a share ("34% of new infections") must not be matched by an amount of change ("a 34% increase"); a bracketed
+    // interval may sit between the number and the change word ("a 34% (95% CI: 8.4%–60.4%) increase")
+    const re = amountOfChange(claim, m)
+      ? new RegExp(`\\bby\\s+(?:about\\s+|approximately\\s+|nearly\\s+)?${num}|${num}(?:\\s*\\([^()]*\\))?\\s+(?:relative\\s+|absolute\\s+)?${CHANGE_NOUN}`, 'i')
+      : unit === '%' && /^\s+of\b/i.test(claim.slice(m.index! + m[0].length))
+        ? new RegExp(`(?<!\\bby\\s+(?:about\\s+|approximately\\s+|nearly\\s+)?)(?<!\\ban?\\s+)${num}(?!(?:\\s*\\([^()]*\\))?\\s+(?:relative\\s+|absolute\\s+)?${CHANGE_NOUN})`, 'i')
+        : new RegExp(num, 'i');
     const hit = best((t) => re.test(t));
     if (hit) facets.push({ dimension: 'Effect size', status: 'match', claim: value + unit, source: hit.s.text.match(re)![0], at: hit.i });
     else facets.push({ dimension: 'Effect size', status: 'unsupported', claim: value + unit, source: 'Not printed in the cited text' });
@@ -423,10 +438,10 @@ export function repairEdits(claim: string, a: Alignment, context: SourceSentence
     const value = fx.claim.replace(/%|-fold$/, '');
     for (const m of claim.matchAll(QUANT)) {
       if (m[1] !== value) continue;
+      // only an amount of change can go without breaking the sentence ("by 30%", "a 30% reduction")
+      if (!amountOfChange(claim, m)) continue;
       const lead = m[0].match(/^\s+by\b/i);
       const article = m[0].match(/^(a|an)\s+/i);
-      // only an amount of change can go without breaking the sentence ("by 30%", "a 30% reduction")
-      if (!lead && !article) continue;
       // "by 30%" goes entirely; "a 30% reduction" keeps its article; a bare "30%" goes with its trailing space
       const start = article ? m.index! + article[0].length : m.index!;
       let end = m.index! + m[0].length;
@@ -471,11 +486,19 @@ export function applyEdits(claim: string, edits: Edit[]): string | undefined {
   for (let k = 1; k < sorted.length; k++) if (sorted[k].start < sorted[k - 1].end) return undefined;
   let out = '';
   let at = 0;
+  // only lowercase a/an before a letter: "Child–Pugh A" and "a 34%" are left alone
+  const join = (head: string, next: string) => {
+    const m = head.match(/\b(an?)\s+$/);
+    const w = next.trimStart();
+    if (!m || !/^\p{L}/u.test(w)) return head + next;
+    const want = /^[aeiou]/i.test(w) && !/^(?:uni|use|usu|eu|one\b)/i.test(w) ? 'an' : 'a';
+    return head.slice(0, m.index) + want + head.slice(m.index! + m[1].length) + next;
+  };
   for (const e of sorted) {
-    out += claim.slice(at, e.start) + e.text;
+    out = join(out + claim.slice(at, e.start), e.text);
     at = e.end;
   }
-  out += claim.slice(at);
+  out = join(out, claim.slice(at));
   return out.replace(/\s{2,}/g, ' ').replace(/\s+([.,;)])/g, '$1').replace(/^\s+/, '');
 }
 

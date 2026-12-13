@@ -20,7 +20,18 @@ Read this first in any new session. Details are in research/competition_and_land
 
 - Review: freeze features, model, parser and UI. Remaining work: HALLMARK v1.2.3 and paper-preflight under the same conditions, the reason the `5c467b3` deploy failed, a live Word export through the normal user path. Do not tune repair on Zhang & Abernethy. No video, no Devpost yet.
 - Deploy failure of `5c467b3` (run 49107786552): `npm ci` timed out connecting to the npm registry (ETIMEDOUT/ENETUNREACH) on the runner. Not the code. The rerun succeeded.
-- Live Word export, user path: `docx-e2e.ts` now opens issues by their text, because rows re-sort after an approval and the old index loop missed the aspirin correction and the trail. It also approves "Cite original" and asserts the new reference is a tracked paragraph cited by a sentence. On Pages it approved 4 corrections and 1 citation change: 7 tracked deletions, 10 insertions, `… 7 years [9]`, `[9] Lindström …`, italics kept (`.runs/docx-live-1213b/log.txt`). One earlier live run had no trail: Hu's full text did not arrive, so the claim fell back to the abstract. Transient; not changed.
+- Live Word export, user path: `docx-e2e.ts` now opens issues by their text, because rows re-sort after an approval and the old index loop missed the aspirin correction and the trail. It also approves "Cite original" and asserts the new reference is a tracked paragraph cited by a sentence. On Pages it approved 4 corrections and 1 citation change: 7 tracked deletions, 10 insertions, `… 7 years [9]`, `[9] Lindström …`, italics kept (`.runs/docx-live-1213b/log.txt`). One earlier live run had no trail: Hu's full text did not arrive, so the claim fell back to the abstract.
+- Owner then said: deliver only when everything is done to my satisfaction. Follow-ups:
+  - **Europe PMC 500s** (`core/sources.ts`, `engine/claims.ts`): `fullTextXML` answers 500 both for no open full text (author manuscripts) and for passing failures. Every 500 had been cached as "no full text". Now it counts as absent only when the record lacks `isOpenAccess: Y`; otherwise it is retried. `FAIL_ONCE=<url part>` in docx-e2e answers 500 once; with Hu's full text failing once, the trail and the Word export still complete.
+  - **Natural misstatements:** Citation-Integrity single-citation CONTRADICT/OVERSIMPLIFY/MISQUOTE (98 claims, 93 with abstract) plus 150 ACCURATE controls (`.runs/ci-misstate-input.json`, `eval-repair.ts`). First run: 2 + 3 corrections, none valid against the source. Defects fixed in `core/claimRepair.ts`:
+    - change nouns read as verbs (garbled "a significant are associated with higher");
+    - "Child–Pugh A 19%" read as an amount of change;
+    - share vs change ("34% of" matched "a 34% increase");
+    - CI bracket between number and change word;
+    - a/an after a deletion ("a increase").
+  - A first noun rule caused "48% do not increase" (train-589); a percent rule fixed it.
+  - Final: 1 correction on 93 (train-605, partly valid: wrong 47% removed; the source says 48%, and the second half is not in the abstract), 0 on 124 controls, Zhang still 0 with no facet changes. Verifier labels 40/93 misstatements supported (detection limit). Documented as development evidence in CLAIM_REPAIR.md; README/DEVPOST updated.
+  - Regression: controlled test dev+train direction 15→16 and originals 232→233 (the same HIV sentence, explained in CITATION_TRAIL.md), test unchanged. Natural opposite-effect flags on accurate claims 7→6 of 2,881. Trail re-score unchanged. Build, repair-e2e 4/4, trail-e2e and docx-e2e (with FAIL_ONCE) pass locally.
 
 ## December 13 (night): third review (95/100) follow-up
 

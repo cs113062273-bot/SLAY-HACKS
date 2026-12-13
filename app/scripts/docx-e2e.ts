@@ -1,7 +1,7 @@
 /** Word round trip in the browser: upload a DOCX (full audit), approve every ready correction and citation change, export the Word file
  * and read it back. The exported file must carry tracked changes, and its accepted text (mammoth reads insertions and
  * skips deletions) must contain each approved sentence exactly. OpenAlex is blocked so no allowance is spent.
- * Usage: npx tsx scripts/docx-e2e.ts <file.docx> <download-dir> [base-url]
+ * Usage: [FAIL_ONCE=<url part>] npx tsx scripts/docx-e2e.ts <file.docx> <download-dir> [base-url]
  */
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -17,7 +17,13 @@ try {
   await page.setViewport({ width: 1440, height: 900 });
   page.on('pageerror', (e) => console.log('pageerror', String(e)));
   await page.setRequestInterception(true);
-  page.on('request', (req) => (req.url().includes('api.openalex.org') ? req.respond({ status: 429, headers: { 'Access-Control-Allow-Origin': '*' }, body: '' }) : req.continue()));
+  // FAIL_ONCE=<text>: the first request whose URL contains it answers 500, as a passing outage would
+  let failOnce = process.env.FAIL_ONCE;
+  page.on('request', (req) => {
+    if (req.url().includes('api.openalex.org')) return req.respond({ status: 429, headers: { 'Access-Control-Allow-Origin': '*' }, body: '' });
+    if (failOnce && req.url().includes(failOnce)) { failOnce = undefined; console.log('answered 500 once:', req.url()); return req.respond({ status: 500, headers: { 'Access-Control-Allow-Origin': '*' }, body: '' }); }
+    return req.continue();
+  });
   await page.evaluateOnNewDocument(() => localStorage.setItem('veracite-mode', 'full'));
   await page.goto(base);
   const input = (await page.waitForSelector('#file-input'))!;

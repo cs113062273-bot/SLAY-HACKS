@@ -102,7 +102,7 @@ async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; 
   if (m.doi) {
     const epmc = await europePmcByDoi(http, m.doi).catch(() => null);
     if (epmc?.pmcid && epmc.isOA) {
-      const xml = await europePmcXml(http, epmc.pmcid).catch(() => null);
+      const xml = await europePmcXml(http, epmc.pmcid, epmc.openAccess).catch(() => null);
       const text = xml ? jatsSentences(xml) : null;
       if (text && text.sentences.length > 20) return { kind: 'full text', url: `https://pmc.ncbi.nlm.nih.gov/articles/${epmc.pmcid}/`, ...text };
     }

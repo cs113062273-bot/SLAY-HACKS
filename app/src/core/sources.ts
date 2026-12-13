@@ -371,17 +371,18 @@ export async function europePmcByPmid(http: Http, pmid: string): Promise<WorkRec
 }
 
 /** Europe PMC record by DOI (abstract + PMCID for open-access full text). */
-export async function europePmcByDoi(http: Http, doi: string): Promise<{ abstract?: string; pmcid?: string; isOA: boolean } | null> {
+export async function europePmcByDoi(http: Http, doi: string): Promise<{ abstract?: string; pmcid?: string; isOA: boolean; openAccess: boolean } | null> {
   const j = await http.get(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${enc(`DOI:"${doi}"`)}&format=json&resultType=core&pageSize=1`);
   const r = j?.resultList?.result?.[0];
   if (!r) return null;
-  return { abstract: stripTags(r.abstractText), pmcid: r.pmcid, isOA: r.isOpenAccess === 'Y' || r.inPMC === 'Y' };
+  return { abstract: stripTags(r.abstractText), pmcid: r.pmcid, isOA: r.isOpenAccess === 'Y' || r.inPMC === 'Y', openAccess: r.isOpenAccess === 'Y' };
 }
 
 /** Open-access full text from Europe PMC as JATS XML (body, citations and reference list). */
-export async function europePmcXml(http: Http, pmcid: string): Promise<string | null> {
-  // an article in PMC without open full text (author manuscripts) answers 500, not 404
-  return (await http.get<string>(`https://www.ebi.ac.uk/europepmc/webservices/rest/${enc(pmcid)}/fullTextXML`, { as: 'text', absentOn: [500] })) || null;
+export async function europePmcXml(http: Http, pmcid: string, openAccess = false): Promise<string | null> {
+  // an article in PMC without open full text (author manuscripts) answers 500, not 404. For an article the record marks
+  // open access a 500 is a passing failure: it is retried and not remembered as "no full text"
+  return (await http.get<string>(`https://www.ebi.ac.uk/europepmc/webservices/rest/${enc(pmcid)}/fullTextXML`, { as: 'text', absentOn: openAccess ? [] : [500] })) || null;
 }
 
 /** Open-access full text (JATS XML) from Europe PMC → body paragraphs as plain text. */

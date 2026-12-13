@@ -44,7 +44,7 @@ The sample manuscript (landing page → **Open the sample manuscript**) cites a 
 
 Hu 2011 supports the sentence (0.99), and its passage reads "A follow-up of the Finnish Diabetes Prevention Study showed a 43% reduction in diabetes risk over a median of 7 years after discontinuation of active counseling", crediting Lindström et al., *Lancet* 2006. The Lindström abstract reports "indicating 43% reduction in relative risk" and passes the same-finding gate. BibWarden reports a secondary citation and offers **Cite Lindström 2006**. In a separate run of the same code on two more claims citing this review, the 21% whole-grain result is traced to de Munter 2007, and a TV-viewing claim whose credited work does not repeat the number stays unresolved.
 
-Browser test: `npx tsx app/scripts/trail-e2e.ts <screenshot-dir>` (OpenAlex blocked, recorded responses). It asserts the outcome and approves the change. It then checks three outputs: the correction log records the change; the revised manuscript ends the sentence with `[9].` and lists `[9] Lindström …` right after `[8] Hu …`; and a Word copy of the sample (`data/inputs/claims-sample.docx`) comes back with `[8]` → `[9]` tracked and the new reference as a tracked paragraph. mammoth reads the accepted text with the new entry, and [8] keeps its italic journal name. That Word step calls the exporter directly and runs only on the dev server. The user's path is tested by `app/scripts/docx-e2e.ts data/inputs/claims-sample.docx <dir> <url>`: upload the Word file, open each issue, approve each correction and "Cite original", then download "Revised manuscript (Word)". On the deployed site (December 13) it approved 4 corrections and 1 citation change. The file came back with 7 tracked deletions and 10 insertions. With the changes accepted, the sentence ends "… 7 years [9]" and `[9] Lindström …` is in the list. In one of three live runs the trail did not start: Hu's full text was not read, so the claim was checked on its abstract, which credits no other work. Screenshot: [`submission/shots/9-citation-trail.png`](../submission/shots/9-citation-trail.png).
+Browser test: `npx tsx app/scripts/trail-e2e.ts <screenshot-dir>` (OpenAlex blocked, recorded responses). It asserts the outcome and approves the change. It then checks three outputs: the correction log records the change; the revised manuscript ends the sentence with `[9].` and lists `[9] Lindström …` right after `[8] Hu …`; and a Word copy of the sample (`data/inputs/claims-sample.docx`) comes back with `[8]` → `[9]` tracked and the new reference as a tracked paragraph. mammoth reads the accepted text with the new entry, and [8] keeps its italic journal name. That Word step calls the exporter directly and runs only on the dev server. The user's path is tested by `app/scripts/docx-e2e.ts data/inputs/claims-sample.docx <dir> <url>`: upload the Word file, open each issue, approve each correction and "Cite original", then download "Revised manuscript (Word)". On the deployed site (December 13) it approved 4 corrections and 1 citation change. The file came back with 7 tracked deletions and 10 insertions. With the changes accepted, the sentence ends "… 7 years [9]" and `[9] Lindström …` is in the list. In one of three live runs the trail did not start: Hu's full text was not read, so the claim was checked on its abstract, which credits no other work. Europe PMC answers 500 both for articles without open full text and for passing failures, and every 500 had been taken as "no full text" and remembered. Now a 500 counts as absent only when the record does not mark the article open access; otherwise it is retried. `FAIL_ONCE=PMC3114340/fullTextXML` makes the test answer 500 to the first full-text request, and the trail still runs and the Word file is complete. Screenshot: [`submission/shots/9-citation-trail.png`](../submission/shots/9-citation-trail.png).
 
 ## Evaluation on Citation-Integrity
 
@@ -104,30 +104,31 @@ Taken together, the trail is quiet and rarely wrong about *bad* citations. Its s
 
 ## Does the study-result test separate the same finding from the same topic?
 
-This is a **controlled development experiment, not an independent validation**. Its rules were changed twice after seeing its results, as described below.
+This is a **controlled development experiment, not an independent validation**. Its rules were changed three times after seeing results, as described below.
 
 `app/scripts/eval-same-finding.ts` uses Citation-Integrity claims that experts marked ACCURATE against one cited abstract, together with the evidence sentences they chose. In these pairs the cited text states the finding (2,881 pairs). Each claim was then changed by a fixed rule so that the topic and almost every word stay but the finding differs: the first effect verb reversed, the first population swapped, "associated with" → "caused", the first percentage doubled. A variant is counted only where the wording test accepted the original. Dev and train were used to develop the parser. Test is reported apart; its cases were not read one by one, but its totals were seen in the first round.
 
 Counts are how many each test still calls "the same finding" (lower is better for variants, higher for originals):
 
-| | n | Wording test alone | + study result, first version | + study result, now |
-|---|---|---|---|---|
-| **Dev + train:** original claims | 2,273 | 236 | 233 | 232 |
-| Direction reversed | 33 | 28 | 21 | 15 |
-| Population swapped | 10 | 8 | 7 | 7 |
-| Association → "caused" | 5 | 5 | 4 | 4 |
-| Percentage doubled | 7 | 0 | 0 | 0 |
-| **Test:** original claims | 608 | 66 | 61 | 61 |
-| Direction reversed | 21 | 19 | 14 | 13 |
-| Population swapped | 7 | 4 | 4 | 4 |
-| Association → "caused" | 2 | 2 | 0 | 0 |
+| | n | Wording test alone | + study result, first version | + verbs and comparatives | + noun and number fixes (now) |
+|---|---|---|---|---|---|
+| **Dev + train:** original claims | 2,273 | 236 | 233 | 232 | 233 |
+| Direction reversed | 33 | 28 | 21 | 15 | 16 |
+| Population swapped | 10 | 8 | 7 | 7 | 7 |
+| Association → "caused" | 5 | 5 | 4 | 4 | 4 |
+| Percentage doubled | 7 | 0 | 0 | 0 | 0 |
+| **Test:** original claims | 608 | 66 | 61 | 61 | 61 |
+| Direction reversed | 21 | 19 | 14 | 13 | 13 |
+| Population swapped | 7 | 4 | 4 | 4 | 4 |
+| Association → "caused" | 2 | 2 | 0 | 0 | 0 |
 
-Two changes were made, both to the shared alignment (so claim repair gets them too) and both general, not tied to any sentence:
+Three changes were made, all to the shared alignment (so claim repair gets them too) and both general, not tied to any sentence:
 
 1. **Opposite effect.** The alignment had flagged a reversed direction only when the source reported *no* effect: a source reporting the opposite change counted as a match. It now flags "Opposite effect" when the source's change word sits within five words of the claim's outcome and no same-direction word does. A looser first version flagged 15 of 2,881 accurate claims against their own evidence.
 2. **Research verbs and comparatives.** The first version knew only clinical verbs (reduce, increase, prevent…). It now reads inhibit/promote, suppress/enhance, attenuate, diminish, impair, stimulate, elevate and up-/down-regulate, and copular comparatives ("was higher", "were lower", "is elevated"). For a comparative the outcome is the subject in front of it. "Promoter" and "enhancer" are not read as changes.
+3. **Nouns and number roles** (from the natural repair check in [CLAIM_REPAIR.md](CLAIM_REPAIR.md), not from this test). A change noun is no longer read as the claim's verb: "a significant increase", "significant increases in", "48% increase among". A capital class label is no longer read as an article ("Child–Pugh A 19%"). A share ("34% of new infections") is no longer matched by an amount of change ("a 34% increase"). And a bracketed interval may stand between a number and its change word ("a 34% (95% CI …) increase").
 
-On dev and train, the reversed claims still accepted fell from 21 to 15 of 28. On test the gain is smaller, from 14 to 13 of 19, so the second change generalises weakly beyond the sentences it was developed on. The cost to originals is 1 of 2,273 and 0 of 608. On natural claims checked against their own expert evidence, an opposite effect is now flagged on 7 of 2,881 accurate claims (0.24%) and 3 of 116 contradicted ones. The accurate ones are mostly long sentences about findings that conflict in the literature (miR-200 in metastasis). A dimension the claim does not state, or that the parser does not read, is listed as "not compared" in the pane, never as agreeing.
+On dev and train, the second change cut the reversed claims still accepted from 21 to 15 of 28. On test the gain is smaller, from 14 to 13 of 19, so the second change generalises weakly beyond the sentences it was developed on. The cost to originals is 1 of 2,273 and 0 of 608. The third change moves one pair each way, and both are the same HIV sentence. Its accurate original is no longer rejected: "48% increase" had been read as its verb, and the source's "did not change significantly overall" as a conflict. Its reversed copy ("a 21% decrease") is no longer caught, because that catch came from the same misreading. The direction of a result written as a noun phrase is not read. On natural claims checked against their own expert evidence, an opposite effect is now flagged on 6 of 2,881 accurate claims (0.21%) and 3 of 116 contradicted ones. The accurate ones are mostly long sentences about findings that conflict in the literature (miR-200 in metastasis). A dimension the claim does not state, or that the parser does not read, is listed as "not compared" in the pane, never as agreeing.
 
 Re-scoring the dev, train and test trail runs with the combined test (`app/scripts/rescore-trail.ts`, on the stored passages) changes no outcome. Only 84 of the 434 followed claims carry any study-result field, and none of the 22 that ended as a secondary citation or an original source found does. They are background statements. So the structured test guards quantitative claims such as the Lindström example. It does not explain the 13 accurate train claims marked secondary.
 
@@ -136,5 +137,5 @@ Re-scoring the dev, train and test trail runs with the combined test (`app/scrip
 - Only open full text carries per-sentence citations. On abstracts, the trail does not run.
 - One step only: the credited work is not itself followed.
 - The wording test misses a credited work that states the finding in other words. This keeps false suggestions down and makes the trail quiet.
-- The study-result test only sees what the claim parser reads: a main effect verb or a copular comparative. Attributive phrases ("decreased CCAT2 was associated with …"), modal claims ("can lead to") and sentences that report changes in both directions give it nothing to compare, and the pane says so.
+- The study-result test only sees what the claim parser reads: a main effect verb or a copular comparative. Results written as noun phrases ("a 21% decrease in incidence"), attributive phrases ("decreased CCAT2 was associated with …"), modal claims ("can lead to") and sentences that report changes in both directions give it nothing to compare, and the pane says so.
 - A credited work identified only from its printed reference text depends on reference verification and is skipped when that fails.

@@ -48,6 +48,26 @@ In claim [4], the verifier alone rated the wrong population at 95% support. Only
 
 Rerun on December 13 with the opposite-effect check and the wider verb and comparative parser (`.runs/natural-repair-after.json`): still **no rewrite** on any of the 238 claims. So there were no new corrections to check against the sources, and no expert-supported claim was rewritten. Only one claim's alignment changed: a supported "…was significantly higher than on day 2" is now read as a comparative, and "significant" is marked as not printed in the abstract, which does not trigger repair. Why repair stays silent on these natural errors: of the 118 claims experts judged partial or unsupported, the search found no source wording that could support the claim in 107. These are citations to a paper that does not discuss the point, which no rewording can fix. In 5 more, a departure was found but no edit copied from the source resolved it. For these citations the useful outputs are the flag itself ("Not supported", "Source looks unrelated") and, where the cited paper credits a work that does support the claim, the citation trail. Claim repair is for misstatements of a source that does discuss the finding, as in the sample manuscript.
 
+**Natural misstatements** (Citation-Integrity, December 13, `.runs/ci-misstate-*.json`). The Zhang & Abernethy errors are mostly wrong-paper citations, so repair was also run on claims that misstate a paper that does discuss the point. These are single-citation claims that experts labelled CONTRADICT, OVERSIMPLIFY or MISQUOTE against one cited abstract: 98 claims, 93 with an abstract. 150 ACCURATE claims, every k-th, were a control. Each correction was read against the abstract and the experts' evidence sentences.
+
+- **First run (code as of f1f197e):** 2 corrections on misstatements and 3 on accurate controls. None held up against the source.
+  - train-608, MISQUOTE. "34% of new HIV infections occurred in individuals aged 15–29" became "aged 13 to 29 years". In the source, 34% is the *increase* among young MSM, not a share of infections, so the main error stayed. The verifier gave it 0.88.
+  - dev-78 and dev-92, ACCURATE. The noun "increase" in "a significant increase" and "significant increases in" was read as the verb. The certainty edit then produced "a significant are associated with higher among American adults".
+  - dev-30, ACCURATE. "Child–Pugh A 19%" read the class label "A" as an article, so 19% had to appear as an amount of change and was deleted.
+  - train-605, MISQUOTE. Deleting "47%" left "a increase".
+- **Fixes**, all general and all in the shared alignment:
+  - a change noun is not the verb ("a significant increase", "increases in", "48% increase");
+  - "a/an" before a number counts as an amount of change only when a change word follows the number;
+  - a share ("34% of") must be printed as a share, not as an amount of change;
+  - a bracketed interval may sit between a number and its change word;
+  - "a/an" agrees with the word that follows after a deletion.
+
+  A first version of the noun rule created a new false correction ("48% do not increase", train-589). The percent rule fixed it.
+- **Final run:** 1 correction on the 93 misstatements, 0 on the 124 accurate controls that had an abstract, and still 0 on Zhang & Abernethy. The correction is partly valid. train-605 now reads "experienced an increase in the estimated annual number of new infections". The wrong figure goes (the source says 48%), but the second half of the sentence (comparison with white and Hispanic MSM) is not in the abstract at all, and support stays at 0.51. The better edit would put 48% in, and the method does not yet do that here.
+- **Why so few:** of the 58 misstatements where repair ran, 42 ended with "the cited text offers no wording that would support the claim", and 14 found a departure that no copied edit resolved.
+- **What this says about detection:** the verifier calls 40 of the 93 misstatements "supported". These errors are often one number, one qualifier or one subgroup, and the verifier misses them. The alignment names a departure on 16.
+- These sets were used to find the defects above, so the final run is development evidence, not a held-out test.
+
 The planted errors are the kinds this method targets. The natural errors are mostly a wrong or unrelated source, which no rewrite from that source can fix. When nothing qualifies, the report says so ("No correction offered… cite a work that reports this finding, or remove the claim"). It does not produce plausible text the source does not back.
 
 ## Related work
@@ -68,4 +88,5 @@ Causal wording in observational research is a documented problem (Haber et al. 2
 
 - Alignment uses lexical patterns tuned on medical and clinical-trial prose. Other fields will see fewer departures named.
 - A correction is only as good as the passages retrieved. With only an abstract, effect sizes in the full text are reported as absent from the cited text.
-- The planted sample was written by us. The natural-citation run shows the method is conservative; it does not show how often it helps authors.
+- The planted sample was written by us. On natural citations the method is conservative: 0 corrections on 238 Zhang & Abernethy claims, 1 partly valid correction on 93 Citation-Integrity misstatements and none on 124 accurate controls. It does not yet show that it helps authors with natural errors.
+- The verifier misses many fine-grained natural misstatements (40 of 93 scored supported), and repair only runs where a departure or a non-supported label is found.
