@@ -1,0 +1,209 @@
+## astro-ph.SR_2612.17070.pdf [68] verified_minor
+CITED: Skilling, J. 2006, Bayesian Analysis, 1, 833 , doi: 10.1214/06-BA127
+MATCH: Nested sampling for general Bayesian computation | Skilling | 2006 | Bayesian Analysis | 10.1214/06-ba127
+JUDGEMENT: 
+
+## astro-ph.SR_2612.17070.pdf [64] verified
+CITED: Roman-Duval, J. 2020, Hubble UV Legacy Library of Young Stars as Essential Standards (“ULLYSES”), STScI/MAST, doi: 10.17909/t9-jzeh-xy14
+MATCH: Hubble UV Legacy Library of Young Stars as Essential Standards ("ULLYSES") | Roman-Duval | 2020 | STScI/MAST | 10.17909/t9-jzeh-xy14
+JUDGEMENT: 
+
+## astro-ph.SR_2612.17070.pdf [48] verified_minor
+CITED: Manara, C. F., Testi, L., Natta, A., et al. 2014, A&A, 568, A18, doi: 10.1051/0004-6361/201323318
+MATCH: Gas content of transitional disks: a VLT/X-Shooter study of accretion and winds | Manara, Testi, Natta, Rosotti, Benisty, Ercolano, Ricci | 2014 | Astronomy & Astrophysics | 10.1051/0004-6361/201323318
+JUDGEMENT: 
+
+## astro-ph.GA_2612.15977.pdf [3] verified_minor
+CITED: Bovy, J., & Rix, H.-W. 2013, ApJ, 779, 115
+MATCH: A DIRECT DYNAMICAL MEASUREMENT OF THE MILKY WAY'S DISK SURFACE DENSITY PROFILE, DISK SCALE LENGTH, AND DARK MATTER PROFILE AT 4 kpc ≲ R ≲ 9 kpc | Bovy, Rix | 2013 | The Astrophysical Journal | 10.1088/0004-637x/779/2/115
+JUDGEMENT: 
+
+## astro-ph.GA_2612.15977.pdf [5] verified_minor
+CITED: Bronfman, L., Cohen, R. S., Alvarez, H., May, J., & Thaddeus, P. 1988, ApJ, 324, 248
+MATCH: A CO survey of the southern Milky Way - The mean radial distribution of molecular clouds within the solar circle | Bronfman, Cohen, Alvarez, May, Thaddeus | 1988 | The Astrophysical Journal | 10.1086/165892
+JUDGEMENT: 
+
+## astro-ph.GA_2612.15977.pdf [32] verified_minor
+CITED: Urquhart, J. S., König, C., Colombo, D., et al. 2025, MNRAS, 539, 3105
+MATCH: OGHReS: star formation in the outer Galaxy II (ℓ = 180–280°) | Urquhart, König, Colombo, Karska, Giannetti, Moore, Yang, Wyrowski, Sun, Jiang, Neralwar, Eden, Grozdanova, Neupane, Figueira, Dann, Veena, Kim, Leurini, Brand, Lee | 2025 | Monthly Notices of the Royal Astronomical Society | 10.1093/mnras/staf665
+JUDGEMENT: 
+
+## cs.CE_2612.16415.pdf [21] verified
+CITED: [21] John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. 2017. Proximal policy optimization algorithms. arXiv preprint arXiv:1707.06347 (2017).
+MATCH: Proximal Policy Optimization Algorithms | Schulman, Wolski, Dhariwal, Radford, Klimov | 2017 | arXiv | 10.48550/arxiv.1707.06347
+JUDGEMENT: 
+
+## cs.CE_2612.16415.pdf [29] verified
+CITED: [29] Xu Zhang, Zhengang Huang, Yunzhi Wu, Xun Lu, Erpeng Qi, Yunkai Chen, Zhongya Xue, Qitong Wang, Peng Wang, and Wei Wang. 2025. Multi-period learning for financial time series forecasting. In Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 1. 2848-2859.
+MATCH: Multi-period Learning for Financial Time Series Forecasting | Zhang, Huang, Wu, Lu, Qi, Chen, Xue, Wang, Wang, Wang | 2025 | Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 | 10.1145/3690624.3709422
+JUDGEMENT: 
+
+## cs.CE_2612.16415.pdf [7] verified
+CITED: [7] Zhongjie Duan, Cen Chen, Dawei Cheng, Yuqi Liang, and Weining Qian. 2022. Optimal action space search: an effective deep reinforcement learning method for algorithmic trading. In Proceedings of the 31st ACM International conference on information & knowledge management. 406-415.
+MATCH: Optimal Action Space Search: An Effective Deep Reinforcement Learning Method for Algorithmic Trading | Duan, Chen, Cheng, Liang, Qian | 2022 | Proceedings of the 31st ACM International Conference on Information & Knowledge Management | 10.1145/3511808.3557412
+JUDGEMENT: 
+
+## cs.CG_2612.14520.pdf [5] verified
+CITED: 5 Peter Eades and Sue Whitesides. The realization problem for Euclidean minimum spanning trees is NP-hard. Algorithmica, 16(1):60-82, 1996. doi:10.1007/BF02086608.
+MATCH: The realization problem for Euclidean minimum spanning trees is NP-hard | Eades, Whitesides | 1996 | Algorithmica | 10.1007/bf02086608
+JUDGEMENT: 
+
+## cs.CG_2612.14520.pdf [10] verified
+CITED: 13 Clyde Monma and Subhash Suri. Transitions in geometric minimum spanning trees. Discrete & Computational Geometry, 8(3):265-293, 1992. doi:10.1007/BF02293049.
+MATCH: Transitions in geometric minimum spanning trees | Monma, Suri | 1992 | Discrete & Computational Geometry | 10.1007/bf02293049
+JUDGEMENT: 
+
+## cs.CG_2612.14520.pdf [2] verified
+CITED: 2 Franz Aurenhammer, Rolf Klein, and Der-Tsai Lee. Voronoi Diagrams and Delaunay Triangulations. World Scientific, 2013. doi:10.1142/8685.
+MATCH: Voronoi Diagrams and Delaunay Triangulations | Aurenhammer, Klein, Lee | 2012/2013 |  | 10.1142/8685
+JUDGEMENT: 
+
+## cs.LG_2612.17260.pdf [29] verified_minor
+CITED: Ammar Mahran, Artavazd Maranjyan, and Peter Richtárik. Rescaled asynchronous SGD: Distributed optimization under data and system heterogeneity. In Advances in Neural Information Processing Systems, volume 39, 2026.
+MATCH: Rescaled Asynchronous SGD: Optimal Distributed Optimization under Data and System Heterogeneity | Mahran, Maranjyan, Richtárik | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | 10.48550/arxiv.2605.13434
+JUDGEMENT: 
+
+## cs.LG_2612.17260.pdf [10] verified
+CITED: Timothy Dozat. Incorporating Nesterov momentum into Adam. Proceedings of the 4th International Conference on Learning Representations, Workshop Track, 2016.
+MATCH: Incorporating Nesterov Momentum into Adam | Dozat | 2016/2016 |  | https://www.semanticscholar.org/paper/d44efdc542f2cc5e196f04bc76bc783bfd7084af
+JUDGEMENT: 
+
+## cs.LG_2612.17260.pdf [39] verified
+CITED: Konstantin Mishchenko, Francis Bach, Mathieu Even, and Blake E Woodworth. Asynchronous SGD beats minibatch SGD under arbitrary delays. Advances in Neural Information Processing Systems, 35:420-433, 2022.
+MATCH: Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays | Mishchenko, Bach, Even, Woodworth | 2022 | Advances in Neural Information Processing Systems 35 | 10.52202/068431-0031
+JUDGEMENT: 
+
+## math.AG_2612.15717.pdf [12] verified
+CITED: [12] J. Wlodarczyk, Decomposition of birational toric maps in blow-ups and blow-downs, Trans. Am. Math. Soc., 349 (1997), pp. 373-411. Department of Mathematics and Informatics, University of Wuppertal, Germany Email address: dpark@uni-wuppertal.de
+MATCH: Decomposition of Birational Toric Maps in Blow-Ups and Blow-Downs | Wlodarczyk | 1997 | Transactions of the American Mathematical Society | 10.1090/s0002-9947-97-01701-7
+JUDGEMENT: 
+
+## math.AG_2612.15717.pdf [11] verified
+CITED: [11] V. Voevodsky, A1-homotopy theory, in Proceedings of the International Congress of Mathematicians, Vol. I (Berlin, 1998), 1998, pp. 579-604.
+MATCH: A1-homotopy theory | Voevodsky | 1998 | Proceedings of the International Congress of Mathematicians 1998 | 10.4171/dms/1-1/21
+JUDGEMENT: 
+
+## math.AG_2612.15717.pdf [1] verified
+CITED: [1] T. Annala, M. Hoyois, and R. Iwasa, Algebraic cobordism and a Conner-Floyd isomorphism for algebraic K-theory, J. Amer. Math. Soc., 38 (2025), pp. 243-289.
+MATCH: Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory | Annala, Hoyois, Iwasa | 2024 | Journal of the American Mathematical Society | 10.1090/jams/1045
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2612.15457.pdf [12] verified_minor
+CITED: [12] J. Trevison, K. Yamaguchi, and M. Hotta, Journal of Physics A: Mathematical and Theoretical 52, 125402 (2019), ISSN 1751-8121, URL http://dx.doi.org/10. 1088/1751-8121/ab065b.
+MATCH: Spatially overlapped partners in quantum field theory | Trevison, Yamaguchi, Hotta | 2019 | Journal of Physics A: Mathematical and Theoretical | 10.1088/1751-8121/ab065b
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2612.15457.pdf [73] verified_minor
+CITED: [73] M. J. Jacquet, L. Giacomelli, Q. Valnais, M. Joly, F. Claude, E. Giacobino, Q. Glorieux, I. Carusotto, and A. Bramati, Phys. Rev. Lett. 130, 111501 (2023), 2110.14452.
+MATCH: Quantum Vacuum Excitation of a Quasinormal Mode in an Analog Model of Black Hole Spacetime | Jacquet, Giacomelli, Valnais, Joly, Claude, Giacobino, Glorieux, Carusotto, Bramati | 2023 | Physical Review Letters | 10.1103/physrevlett.130.111501
+JUDGEMENT: 
+
+## cond-mat.quant-gas_2612.15457.pdf [115] verified_minor
+CITED: [115] A. Baas, J. P. Karr, H. Eleuch, and E. Giacobino, Phys. Rev. A 69, 023809 (2004), URL https://link.aps. org/doi/10.1103/PhysRevA.69.023809.
+MATCH: Optical bistability in semiconductor microcavities | Baas, Karr, Eleuch, Giacobino | 2004 | Physical Review A | 10.1103/physreva.69.023809
+JUDGEMENT: 
+
+## physics.comp-ph_2612.17003.pdf [21] verified
+CITED: [21] S. H. Pan, E. W. Hudson, K. M. Lang, H. Eisaki, S. Uchida, J. C. Davis, Imaging the effects of individual zinc impurity atoms on superconductivity in Bi2Sr2CaCu2O8+δ , Nature 403 (2000) 746-750. doi:10.1038/35001534.
+MATCH: Imaging the effects of individual zinc impurity atoms on superconductivity in Bi2Sr2CaCu2O8+δ | Pan, Hudson, Lang, Eisaki, Uchida, Davis | 2000 | Nature | 10.1038/35001534
+JUDGEMENT: 
+
+## physics.comp-ph_2612.17003.pdf [67] verified
+CITED: [67] J. P. Allen, G. W. Watson, Occupation matrix control of dand f-electron localisations using DFT+U, Phys. Chem. Chem. Phys. 16 (2014) 21016-21031. doi: 10.1039/C4CP01083C.
+MATCH: Occupation matrix control of d- and f-electron localisations using DFT + U | Allen, Watson | 2014 | Phys. Chem. Chem. Phys. | 10.1039/c4cp01083c
+JUDGEMENT: 
+
+## physics.comp-ph_2612.17003.pdf [48] verified
+CITED: [48] P. Pulay, Convergence acceleration of iterative sequences. The case of SCF iteration, Chem. Phys. Lett. 73 (1980) 393-398. doi:10.1016/0009-2614(80) 80396-4.
+MATCH: Convergence acceleration of iterative sequences. the case of scf iteration | Pulay | 1980 | Chemical Physics Letters | 10.1016/0009-2614(80)80396-4
+JUDGEMENT: 
+
+## cond-mat.mtrl-sci_2612.16765.pdf [1] verified
+CITED: [1] Timothy J Silverman, Michael G Deceglie, Ingrid Repins, Michael Owen-Bellini, Joseph J Berry, Joshua S Stein, and Laura T Schelhas. Durability research is pivotal for perovskite photovoltaics. Nature Energy, 10(8):934-940, 2025.
+MATCH: Durability research is pivotal for perovskite photovoltaics | Silverman, Deceglie, Repins, Owen-Bellini, Berry, Stein, Schelhas | 2025 | Nature Energy | 10.1038/s41560-025-01786-w
+JUDGEMENT: 
+
+## cond-mat.mtrl-sci_2612.16765.pdf [6] verified
+CITED: [6] Jarla Thiesbrummel, Sahil Shah, Emilio Gutierrez-Partida, Fengshuo Zu, Francisco Peña-Camargo, Stefan Zeiske, Jonas Diekmann, Fangyuan Ye, Karol P Peters, Kai O Brinkmann, et al. Ion-induced field screening as a dominant factor in perovskite solar cell operational stability. Nature Energy, 9(6):664-676, 2024.
+MATCH: Ion-induced field screening as a dominant factor in perovskite solar cell operational stability | Thiesbrummel, Shah, Gutierrez-Partida, Zu, Peña-Camargo, Zeiske, Diekmann, Ye, Peters, Brinkmann, Caprioglio, Dasgupta, Seo, Adeleye, Warby, Jeangros, Lang, Zhang, Albrecht, Riedl, Armin, Neher, Koch, Wu, Le Corre, Snaith, Stolterfoht | 2024 | Nature Energy | 10.1038/s41560-024-01487-w
+JUDGEMENT: 
+
+## cond-mat.mtrl-sci_2612.16765.pdf [17] verified
+CITED: [17] Thanh-Danh Nguyen, Doyeong Yeo, Ramesh Kumar Chitumalla, Sun-Ju Kim, Gyeong-Ho Jeong, Dong-Gun Kwun, Joonkyung Jang, In Hwan Jung, and Ji-Youn Seo. Tailor-made buffer materials: Advancing uniformity and stability in perovskite solar cells. Advanced Energy Materials, 15(12):2403633, 2025.
+MATCH: Tailor‐Made Buffer Materials: Advancing Uniformity and Stability in Perovskite Solar Cells | Nguyen, Yeo, Chitumalla, Kim, Jeong, Kwun, Jang, Jung, Seo | 2024/2025 | Advanced Energy Materials | 10.1002/aenm.202403633
+JUDGEMENT: 
+
+## stat.ML_2612.17252.pdf [41] verified
+CITED: [41] Xingchao Liu, Chengyue Gong, and Qiang Liu. Flow straight and fast: Learning to generate and transfer data with rectified flow. In International Conference on Learning Representations, 2023.
+MATCH: Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow | Liu, Gong, Liu | 2023 | International Conference on Learning Representations | 10.48550/arxiv.2209.03003
+JUDGEMENT: 
+
+## stat.ML_2612.17252.pdf [27] verified
+CITED: [27] Mohamed Hamdouche, Pierre Henry-Labordère, and Huyˆen Pham. Nonparametric generative modeling for time series via Schrödinger bridge. Journal of Machine Learning Research, 27(58):1-23, 2026.
+MATCH: Nonparametric generative modeling for time series via Schrödinger bridge | Hamdouche, Henry‐Labordère, Pham | 2026 | HAL | https://openalex.org/W7218304780
+JUDGEMENT: 
+
+## stat.ML_2612.17252.pdf [46] verified
+CITED: [46] Onno Pfohl, Jannis Chemseddine, Paul Hagemann, Gabriele Steidl, Christian Wald, and Tim Jahn. A jump-diffusion framework for irregular time series generation, 2026. arXiv:2505.23215v2.
+MATCH: A Jump-Diffusion Framework for Irregular Time Series Generation | Pfohl, Chemseddine, Hagemann, Steidl, Wald, Jahn | 2025/2026 | arXiv | 10.48550/arxiv.2505.23215
+JUDGEMENT: 
+
+## quant-ph_2612.17309.pdf [37] verified
+CITED: [38] R. B. Griffiths, Consistent histories and the interpretation of quantum mechanics, Journal of Statistical Physics 36, 219 (1984).
+MATCH: Consistent histories and the interpretation of quantum mechanics | Griffiths | 1984 | Journal of Statistical Physics | 10.1007/bf01015734
+JUDGEMENT: 
+
+## quant-ph_2612.17309.pdf [38] verified
+CITED: [39] M. Rigol, T. Bryant, and R. R. Singh, Numerical linkedcluster approach to quantum lattice models, Physical review letters 97, 187202 (2006).
+MATCH: Numerical Linked-Cluster Approach to Quantum Lattice Models | Rigol, Bryant, Singh | 2006 | Physical Review Letters | 10.1103/physrevlett.97.187202
+JUDGEMENT: 
+
+## quant-ph_2612.17309.pdf [3] verified_minor
+CITED: [3] U. Schollwock, The density-matrix renormalization group in the age of matrix product states, Annals of physics 326, 96 (2011).
+MATCH: The density-matrix renormalization group in the age of matrix product states | Schollwöck | 2011 | Annals of Physics | 10.1016/j.aop.2010.09.012
+JUDGEMENT: 
+
+## physics.chem-ph_2612.17340.pdf [86] verified
+CITED: 86. Erin R Johnson, Shahar Keinan, Paula Mori-Sánchez, Julia Contreras-García, Aron J Cohen, and Weitao Yang. Revealing non-covalent interactions. Journal of the American Chemical Society, 132(18):6498, 2010.
+MATCH: Revealing Noncovalent Interactions | Johnson, Keinan, Mori-Sánchez, Contreras-García, Cohen, Yang | 2010 | Journal of the American Chemical Society | 10.1021/ja100936w
+JUDGEMENT: 
+
+## physics.chem-ph_2612.17340.pdf [19] verified
+CITED: 19. Teddy Koker, Keegan Quigley, Eric Taw, Kevin Tibbetts, and Lin Li. Higher-order equivariant neural networks for charge density prediction in materials. npj Computational Materials, 10(1):161, Jul 2024. ISSN 2057-3960. doi: 10.1038/s41524-024-01343-1.
+MATCH: Higher-order equivariant neural networks for charge density prediction in materials | Koker, Quigley, Taw, Tibbetts, Li | 2024 | npj Computational Materials | 10.1038/s41524-024-01343-1
+JUDGEMENT: 
+
+## physics.chem-ph_2612.17340.pdf [73] verified
+CITED: 73. Joost VandeVondele, Matthias Krack, Fawzi Mohamed, Michele Parrinello, Thomas Chassaing, and Jürg Hutter. Quickstep: Fast and accurate density functional calculations using a mixed gaussian and plane waves approach. Computer Physics Communications, 167(2):103-128, 2005.
+MATCH: Quickstep: Fast and accurate density functional calculations using a mixed Gaussian and plane waves approach | VandeVondele, Krack, Mohamed, Parrinello, Chassaing, Hutter | 2005 | Computer Physics Communications | 10.1016/j.cpc.2004.12.014
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0358962.pdf [7] verified
+CITED: 7. Heitzer AM, Longoria J, Okhomina V, Wang WC, Raches D, Potter B, et al. Hydroxyurea treatment and neurocognitive functioning in sickle cell disease from school age to young adulthood. Br J Haematol. 2021;195(2):256-66. https://doi.org/10.1111/bjh.17687 PMID: 34272726
+MATCH: Hydroxyurea treatment and neurocognitive functioning in sickle cell disease from school age to young adulthood | Heitzer, Longoria, Okhomina, Wang, Raches, Potter, Jacola, Porter, Schreiber, King, Kang, Hankins | 2021 | British Journal of Haematology | 10.1111/bjh.17687
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0358962.pdf [19] verified
+CITED: 19. Creary S, Zickmund S, Ross D, Krishnamurti L, Bogen DL. Hydroxyurea therapy for children with sickle cell disease: describing how caregivers make this decision. BMC Res Notes. 2015;8:372. https://doi.org/10.1186/s13104-015-1344-0 PMID: 26303306
+MATCH: Hydroxyurea therapy for children with sickle cell disease: describing how caregivers make this decision | Creary, Zickmund, Ross, Krishnamurti, Bogen | 2015 | BMC Research Notes | 10.1186/s13104-015-1344-0
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0358962.pdf [20] verified
+CITED: 20. Ambrose EE, Kidenya BR, Charles M, Ndunguru J, Jonathan A, Makani J, et al. Outcomes of hydroxyurea accessed via various means and barriers affecting its usage among children with sickle cell anaemia in North-Western Tanzania. J Blood Med. 2023;14:37-47. https://doi.org/10.2147/ JBM.S380901 PMID: 36712580
+MATCH: Outcomes of Hydroxyurea Accessed via Various Means and Barriers Affecting Its Usage Among Children with Sickle Cell Anaemia in North-Western Tanzania | Ambrose, Kidenya, Charles, Ndunguru, Jonathan, Makani, Minja, Ruggajo, Balandya | 2023 | Journal of Blood Medicine | 10.2147/jbm.s380901
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363281.pdf [8] verified
+CITED: 8. Wu F, He X, Guida J, Xu Y, Liu H. Network stigma towards people living with HIV/AIDS and their caregivers: An egocentric network study. Glob Public Health. 2015;10(9):1032-45. https://doi.org/10.1080/17441692.2014.1003572 PMID: 25642919
+MATCH: Network stigma towards people living with HIV/AIDS and their caregivers: An egocentric network study | Wu, He, Guida, Xu, Liu | 2015 | Global Public Health | 10.1080/17441692.2014.1003572
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363281.pdf [14] verified
+CITED: 14. Chen X, Mao Y, Kong L, Li G, Xin M, Lou F, et al. Resilience moderates the association between stigma and psychological distress among family caregivers of patients with schizophrenia. Personality and Individual Differences. 2016;96:78-82. https://doi.org/10.1016/j.paid.2016.02.062
+MATCH: Resilience moderates the association between stigma and psychological distress among family caregivers of patients with schizophrenia | Chen, Mao, Kong, Li, Xin, Lou, Li | 2016 | Personality and Individual Differences | 10.1016/j.paid.2016.02.062
+JUDGEMENT: 
+
+## plos_10_1371_journal_pone_0363281.pdf [46] verified
+CITED: 46. Wheaton B. Models for the stress-buffering functions of coping resources. J Health Soc Behav. 1985;26(4):352-64. https://doi. org/10.2307/2136658 PMID: 4086758
+MATCH: Models for the Stress-Buffering Functions of Coping Resources | Wheaton | 1985 | Journal of Health and Social Behavior | 10.2307/2136658
+JUDGEMENT: 
