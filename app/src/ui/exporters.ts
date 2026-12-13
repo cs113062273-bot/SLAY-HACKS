@@ -1,7 +1,7 @@
 import type { Doc } from '../core/doc';
 import { compareClaimEffects } from '../core/claimAlignment';
 import type { FieldCheck, RefResult } from '../core/types';
-import type { ClaimCheck, State } from '../engine/session';
+import { repairKey, type ClaimCheck, type State } from '../engine/session';
 import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, alertTier, isProblem } from './labels';
 import { planClaimChecks } from '../engine/claimPlan';
 
@@ -46,6 +46,7 @@ export function markdownReport(s: State): string {
     if (r.suggestedFix) lines.push('', `Suggested correction: ${r.suggestedFix}`);
     lines.push('');
   }
+  lines.push(...correctionLog(s));
   const done = s.claims.filter((c) => c.status === 'done' && c.label === 'review');
   if (done.length) {
     lines.push('## Citing sentences to review', '');
@@ -113,6 +114,13 @@ export function jsonReport(s: State): string {
             evidence: x.evidence?.map((e) => ({ text: e.text, page: e.page ?? null })),
           })),
           wholeLabel: c.wholeLabel,
+          departures: c.alignment?.facets.map(({ evidence, at, ...f }) => ({ ...f, sourceSentence: evidence?.text ?? null, sourcePage: evidence?.page ?? null })),
+          studyDesign: c.alignment?.design,
+          correction: c.repair && {
+            status: c.repair.status, text: c.repair.text, reason: c.repair.reason, supportBefore: c.repair.before, supportAfter: c.repair.after, candidatesChecked: c.repair.tried,
+            edits: c.repair.edits?.map((e) => ({ dimension: e.dimension, from: (c.scope?.text ?? ci.claim).slice(e.start, e.end), to: e.text, sourceQuote: e.quote ?? null })),
+            approvedSentence: s.approvedRepairs[repairKey(c)] ?? null,
+          },
           joint: c.joint && {
             label: c.joint.label, method: 'each part verified against each cited work alone', refs: c.joint.refs.map((r) => r + 1),
             parts: c.joint.parts.map((x) => ({ text: x.text, support: x.support, supportedBy: x.ref !== undefined ? x.ref + 1 : null, evidence: x.evidence ? { text: x.evidence.text, page: x.evidence.page ?? null } : null })),
@@ -208,4 +216,45 @@ export function correctedBibtex(s: State): string {
     const label = verdict === 'retracted' ? 'RETRACTED. Retained for manual replacement.' : verdict ? VERDICT[verdict].label : 'Awaiting verification';
     return `% ${label}\n@${type}{${key},\n${Object.entries(fields).flatMap(([name, value]) => value ? [`  ${name} = ${bibValue(value)}`] : []).join(',\n')}\n}`;
   }).join('\n\n') + '\n';
+}
+
+/** Every claim correction BibWarden proposed, approved or not, with the source words each edit rests on. */
+export function correctionLog(s: State): string[] {
+  const doc = s.doc!;
+  const fixed = s.claims.filter((c) => c.repair?.status === 'repaired');
+  const refused = s.claims.filter((c) => c.repair?.status === 'none');
+  if (!fixed.length && !refused.length) return [];
+  const lines = ['## Claim corrections', ''];
+  for (const c of fixed) {
+    const ci = doc.citances[c.citanceId];
+    const approved = s.approvedRepairs[repairKey(c)];
+    const page = doc.sentencePages?.[ci.sentenceIndex];
+    const claim = c.scope?.text ?? ci.claim;
+    lines.push(`### ${approved ? 'Approved' : 'Proposed'} (ref ${c.refIndex + 1}${page ? `, manuscript page ${page}` : ''})`, '', `- As written: ${ci.sentence}`, `- Corrected: ${approved ?? c.repair!.text}`,
+      `- Verifier support: ${Math.round(c.repair!.before * 100)}% as written, ${Math.round((c.repair!.after ?? 0) * 100)}% corrected (${c.repair!.tried} candidate ${c.repair!.tried === 1 ? 'sentence' : 'sentences'} checked)`);
+    for (const f of c.alignment?.facets.filter((x) => x.status !== 'match') ?? []) lines.push(`- ${f.dimension}: manuscript “${f.claim}”, cited work “${f.source}”${f.evidence ? ` (“${f.evidence.text}”${f.evidence.page ? `, page ${f.evidence.page}` : ''})` : ''}`);
+    for (const e of c.repair!.edits ?? []) lines.push(`- Edit, ${e.dimension.toLowerCase()}: “${claim.slice(e.start, e.end).trim()}” → “${e.text.trim() || '(removed)'}”${e.quote ? `, from the source: “${e.quote}”` : ''}`);
+    lines.push('');
+  }
+  if (refused.length) {
+    lines.push('### No correction the cited text supports', '');
+    for (const c of refused) lines.push(`- Ref ${c.refIndex + 1}: ${doc.citances[c.citanceId].sentence} (${c.repair!.reason})`);
+    lines.push('');
+  }
+  return lines;
+}
+
+/** The manuscript's own text with every approved claim correction applied (text, Markdown and DOCX inputs). */
+export function revisedManuscript(s: State): string | undefined {
+  if (!s.sourceText || !s.doc) return undefined;
+  let text = s.sourceText;
+  for (const c of s.claims) {
+    const corrected = s.approvedRepairs[repairKey(c)];
+    if (!corrected) continue;
+    const original = s.doc.citances[c.citanceId].sentence;
+    // the extracted sentence may differ from the file in whitespace and line breaks
+    const pattern = new RegExp(original.trim().split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s+'));
+    text = text.replace(pattern, corrected);
+  }
+  return text;
 }

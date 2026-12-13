@@ -439,6 +439,7 @@ function dedupe(recs: WorkRecord[]): WorkRecord[] {
 
 /** The entry cites an arXiv ID, and the arXiv record of that ID carries the cited title (the published version may be
  * retitled): the cited title belongs to a version of the same work. */
+type Aligned = ReturnType<typeof align>;
 function versionCarriesTitle(p: ParsedRef, a: Aligned, aligned: Aligned[]): boolean {
   const base = (id: string) => id.toLowerCase().replace(/^arxiv:/, '').replace(/v\d+$/, '');
   const cited = new Set(p.arxivIds.map(base));

@@ -5,6 +5,8 @@ import type { RefResult, SourceName } from '../core/types';
 import { sourceIdentity } from '../core/sourceIdentity';
 import { verifyReference } from '../core/verify';
 import { IdbCache } from './idbCache';
+import type { Facet } from '../core/claimRepair';
+import type { Repair } from './repair';
 import { docFromBibtex, docFromDocx, docFromPdf, docFromText, fetchArxivPdf, parseArxivInput } from './inputs';
 
 /** Calibrated triage (precision on Citation-Integrity dev: supported .83, review .76); see ml/calib.py */
@@ -68,6 +70,11 @@ export interface ClaimCheck {
   note?: string;
   /** within 'review': the cited text looks unrelated to the claim (NEI dominates) */
   unrelated?: boolean;
+  /** where the claim agrees with or departs from the cited text, dimension by dimension (core/claimRepair.ts) */
+  alignment?: { facets: Facet[]; design?: 'randomized trial' | 'observational study' };
+  /** evidence-grounded correction: queued, being searched, or its result */
+  repairState?: 'queued' | 'running' | 'done';
+  repair?: Repair;
 }
 
 /** quick = references only (no model download); full = references, then claim support */
@@ -111,6 +118,10 @@ export interface State {
   claimSelection?: 'single' | 'batch';
   reviewed: Record<number, boolean>;
   approvedFields: Record<number, Record<string, string>>;
+  /** approved claim corrections: repairKey(claim) → corrected manuscript sentence */
+  approvedRepairs: Record<string, string>;
+  /** the manuscript's own text, for inputs that have one (pasted text, TXT, Markdown, DOCX): revised on export */
+  sourceText?: string;
   /** the reader's own PDF of a cited work, by reference index: text extracted locally, never uploaded or cached */
   userSources: Record<number, UserSource>;
   claimPhase: 'idle' | 'loading-model' | 'running' | 'done' | 'unavailable';
@@ -124,7 +135,7 @@ export interface State {
 }
 
 const initial: State = {
-  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, userSources: {}, eligibleClaims: undefined, claimSelection: undefined,
+  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, approvedRepairs: {}, sourceText: undefined, userSources: {}, eligibleClaims: undefined, claimSelection: undefined,
   claimPhase: 'idle', modelProgress: 0, sourceStatus: {},
   inputName: undefined, focusReference: undefined, manuscriptUrl: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
 };
@@ -155,6 +166,20 @@ export function approveBibliographyField(index: number, field: string, value?: s
     else fields[field] = value;
     return { approvedFields: { ...s.approvedFields, [index]: fields } };
   });
+}
+export const repairKey = (c: { citanceId: number; refIndex: number }) => `${c.citanceId}:${c.refIndex}`;
+export function approveRepair(key: string, sentence?: string) {
+  set((s) => {
+    const approvedRepairs = { ...s.approvedRepairs };
+    if (sentence === undefined) delete approvedRepairs[key];
+    else approvedRepairs[key] = sentence;
+    return { approvedRepairs };
+  });
+}
+/** Search for an evidence-grounded correction of one claim now (claims not reached by the automatic pass). */
+export async function repairClaimNow(claimIndex: number) {
+  const mod = await import('./claims').catch(() => null);
+  await mod?.repairClaim(claimIndex);
 }
 // read-only handle for diagnostics (scripts/e2e.ts)
 (globalThis as Record<string, unknown>).__veracite = getState;
@@ -251,9 +276,16 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
         doc = await docFromPdf(buf, onProgress);
         manuscript = input.file;
       }
-      else if (name.endsWith('.docx')) doc = await docFromDocx(buf);
+      else if (name.endsWith('.docx')) {
+        doc = await docFromDocx(buf);
+        set({ sourceText: doc.sentences.join(' ') });
+      }
       else if (name.endsWith('.bib')) doc = docFromBibtex(new TextDecoder().decode(buf));
-      else doc = docFromText(new TextDecoder().decode(buf));
+      else {
+        const text = new TextDecoder().decode(buf);
+        doc = docFromText(text);
+        set({ sourceText: text });
+      }
     } else if (input.kind === 'arxiv') {
       doc = await docFromPdf(await fetchArxivPdf(input.id), onProgress);
       manuscript = `https://arxiv.org/pdf/${input.id}`;
@@ -275,13 +307,20 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
       if (/\.pdf$|\/pdf\//.test(input.url)) {
         doc = await docFromPdf(await r.arrayBuffer(), onProgress);
         manuscript = input.url;
-      } else doc = docFromText(await r.text());
+      } else {
+        const text = await r.text();
+        doc = docFromText(text);
+        set({ sourceText: text });
+      }
     } else {
       const ax = parseArxivInput(input.text);
       if (ax) {
         doc = await docFromPdf(await fetchArxivPdf(ax), onProgress);
         manuscript = `https://arxiv.org/pdf/${ax}`;
-      } else doc = docFromText(input.text);
+      } else {
+        doc = docFromText(input.text);
+        set({ sourceText: input.text });
+      }
     }
     if (my !== runId) return;
     if (!doc.references.length) {
@@ -377,8 +416,10 @@ export async function retryClaimModel() {
 
 /** Thrown when a source PDF does not look like the cited work; the reader may approve it explicitly. */
 export class SourceIdentityError extends Error {
-  constructor(public identity: SourceIdentity) {
+  identity: SourceIdentity;
+  constructor(identity: SourceIdentity) {
     super('This PDF does not look like the cited work.');
+    this.identity = identity;
   }
 }
 

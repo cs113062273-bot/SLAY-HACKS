@@ -98,7 +98,7 @@ export class Http {
   }
 
   /** GET JSON (or text) with caching. Returns null on 404. Throws HttpError on persistent failure. */
-  async get<T = any>(url: string, init: { as?: 'json' | 'text' | 'arraybuffer'; cacheKey?: string; noCache?: boolean; headers?: Record<string, string> } = {}): Promise<T | null> {
+  async get<T = any>(url: string, init: { as?: 'json' | 'text' | 'arraybuffer'; cacheKey?: string; noCache?: boolean; headers?: Record<string, string>; absentOn?: number[] } = {}): Promise<T | null> {
     const u = new URL(url);
     const host = u.host;
     const extra = this.opts.hostParams?.[host];
@@ -149,7 +149,8 @@ export class Http {
       }
       lastStatus = res?.status ?? 0;
       this.opts.onEvent?.({ host, url, status: res ? res.status : 'error', attempt });
-      if (res && (res.status === 404 || res.status === 410 || res.status === 400 || res.status === 422)) {
+      // `absentOn`: statuses an endpoint uses for "no such resource" (Europe PMC full text answers 500 for those)
+      if (res && (res.status === 404 || res.status === 410 || res.status === 400 || res.status === 422 || init.absentOn?.includes(res.status))) {
         this.fails.set(host, 0);
         if (this.opts.cache && !init.noCache && res.status !== 400) await this.opts.cache.set(key, null);
         return null;

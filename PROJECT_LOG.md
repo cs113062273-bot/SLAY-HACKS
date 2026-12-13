@@ -2,6 +2,33 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 13 championship review: evidence-grounded claim repair (P0) and the review workspace
+
+- **Claim repair** (`core/claimRepair.ts`, `engine/repair.ts`, wired in `engine/claims.ts`), documented in `docs/CLAIM_REPAIR.md`:
+  - Alignment names departures on Direction, Certainty (study-design aware), Population, Scope, Outcome and Effect size.
+  - Edits are copy-only: delete words, copy verbatim from the source, or a fixed negation/association vocabulary.
+  - Each candidate is re-verified (≤24 combinations, ≤30 calls); the fewest edits that are Supported with no blocking departure win. Otherwise "no correction offered".
+  - Runs in the background after the claim batch, worst first.
+- **Results:**
+  - Planted sample `public/samples/claims.txt` (real NEJM/Lancet references, seeded `claims.seed.json`, hash `#sample-claims`): 4/4 distorted claims repaired (coffee 3→82%, VITAL 9→99%, ASPREE, SELECT population 95→99%); DAPA-HF untouched. References: 1 retracted (PREDIMED), 1 wrong DOI (CTT).
+  - Natural citations (Zhang & Abernethy, 238 scored): repair ran on 201 non-Supported claims and offered 0 rewrites; 8 claims had departures named. Conservative by design; not evidence of helpfulness on natural errors.
+- **UI rebuilt around the review:**
+  - Navy topbar.
+  - Summary strip: references verified, claims checked, actionable issues.
+  - Issues tab (default): typed issue rows (Wrong DOI, Population mismatch, Overstated effect…), with Fix ready / Fixed pills.
+  - Detail (`ui/ClaimReview.tsx`): manuscript pane with highlights, source evidence pane with matched quotes, and an "Evidence-grounded correction" pane (word diff, per-edit source quote, support before/after, Approve fix), plus an alignment table.
+  - Exports: "Revised manuscript" (approved sentences substituted into the pasted/TXT/DOCX text) and "Correction log"; the JSON carries departures and the correction.
+  - Landing hero: "Make every citation say what the source says", with a before/after correction preview linking to the sample.
+- **Fixes:**
+  - Europe PMC fullTextXML returns 500 for author manuscripts; it now counts as absent (`http.ts` `absentOn`), no retries. Removed a 140 s stall.
+  - `stripTags` drops structured-abstract headings and keeps `P<0.001`.
+  - Pre-existing `tsc -b` errors (`verify.ts` Aligned, `session.ts` erasableSyntaxOnly) fixed; build clean.
+- **Checks:** `scripts/repair-e2e.ts` (headless Chrome, OpenAlex blocked so no quota is spent) approves fixes and downloads both exports; screenshots in `.runs/shots/`.
+- **Blind8 waiter:** found not running on December 13 (no `results.json`/`run.lock`; last log December 12 10:25 UTC; no reboot since before it started). With the owner's approval, only the run step was restarted at 03:04 UTC (hidden Git Bash, appending to `run.log`/`run.err`). The free allowance had reset (0.0999 USD, no prepaid), so `blind-test.ts` started at once and wrote `run.lock`.
+- **Blind8 run finished** at 03:29 UTC (exit 0, frozen commit 6b9e7b2, source clean): 14 papers, 772 references, 716 verified, 36 flagged, 18 unverifiable, 2 unchecked, 1,484 s of verification. Raw `results.json`, `miss_sample.txt` and `field_sample.json` are copied to `data/blind8/`. Not yet adjudicated: the tier-hidden flag, miss and field reviews come next.
+- Claim-mode copy: the landing scope option and the report's claim-check offer now say the check proposes fixes, because the default scope is references only.
+- Not done, per review: no Qwen/LLM download, no training, no parser work, no demo video.
+
 ## December 12 review.txt response (evidence tiers, own PDF, claim parts, competitors)
 
 - Every flag now carries an evidence tier (`alert` on RefResult; `alertEvidence` in verify.ts). **Confirmed error** needs fields other than the disputed one to tie the record to the citation, with the disputed value printed literally. Examples: title ≥.95 plus volume and page, DOI or year; retraction; placeholder text; or a single printed identifier that resolves to a work sharing no title word or author. **Possible issue** covers everything else with a record. **Not located** means no index holds the work. The verdict, and so the flag count, is unchanged: tiers order and explain flags, they do not hide them.

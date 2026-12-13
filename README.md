@@ -1,6 +1,6 @@
 # BibWarden
 
-**Citation integrity audit that runs in your browser.** Upload a manuscript, paste references or import an arXiv PDF. Compare cited details with the published record, check claims against source passages and approve specific bibliography corrections.
+**Citation integrity audit that runs in your browser.** Upload a manuscript, paste references or import an arXiv PDF. BibWarden compares cited details with the published record and checks each citing sentence against the cited paper. When a sentence overstates or misreports its source, it proposes a correction written only in the source's own words and re-verified. You approve each change.
 
 Built for SLAY HACKS 2026.
 
@@ -12,6 +12,7 @@ Built for SLAY HACKS 2026.
 | HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
 | Seventh frozen PDF audit (14 previously unseen papers) | **717/727** main-bibliography entries recovered, **626/717** verified, **39/717** confirmed false alarms |
 | Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
+| Claim repair | Names the dimension a claim departs on (direction, causal certainty, population, scope, outcome, effect size). Proposes the minimal correction copied from the source and re-verified. On the planted sample: 4 of 4 distorted claims repaired, the correct claim untouched. On 201 natural unsupported citations: no rewrite invented ([details](docs/CLAIM_REPAIR.md)). |
 
 ## The problem
 
@@ -38,7 +39,8 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
 
    Each flag is graded by its evidence. A **Confirmed error** has independent fields (full title plus volume and page, DOI or year) tying the record to the citation, and the disputed value is printed in the reference. Retractions, placeholder text and an identifier that resolves to an unrelated work also count as confirmed. A **Possible issue** has a record but that independent agreement is missing, so it may come from PDF reading or an index variant. **Not located** means no index holds the work. Tiers order and explain the queue; no flag is hidden. Earlier audits produced 268 reviewed flags. Re-checking them puts 15 of the 21 real errors and none of the 240 false alarms in the confirmed tier, and keeps 20 of the 21 real errors flagged in some tier. The rules were written on those flags, so this is a development figure; the eighth audit protocol measures it on unseen papers.
 4. **Checks claim support.** BM25 and e5 embeddings retrieve passages from the resolved work. A fine-tuned verifier reads as many whole passages as fit in its input and labels the claim *Supported*, *Needs review* or *Inconclusive*. The report shows every passage it read and links directly to the source PDF page when available. When only the abstract is available, you can attach your own copy of the cited paper ("Check against my PDF"); it is parsed in the browser and the claim is rechecked on its full text. A compound citing sentence is split into its separate assertions, and each is retrieved and verified on its own passages. A half-supported sentence loses its Supported label and the report names the unsupported half. On constructed compounds this cut false Supported labels with a pre-registered protocol, though author-written sentences rarely split ([details](docs/CLAIM_ALIGNMENT.md#atomic-check-of-compound-sentences-december-12)).
-5. **Review and export.** Compare the manuscript and scholarly record, review issues in priority order, and choose which supported field changes to include in the bibliography. A BibTeX upload keeps its original keys and entries. The export labels retracted entries for manual replacement and the JSON records unfinished checks.
+5. **Repairs what the source contradicts.** For a claim that departs from its evidence, BibWarden finds which dimension departs: direction of effect, causal wording for an observational study, population, scope, outcome or an unprinted effect size. It then searches for the smallest rewrite that the verifier confirms. Edits can only delete words or copy phrases verbatim from the cited text, so every change points to a source sentence. If no grounded rewrite passes, none is offered. Approved corrections export as a revised manuscript and a correction log. Try **Open the sample manuscript** on the landing page ([method and results](docs/CLAIM_REPAIR.md)).
+6. **Review and export.** Compare the manuscript and scholarly record, review issues in priority order, and choose which supported field changes to include in the bibliography. A BibTeX upload keeps its original keys and entries. The export labels retracted entries for manual replacement and the JSON records unfinished checks.
 
 ## Results
 

@@ -68,6 +68,7 @@ The rows are not like-for-like. paper-preflight reads LaTeX sources or `.bbl` fi
 | Checks whether the cited work supports the citing sentence | no | no | classifies citation context, not support | **yes, with the evidence passage** |
 | Retraction notices | no | no | yes | yes (Crossref, OpenAlex) |
 | Corrected BibTeX built from the published record | no | no | no | **yes** |
+| Rewrites a misstated claim from the cited text, re-verified | no | no | no | **yes, copy-only edits, approved by the user** |
 | Document stays on the user's device | CLI tools: yes | no (cloud upload) | no | **yes** |
 | Cost and setup | install; some need GROBID or API keys | paid tiers | paid tiers | **free, no account, no install** |
 
@@ -81,6 +82,6 @@ These three systems put an LLM in the verification loop:
 - **CiteAudit v3** benchmarks fabricated references and uses a multi-agent workflow for metadata extraction, memory lookup, web retrieval and judgment. It supplies a comparison for reference verification. [Paper](https://arxiv.org/abs/2602.23452v3)
 - **Hallucination Detector on AtomGPT.org** (arXiv:2607.09774): LLM field extraction plus Semantic Scholar retrieval, scoring title, authors and venue; a web tool. Its abstract reports that it flags "the great majority" of the NeurIPS 2025 hallucinated citations, without numbers.
 
-**Manusights** documents per-citation support labels, some based on open-access full text. **CiteSight** documents claim review with local source files, including a CLI and checks that in-text markers map to bibliography entries. BibWarden combines field-by-field identity verification, local browser inference and direct PDF page links for the passages read. The three products have not been scored on a shared dataset. [Manusights sample report](https://manusights.com/downloads/manusights-sample-ai-report.pdf), [CiteSight repository](https://github.com/michael-borck/cite-sight)
+**Manusights** documents per-citation support labels, some based on open-access full text. **CiteSight** documents claim review with local source files, including a CLI and checks that in-text markers map to bibliography entries. BibWarden combines field-by-field identity verification, local browser inference and direct PDF page links for the passages read. Manusights also offers a rewrite of a single claim, through a hosted LLM. BibWarden's correction is built only from words in the cited text, re-verified on device and applied across the manuscript. The three products have not been scored on a shared dataset. [Manusights sample report](https://manusights.com/downloads/manusights-sample-ai-report.pdf), [CiteSight repository](https://github.com/michael-borck/cite-sight)
 
 **Cite & Slayy** documents DOI mismatches, retractions and claim support for uploaded manuscripts. Its policy describes server-side document storage and model-provider processing. BibWarden runs document parsing and claim inference in the browser and links the passages used to their PDF pages. [Citation checker](https://citeslayy.com/citation-checker), [Privacy policy](https://citeslayy.com/privacy)

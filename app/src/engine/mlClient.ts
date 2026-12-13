@@ -119,6 +119,7 @@ export const memoSize = () => memo.size;
 export const embed = (texts: string[], query = false) => cached<number[][]>({ type: 'embed', texts, query });
 export const verifyPairs = (pairs: { claim: string; evidence: string }[]) => cached<number[][]>({ type: 'verify', pairs });
 
-export type RankedPassage = { text: string; position: number };
+import type { RankedPassage } from './rank';
+export type { RankedPassage };
 export const verifyPassages = (claim: string, passages: RankedPassage[]) =>
   cached<{ probs?: number[]; count: number }>({ type: 'verifyPassages', claim, passages });

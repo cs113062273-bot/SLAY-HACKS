@@ -1,6 +1,12 @@
 ﻿import { analyze, type Input } from './session';
 
 const sampleLinks: Partial<Record<string, Input>> = {
+  'sample-claims': {
+    kind: 'sample',
+    url: `${import.meta.env.BASE_URL}samples/claims.txt`,
+    name: 'Sample manuscript with planted claim errors',
+    seed: `${import.meta.env.BASE_URL}samples/claims.seed.json`,
+  },
   'sample-neurips': {
     kind: 'sample',
     url: 'https://arxiv.org/pdf/2510.21310v1',
@@ -28,6 +34,6 @@ export function runFromHash() {
     analyze({ kind: 'arxiv', id: arxiv[1] });
   } else if (Object.hasOwn(sampleLinks, hash)) {
     const sample = sampleLinks[hash];
-    if (sample) analyze(sample, hash === 'sample-planted' ? 'quick' : undefined);
+    if (sample) analyze(sample, hash === 'sample-planted' ? 'quick' : hash === 'sample-claims' ? 'full' : undefined);
   }
 }

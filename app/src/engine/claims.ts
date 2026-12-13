@@ -2,7 +2,6 @@
  * Claim-support stage: for every citing sentence, find the most relevant sentences in the cited work
  * (abstract, or full text when it is open access) and classify support with the in-browser verifier.
  */
-import { bm25, rrf } from '../core/bm25';
 import { ambiguousEffect, mainClauseOppositeEffect } from '../core/claimProbe';
 import { claimParts, partsForMarker } from '../core/claimParts';
 import { splitSentences } from '../core/doc';
@@ -10,8 +9,19 @@ import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
 import type { RefResult } from '../core/types';
 import { cache, type ClaimCheck, type ClaimPart, type Evidence, type Getter, type Setter } from './session';
-import { assessClaim, CLAIM_CONFIG, combineParts, jointFromParts, labelFromParts, type PartOnSource } from './claimConfig';
+import { assessClaim, combineParts, jointFromParts, labelFromParts, type PartOnSource } from './claimConfig';
 import { planClaimChecks, type SelectedClaim } from './claimPlan';
+import { rankSentences } from './rank';
+import { alignClaim } from '../core/claimRepair';
+import { isBlocking, needsRepair, searchRepair } from './repair';
+
+/** claims repaired automatically after a run, most serious first; the rest on request */
+const AUTO_REPAIRS = 30;
+/** the latest run's repair runner, so a claim can be repaired on request after the run ends */
+let repairRunner: ((global: number) => Promise<void>) | null = null;
+export async function repairClaim(global: number) {
+  await repairRunner?.(global);
+}
 
 interface Source {
   kind: 'abstract' | 'full text' | 'your PDF';
@@ -96,12 +106,6 @@ async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; 
   return sents.length >= 2 ? { kind: 'abstract', url: abstractUrl ?? (m.doi ? `https://doi.org/${m.doi}` : undefined), sentences: sents } : null;
 }
 
-function cosine(a: number[], b: number[]): number {
-  let s = 0;
-  for (let i = 0; i < a.length; i++) s += a[i] * b[i];
-  return s;
-}
-
 export async function runClaimChecks(my: number, current: () => number, get: Getter, set: Setter, http: Http, selected?: SelectedClaim) {
   const st = get();
   const doc = st.doc!;
@@ -133,6 +137,9 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       if (my === current()) set({ claimPhase: 'unavailable' });
     });
   const ml = mlMod!; // only used while modelOk
+  /** what a repair needs for each claim of this run, by task index */
+  const repairInputs = new Map<number, { claim: string; src: Source; nRefs: number; passages: Evidence[] }>();
+  const context = (src: Source) => src.sentences.map((text, k) => ({ text, page: src.pages?.[k] }));
 
   // fetch sources (deduplicated by reference), 3 at a time, while the model downloads
   const refs = [...new Set(tasks.map((t) => t.refIndex))];
@@ -169,6 +176,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
   }
   if (modelOk && my === current()) await jointChecks();
   if (my === current()) set({ claimPhase: modelOk ? 'done' : 'unavailable' });
+  if (modelOk && my === current()) await runRepairs();
 
   async function processBatch(batch: { i: number; src: Source | null }[]) {
     for (const { i, src } of batch) {
@@ -177,23 +185,9 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
     }
   }
 
-  /** hybrid retrieval: BM25 prefilter, then dense re-scoring of the candidates, fused by reciprocal rank */
+  /** hybrid retrieval: BM25 prefilter, then dense re-scoring of the candidates, fused by reciprocal rank (rank.ts) */
   async function retrieve(text: string, src: Source) {
-    const bmAll = bm25(text, src.sentences);
-    const cand = bmAll.map((s, j) => [s, j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.prefilter).map(([, j]) => j);
-    let fused = cand.map((j) => bmAll[j]);
-    if (modelOk) {
-      try {
-        src.vecs ??= new Map();
-        const missing = cand.filter((j) => !src.vecs!.has(j));
-        if (missing.length) (await ml.embed(missing.map((j) => src.sentences[j]))).forEach((v, k) => src.vecs!.set(missing[k], v));
-        const [q] = await ml.embed([text], true);
-        fused = rrf([cand.map((j) => bmAll[j]), cand.map((j) => cosine(src.vecs!.get(j)!, q))]);
-      } catch {
-        /* BM25 only */
-      }
-    }
-    return cand.map((j, k) => [fused[k], j] as const).sort((a, b) => b[0] - a[0]).slice(0, CLAIM_CONFIG.topK);
+    return rankSentences(text, src.sentences, modelOk ? (texts, query) => ml.embed(texts, query) : undefined, (src.vecs ??= new Map()));
   }
 
   function toEvidence(src: Source, order: (readonly [number, number])[]): Evidence[] {
@@ -233,6 +227,39 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       : { text: scoped.map((x) => x.text).join(' '), attribution: 'parts' };
     return { text: scope.text, scope, parts: scoped.length > 1 ? scoped : [] };
   }
+
+
+  async function repairOne(i: number) {
+    const input = repairInputs.get(i);
+    const c = get().claims[i + existing.length];
+    if (!input || !c || c.repairState === 'running' || c.repair || my !== current()) return;
+    update(i, { repairState: 'running' });
+    try {
+      const repair = await searchRepair(input.claim, input.passages, context(input.src), c.probs?.ACCURATE ?? 0, async (text) => {
+        const r = await verifyText(text, input.src, input.nRefs);
+        return r.probs ? { label: r.label, support: r.probs[0], used: r.used! } : undefined;
+      }, { cancelled: () => my !== current() });
+      update(i, { repairState: 'done', repair });
+    } catch (e) {
+      console.warn('Claim repair failed:', e);
+      update(i, { repairState: undefined });
+    }
+  }
+
+  /** Repairs after the checks: contradictions and overstatements first, then claims the verifier did not support. */
+  async function runRepairs() {
+    const rank = (c: ClaimCheck) => (c.alignment?.facets.some((f) => f.status === 'conflict') ? 0 : c.alignment?.facets.some(isBlocking) ? 1 : c.label === 'review' ? 2 : 3);
+    const queued = [...repairInputs.keys()].filter((i) => get().claims[i + existing.length]?.repairState === 'queued')
+      .sort((a, b) => rank(get().claims[a + existing.length]) - rank(get().claims[b + existing.length]) || a - b);
+    for (const i of queued.slice(0, AUTO_REPAIRS)) {
+      if (my !== current()) return;
+      await repairOne(i);
+    }
+  }
+  repairRunner = async (global: number) => {
+    if (my !== current() || get().claimPhase !== 'done') return;
+    await repairOne(global - existing.length);
+  };
 
   async function processOne(i: number, src: Source | null) {
     const t = tasks[i];
@@ -294,6 +321,11 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
         }
       }
       const open = (parts ?? []).filter((x) => x.status !== 'done').length;
+      // where the claim departs from the cited text; a repair is queued when it is not supported or departs
+      const passages = whole.used ?? whole.evidence;
+      const aligned = alignClaim(claim, passages, context(src));
+      const repairable = !!whole.probs && (!scope || scope.attribution === 'part') && needsRepair(label, aligned);
+      if (repairable) repairInputs.set(i, { claim, src, nRefs, passages });
       const note = basis === 'effect' ? 'The verifier scored the opposite effect higher on these same passages.'
         : !whole.probs ? `The whole sentence exceeds the verifier’s input limit, so the label follows its parts${open ? `; ${open} part${open > 1 ? 's' : ''} could not be checked` : ''}.`
         : weakest !== undefined ? `The ${scope ? 'cited part' : 'sentence'} as a whole scores as supported, but one of its parts is not supported by the cited text: “${parts![weakest].text}”`
@@ -307,6 +339,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
         probs: whole.probs ? { ACCURATE: whole.probs[0], NOT_ACCURATE: whole.probs[1], NEI: whole.probs[2] } : undefined,
         label, wholeLabel: basis === 'parts' && whole.probs ? whole.label : undefined, note,
         unrelated: !!whole.probs && !whole.bound && label === 'review' && whole.probs[2] > whole.probs[1],
+        alignment: { facets: aligned.facets, design: aligned.design }, repairState: repairable ? 'queued' : undefined,
       });
     } catch (e) {
       console.error('Claim verification failed:', e);

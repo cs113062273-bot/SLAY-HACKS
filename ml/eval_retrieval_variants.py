@@ -11,7 +11,9 @@ order) fit the verifier's 512 tokens, and the shipped 4-bit verifier labels the 
 
 Reported per variant: share of claims whose verifier input contains a gold evidence sentence, and the labels by
 gold class (Supported precision and recall for ACCURATE; Needs review on ACCURATE claims).
-Usage: python eval_retrieval_variants.py --split dev [--out ../data/claim_v2/retrieval-variants-dev.json]
+Usage: python eval_retrieval_variants.py --split dev [--out ../data/claim_v2/retrieval-variants-dev.json] [--engine browser]
+--engine browser ranks with browser_pipeline.Pipeline (the browser's BM25, q8 e5 ONNX and fusion, checked for parity
+against the TypeScript code); the default "harness" engine is the original rank_bm25 + PyTorch e5 approximation.
 """
 import argparse
 import json
@@ -63,9 +65,14 @@ def main():
     ap.add_argument("--split", default="dev")
     ap.add_argument("--out")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--engine", choices=["harness", "browser"], default="harness")
     a = ap.parse_args()
     data = load(a.split)[: a.limit]
-    dense = Dense("intfloat/e5-small-v2", "cuda" if torch.cuda.is_available() else "cpu")
+    if a.engine == "browser":
+        from browser_pipeline import Pipeline
+        pipe = Pipeline()
+    else:
+        dense = Dense("intfloat/e5-small-v2", "cuda" if torch.cuda.is_available() else "cpu")
     predict = predictor()
     variants = ["browser", "no_prefilter", "k10", "neighbors", "windows"]
     rows = []
@@ -75,16 +82,22 @@ def main():
         claim, gold = x["claim"], x["gold"]
         if not SENTS:
             continue
-        bm_all = bm25_scores(claim, SENTS)
-        cand = np.argsort(-bm_all)[:PREFILTER].tolist()
-        if gold:
-            prefilter_hits.append(bool(set(cand) & gold))
-        browser = fuse(claim, SENTS, dense, cand)
-        full = fuse(claim, SENTS, dense)
         windows = [list(range(i, min(i + 3, len(SENTS)))) for i in range(0, max(1, len(SENTS) - 2))]
         wtexts = [" ".join(SENTS[j] for j in w) for w in windows]
-        wcand = np.argsort(-bm25_scores(claim, wtexts))[:PREFILTER].tolist()
-        wrank = fuse(claim, wtexts, dense, wcand)
+        if a.engine == "browser":
+            order, cand = pipe.rank(claim, SENTS, PREFILTER, 10)
+            browser = [j for _, j in order]
+            full = [j for _, j in pipe.rank(claim, SENTS, len(SENTS), TOPK)[0]]
+            wrank = [j for _, j in pipe.rank(claim, wtexts, PREFILTER, TOPK)[0]]
+        else:
+            bm_all = bm25_scores(claim, SENTS)
+            cand = np.argsort(-bm_all)[:PREFILTER].tolist()
+            browser = fuse(claim, SENTS, dense, cand)
+            full = fuse(claim, SENTS, dense)
+            wcand = np.argsort(-bm25_scores(claim, wtexts))[:PREFILTER].tolist()
+            wrank = fuse(claim, wtexts, dense, wcand)
+        if gold:
+            prefilter_hits.append(bool(set(cand) & gold))
         ranked = {
             "browser": [[j] for j in browser[:TOPK]],
             "no_prefilter": [[j] for j in full[:TOPK]],
@@ -100,7 +113,7 @@ def main():
         rows.append(row)
         if n % 50 == 0:
             print(n, flush=True)
-    summary = {"split": a.split, "claims": len(rows), "claims_with_gold": sum(r["has_gold"] for r in rows),
+    summary = {"split": a.split, "engine": a.engine, "claims": len(rows), "claims_with_gold": sum(r["has_gold"] for r in rows),
                "bm25_prefilter_recall": float(np.mean(prefilter_hits)) if prefilter_hits else None, "variants": {}}
     for v in variants:
         g = [r for r in rows if r["has_gold"]]

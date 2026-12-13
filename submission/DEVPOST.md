@@ -8,13 +8,14 @@ Paste the project name and tagline into their fields, and everything from "The p
 BibWarden
 
 ## Tagline (≤ 200 characters)
-A free citation-integrity audit that runs in your browser. It catches fabricated and misattributed references and checks whether each cited work supports the claim, showing the evidence each time.
+A free citation audit in your browser. It catches fabricated references and, when a sentence misstates its source, proposes a fix written in the source's own words, re-verified on device.
 
 ## Try it
 - **Live app:** https://cs113062273-bot.github.io/SLAY-HACKS/. No account, no install, no API key. Upload a PDF, Word, BibTeX, text or Markdown file, paste a reference list, or import an arXiv paper by ID.
 - **Source:** https://github.com/cs113062273-bot/SLAY-HACKS
 - Validated on desktop Chrome. The **References** scope checks the bibliography. **References + claims** also downloads 136 MB of models once and checks claim support on the device.
-- For a first look, open **Import arXiv**, enter `1706.03762` and choose **References + claims**. A full audit of a long paper can take several minutes because free indexes are rate-limited.
+- For a first look, click **Open the sample manuscript** on the landing page. Four planted claim errors in real NEJM and Lancet citations are found and corrected in about a minute, including the model download.
+- Or open **Import arXiv**, enter `1706.03762` and choose **References + claims**. A full audit of a long paper can take several minutes because free indexes are rate-limited.
 
 ---
 
@@ -40,10 +41,12 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden:
    The review queue starts with confirmed errors.
 4. **Separates "unverifiable" from "fabricated".** Websites, standards, software and old books that no index covers are labelled as unverifiable. A reference whose indexes did not answer stays *unchecked* and can be retried. Neither is counted as a fabrication.
 5. **Checks claim support.** For each citing sentence, it finds the part of the sentence that each citation marker covers and splits compound assertions. It retrieves passages from the cited work and runs a local verifier on each part. The report shows the manuscript page, the passages the model read and links to the cited PDF pages. If only an abstract is open, you can attach your own PDF of the cited paper. BibWarden checks from its first pages that it is the cited work before using it.
-6. **Supports a complete review.** You can compare the manuscript with the published record, approve individual bibliography fixes and export the corrected bibliography plus a full audit record (JSON or Markdown).
+6. **Proposes evidence-grounded corrections.** Take a sentence like "Drinking coffee reduces mortality by 30% in all adults [1]". BibWarden names what departs from the cited cohort study: causal wording for an observational design, "all adults" for adults aged 50 to 71, and a 30% the paper never prints. It then proposes "Drinking coffee is associated with lower mortality in adults aged 50 to 71 years [1]". Verifier support rises from 3% to 82%. Each edit links to the source sentence it was copied from.
+7. **Supports a complete review.** You can compare the manuscript with the published record, approve individual bibliography fixes and export the corrected bibliography plus a full audit record (JSON or Markdown).
 
 ## What's new
 
+- **It repairs claims instead of just flagging them, without letting a model write.** A correction may only delete words or copy phrases verbatim from the cited text. Every candidate is re-verified, and the smallest one that passes is shown. "Is this causal?" is judged from the study design: randomized methods vs association wording. When the source cannot support any version of the claim, BibWarden says so and offers nothing. On 201 naturally written unsupported citations it invented no rewrite. On planted errors it fixed direction, causal overstatement, wrong population and overgeneralization ([method](../docs/CLAIM_REPAIR.md)).
 - **It cross-verifies field by field.** Other checkers ask "does a paper with this title exist?" BibWarden aligns every candidate record back onto the raw reference string. The title, each author, year, venue and identifier must all point to *the same* work. This is what catches a hijacked DOI, swapped co-authors, a preprint cited as a journal paper, a near-miss title or a retracted work. It also recognizes when a difference is legitimate, such as an arXiv version's title or an online-first year.
 - **Every flag carries its evidence grade.** A flag is never just "not found". The confirmed tier is reserved for cases where independent fields agree, so the strongest accusations are the best supported ones.
 - **It checks claims scoped to their citation, on your laptop.** A sentence like "X does A [1], while Y does B [2]" is checked as two claims: A against [1] and B against [2]. A 102 MB fine-tuned DeBERTa verifier runs in WebAssembly in the tab. The manuscript text never leaves the device; only bibliographic metadata is sent to public indexes.
@@ -60,7 +63,7 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden:
 ## Responsible AI
 
 - **The model never accuses anyone.** Its "not accurate" class alone is close to chance, so the interface never shows it as a verdict. *Supported* requires P(accurate) ≥ .5, and *Needs review* requires P(not accurate or unrelated) ≥ .98. Every other claim is labelled *Inconclusive*, and the evidence is shown either way.
-- **People decide.** BibWarden shows the evidence and the user approves every bibliography change. Nothing is rewritten automatically.
+- **People decide.** BibWarden shows the evidence and the user approves every bibliography change and every claim correction. Nothing is rewritten automatically, and a correction can contain no word the cited text lacks.
 - **Privacy is by design, and it has been audited.** A production audit found zero non-GET requests, and no request contained any of five sampled seven-word body passages. The audit's scope is documented in `VALIDATION.md`.
 - **The evaluation is honest.** Rules were committed before each experiment. Frozen audits are never edited, later fixes are labelled as development results, and a model that failed its preset selection rule was withdrawn even though it looked better on dev.
 
@@ -101,6 +104,7 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 
 ## What's next
 
+- Claim repair beyond clinical prose: the departure patterns are tuned on medical and trial abstracts.
 - Claim checks against full text for more publishers, through Europe PMC and Unpaywall.
 - A reviewer mode that audits a batch of submissions and exports one table.
 - A browser extension for Overleaf and Google Docs.

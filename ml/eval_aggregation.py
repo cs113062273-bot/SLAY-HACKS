@@ -48,19 +48,27 @@ def main():
     ap.add_argument("--out")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--arms", default=",".join(ARMS))
+    ap.add_argument("--engine", choices=["harness", "browser"], default="harness", help="browser: rank with browser_pipeline.Pipeline")
     a = ap.parse_args()
     arms = a.arms.split(",")
     assert set(arms) <= set(ARMS), arms
     data = load(a.split)[: a.limit]
-    dense = Dense("intfloat/e5-small-v2", "cuda" if torch.cuda.is_available() else "cpu")
+    if a.engine == "browser":
+        from browser_pipeline import Pipeline
+        pipe = Pipeline()
+    else:
+        dense = Dense("intfloat/e5-small-v2", "cuda" if torch.cuda.is_available() else "cpu")
     predict = predictor()
     rows = []
     for n, x in enumerate(data):
         sents, claim, gold = x["sents"], x["claim"], x["gold"]
         if not sents:
             continue
-        cand = np.argsort(-bm25_scores(claim, sents))[:PREFILTER].tolist()
-        rank = fuse(claim, sents, dense, cand)
+        if a.engine == "browser":
+            rank = [j for _, j in pipe.rank(claim, sents, PREFILTER, 10)[0]]
+        else:
+            cand = np.argsort(-bm25_scores(claim, sents))[:PREFILTER].tolist()
+            rank = fuse(claim, sents, dense, cand)
         ctx = lambda j: [k for k in (j - 1, j, j + 1) if 0 <= k < len(sents)]
         run = {
             "concat5": lambda: concat(predict, claim, sents, rank[:5]),
@@ -77,7 +85,7 @@ def main():
         rows.append(row)
         if n % 50 == 0:
             print(n, flush=True)
-    summary = {"split": a.split, "claims": len(rows), "claims_with_gold": sum(r["has_gold"] for r in rows), "arms": {}}
+    summary = {"split": a.split, "engine": a.engine, "claims": len(rows), "claims_with_gold": sum(r["has_gold"] for r in rows), "arms": {}}
     acc = [r for r in rows if r["gold_label"] == "ACCURATE"]
     for arm in arms:
         sup = [r for r in rows if r[arm]["label"] == "supported"]
