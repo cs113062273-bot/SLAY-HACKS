@@ -4,7 +4,7 @@
  * Usage: npx tsx scripts/trail-e2e.ts <screenshot-directory> [base-url]
  */
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync, rmSync } from 'node:fs';
+import { readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import puppeteer from 'puppeteer-core';
 
@@ -58,6 +58,45 @@ try {
   const text = readFileSync(resolve(dir, log!), 'utf8');
   assert.ok(/## Citation trails/.test(text) && /Approved: cite .*Lindstr/.test(text), 'the correction log lacks the approved citation change');
   console.log(text.slice(text.indexOf('## Citation trails'), text.indexOf('## Citation trails') + 900));
+
+  // the approved citation change reaches the revised manuscript: the sentence now cites [9], [9] is added after [8],
+  // and [8] stays in the list
+  await page.click('.menu > .btn');
+  await (await page.waitForSelector('.menu-pop ::-p-text(Revised manuscript)'))!.click();
+  await new Promise((r) => setTimeout(r, 1500));
+  const revisedFile = readdirSync(dir).find((f) => f.endsWith('-revised.txt'));
+  assert.ok(revisedFile, 'no revised manuscript was downloaded');
+  const revised = readFileSync(resolve(dir, revisedFile!), 'utf8');
+  assert.ok(/median follow-up of 7 years \[9\]\./.test(revised), 'the sentence does not cite the new reference');
+  assert.ok(/\n\[8\] Hu FB[^\n]*\n\n\[9\] Lindstr/.test(revised), 'the new reference does not follow [8]');
+  console.log('revised manuscript:', revised.slice(revised.indexOf('Intensive lifestyle')).slice(0, 140), '…', revised.slice(revised.indexOf('[9] ')).slice(0, 200));
+
+  // the same plan written into a Word copy of the manuscript, as tracked changes
+  const docx = readFileSync(process.env.SAMPLE_DOCX ?? resolve('../data/inputs/claims-sample.docx')).toString('base64');
+  const xml: string = await page.evaluate(async (b64: string) => {
+    const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0)).buffer;
+    const ex = await import('/src/ui/exporters.ts' as string);
+    const { revisedDocx } = await import('/src/ui/docxRevise.ts' as string);
+    const s = (window as any).__veracite();
+    const { blob, applied } = await revisedDocx(bytes, ex.approvedSentences(s), ex.addedReferences(s));
+    const out = new Uint8Array(await blob.arrayBuffer());
+    let bin = '';
+    for (let k = 0; k < out.length; k += 0x8000) bin += String.fromCharCode(...out.subarray(k, k + 0x8000));
+    return `${applied}\n${btoa(bin)}`;
+  }, docx).then(async (r) => {
+    const [n, b64] = r.split('\n');
+    writeFileSync(resolve(dir, 'claims-sample-revised.docx'), Buffer.from(b64, 'base64'));
+    const { default: JSZip } = await import('jszip');
+    return `${n}\n` + await (await JSZip.loadAsync(Buffer.from(b64, 'base64'))).file('word/document.xml')!.async('string');
+  });
+  const applied = Number(xml.split('\n', 1)[0]);
+  const ins = [...xml.matchAll(/<w:ins\b[^>]*>([\s\S]*?)<\/w:ins>/g)].map((m) => m[1].replace(/<[^>]+>/g, ''));
+  const del = [...xml.matchAll(/<w:delText[^>]*>([^<]*)</g)].map((m) => m[1]);
+  console.log('word: applied', applied, '| inserted', JSON.stringify(ins), '| deleted', JSON.stringify(del));
+  assert.equal(applied, 2, 'expected the sentence change and the new reference');
+  assert.ok(del.some((d) => d.includes('[8]')) && ins.some((t) => t.includes('[9]')), 'the marker change is not tracked');
+  assert.ok(ins.some((t) => /^\[9\] Lindstr.*Lancet/.test(t)), 'the new reference is not a tracked insertion');
+  assert.ok(/<w:pPr>(?:(?!<\/w:pPr>)[\s\S])*<w:rPr><w:ins /.test(xml), 'the new paragraph mark is not tracked');
 } finally {
   await browser.close();
 }

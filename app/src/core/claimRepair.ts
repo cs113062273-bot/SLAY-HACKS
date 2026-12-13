@@ -68,6 +68,28 @@ const VERBS: Record<string, { base: string; dir: 'down' | 'up' | 'better' | 'non
 };
 const VERB = /\b(?:(significantly|statistically significantly|substantially|markedly|dramatically|greatly|strongly|consistently|effectively)\s+)?(reduc(?:es|ed|e)|lower(?:s|ed)?|decreas(?:es|ed|e)|increas(?:es|ed|e)|rais(?:es|ed|e)|improv(?:es|ed|e)|prevent(?:s|ed)?|caus(?:es|ed|e)|cuts?|boost(?:s|ed)?|protect(?:s|ed)? against|leads? to|led to|eliminat(?:es|ed|e)|halv(?:es|ed|e)|doubl(?:es|ed|e))\b/gi;
 
+const DOWN_WORD = /\b(?:reduc|lower|decreas|declin|attenuat|diminish)\w*|\b(?:fell|dropped)\b/i;
+const UP_WORD = /\b(?:increas|higher|elevat|rais)\w*|\b(?:rose|doubled)\b/i;
+
+/**
+ * The source's word for the opposite change, when it sits within a few words of the claim's outcome ("reduced the
+ * incidence of cancer" against "increases cancer incidence") and no same-direction word does. A change word elsewhere
+ * in a long sentence belongs to another clause and says nothing about this outcome.
+ */
+function oppositeNear(sentence: string, object: string, same: RegExp, other: RegExp): string | undefined {
+  const target = new Set(words(object).slice(0, 3));
+  if (!target.size) return undefined;
+  const toks = sentence.split(/\s+/);
+  const near = (k: number) => toks.slice(Math.max(0, k - 5), k + 6).some((t) => words(t).some((w) => target.has(w)));
+  let found: string | undefined;
+  for (let k = 0; k < toks.length; k++) {
+    if (!near(k)) continue;
+    if (same.test(toks[k])) return undefined;
+    if (!found && other.test(toks[k])) found = toks[k].match(other)![0];
+  }
+  return found;
+}
+
 export interface Predicate {
   start: number;
   end: number;
@@ -152,6 +174,9 @@ const qualifierConflict = (claimPop: string, src: string) => {
 
 /* ------------------------------ alignment ------------------------------ */
 
+/** A departure that makes the claim say something the source does not: shared by claim repair and the citation trail. */
+export const isBlocking = (f: Facet) => f.status === 'conflict' || f.status === 'overstated' || (f.status === 'unsupported' && f.dimension === 'Effect size');
+
 export interface Alignment {
   facets: Facet[];
   design?: 'randomized trial' | 'observational study';
@@ -187,7 +212,11 @@ export function alignClaim(claim: string, passages: SourceSentence[], context: S
       facets.push({ dimension: 'Direction', status: 'conflict', claim: said, source: /signific/i.test(nul.s.text) ? 'No significant effect' : 'No effect', at: nul.i, quote: nul.s.text.match(NULL_RESULT)![0] });
     } else {
       const fx = best((t) => /\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i.test(t), passages.length ? passages : all);
-      if (fx && fx.o >= 2) facets.push({ dimension: 'Direction', status: 'match', claim: said, source: nul ? 'Effect reported' : fx.s.text.match(/\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i)![0], at: fx.i });
+      // the closest result sentence reports only the opposite change ("increased" claimed, "decreased" reported)
+      const [same, other] = predicate.dir === 'down' ? [DOWN_WORD, UP_WORD] : predicate.dir === 'up' ? [UP_WORD, DOWN_WORD] : [undefined, undefined];
+      const opposite = fx && fx.o >= 2 && same ? oppositeNear(fx.s.text, claim.slice(predicate.end), same, other!) : undefined;
+      if (opposite) facets.push({ dimension: 'Direction', status: 'conflict', claim: said, source: 'Opposite effect', at: fx!.i, quote: opposite });
+      else if (fx && fx.o >= 2) facets.push({ dimension: 'Direction', status: 'match', claim: said, source: nul ? 'Effect reported' : fx.s.text.match(/\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i)![0], at: fx.i });
     }
     // Certainty: a causal verb for an observational finding.
     if (design === 'observational study') {
@@ -287,9 +316,14 @@ export function repairEdits(claim: string, a: Alignment, context: SourceSentence
   const p = a.predicate;
   const f = (d: Dimension) => a.facets.find((x) => x.dimension === d && x.status !== 'match');
 
-  // Direction: negate the main predicate ("significantly reduces" → "did not significantly reduce").
+  // Direction: the source's verb for an opposite effect ("increased" → "decreased"); otherwise negate the main
+  // predicate ("significantly reduces" → "did not significantly reduce").
   const dir = f('Direction');
-  if (p && dir) edits.push({ dimension: 'Direction', start: p.start, end: p.end, text: conjugate(p, true), at: dir.at, quote: dir.quote });
+  if (p && dir && dir.source === 'Opposite effect') {
+    const base = /^increas/i.test(dir.quote!) ? 'increase' : /^rais/i.test(dir.quote!) ? 'raise' : /^reduc/i.test(dir.quote!) ? 'reduce' : /^lower/i.test(dir.quote!) ? 'lower' : p.dir === 'down' ? 'increase' : 'decrease';
+    const text = p.tense === 'past' ? base.replace(/e?$/, 'ed') : p.tense === 'singular' ? `${base}s` : base;
+    edits.push({ dimension: 'Direction', start: p.verbStart, end: p.end, text, at: dir.at, quote: dir.quote });
+  } else if (p && dir) edits.push({ dimension: 'Direction', start: p.start, end: p.end, text: conjugate(p, true), at: dir.at, quote: dir.quote });
 
   // Certainty: causal verb → association, keeping the direction ("reduces mortality" → "was associated with lower mortality").
   const cert = f('Certainty');

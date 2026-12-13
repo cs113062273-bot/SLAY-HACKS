@@ -6,6 +6,7 @@
 import type { Doc } from './doc';
 import { splitSentences } from './doc';
 import { decodeEntities, parseReference } from './parse';
+import { alignClaim, isBlocking, type Facet } from './claimRepair';
 
 /** A work cited inside a source, as that source's own bibliography gives it. */
 export interface CitedWork {
@@ -217,6 +218,18 @@ export function statesSameFinding(claim: string, passages: string[]): boolean {
   if (!content.length) return false;
   const have = new Set(text.split(/\s+/).map(stem));
   return content.filter((w) => have.has(w)).length / content.length >= 0.5;
+}
+
+/**
+ * Does a credited work state the claim's finding? Two tests, both required. Wording: its passages repeat the claim's
+ * anchors and half its content words (statesSameFinding). Structure: the same study-result alignment that claim repair
+ * uses (core/claimRepair.ts alignClaim) finds no departure: no opposite direction or null result, no other outcome or
+ * population, no causal claim resting on an association, no broader scope, no number it does not print. A topic match
+ * with a different finding fails the second test. `context` is every sentence of the work (methods state the design).
+ */
+export function sameFinding(claim: string, passages: string[], context: string[] = passages): { same: boolean; facets: Facet[] } {
+  const facets = alignClaim(claim, passages.map((text) => ({ text })), context.map((text) => ({ text }))).facets;
+  return { same: statesSameFinding(claim, passages) && !facets.some(isBlocking), facets };
 }
 
 /** A claim that names the cited work's authors ("Marjot et al. found") reports that work itself: nothing to follow. */

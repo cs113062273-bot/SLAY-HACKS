@@ -22,6 +22,8 @@ export interface Issue {
   resolved: boolean;
   /** a claim with an evidence-grounded correction (or a citation from its trail) ready */
   fix?: boolean;
+  /** a suggestion, not an error: the citation is acceptable as it stands (a secondary citation) */
+  optional?: boolean;
   order: number;
 }
 
@@ -72,7 +74,7 @@ export function buildIssues(doc: Doc, results: (RefResult | null)[], claims: Cla
     const x = claimIssue(c);
     if (!x) return;
     const ci = doc.citances[c.citanceId];
-    out.push({ kind: 'claim', i, ...x, text: ci.claim, refNo: label(doc, c.refIndex), resolved: !!approved[repairKey(c)] || !!swaps[repairKey(c)], fix: c.repair?.status === 'repaired' || (!!c.trail && ['recovered', 'origin-supports'].includes(c.trail.outcome)), order: ci.sentenceIndex * 1000 + c.refIndex });
+    out.push({ kind: 'claim', i, ...x, text: ci.claim, refNo: label(doc, c.refIndex), resolved: !!approved[repairKey(c)] || !!swaps[repairKey(c)], optional: x.label === 'Secondary citation' || undefined, fix: c.repair?.status === 'repaired' || (!!c.trail && ['recovered', 'origin-supports'].includes(c.trail.outcome)), order: ci.sentenceIndex * 1000 + c.refIndex });
   });
-  return out.sort((a, b) => Number(a.resolved) - Number(b.resolved) || TONE_ORDER[a.tone] - TONE_ORDER[b.tone] || a.order - b.order);
+  return out.sort((a, b) => Number(a.resolved) - Number(b.resolved) || Number(!!a.optional) - Number(!!b.optional) || TONE_ORDER[a.tone] - TONE_ORDER[b.tone] || a.order - b.order);
 }

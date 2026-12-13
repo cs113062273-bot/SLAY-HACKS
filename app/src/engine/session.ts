@@ -92,8 +92,10 @@ export interface TrailOrigin {
   evidence?: Evidence[];
   /** the origin's own closest passage cites further works: it may be a relay too */
   relays?: boolean;
-  /** its passages repeat the claim's anchors and most of its content words (core/trail.ts statesSameFinding) */
+  /** it states the claim's finding: same wording anchors and no structural departure (core/trail.ts sameFinding) */
   same?: boolean;
+  /** the claim read against this work on each study-result dimension (core/claimRepair.ts alignClaim) */
+  facets?: Facet[];
 }
 
 export interface Trail {

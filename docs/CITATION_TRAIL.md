@@ -9,17 +9,27 @@ For a claim citing a single work whose source is open full text (Europe PMC JATS
 1. **Where the claim rests.** The claim check retrieves and verifies passages as usual. Full-text sources keep, per sentence, the works that sentence cites: JATS `xref` → `ref-list` entry with its DOI, PMID or PMCID; arXiv PDFs through the parsed in-text citations. Sentence text is identical to the previous pipeline (checked on 38 of 38 JATS articles).
 2. **The citing passage.** Among the claim's top passages that cite something, the one the verifier rates highest on its own is taken. If the claim is supported, that passage must support it alone (≥ 0.5), so a claim backed by the source's own result is not sent elsewhere.
 3. **The credited works.** Up to three works cited by that passage are resolved by DOI, arXiv ID or PMID (Europe PMC), or else by verifying the printed reference like any manuscript reference. Each is read like a cited source (open full text, else abstract) and the claim is verified against it.
-4. **Same finding, not just the same topic.** A credited work counts only if its two best passages repeat every *anchor* of the claim (numbers, acronyms, mixed-case and inner capitalised names; p-values excluded) and at least half of its content words. Without this gate, the first development run found related but different results judged "supported".
+4. **Same finding, not just the same topic.** A credited work counts only if it passes two tests (`sameFinding` in `core/trail.ts`):
+   - *Wording:* its two best passages repeat every *anchor* of the claim (numbers, acronyms, mixed-case and inner capitalised names; p-values excluded) and at least half of its content words. Without this gate, the first development run found related but different results judged "supported".
+   - *Study result:* the claim is aligned with the work by the same code that claim repair uses (`alignClaim` in `core/claimRepair.ts`), on direction, certainty (randomised or observational), population, scope, outcome, effect size and significance. Any departure that would make repair rewrite the claim also stops the trail: an opposite or null effect, another outcome or population, a causal claim resting on an association, a broader scope, or a number the work does not print. The pane shows the comparison under the credited work's quotes ("Compared on Direction ✓ Certainty ✓ Outcome ✓ Effect size ✓"). A claim with no study result to compare says so ("matched on its wording").
 5. **Skipped:** claims that name the cited work's first author ("Smith et al. found …"), whose attribution is deliberate; claims citing several works.
 
 | Outcome | Meaning | What the user can do |
 |---|---|---|
-| Secondary citation | The cited paper supports the claim, and the work it credits states the same finding | Approve "Cite <original>"; recorded in the correction log and JSON |
-| Original source found | The cited paper does not support the claim, but a work it credits does | Same; the claim-repair pane is hidden because the claim was right, only the citation was wrong |
+| Secondary citation | The cited paper supports the claim, and the work it credits states the same finding | Optional. Approve "Cite <original>": the revised manuscript cites it in this sentence and adds it to the reference list. Listed under "Optional", not counted as an issue |
+| Original source found | The cited paper does not support the claim, but a work it credits does | Approve the change, as above. Counted as an issue. The claim-repair pane is hidden because the claim was right, only the citation was wrong |
 | The source's own finding | Every credited work was read and none states the finding | Nothing to change; shown as context |
 | Unresolved | A credited work could not be read, or support was partial | Shown with what was read |
 
 Up to 25 trails run automatically per audit (unsupported claims first); the rest wait for "Follow the citation back". The candidate always comes from the cited paper's own bibliography: nothing is searched, so nothing is guessed.
+
+### What an approved change does
+
+Numeric citation styles only. The approved work gets the next free number (one number per work, however many sentences take it). Only the approved sentence's marker changes: `[8]` → `[9]`, and `[3, 8]` → `[3, 9]`, with ranges expanded and re-joined. Other sentences citing the old work keep it, and so does the reference list. The new entry is added after the last one, printed like it (`[9] Lindström J, …, et al. Sustained reduction … Lancet. 2006;368:1673–1679. doi:…`).
+
+- Pasted, TXT and Markdown input: "Revised manuscript" carries both changes.
+- Word input: the marker change is a tracked deletion and insertion, and the new reference is a tracked inserted paragraph with the reference list's style. Rejecting it in Word removes the whole entry.
+- Author-year manuscripts keep the change in the correction log only.
 
 ### What we built and withdrew
 
@@ -34,7 +44,7 @@ The sample manuscript (landing page → **Open the sample manuscript**) cites a 
 
 Hu 2011 supports the sentence (0.99), and its passage reads "A follow-up of the Finnish Diabetes Prevention Study showed a 43% reduction in diabetes risk over a median of 7 years after discontinuation of active counseling", crediting Lindström et al., *Lancet* 2006. The Lindström abstract reports "indicating 43% reduction in relative risk" and passes the same-finding gate. BibWarden reports a secondary citation and offers **Cite Lindström 2006**. In a separate run of the same code on two more claims citing this review, the 21% whole-grain result is traced to de Munter 2007, and a TV-viewing claim whose credited work does not repeat the number stays unresolved.
 
-Browser test: `npx tsx app/scripts/trail-e2e.ts <screenshot-dir>` (OpenAlex blocked, recorded responses). It asserts the outcome, approves the change and checks that the exported correction log records it. Screenshot: [`submission/shots/9-citation-trail.png`](../submission/shots/9-citation-trail.png).
+Browser test: `npx tsx app/scripts/trail-e2e.ts <screenshot-dir>` (OpenAlex blocked, recorded responses). It asserts the outcome and approves the change. It then checks three outputs: the correction log records the change; the revised manuscript ends the sentence with `[9].` and lists `[9] Lindström …` right after `[8] Hu …`; and a Word copy of the sample (`data/inputs/claims-sample.docx`) comes back with `[8]` → `[9]` tracked and the new reference as a tracked paragraph. mammoth reads the accepted text with the new entry, and [8] keeps its italic journal name. Screenshot: [`submission/shots/9-citation-trail.png`](../submission/shots/9-citation-trail.png).
 
 ## Evaluation on Citation-Integrity
 
@@ -92,9 +102,28 @@ No gate was changed after the train run. The two failure kinds (methods citation
 
 Taken together, the trail is quiet and rarely wrong about *bad* citations. Its suggestions are optional, and they fire mostly on citations that were already acceptable. It is a tool for reading the citation chain, not a detector of indirect citation.
 
+## Does the study-result test separate the same finding from the same topic?
+
+`app/scripts/eval-same-finding.ts`. Citation-Integrity claims that experts marked ACCURATE against one cited abstract, with the evidence sentences they chose, are pairs where the cited text states the finding (2,881 pairs, all splits). Each claim was then changed by a fixed rule so that the topic and almost every word stay but the finding differs: the first effect verb reversed, the first population swapped, "associated with" → "caused", the first percentage doubled. A variant is counted only where the wording test accepted the original.
+
+| Still called "the same finding" | n | Wording test alone | Wording + study result |
+|---|---|---|---|
+| Original claims (should stay) | 2,881 | 302 (10%) | 294 (10%) |
+| Direction reversed | 54 | 47 (87%) | 35 (65%) |
+| Population swapped | 17 | 12 (71%) | 11 (65%) |
+| Association → "caused" | 7 | 7 (100%) | 4 (57%) |
+| Percentage doubled | 7 | 0 | 0 |
+
+The structured test rejects 12 of 47 reversed directions, 1 of 12 swapped populations and 3 of 7 claims upgraded to causal, all of which the wording test let through. It costs 8 of 302 accurate pairs. The wording test alone already catches changed numbers.
+
+The direction row first read 40 of 47. The shared alignment then flagged a reversed direction only when the source reported *no* effect: a source reporting the opposite change counted as a match. That case was added for both the trail and claim repair ("Opposite effect"). The source's change word must sit within five words of the claim's outcome, and no same-direction word may. A looser first version flagged 15 of 2,881 accurate claims against their own evidence; this one flags 4. Most of the 35 reversals still accepted (24) have no main verb the claim parser knows ("inhibits", "promotes", or "higher" and "lower" used as adjectives), so there is nothing structured to compare.
+
+Re-scoring the dev, train and test trail runs with the combined test (`app/scripts/rescore-trail.ts`, on the stored passages) changes no outcome. Only 84 of the 434 followed claims carry any study-result field, and none of the 22 that ended as a secondary citation or an original source found does. They are background statements. So the structured test guards quantitative claims such as the Lindström example. It does not explain the 13 accurate train claims marked secondary.
+
 ## Limits
 
 - Only open full text carries per-sentence citations. On abstracts, the trail does not run.
 - One step only: the credited work is not itself followed.
-- The same-finding gate is lexical. A credited work that states the finding in other words is not counted, which keeps false suggestions down and makes the trail quiet.
+- The wording test misses a credited work that states the finding in other words. This keeps false suggestions down and makes the trail quiet.
+- The study-result test only sees what the claim parser recognises. Verbs such as "inhibits" and "promotes", and "higher" or "lower" used as adjectives, give it nothing to compare (see the controlled test above).
 - A credited work identified only from its printed reference text depends on reference verification and is skipped when that fails.

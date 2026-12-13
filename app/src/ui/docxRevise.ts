@@ -3,6 +3,7 @@
  * "BibWarden"), so formatting, styles, figures and comments stay as they were and every change can be accepted or
  * rejected in Word. Only the changed words are marked: a correction is reduced to its word-level deletions and
  * insertions against the original sentence. Runs are split at those boundaries and keep their own formatting.
+ * An approved citation change also adds the new work to the reference list as an inserted paragraph.
  */
 import { wordDiff } from '../core/claimRepair';
 
@@ -123,7 +124,47 @@ function markChange(doc: Document, paras: Element[], change: DocxChange, ids: { 
   return false;
 }
 
-export async function revisedDocx(source: ArrayBuffer, changes: DocxChange[]): Promise<{ blob: Blob; applied: number }> {
+const LABEL = /^\s*[[(]?\d+[\].):]?\s+/;
+
+/**
+ * Add a bibliography entry as a tracked paragraph after the paragraph holding `after`, with that paragraph's style
+ * and run formatting. A list numbered by Word itself shows no label in its text, so none is written.
+ */
+function addParagraph(doc: Document, paras: Element[], ref: DocxReference, ids: { next: number; date: string }): boolean {
+  const key = ref.after.replace(LABEL, '').trim().split(/\s+/).slice(0, 8);
+  const pattern = new RegExp(key.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s+'));
+  const host = [...paras].reverse().find((p) => pattern.test(read(p).text));
+  if (!host) return false;
+  const stamp = (el: Element) => {
+    el.setAttributeNS(W, 'w:id', String(ids.next++));
+    el.setAttributeNS(W, 'w:author', 'BibWarden');
+    el.setAttributeNS(W, 'w:date', ids.date);
+    return el;
+  };
+  const p = doc.createElementNS(W, 'w:p');
+  const pPr = (host.getElementsByTagNameNS(W, 'pPr')[0]?.cloneNode(true) as Element | undefined) ?? doc.createElementNS(W, 'w:pPr');
+  // the paragraph mark itself is inserted, so rejecting the change removes the whole entry
+  let markRPr = Array.from(pPr.children).find((x) => x.localName === 'rPr');
+  if (!markRPr) markRPr = pPr.appendChild(doc.createElementNS(W, 'w:rPr'));
+  markRPr.appendChild(stamp(doc.createElementNS(W, 'w:ins')));
+  p.appendChild(pPr);
+  const run = doc.createElementNS(W, 'w:r');
+  const rPr = read(host).pieces[0]?.run.getElementsByTagNameNS(W, 'rPr')[0];
+  if (rPr) run.appendChild(rPr.cloneNode(true));
+  const t = doc.createElementNS(W, 'w:t');
+  t.setAttribute('xml:space', 'preserve');
+  t.textContent = LABEL.test(read(host).text) ? ref.text : ref.text.replace(LABEL, '');
+  run.appendChild(t);
+  const ins = stamp(doc.createElementNS(W, 'w:ins'));
+  ins.appendChild(run);
+  p.appendChild(ins);
+  host.parentNode!.insertBefore(p, host.nextSibling);
+  return true;
+}
+
+export interface DocxReference { after: string; text: string }
+
+export async function revisedDocx(source: ArrayBuffer, changes: DocxChange[], references: DocxReference[] = []): Promise<{ blob: Blob; applied: number }> {
   const { default: JSZip } = await import('jszip');
   const zip = await JSZip.loadAsync(source);
   const file = zip.file('word/document.xml');
@@ -133,6 +174,8 @@ export async function revisedDocx(source: ArrayBuffer, changes: DocxChange[]): P
   const ids = { next: 7001, date: new Date().toISOString().replace(/\.\d+Z$/, 'Z') };
   let applied = 0;
   for (const change of changes) if (markChange(doc, paras, change, ids)) applied++;
+  // later entries go after earlier ones: each is inserted right after the same host, so add them in reverse
+  for (const ref of [...references].reverse()) if (addParagraph(doc, paras, ref, ids)) applied++;
   zip.file('word/document.xml', new XMLSerializer().serializeToString(doc));
   return { blob: await zip.generateAsync({ type: 'blob', mimeType: DOCX_MIME }), applied };
 }

@@ -6,7 +6,7 @@
  *  - re-aligning the rewritten sentence against the passages it was verified on finds no departure left.
  * Among accepted rewrites the one with the fewest edits wins, then the highest support. Otherwise nothing is offered.
  */
-import { alignClaim, applyEdits, repairEdits, type Alignment, type Dimension, type Edit, type Facet, type SourceSentence } from '../core/claimRepair';
+import { alignClaim, applyEdits, isBlocking, repairEdits, type Alignment, type Dimension, type Edit, type Facet, type SourceSentence } from '../core/claimRepair';
 
 export interface Checked {
   label?: string;
@@ -33,7 +33,7 @@ export interface Repair {
 /** Repair is attempted when the claim is not Supported, or when the alignment finds a blocking departure the verifier missed. */
 export const needsRepair = (label: string | undefined, a: Alignment) => label !== 'mention' && (label !== 'supported' || a.facets.some(isBlocking));
 
-export const isBlocking = (f: Facet) => f.status === 'conflict' || f.status === 'overstated' || (f.status === 'unsupported' && f.dimension === 'Effect size');
+export { isBlocking };
 const blockingLeft = (text: string, used: SourceSentence[], context: SourceSentence[]) => alignClaim(text, used, context).facets.filter(isBlocking);
 
 function cartesian<T>(groups: T[][], cap: number): T[][] {

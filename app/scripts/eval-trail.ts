@@ -15,7 +15,7 @@ import { resolve } from 'node:path';
 import { AutoModelForSequenceClassification, AutoTokenizer, env, pipeline } from '@huggingface/transformers';
 import { Http } from '../src/core/http';
 import { europePmcByDoi, europePmcByPmid, europePmcXml, s2Paper } from '../src/core/sources';
-import { citingPassages, jatsSentences, MAX_ORIGINS, namesCitedWork, RELAY_MIN_SUPPORT, statesSameFinding, trailOutcome, type CitedSentences, type CitedWork } from '../src/core/trail';
+import { citingPassages, jatsSentences, MAX_ORIGINS, namesCitedWork, RELAY_MIN_SUPPORT, sameFinding, statesSameFinding, trailOutcome, type CitedSentences, type CitedWork } from '../src/core/trail';
 import { splitSentences } from '../src/core/doc';
 import { MODELS } from '../src/engine/models';
 import { chooseEvidence, rankSentences } from '../src/engine/rank';
@@ -144,7 +144,8 @@ for (const row of out.filter((x) => x.relayCandidate)) {
     if (!o) { row.origins.push({ work: w, status: 'no_source' }); continue; }
     const c = await check(row.claim, o);
     const read = c?.used.slice(0, 2).map((e) => e.text) ?? [];
-    row.origins.push({ work: w, status: c ? 'done' : 'no_source', label: c?.label, support: c?.support, kind: o.kind, evidence: read, same: c ? statesSameFinding(row.claim, read) : false });
+    const f = c ? sameFinding(row.claim, read, o.sentences) : undefined;
+    row.origins.push({ work: w, status: c ? 'done' : 'no_source', label: c?.label, support: c?.support, kind: o.kind, evidence: read, same: f?.same ?? false, wordsOnly: c ? statesSameFinding(row.claim, read) : false, departures: f?.facets.filter((x) => x.status !== 'match').map((x) => `${x.dimension} ${x.status}`) });
   }
   row.outcome = trailOutcome(row.label === 'supported', row.origins);
 }

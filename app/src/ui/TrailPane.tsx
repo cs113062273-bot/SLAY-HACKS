@@ -110,6 +110,7 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
             {lead.status === 'done' && lead.evidence?.length
               ? lead.evidence.slice(0, 2).map((e) => <p key={e.text} className="cite">{e.text}</p>)
               : <p className="pane-empty">No abstract or open full text could be read.</p>}
+            {lead.status === 'done' && <FindingCheck o={lead} />}
             <small>
               {lead.sourceKind && `${lead.sourceKind} · `}
               {workLink(lead.work, lead) && <a href={workLink(lead.work, lead)} target="_blank" rel="noreferrer">Open ↗</a>}
@@ -117,7 +118,26 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
           </div>
         )}
       </div>
-      {swapped && <p className="approved-note">Approved. The correction log lists this citation change: cite {name} for this sentence.</p>}
+      {swapped && <p className="approved-note">{doc.style === 'numeric'
+        ? <>Approved. The revised manuscript cites {name} in this sentence and adds it to the reference list; other sentences citing {sourceName} keep it.</>
+        : <>Approved. The correction log lists this citation change: cite {name} for this sentence.</>}</p>}
     </section>
+  );
+}
+
+/** The claim's study result compared with the credited work's (the alignment claim repair uses), one chip per dimension. */
+function FindingCheck({ o }: { o: TrailOrigin }) {
+  const seen = new Set<string>();
+  const facets = (o.facets ?? []).filter((f) => !seen.has(f.dimension) && !!seen.add(f.dimension));
+  if (!facets.length) return <p className="finding-check">No study result in the claim to compare: matched on its wording.</p>;
+  return (
+    <p className="finding-check">
+      <span>Compared on</span>
+      {facets.map((f) => (
+        <span key={f.dimension} className={`facet-chip ${f.status === 'match' ? 'ok' : 'off'}`} title={f.quote ?? f.source}>
+          {f.dimension}{f.status === 'match' ? ' ✓' : ` · ${f.status === 'conflict' ? 'differs' : f.status}`}
+        </span>
+      ))}
+    </p>
   );
 }

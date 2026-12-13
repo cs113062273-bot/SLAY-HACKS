@@ -7,7 +7,7 @@ import { claimParts, partsForMarker } from '../core/claimParts';
 import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
 import { europePmcByDoi, europePmcByPmid, europePmcXml, openalexDoi, s2Paper } from '../core/sources';
-import { citingPassages, jatsSentences, MAX_ORIGINS, namesCitedWork, pdfSentenceCites, RELAY_MIN_SUPPORT, statesSameFinding, trailOutcome, type CitedWork } from '../core/trail';
+import { citingPassages, jatsSentences, MAX_ORIGINS, namesCitedWork, pdfSentenceCites, RELAY_MIN_SUPPORT, sameFinding, trailOutcome, type CitedWork } from '../core/trail';
 import { parseReference } from '../core/parse';
 import { verifyReference } from '../core/verify';
 import type { RefResult } from '../core/types';
@@ -327,9 +327,10 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
         }
         const r = await verifyText(claim, origin, 1);
         const read = (r.used ?? r.evidence).slice(0, 2);
+        const { same, facets } = sameFinding(claim, read.map((e) => e.text), origin.sentences);
         origins.push({
           work, status: 'done', label: r.label, support: r.probs?.[0], sourceKind: origin.kind, url: origin.url, evidence: read,
-          relays: citingPassages(origin, read.slice(0, 1)).length > 0, same: statesSameFinding(claim, read.map((e) => e.text)),
+          relays: citingPassages(origin, read.slice(0, 1)).length > 0, same, facets,
         });
       }
       const outcome: Trail['outcome'] = trailOutcome(supported, origins);

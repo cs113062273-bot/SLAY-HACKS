@@ -8,7 +8,7 @@ When a citing sentence departs from its source, BibWarden names the dimension it
 
    | Dimension | What departs | Example |
    |---|---|---|
-   | Direction | The claim reverses or invents an effect | "significantly reduces" vs "did not reduce" |
+   | Direction | The claim invents an effect the source reports as absent, or reverses one. A reversal counts only when the source's change word sits within five words of the claim's outcome and no same-direction word does. | "significantly reduces" vs "did not reduce"; "increases" vs "decreased" |
    | Certainty | Causal wording for an observational design. The design comes from the source: randomized methods vs cohort or association wording. | "reduces" vs "inverse association" |
    | Population | A different or contradicted group | "with type 2 diabetes" vs "without diabetes" |
    | Scope | A generalization past the studied group | "all adults" vs "aged 50 to 71 years" |
@@ -19,11 +19,14 @@ When a citing sentence departs from its source, BibWarden names the dimension it
 2. **Edit, under a copy constraint.** `repairEdits` proposes edits of three kinds only:
    - deleting words;
    - copying a phrase verbatim from a source sentence;
-   - a fixed vocabulary for negation and association ("did not significantly reduce", "is associated with lower").
+   - a fixed vocabulary for negation and association ("did not significantly reduce", "is associated with lower");
+   - for a reversed effect, the source's own change verb in the claim's tense ("increased" → "decreased").
 
    No language model writes text. A word the source does not contain cannot appear in a correction.
 3. **Re-verify.** `searchRepair` (`app/src/engine/repair.ts`) combines the edits for every blocking dimension, at most 24 combinations and 30 verifier calls per claim. Each candidate is rechecked with retrieval and the verifier. A candidate is accepted only when the verifier labels it Supported and a fresh alignment finds no blocking departure. Among accepted candidates, the one with the fewest edits wins.
 4. **Review.** The correction shows a word-level diff and, for each edit, the source sentence it came from, with verifier support before and after. Nothing changes until the reader approves. Approved sentences are substituted into the user's own text ("Revised manuscript" export). Every proposal, approval and refusal is listed in a correction log (Markdown) and in the JSON export.
+
+The citation trail uses the same alignment to decide whether a credited work states the claim's finding ([CITATION_TRAIL.md](CITATION_TRAIL.md)). One rule, `isBlocking`, decides both what repair must fix and what stops the trail.
 
 The search runs in the background after the claim batch. It starts with contradictions, then the other blocking departures.
 
