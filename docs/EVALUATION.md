@@ -4,7 +4,8 @@ The public benchmarks in the README supply clean reference strings and were used
 
 | Frozen audit | Commit | Main-bibliography entries recovered | Verified coverage | Real errors / uncertain / false alarms | False alarms ÷ extracted references | Sampled misses |
 |---|---|---:|---:|---|---:|---:|
-| **7** (Dec 12) | `054ec1d` | **717/727 (98.6%)** | 87.3% | 5 / 1 / 39 | 5.44% | 0/42 |
+| **8** (Dec 13) | `6b9e7b2` | **772/778 (99.2%)** | 92.7% | 1 / 0 / 35 | 4.53% | 0/42 |
+| 7 (Dec 12) | `054ec1d` | 717/727 (98.6%) | 87.3% | 5 / 1 / 39 | 5.44% | 0/42 |
 | 6 (Dec 4) | `0fd0b96` | 783/786 (99.6%) | 90.2% | 5 / 1 / 26 | 3.32% | 1/42 |
 | 5 (Dec 2, stopped after 10 papers) | see protocol | 503 extracted | 77.1% | 3 / 3 / 59 | 11.7% | n/a |
 | 4 (Dec 1) | `5155430` | 469/589 (79.6%) | 79.5% | 7 / 0 / 18 | 3.84% | 0/39 |
@@ -12,7 +13,7 @@ The public benchmarks in the README supply clean reference strings and were used
 | 2 | `61f1844` | n/a | 77.8% | 7 / 2 / 54 | 11.6% | 0/41 |
 | 1 | `15daf9d` | n/a | 79.7% | 4 / 1 / 87 | 13.7% | 0/42 |
 
-Finding the bibliography entries is no longer the bottleneck: the last two rounds recovered 98.6% and 99.6% of main-bibliography entries. Splitting each entry into fields still is. In the seventh round's 70-reference field sample, year was right 100% of the time, segmentation 97.1%, authors 87.1%, title 79.7%, identifiers 79.5% and venue only 58.8%. The false-alarm share fell from 13.7% to between 3.3% and 5.4% in the three latest completed rounds, but the registered 2% target has **not** been met in any round. The remaining false alarms mostly come from reading a reference correctly out of a PDF (wrapped identifiers, author boundaries, publication versions), not from finding the cited work.
+Finding the bibliography entries is no longer the bottleneck: the last three rounds recovered 98.6% to 99.6% of main-bibliography entries, and the eighth round passed both its recall and its 90% coverage target. Field splitting improved in the eighth round's 70-reference sample (segmentation and year 100%, authors 95.7%, identifiers 94.6%, venue 91.2%, title 89.3%, against 58.8% venue and 79.7% title in the seventh). The false-alarm share has stayed between 3.3% and 5.4% in the four latest completed rounds, and the registered 2% target has **not** been met in any round. The remaining false alarms come from reading a reference out of a PDF and from works the indexes do not hold yet, not from finding the cited work.
 
 ## Evidence tiers on the reviewed flags (development, December 12)
 
@@ -56,7 +57,37 @@ Each flag is graded **confirmed error**, **possible issue** or **not located** (
 
 Four false alarms dropped out and all 21 real errors kept their tiers. Two more false alarms (both *not located* before) are now *unchecked* because the replay has no recorded OpenAlex response for them; they are not counted as fixed. On the Zenodo and HALLMARK development replays, the last three rules change nothing (F1 .971 and .983, no flags on 100 valid HALLMARK entries). The outage rule moves every reference whose OpenAlex lookup was never recorded to *unchecked*, so replay scores with it are lower (Zenodo .906, four such references; HALLMARK dev .926). That reflects missing recordings, not live behaviour.
 
-The tier rules were written and corrected on these flags, so 15/15 confirmed precision is a development figure, not an estimate. The eighth audit scores confirmed-tier precision and recall on unseen papers, with the tier hidden during review.
+The tier rules were written and corrected on these flags, so 15/15 confirmed precision is a development figure, not an estimate. **On unseen papers it did not hold:** in the eighth audit both confirmed flags were false alarms and the one real error was graded possible (below).
+
+## Eighth independent PDF audit (December 13, 2026 Taiwan time)
+
+The one-shot run at `6b9e7b2eef3fbb6c39efd81bf7111fc416baf22b` processed all 14 newly selected PDFs in 24 minutes 51 seconds from an empty cache, with no API keys. The anonymous OpenAlex gate saw 0.0999 USD of free allowance and zero prepaid balance. Every flag was judged against the citing PDF and a primary record **with its evidence tier hidden**; tiers were revealed only after all 36 judgements were recorded. All 70 field samples, 42 sampled verified references and each paper's bibliography scope were reviewed as before. [Protocol](../data/blind8/PROTOCOL.md) · [Selection](../data/blind8/manifest.json) · [Allowance log](../data/blind8/allowance.jsonl) · [Raw run](../data/blind8/results.json) · [Summary](../data/blind8/summary.json) · [Adjudications](../data/blind8/reviews.json) · [Scope review](../data/blind8/scope_review.json)
+
+| Registered measure | Result | Target | |
+|---|---|---|---|
+| Papers processed | 14/14 | 14 | passed |
+| Main-bibliography identity recall | 772/778 (99.23%) | ≥98% | passed |
+| Verified coverage among extracted references | 716/772 (92.75%) | ≥90% | passed |
+| All flags: false alarms among extracted references | 35/772 (4.53%) | ≤2% | failed |
+| All flags: precision | 1/36 (2.78%) | ≥80% | failed |
+| Confirmed tier: precision | 0/2 | ≥80% | failed |
+| Confirmed tier: false alarms among extracted references | 2/772 (0.26%) | ≤1% | passed |
+| Confirmed tier: share of real errors | 0/1 | reported | |
+
+| Tier (revealed after judging) | Real error | False alarm |
+|---|---:|---:|
+| Confirmed | 0 | 2 |
+| Possible | 1 | 15 |
+| Not located | 0 | 18 |
+
+The audit failed overall. This round's papers contained only one real citation error among 772 references, so precision is dominated by false alarms. The real error (physics.chem-ph 2612.17340 #7) prints the title of Van Noorden's 2014 Nature feature, *The top 100 papers*, with the volume, page and year of his 2025 article, *These are the most-cited research papers of all time*; the alert compared it with the 2014 record and described it as an author and year problem.
+
+Where the 35 false alarms came from:
+- **Not located (18).** Twelve are in one physics paper whose titleless entries give only a bare arXiv number (for example `(2025), 2510.13783`), which the parser does not read as an identifier, while Semantic Scholar was throttled; every one of those arXiv records names the cited authors. Four are works no scholarly index holds (a blog post, an online book, a 1995 newsletter, a JEDEC standard), one is an Oberwolfach report abstract and one is a ditto block of three papers read as a single entry.
+- **Possible (15).** Author boundaries and name order (a given name read as an author, Chinese name order, a DataCite record with given names in the family field, a Crossref record that lists the session discussant, ditto authors), a venue read from an author's given name (Chi Chen → CHI), a publisher read into a book title, a private communication, two titleless entries whose correct DOI or arXiv record was judged a different work, and two 2026 papers whose ICML and NeurIPS acceptance the indexes did not yet hold.
+- **Confirmed (2).** A row in which four numbered entries were merged, so entry 9's year was compared with entry 6, and Spglib cited as its 2018 arXiv version 1, which had two authors; the current version lists three.
+
+The field audit measured 70/70 segmentation, 50/56 title, 67/70 authors, 70/70 year, 62/68 venue and 35/37 identifiers among applicable samples. The six missing entries are two papers in an astronomy ditto block, three numbered entries merged into a neighbour in a computational-geometry paper, and one entry absent from a numbered physics list. Median processing time was 113 seconds per PDF (range 10–229). Crossref, Semantic Scholar and OpenAlex returned 1,007, 262 and 67 HTTP 429 responses, including retries.
 
 ## Seventh independent PDF audit (December 12, 2026 Taiwan time)
 

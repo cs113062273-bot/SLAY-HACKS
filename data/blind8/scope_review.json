@@ -1,0 +1,72 @@
+{
+ "astro-ph.SR_2612.17070.pdf": {
+  "mainEntries": 79,
+  "separateSourceIdentities": 79,
+  "note": "Author–year main bibliography, Alcalá to Zúñiga-Fernández; 79 separate rows match the 79 .bbl entries in order."
+ },
+ "astro-ph.GA_2612.15977.pdf": {
+  "mainEntries": 39,
+  "separateSourceIdentities": 39,
+  "note": "Physical p.9. Nakanishi & Sofue 2003, 2006 and 2016 are printed as one ditto block and extracted as one row, so two of the 41 .bbl entries are not separate; the other rows map one-to-one."
+ },
+ "cs.CE_2612.16415.pdf": {
+  "mainEntries": 33,
+  "separateSourceIdentities": 33,
+  "note": "Physical p.11, numbered [1]–[33]; every row carries its own label once."
+ },
+ "cs.CG_2612.14520.pdf": {
+  "mainEntries": 15,
+  "separateSourceIdentities": 15,
+  "note": "Physical pp.14–15, numbered 1–18. Entries 7, 8 and 9 were merged into row 6, so 15 of the 18 entries are separate rows; row 18 also carries the trailing AI Statement heading."
+ },
+ "cs.LG_2612.17260.pdf": {
+  "mainEntries": 63,
+  "separateSourceIdentities": 63,
+  "note": "Author–year main bibliography, Ajanthan to Zuo; 63 separate rows match the 63 .bbl entries."
+ },
+ "math.AG_2612.15717.pdf": {
+  "mainEntries": 12,
+  "separateSourceIdentities": 12,
+  "note": "Physical p.12, numbered [1]–[12]; ditto-author entries [6], [9], [10] are separate rows. Row 12 carries the author address after the last entry."
+ },
+ "cond-mat.quant-gas_2612.15457.pdf": {
+  "mainEntries": 137,
+  "separateSourceIdentities": 137,
+  "note": "Physical pp.20–22, numbered [1]–[137]; every label once, in order."
+ },
+ "physics.comp-ph_2612.17003.pdf": {
+  "mainEntries": 71,
+  "separateSourceIdentities": 71,
+  "note": "Numbered [1]–[71]; every label once."
+ },
+ "cond-mat.mtrl-sci_2612.16765.pdf": {
+  "mainEntries": 18,
+  "separateSourceIdentities": 18,
+  "note": "Physical pp.8–9, numbered [1]–[18]; every label once."
+ },
+ "stat.ML_2612.17252.pdf": {
+  "mainEntries": 62,
+  "separateSourceIdentities": 62,
+  "note": "Physical pp.10–12, numbered [1]–[62]; every label once."
+ },
+ "quant-ph_2612.17309.pdf": {
+  "mainEntries": 46,
+  "separateSourceIdentities": 46,
+  "note": "Physical pp.5–6, numbered [1]–[47]. Entry [4] (Orús, Annals of Physics 349, 117) is absent from the extracted rows; the other 46 map one-to-one."
+ },
+ "physics.chem-ph_2612.17340.pdf": {
+  "mainEntries": 120,
+  "separateSourceIdentities": 120,
+  "note": "Numbered 1–120; every label once."
+ },
+ "plos_10_1371_journal_pone_0358962.pdf": {
+  "mainEntries": 27,
+  "separateSourceIdentities": 27,
+  "note": "Numbered 1–27 (JATS truth 27); every label once."
+ },
+ "plos_10_1371_journal_pone_0363281.pdf": {
+  "mainEntries": 50,
+  "separateSourceIdentities": 50,
+  "note": "Numbered 1–50 (JATS truth 50); every label once."
+ }
+}

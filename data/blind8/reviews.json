@@ -1,0 +1,1245 @@
+{
+ "about": "Manual judgments against physical PDF pages and primary publication records. Tiers were hidden while judging.",
+ "flags": {
+  "astro-ph.GA_2612.15977.pdf#18": {
+   "judgement": "false alarm",
+   "review": "PDF p.9 prints three Nakanishi & Sofue PASJ papers in one entry with ditto dashes (2003, 55, 191; 2006, 58, 847; 2016, 68, 5). The 2003 paper exists in ADS; the run merged the three into one unsearchable row. https://ui.adsabs.harvard.edu/abs/2003PASJ...55..191N/abstract"
+  },
+  "astro-ph.GA_2612.15977.pdf#31": {
+   "judgement": "false alarm",
+   "review": "PDF p.9 cites Sun, Zhang, Yang et al. 2026, Nature Astronomy, doi:10.1038/s41550-026-02938-y. Crossref resolves the DOI to Widespread corrugations superimposed on the Galactic warp in the outer CO disk by Sun, Zhang, Yang et al., Nat. Astron. 10, 1560 (2026). The alert compared it with an unrelated record. https://api.crossref.org/works/10.1038/s41550-026-02938-y"
+  },
+  "cs.CE_2612.16415.pdf#3": {
+   "judgement": "false alarm",
+   "review": "PDF p.11 cites Chen, Zhao, Bian, Xing and Liu in KDD 2019, pp.2376-2384, which matches the ACM record. The venue CHI was read from the first author's given name Chi. https://doi.org/10.1145/3292500.3330663"
+  },
+  "cs.CE_2612.16415.pdf#8": {
+   "judgement": "false alarm",
+   "review": "PDF p.11 cites Fama 1970, J. Finance 25(2), 383-417. The article is Fama's alone; the Crossref record adds Malkiel, the session discussant. https://api.crossref.org/works/10.1111/j.1540-6261.1970.tb00518.x"
+  },
+  "cs.CE_2612.16415.pdf#12": {
+   "judgement": "false alarm",
+   "review": "PDF p.11 cites David Kuo Chuen Lee, Guo and Wang 2017 as the SSRN version. The record lists the same first author as Kuo Chuen (family name Lee); the authors and title match. https://doi.org/10.3905/jai.2018.20.3.016"
+  },
+  "cs.CG_2612.14520.pdf#6": {
+   "judgement": "false alarm",
+   "review": "PDF p.14 prints Eppstein, Paterson and Yao, DCG 17(3):263-282, 1997, as entry 6 with its correct DOI. The run merged entries 6-9 and took 2024 from entry 9 (Iino and Sakiyama). https://doi.org/10.1007/PL00009293"
+  },
+  "cs.LG_2612.17260.pdf#20": {
+   "judgement": "false alarm",
+   "review": "PDF p.13 cites the 2024 Muon blog post by Keller Jordan et al. The post exists; it is not indexed by scholarly databases. https://kellerjordan.github.io/posts/muon/"
+  },
+  "cs.LG_2612.17260.pdf#21": {
+   "judgement": "false alarm",
+   "review": "PDF p.13 cites Jung, Shin and Lee at ICML 2026 with arXiv:2602.03515. The arXiv record carries the comment ICML 2026, so the venue is confirmed. https://arxiv.org/abs/2602.03515"
+  },
+  "cs.LG_2612.17260.pdf#52": {
+   "judgement": "false alarm",
+   "review": "PDF p.15 cites The Ultra-Scale Playbook (Tazi et al., 2025), a Hugging Face online book. It exists at the nanotron space; it is not indexed. https://huggingface.co/spaces/nanotron/ultrascale-playbook"
+  },
+  "math.AG_2612.15717.pdf#6": {
+   "judgement": "false alarm",
+   "review": "PDF p.12 prints a ditto author (Hoyois, from [5]) with Homotopy invariance of the motivic sphere, Oberwolfach Rep. 22 (2025), pp.1955-1958, in Report 36/2025. Crossref holds that report, Algebraic K-theory, OWR 22, pp.1949-2012. https://doi.org/10.4171/owr/2025/36"
+  },
+  "math.AG_2612.15717.pdf#10": {
+   "judgement": "false alarm",
+   "review": "PDF p.12 prints a ditto author (Park, from the previous entry) with Construction of logarithmic cohomology theories II, J. Algebra 698 (2026). The Elsevier record lists Park as sole author. https://doi.org/10.1016/j.jalgebra.2026.03.012"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#19": {
+   "judgement": "false alarm",
+   "review": "PDF p.20 cites Agullo, Bonga, Martín-Martínez et al., PRD 111, 085013 (2025), arXiv 2409.16368. arXiv lists The multimode nature of spacetime entanglement in QFT by the same eight authors. https://arxiv.org/abs/2409.16368"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#20": {
+   "judgement": "false alarm",
+   "review": "PDF p.20 cites Pye, Hingane and Jonsson (2026), arXiv 2605.23824. arXiv lists The negativity core of a 1+1D massless scalar quantum field by the same three authors. https://arxiv.org/abs/2605.23824"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#21": {
+   "judgement": "false alarm",
+   "review": "PDF p.20 cites Pye, Hingane and Jonsson (2026), arXiv 2606.30231. arXiv lists Exact calculation of entanglement negativity for a 1+1D massless scalar field by the same authors. https://arxiv.org/abs/2606.30231"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#43": {
+   "judgement": "false alarm",
+   "review": "PDF p.20 cites B. Reznik (2000), quant-ph/0008006. arXiv lists Distillation of vacuum entanglement to EPR pairs by Benni Reznik, August 2000; the citation prints no title, so nothing contradicts it. https://arxiv.org/abs/quant-ph/0008006"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#48": {
+   "judgement": "false alarm",
+   "review": "PDF p.21 cites Agullo, Bonga and Ribes-Metidieri, CQG 43, 01LT01 (2026), arXiv 2409.16366. arXiv lists Inflation does not create entanglement in local observables by the same three authors. https://arxiv.org/abs/2409.16366"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#49": {
+   "judgement": "false alarm",
+   "review": "PDF p.21 cites Agullo, Martín-Martínez, Nadal-Gisbert, Ribes-Metidieri and Yamaguchi (2025), arXiv 2512.11055. arXiv lists the same five authors. https://arxiv.org/abs/2512.11055"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#50": {
+   "judgement": "false alarm",
+   "review": "PDF p.21 cites Agullo, Martín-Martínez, Nadal-Gisbert and Yamaguchi (2025), arXiv 2512.18410. arXiv lists the same four authors. https://arxiv.org/abs/2512.18410"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#55": {
+   "judgement": "false alarm",
+   "review": "PDF p.21 cites Jarema, Tajik, Schmiedmayer, Weinfurtner and Haas (2025), arXiv 2510.13783. arXiv lists Observation of area laws in an interacting quantum field simulator by the same authors. https://arxiv.org/abs/2510.13783"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#56": {
+   "judgement": "false alarm",
+   "review": "PDF p.21 cites Jarema, Bunney, Barroso, Tajik, Goodwin and Weinfurtner (2025), arXiv 2508.07247. arXiv lists the same six authors. https://arxiv.org/abs/2508.07247"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#62": {
+   "judgement": "false alarm",
+   "review": "PDF p.21 cites Karr, Baas, Houdré and Giacobino, PRA 69, 031802(R) (2004) with its APS DOI. Crossref gives Squeezing in semiconductor microcavities in the strong-coupling regime by those four authors; the citation prints no title. https://api.crossref.org/works/10.1103/PhysRevA.69.031802"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#77": {
+   "judgement": "false alarm",
+   "review": "PDF p.21 cites Muñoz de Nova, Golubkov, Kolobov and Steinhauer, Nature 569, 688 (2019), arXiv 1809.00913. arXiv gives the same authors with journal reference Nature 569, 688-691 (2019). https://arxiv.org/abs/1809.00913"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#109": {
+   "judgement": "false alarm",
+   "review": "PDF p.22 cites a private communication from the Oberthaler group. It is not a publication and cannot be wrong as cited; the alert compared it with an unrelated book chapter. https://doi.org/10.1007/978-3-642-03296-7_8"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#118": {
+   "judgement": "false alarm",
+   "review": "PDF p.22 repeats Karr, Baas, Houdré and Giacobino, PRA 69 (2004) with the DOI. Crossref confirms the DOI is their article; the citation prints no title. https://api.crossref.org/works/10.1103/PhysRevA.69.031802"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#120": {
+   "judgement": "false alarm",
+   "review": "PDF p.22 cites Walls and Milburn, Quantum optics (Springer, Berlin, 2008), with catalogue punctuation. The Springer record is Quantum Optics, 2008. The publisher name was read into the title. https://doi.org/10.1007/978-3-540-28574-8"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#128": {
+   "judgement": "false alarm",
+   "review": "PDF p.22 cites Ferrini, Gazeau, Coudreau, Fabre and Treps (2013), arXiv 1303.5355. arXiv lists the same five authors, March 2013. https://arxiv.org/abs/1303.5355"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#132": {
+   "judgement": "false alarm",
+   "review": "PDF p.22 cites Delhom, Guerrero, Calizaya Cabrera et al., PRD 109, 105024 (2024), arXiv 2310.16031. arXiv lists the same eight authors and notes the published version. https://arxiv.org/abs/2310.16031"
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#136": {
+   "judgement": "false alarm",
+   "review": "PDF p.22 cites Agullo and Mele (2026), arXiv 2611.21740. arXiv lists the same two authors, November 2026. https://arxiv.org/abs/2611.21740"
+  },
+  "physics.comp-ph_2612.17003.pdf#25": {
+   "judgement": "false alarm",
+   "review": "PDF p.22 cites Risdiana et al., PRB 82, 014506 (2010) with the DOI; the title differs only by the PDF's broken subscript in high-Tc. The DOI resolves to this article. https://doi.org/10.1103/physrevb.82.014506"
+  },
+  "physics.comp-ph_2612.17003.pdf#58": {
+   "judgement": "false alarm",
+   "review": "PDF p.23 cites McCalpin, Memory bandwidth and machine balance in current high performance computers, TCCA Newsletter, Dec. 1995. The paper is hosted by its author; newsletters are not indexed. https://www.cs.virginia.edu/~mccalpin/papers/balance/"
+  },
+  "physics.comp-ph_2612.17003.pdf#59": {
+   "judgement": "false alarm",
+   "review": "PDF p.23 cites JEDEC DDR5 SDRAM standard JESD79-5 (2020). The standard exists in the JEDEC catalogue; standards are not indexed as works. https://www.jedec.org/standards-documents/docs/jesd79-5c"
+  },
+  "physics.comp-ph_2612.17003.pdf#62": {
+   "judgement": "false alarm",
+   "review": "PDF p.23 cites Togo and Tanaka, Spglib, arXiv:1808.01590 (2018). Version 1 (August 2018) lists exactly Togo and Tanaka; Shinohara was added in a later version. https://arxiv.org/abs/1808.01590v1"
+  },
+  "stat.ML_2612.17252.pdf#4": {
+   "judgement": "false alarm",
+   "review": "PDF p.10 cites Barndorff-Nielsen and Shephard, JRSS B 64(2):253-280, 2002, matching the record. Ole is the first author's given name, not a missing author. https://doi.org/10.1111/1467-9868.00336"
+  },
+  "stat.ML_2612.17252.pdf#20": {
+   "judgement": "false alarm",
+   "review": "PDF p.11 cites IBTrACS v4r01 by Gahtan, Knapp, Schreck, Diamond, Kossin and Kruk (2024), doi:10.25921/82ty-9e16. NOAA's landing page gives exactly this Cite as line; the DataCite record stores given names in the family field. https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01552"
+  },
+  "stat.ML_2612.17252.pdf#26": {
+   "judgement": "false alarm",
+   "review": "PDF p.11 cites Guo et al. in NeurIPS volume 39, 2026, to appear, with arXiv:2604.27443. OpenReview lists the same six authors as a NeurIPS 2026 poster (camera-ready title begins ABCD), so the venue is confirmed. https://openreview.net/forum?id=j5oO6647Tp"
+  },
+  "physics.chem-ph_2612.17340.pdf#7": {
+   "judgement": "real error",
+   "review": "PDF p.13 cites Van Noorden, The top 100 papers, Nature News 640:591, 2025. Nature 640, p.591 (2025) is Van Noorden's These are the most-cited research papers of all time; The top 100 papers is his 2014 feature in Nature 514. The title belongs to a different work. The alert named the 2014 record rather than the title error. https://doi.org/10.1038/d41586-025-01124-w https://doi.org/10.1038/514550a"
+  }
+ },
+ "fields": {
+  "astro-ph.SR_2612.17070.pdf#67": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "Skilling, J. 2004, in American Institute of Physics Conference Series, Vol. 735, Bayesian Inference and Maximum Entropy Methods in Science and Engineering: 24th International Workshop on Bayesian Inference and Maximum Entropy Methods in Science and Engineering, ed. R. Fischer, R. Preuss, & U. V. Toussaint (AIP), 395-405, doi: 10.1063/1.1835238"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": "AIP conference style prints the proceedings title, not the paper title."
+  },
+  "astro-ph.SR_2612.17070.pdf#78": {
+   "pdfPage": 22,
+   "expected": {
+    "entry": "Whittet, D. C. B., Shenoy, S. S., Clayton, G. C., & Gordon, K. D. 2004, ApJ, 602, 291, doi: 10.1086/380837"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "astro-ph.SR_2612.17070.pdf#69": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "Somers, G., Cao, L., & Pinsonneault, M. H. 2020, The Astrophysical Journal, 891, 29, doi: 10.3847/1538-4357/ab722e"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "astro-ph.SR_2612.17070.pdf#62": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "Rhode, K. L., Herbst, W., & Mathieu, R. D. 2001, AJ, 122, 3258, doi: 10.1086/324448"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "astro-ph.SR_2612.17070.pdf#79": {
+   "pdfPage": 22,
+   "expected": {
+    "entry": "Zú˜niga-Fernández, S., Bayo, A., Elliott, P., et al. 2020, Astronomy & Astrophysics, 645, A30, doi: 10.1051/0004-6361/202037830"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": false,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": "First author family name garbled (Zú˜niga for Zúñiga): the accent was misplaced during text extraction."
+  },
+  "astro-ph.GA_2612.15977.pdf#16": {
+   "pdfPage": 9,
+   "expected": {
+    "entry": "Marasco, A., Fraternali, F., van der Hulst, J. M., & Oosterloo, T. 2017, A&A, 607, A106"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "astro-ph.GA_2612.15977.pdf#33": {
+   "pdfPage": 9,
+   "expected": {
+    "entry": "Yang, J., Yan, Q.-Z., Su, Y., et al. 2026, ApJS, 282, 65"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "astro-ph.GA_2612.15977.pdf#27": {
+   "pdfPage": 9,
+   "expected": {
+    "entry": "Su, Y., Yang, J., Yan, Q.-Z., et al. 2021, ApJ, 910, 131"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "astro-ph.GA_2612.15977.pdf#36": {
+   "pdfPage": 9,
+   "expected": {
+    "entry": "Yim, K., Wong, T., Xue, R., et al. 2014, AJ, 148, 127"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "astro-ph.GA_2612.15977.pdf#30": {
+   "pdfPage": 9,
+   "expected": {
+    "entry": "Sun, Y., Yang, J., Yan, Q.-Z., et al. 2024b, ApJS, 275, 35"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cs.CE_2612.16415.pdf#10": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Rebecca Killick, Paul Fearnhead, and Idris A Eckley. 2012. Optimal detection of changepoints with a linear computational cost. J. Amer. Statist. Assoc. 107, 500 (2012), 1590-1598."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cs.CE_2612.16415.pdf#23": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Agnes Virlics. 2013. Investment decision making and risk. Procedia Economics and Finance 6 (2013), 169-177."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cs.CE_2612.16415.pdf#31": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Tian Zhu and Wei Zhu. 2022. Quantitative trading through random perturbation Q-network with nonlinear transaction costs. Stats 5, 2 (2022), 546-560."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cs.CE_2612.16415.pdf#5": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "James W Cooley and John W Tukey. 1965. An algorithm for the machine calculation of complex Fourier series. Mathematics of computation 19, 90 (1965), 297-301."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": false,
+    "identifiers": "na"
+   },
+   "note": "Volume in venue."
+  },
+  "cs.CE_2612.16415.pdf#33": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Jie Zou, Jiashu Lou, Baohua Wang, and Sixue Liu. 2024. A novel deep reinforcement learning based automated stock trading system using cascaded lstm networks. Expert Systems with Applications 242 (2024), 122801."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cs.CG_2612.14520.pdf#2": {
+   "pdfPage": 14,
+   "expected": {
+    "entry": "Franz Aurenhammer, Rolf Klein, and Der-Tsai Lee. Voronoi Diagrams and Delaunay Triangulations. World Scientific, 2013. doi:10.1142/8685."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "cs.CG_2612.14520.pdf#8": {
+   "pdfPage": 15,
+   "expected": {
+    "entry": "Horst Martini, Luis Montejano, and Déborah Oliveros. Bodies of Constant Width: An Introduction to Convex Geometry with Applications. Birkhäuser, Cham, 2019. doi:10.1007/ 978-3-030-03868-7."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": "DOI rejoined across the line break."
+  },
+  "cs.CG_2612.14520.pdf#14": {
+   "pdfPage": 15,
+   "expected": {
+    "entry": "Žarko Ranđelović. Realizing prespecified minimum and maximum distances in metric spaces. Congressus Numerantium, 237:143-167, 2026. arXiv:2409.14648, doi:10.61091/cn237-10."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "cs.CG_2612.14520.pdf#1": {
+   "pdfPage": 14,
+   "expected": {
+    "entry": "Alok Aggarwal, Maria M. Klawe, Shlomo Moran, Peter Shor, and Robert Wilber. Geometric applications of a matrix-searching algorithm. Algorithmica, 2:195-208, 1987. doi:10.1007/ BF01840359."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "cs.CG_2612.14520.pdf#4": {
+   "pdfPage": 14,
+   "expected": {
+    "entry": "Peter Eades and Sue Whitesides. The logic engine and the realization problem for nearest neighbor graphs. Theoretical Computer Science, 169(1):23-37, 1996. doi:10.1016/S0304-3975(97) 84223-5."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "cs.LG_2612.17260.pdf#5": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": "Shane Bergsma, Nolan Simran Dey, Gurpreet Gosal, Gavia Gray, Daria Soboleva, and Joel Hestness. Power lines: Scaling laws for weight decay and batch size in LLM pre-training. In The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cs.LG_2612.17260.pdf#20": {
+   "pdfPage": 13,
+   "expected": {
+    "entry": "Keller Jordan, Yuchen Jin, Vlado Boza, Jiacheng You, Franz Cesista, Laker Newhouse, and Jeremy Bernstein. Muon: An optimizer for hidden layers in neural networks, 2024."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": "na",
+    "identifiers": "na"
+   },
+   "note": "Blog post; no venue printed."
+  },
+  "cs.LG_2612.17260.pdf#61": {
+   "pdfPage": 16,
+   "expected": {
+    "entry": "Huiping Zhuang, Zhenyu Weng, Fulin Luo, Toh Kar-Ann, Haizhou Li, and Zhiping Lin. Accumulated decoupled learning with gradient staleness mitigation for convolutional neural networks. In Marina Meila and Tong Zhang (eds.), Proceedings of the 38th International Conference on Machine Learning, volume 139 of Proceedings of Machine Learning Research, pp. 12935-12944. PMLR, 18-24 Jul 2021."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": "Printed as Toh Kar-Ann; parsed literally as printed."
+  },
+  "cs.LG_2612.17260.pdf#62": {
+   "pdfPage": 16,
+   "expected": {
+    "entry": "Philip Zmushko, Egor Petrov, Nursultan Abdullaev, Khrushchev Mikhail, and Samuel Horváth. Onestep gradient delay is not a barrier for large-scale asynchronous pipeline parallel LLM pretraining. In Forty-third International Conference on Machine Learning, 2026."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": "Printed as Khrushchev Mikhail; parsed literally as printed."
+  },
+  "cs.LG_2612.17260.pdf#49": {
+   "pdfPage": 15,
+   "expected": {
+    "entry": "Jie Ren, Samyam Rajbhandari, Reza Yazdani Aminabadi, Olatunji Ruwase, Shuangyan Yang, Minjia Zhang, Dong Li, and Yuxiong He. ZeRO-Offload: Democratizing billion-scale model training. In 2021 USENIX Annual Technical Conference (USENIX ATC 21), 2021. arXiv:2101.06840."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "math.AG_2612.15717.pdf#4": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": "X. Chen, Logarithmic Suslin rigidity and comparisons of logarithmic motives. Preprint, arXiv:2611.39983, 2026."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": false,
+    "authors": true,
+    "year": true,
+    "venue": false,
+    "identifiers": true
+   },
+   "note": "Preprint and arXiv words appended to the title; the year read as the venue."
+  },
+  "math.AG_2612.15717.pdf#7": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": "F. Morel and V. Voevodsky, A1-homotopy theory of schemes, Inst. Hautes Études Sci. Publ. Math., (1999), pp. 45-143 (2001)."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "math.AG_2612.15717.pdf#9": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": ", On the log motivic stable homotopy groups, Homology, Homotopy Appl., 27 (2025), pp. 1-15."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": false,
+    "authors": false,
+    "year": true,
+    "venue": false,
+    "identifiers": "na"
+   },
+   "note": "The repeated-author dash for Park was not resolved; the whole entry became the title and the journal was lost."
+  },
+  "math.AG_2612.15717.pdf#5": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": "M. Hoyois, Remarks on the motivic sphere without A1-invariance. Preprint, arXiv:2410.16757, 2024."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": false,
+    "authors": true,
+    "year": true,
+    "venue": false,
+    "identifiers": true
+   },
+   "note": "Preprint and arXiv words appended to the title; the year read as the venue."
+  },
+  "math.AG_2612.15717.pdf#8": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": "D. Park, Construction of logarithmic cohomology theories I. Preprint, arXiv:2503.01043, 2025."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": false,
+    "authors": true,
+    "year": true,
+    "venue": false,
+    "identifiers": true
+   },
+   "note": "Preprint and arXiv words appended to the title; the year read as the venue."
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#55": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "M. T. Jarema, M. Tajik, J. Schmiedmayer, S. Weinfurtner, and T. Haas (2025), 2510.13783."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": false,
+    "authors": true,
+    "year": true,
+    "venue": "na",
+    "identifiers": false
+   },
+   "note": "Titleless entry: the bare arXiv number 2510.13783 was read as the title and not extracted as an identifier."
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#12": {
+   "pdfPage": 20,
+   "expected": {
+    "entry": "J. Trevison, K. Yamaguchi, and M. Hotta, Journal of Physics A: Mathematical and Theoretical 52, 125402 (2019), ISSN 1751-8121, URL http://dx.doi.org/10. 1088/1751-8121/ab065b."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#71": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "M. Sparn, E. Kath, N. Liebster, J. Duchene, C. F. Schmidt, M. Tolosa-Simeón, Á. Parra-López, S. Floerchinger, H. Strobel, and M. K. Oberthaler, Phys. Rev. Lett. 133, 260201 (2024), URL https://link. aps.org/doi/10.1103/PhysRevLett.133.260201."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#98": {
+   "pdfPage": 22,
+   "expected": {
+    "entry": "A. Karpishkov, M. Nefedov, and V. Saleev, Phys. Rev. D 104, 016008 (2021), 2008.07232."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": false
+   },
+   "note": "Bare arXiv number 2008.07232 not extracted."
+  },
+  "cond-mat.quant-gas_2612.15457.pdf#91": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "G. Vidal and R. F. Werner, Phys. Rev. A 65, 032314 (2002), quant-ph/0102117."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": "na",
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "physics.comp-ph_2612.17003.pdf#55": {
+   "pdfPage": 23,
+   "expected": {
+    "entry": "K. Schwarz, P. Mohn, Itinerant metamagnetism in YCo2, J. Phys. F: Met. Phys. 14 (1984) L129. doi: 10.1088/0305-4608/14/7/008."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "physics.comp-ph_2612.17003.pdf#32": {
+   "pdfPage": 22,
+   "expected": {
+    "entry": "A. I. Liechtenstein, V. I. Anisimov, J. Zaanen, Density-functional theory and strong interactions: Orbital ordering in Mott-Hubbard insulators, Phys. Rev. B 52 (1995) R5467-R5470. doi:10.1103/ PhysRevB.52.R5467."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": "DOI rejoined across the line break."
+  },
+  "physics.comp-ph_2612.17003.pdf#3": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "V. I. Anisimov, J. Zaanen, O. K. Andersen, Band theory and Mott insulators: Hubbard U instead of Stoner I, Phys. Rev. B 44 (1991) 943-954. doi:10. 1103/PhysRevB.44.943."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": "DOI rejoined across the line break."
+  },
+  "physics.comp-ph_2612.17003.pdf#58": {
+   "pdfPage": 23,
+   "expected": {
+    "entry": "J. D. McCalpin, Memory bandwidth and machine balance in current high performance computers, IEEE Computer Society Technical Committee on Computer Architecture (TCCA) Newsletter, pp. 19-25 (Dec. 1995)."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "physics.comp-ph_2612.17003.pdf#18": {
+   "pdfPage": 21,
+   "expected": {
+    "entry": "Y. Fukuzumi, K. Mizuhashi, K. Takenaka, S. Uchida, Universal superconductor-insulator transition and Tc depression in Zn-substituted high-Tc cuprates in the underdoped regime, Phys. Rev. Lett. 76 (1996) 684- 687. doi:10.1103/PhysRevLett.76.684."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "cond-mat.mtrl-sci_2612.16765.pdf#13": {
+   "pdfPage": 9,
+   "expected": {
+    "entry": "Agustin O Alvarez, Marisé García-Batlle, Ferdinand Lédée, Eric Gros-Daillon, Javier Mayén Guillén, Jean-Marie Verilhac, Thibault Lemercier, Julien Zaccaro, Lluis F Marsal, Osbel Almora, et al. Ion migration and space-charge zones in metal halide perovskites through short-circuit transient current and numerical simulations. Advanced Electronic Materials, 10(11):2400241, 2024."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cond-mat.mtrl-sci_2612.16765.pdf#9": {
+   "pdfPage": 8,
+   "expected": {
+    "entry": "Nathan S Hill, Matthew V Cowley, Nadja Gluck, Miriam H Fsadni, Will Clarke, Yinghong Hu, Matthew J Wolf, Noel Healy, Marina Freitag, Thomas J Penfold, et al. Ionic accumulation as a diagnostic tool in perovskite solar cells: characterizing band alignment with rapid voltage pulses. Advanced Materials, 35(32):2302146, 2023."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cond-mat.mtrl-sci_2612.16765.pdf#14": {
+   "pdfPage": 9,
+   "expected": {
+    "entry": "Xiaopeng Zheng, Zhen Li, Yi Zhang, Min Chen, Tuo Liu, Chuanxiao Xiao, Danpeng Gao, Jay B Patel, Darius Kuciauskas, Artiom Magomedov, et al. Co-deposition of hole-selective contact and absorber for improving the processability of perovskite solar cells. Nature Energy, 8(5):462-472, 2023."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cond-mat.mtrl-sci_2612.16765.pdf#7": {
+   "pdfPage": 8,
+   "expected": {
+    "entry": "Biruk Alebachew Seid, Sercan Ozen, Andrés-Felipe Castro-Méndez, Dieter Neher, Martin Stolterfoht, and Felix Lang. Mitigating mobile-ion-induced instabilities and performance losses in 2d passivated perovskite solar cells. Advanced Materials, 37(30):2501588, 2025."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "cond-mat.mtrl-sci_2612.16765.pdf#11": {
+   "pdfPage": 8,
+   "expected": {
+    "entry": "Moritz C Schmidt and Bruno Ehrler. How many mobile ions can electrical measurements detect in perovskite solar cells? ACS Energy Letters, 10(5):2457, 2025."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "stat.ML_2612.17252.pdf#27": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Mohamed Hamdouche, Pierre Henry-Labordère, and Huyˆen Pham. Nonparametric generative modeling for time series via Schrödinger bridge. Journal of Machine Learning Research, 27(58):1-23, 2026."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": "Given name Huyên keeps a detached accent (Huyˆen); family names correct."
+  },
+  "stat.ML_2612.17252.pdf#28": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Calypso Herrera, Florian Krach, and Josef Teichmann. Neural jump ordinary differential equations: Consistent continuous-time prediction and filtering. In International Conference on Learning Representations, 2021."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "stat.ML_2612.17252.pdf#49": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": "Santanu Subhash Rathod, Pietro Liò, and Xiao Zhang. SplineFlow: Flow matching for dynamical systems with B-spline interpolants, 2026. arXiv:2601.23072."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "stat.ML_2612.17252.pdf#60": {
+   "pdfPage": 12,
+   "expected": {
+    "entry": "Alexander Tong, Nikolay Malkin, Kilian Fatras, Lazar Atanackovic, Yanlei Zhang, Guillaume Huguet, Guy Wolf, and Yoshua Bengio. Simulation-free Schrödinger bridges via score and flow matching. In Proceedings of the 27th International Conference on Artificial Intelligence and Statistics, volume 238 of Proceedings of Machine Learning Research, pages 1279-1287, 2024."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "stat.ML_2612.17252.pdf#3": {
+   "pdfPage": 10,
+   "expected": {
+    "entry": "Federico M. Bandi and Peter C. B. Phillips. Fully nonparametric estimation of scalar diffusion models. Econometrica, 71(1):241-283, 2003."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "quant-ph_2612.17309.pdf#34": {
+   "pdfPage": 6,
+   "expected": {
+    "entry": "P. Bermejo and M. Cerezo, Coherent-core simulation of out-of-time-order correlators (2026), companion manuscript."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": false,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": "The year (2026) was kept inside the title."
+  },
+  "quant-ph_2612.17309.pdf#37": {
+   "pdfPage": 6,
+   "expected": {
+    "entry": "R. B. Griffiths, Consistent histories and the interpretation of quantum mechanics, Journal of Statistical Physics 36, 219 (1984)."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "quant-ph_2612.17309.pdf#3": {
+   "pdfPage": 5,
+   "expected": {
+    "entry": "U. Schollwock, The density-matrix renormalization group in the age of matrix product states, Annals of physics 326, 96 (2011)."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": false,
+    "identifiers": "na"
+   },
+   "note": "Volume in venue."
+  },
+  "quant-ph_2612.17309.pdf#9": {
+   "pdfPage": 6,
+   "expected": {
+    "entry": "A. Angrisani, A. Schmidhuber, M. S. Rudolph, M. Cerezo, Z. Holmes, and H.-Y. Huang, Classically Estimating Observables of Noiseless Quantum Circuits, Phys. Rev. Lett. 135, 170602 (2025)."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "quant-ph_2612.17309.pdf#14": {
+   "pdfPage": 6,
+   "expected": {
+    "entry": "M. L. Goh, M. Larocca, L. Cincio, M. Cerezo, and F. Sauvage, Lie-algebraic classical simulations for quantum computing, Physical Review Research 7, 033266 (2025)."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "physics.chem-ph_2612.17340.pdf#94": {
+   "pdfPage": 15,
+   "expected": {
+    "entry": "David A. Jacques, William A. McEwan, Laura Hilditch, Amanda J. Price, Greg J. Towers, and Leo C. James. HIV-1 uses dynamic capsid pores to import nucleotides and fuel encapsidated DNA synthesis. Nature, 536(7616):349-353, 2016. doi: 10.1038/nature19098."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "physics.chem-ph_2612.17340.pdf#85": {
+   "pdfPage": 14,
+   "expected": {
+    "entry": "Saori Maki-Yonekura, Keisuke Kawakami, Kiyofumi Takaba, Tasuku Hamaguchi, and Koji Yonekura. Measurement of charges and chemical bonding in a cryo-em structure. Communications Chemistry, 6(1):98, 2023."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "physics.chem-ph_2612.17340.pdf#19": {
+   "pdfPage": 13,
+   "expected": {
+    "entry": "Teddy Koker, Keegan Quigley, Eric Taw, Kevin Tibbetts, and Lin Li. Higher-order equivariant neural networks for charge density prediction in materials. npj Computational Materials, 10(1):161, Jul 2024. ISSN 2057-3960. doi: 10.1038/s41524-024-01343-1."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "physics.chem-ph_2612.17340.pdf#109": {
+   "pdfPage": 15,
+   "expected": {
+    "entry": "Zhandos A Moldabekov, Xuecheng Shao, Michele Pavanello, Jan Vorberger, and Tobias Dornheim. Nonlocal vs local pseudopotentials affect kinetic energy kernels in orbital-free dft. Electronic Structure, 7(1):015006, 2025."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": "na"
+   },
+   "note": ""
+  },
+  "physics.chem-ph_2612.17340.pdf#9": {
+   "pdfPage": 13,
+   "expected": {
+    "entry": "Daan Camps, Ermal Rrapaj, Katherine Klymko, Hyeongjin Kim, Kevin Gott, Siva Darbha, Jan Balewski, Brian Austin, and Nicholas J Wright. Quantum computing technology roadmaps and capability assessment for scientific computing-an analysis of use cases from the nersc workload. arXiv preprint arXiv:2509.09882, 2025."
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0358962.pdf#12": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Aliyu ZY, Babadoko A, Mamman A. Hydroxyurea Utilization in Nigeria, a Lesson in Public Health. Blood. 2007;110(11):80-80. https://doi. org/10.1182/blood.v110.11.80.80"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0358962.pdf#20": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Ambrose EE, Kidenya BR, Charles M, Ndunguru J, Jonathan A, Makani J, et al. Outcomes of hydroxyurea accessed via various means and barriers affecting its usage among children with sickle cell anaemia in North-Western Tanzania. J Blood Med. 2023;14:37-47. https://doi.org/10.2147/ JBM.S380901 PMID: 36712580"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": "DOI rejoined across the line break."
+  },
+  "plos_10_1371_journal_pone_0358962.pdf#19": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Creary S, Zickmund S, Ross D, Krishnamurti L, Bogen DL. Hydroxyurea therapy for children with sickle cell disease: describing how caregivers make this decision. BMC Res Notes. 2015;8:372. https://doi.org/10.1186/s13104-015-1344-0 PMID: 26303306"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0358962.pdf#11": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Osati EO, Kija E, Urio F, Nkya S, Mmbando B, Sangeda R, et al. Clinical epidemiology of individuals with Sickle cell anemia using Hydroxyurea at Muhimbili National Hospital, Dar Es Salaam, Tanzania. TMJ. 2020;31(1):106-19. https://doi.org/10.4314/tmj.v31i1.346"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0358962.pdf#13": {
+   "pdfPage": 11,
+   "expected": {
+    "entry": "Namaganda P, Nantume P, Mubiru KR, Twimukye A, Wiltshire CS. Understanding patient-related barriers to hydroxyurea use among adolescent and adult patients with sickle cell disease in Mulago and Kiruddu hospitals, Uganda, a qualitative study. BMC Health Serv Res. 2024;24(1):666. https://doi.org/10.1186/s12913-024-11125-6 PMID: 38802815"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0363281.pdf#11": {
+   "pdfPage": 16,
+   "expected": {
+    "entry": "Sisto A, Vicinanza F, Campanozzi LL, Ricci G, Tartaglini D, Tambone V. Towards a Transversal Definition of Psychological Resilience: A Literature Review. Medicina (Kaunas). 2019;55(11):745. https://doi.org/10.3390/medicina55110745 PMID: 31744109"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0363281.pdf#22": {
+   "pdfPage": 16,
+   "expected": {
+    "entry": "Earnshaw VA, Smith LR, Chaudoir SR, Amico KR, Copenhaver MM. HIV stigma mechanisms and well-being among PLWH: a test of the HIV stigma framework. AIDS Behav. 2013;17(5):1785-95. https://doi.org/10.1007/s10461-013-0437-9 PMID: 23456594"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": false,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": "Third author Chaudoir SR lost the initials SR."
+  },
+  "plos_10_1371_journal_pone_0363281.pdf#32": {
+   "pdfPage": 17,
+   "expected": {
+    "entry": "Pendergrass A, Malnis C, Graf U, Engel S, Graessel E. Screening for caregivers at risk: Extended validation of the short version of the Burden Scale for Family Caregivers (BSFC-s) with a valid classification system for caregivers caring for an older person at home. BMC Health Serv Res. 2018;18(1):229. https://doi.org/10.1186/s12913-018-3047-4 PMID: 29609600"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0363281.pdf#36": {
+   "pdfPage": 17,
+   "expected": {
+    "entry": "Takada S, Weiser SD, Kumbakumba E, Muzoora C, Martin JN, Hunt PW, et al. The dynamic relationship between social support and HIV-related stigma in rural Uganda. Ann Behav Med. 2014;48(1):26-37. https://doi.org/10.1007/s12160-013-9576-5 PMID: 24500077"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  },
+  "plos_10_1371_journal_pone_0363281.pdf#41": {
+   "pdfPage": 17,
+   "expected": {
+    "entry": "Schetter CD, Dolbier C. Resilience in the Context of Chronic Stress and Health in Adults. Soc Personal Psychol Compass. 2011;5(9):634-52. https://doi.org/10.1111/j.1751-9004.2011.00379.x PMID: 26161137"
+   },
+   "correct": {
+    "segmentation": true,
+    "title": true,
+    "authors": true,
+    "year": true,
+    "venue": true,
+    "identifiers": true
+   },
+   "note": ""
+  }
+ },
+ "misses": {
+  "astro-ph.SR_2612.17070.pdf#68": "correct – PDF p.21. The printed fields agree with the primary record (Nested sampling for general Bayesian computation). https://doi.org/10.1214/06-ba127",
+  "astro-ph.SR_2612.17070.pdf#64": "correct – PDF p.21. The printed fields agree with the primary record (Hubble UV Legacy Library of Young Stars as Essential Standards (\"ULLYS). https://doi.org/10.17909/t9-jzeh-xy14",
+  "astro-ph.SR_2612.17070.pdf#48": "correct – PDF p.21. The printed fields agree with the primary record (Gas content of transitional disks: a VLT/X-Shooter study of accretion …). https://doi.org/10.1051/0004-6361/201323318",
+  "astro-ph.GA_2612.15977.pdf#3": "correct – PDF p.9. The printed fields agree with the primary record (A DIRECT DYNAMICAL MEASUREMENT OF THE MILKY WAY'S DISK SURFACE …). https://doi.org/10.1088/0004-637x/779/2/115",
+  "astro-ph.GA_2612.15977.pdf#5": "correct – PDF p.9. The printed fields agree with the primary record (A CO survey of the southern Milky Way - The mean radial distribution …). https://doi.org/10.1086/165892",
+  "astro-ph.GA_2612.15977.pdf#32": "correct – PDF p.9. The printed fields agree with the primary record (OGHReS: star formation in the outer Galaxy II (ℓ = 180–280°)). https://doi.org/10.1093/mnras/staf665",
+  "cs.CE_2612.16415.pdf#21": "correct – PDF p.11. The printed fields agree with the primary record (Proximal Policy Optimization Algorithms). https://doi.org/10.48550/arxiv.1707.06347",
+  "cs.CE_2612.16415.pdf#29": "correct – PDF p.11. The printed fields agree with the primary record (Multi-period Learning for Financial Time Series Forecasting). https://doi.org/10.1145/3690624.3709422",
+  "cs.CE_2612.16415.pdf#7": "correct – PDF p.11. The printed fields agree with the primary record (Optimal Action Space Search: An Effective Deep Reinforcement Learning …). https://doi.org/10.1145/3511808.3557412",
+  "cs.CG_2612.14520.pdf#5": "correct – PDF p.14. The printed fields agree with the primary record (The realization problem for Euclidean minimum spanning trees is …). https://doi.org/10.1007/bf02086608",
+  "cs.CG_2612.14520.pdf#10": "correct – PDF p.15. The printed fields agree with the primary record (Transitions in geometric minimum spanning trees). https://doi.org/10.1007/bf02293049",
+  "cs.CG_2612.14520.pdf#2": "correct – PDF p.14. The printed fields agree with the primary record (Voronoi Diagrams and Delaunay Triangulations). https://doi.org/10.1142/8685",
+  "cs.LG_2612.17260.pdf#29": "correct – PDF p.14. OpenReview lists Rescaled Asynchronous SGD: Distributed Optimization under Data and System Heterogeneity by Mahran, Maranjyan and Richtárik as a NeurIPS 2026 poster, the cited title and venue. https://openreview.net/forum?id=MPqNHW1Si4",
+  "cs.LG_2612.17260.pdf#10": "correct – PDF p.13. Dozat, ICLR 2016 workshop track paper, as cited. https://openreview.net/forum?id=OM0jvwB8jIp57ZJjtNEZ",
+  "cs.LG_2612.17260.pdf#39": "correct – PDF p.14. The printed fields agree with the primary record (Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays). https://doi.org/10.52202/068431-0031",
+  "math.AG_2612.15717.pdf#12": "correct – PDF p.12. The printed fields agree with the primary record (Decomposition of Birational Toric Maps in Blow-Ups and Blow-Downs). https://doi.org/10.1090/s0002-9947-97-01701-7",
+  "math.AG_2612.15717.pdf#11": "correct – PDF p.12. The printed fields agree with the primary record (A1-homotopy theory). https://doi.org/10.4171/dms/1-1/21",
+  "math.AG_2612.15717.pdf#1": "correct – PDF p.12. JAMS 38(1), 243–289 (2025 issue; online 2024), same three authors. https://doi.org/10.1090/jams/1045",
+  "cond-mat.quant-gas_2612.15457.pdf#12": "correct – PDF p.20. The printed fields agree with the primary record (Spatially overlapped partners in quantum field theory). https://doi.org/10.1088/1751-8121/ab065b",
+  "cond-mat.quant-gas_2612.15457.pdf#73": "correct – PDF p.21. The printed fields agree with the primary record (Quantum Vacuum Excitation of a Quasinormal Mode in an Analog Model of …). https://doi.org/10.1103/physrevlett.130.111501",
+  "cond-mat.quant-gas_2612.15457.pdf#115": "correct – PDF p.22. The printed fields agree with the primary record (Optical bistability in semiconductor microcavities). https://doi.org/10.1103/physreva.69.023809",
+  "physics.comp-ph_2612.17003.pdf#21": "correct – PDF p.21. The printed fields agree with the primary record (Imaging the effects of individual zinc impurity atoms on …). https://doi.org/10.1038/35001534",
+  "physics.comp-ph_2612.17003.pdf#67": "correct – PDF p.23. The printed fields agree with the primary record (Occupation matrix control of d- and f-electron localisations using …). https://doi.org/10.1039/c4cp01083c",
+  "physics.comp-ph_2612.17003.pdf#48": "correct – PDF p.23. The printed fields agree with the primary record (Convergence acceleration of iterative sequences. the case of scf …). https://doi.org/10.1016/0009-2614(80)80396-4",
+  "cond-mat.mtrl-sci_2612.16765.pdf#1": "correct – PDF p.8. The printed fields agree with the primary record (Durability research is pivotal for perovskite photovoltaics). https://doi.org/10.1038/s41560-025-01786-w",
+  "cond-mat.mtrl-sci_2612.16765.pdf#6": "correct – PDF p.8. The printed fields agree with the primary record (Ion-induced field screening as a dominant factor in perovskite solar …). https://doi.org/10.1038/s41560-024-01487-w",
+  "cond-mat.mtrl-sci_2612.16765.pdf#17": "correct – PDF p.9. The printed fields agree with the primary record (Tailor‐Made Buffer Materials: Advancing Uniformity and Stability in …). https://doi.org/10.1002/aenm.202403633",
+  "stat.ML_2612.17252.pdf#41": "correct – PDF p.11. The printed fields agree with the primary record (Flow Straight and Fast: Learning to Generate and Transfer Data with …). https://doi.org/10.48550/arxiv.2209.03003",
+  "stat.ML_2612.17252.pdf#27": "correct – PDF p.11. JMLR volume 27 lists Hamdouche, Henry-Labordère and Pham, paper (58), pp.1–23, 2026. https://www.jmlr.org/papers/v27/23-1162.html",
+  "stat.ML_2612.17252.pdf#46": "correct – PDF p.12. arXiv:2505.23215 by the same six authors; v2 was posted in 2026, matching the cited version. https://arxiv.org/abs/2505.23215v2",
+  "quant-ph_2612.17309.pdf#37": "correct – PDF p.6. The printed fields agree with the primary record (Consistent histories and the interpretation of quantum mechanics). https://doi.org/10.1007/bf01015734",
+  "quant-ph_2612.17309.pdf#38": "correct – PDF p.6. The printed fields agree with the primary record (Numerical Linked-Cluster Approach to Quantum Lattice Models). https://doi.org/10.1103/physrevlett.97.187202",
+  "quant-ph_2612.17309.pdf#3": "correct – PDF p.5. The printed fields agree with the primary record (The density-matrix renormalization group in the age of matrix product …). https://doi.org/10.1016/j.aop.2010.09.012",
+  "physics.chem-ph_2612.17340.pdf#86": "correct – PDF p.14. The printed fields agree with the primary record (Revealing Noncovalent Interactions). https://doi.org/10.1021/ja100936w",
+  "physics.chem-ph_2612.17340.pdf#19": "correct – PDF p.13. The printed fields agree with the primary record (Higher-order equivariant neural networks for charge density …). https://doi.org/10.1038/s41524-024-01343-1",
+  "physics.chem-ph_2612.17340.pdf#73": "correct – PDF p.14. The printed fields agree with the primary record (Quickstep: Fast and accurate density functional calculations using a …). https://doi.org/10.1016/j.cpc.2004.12.014",
+  "plos_10_1371_journal_pone_0358962.pdf#7": "correct – PDF p.10. The printed fields agree with the primary record (Hydroxyurea treatment and neurocognitive functioning in sickle cell …). https://doi.org/10.1111/bjh.17687",
+  "plos_10_1371_journal_pone_0358962.pdf#19": "correct – PDF p.11. The printed fields agree with the primary record (Hydroxyurea therapy for children with sickle cell disease: describing …). https://doi.org/10.1186/s13104-015-1344-0",
+  "plos_10_1371_journal_pone_0358962.pdf#20": "correct – PDF p.11. The printed fields agree with the primary record (Outcomes of Hydroxyurea Accessed via Various Means and Barriers …). https://doi.org/10.2147/jbm.s380901",
+  "plos_10_1371_journal_pone_0363281.pdf#8": "correct – PDF p.16. The printed fields agree with the primary record (Network stigma towards people living with HIV/AIDS and their …). https://doi.org/10.1080/17441692.2014.1003572",
+  "plos_10_1371_journal_pone_0363281.pdf#14": "correct – PDF p.16. The printed fields agree with the primary record (Resilience moderates the association between stigma and psychological …). https://doi.org/10.1016/j.paid.2016.02.062",
+  "plos_10_1371_journal_pone_0363281.pdf#46": "correct – PDF p.17. The printed fields agree with the primary record (Models for the Stress-Buffering Functions of Coping Resources). https://doi.org/10.2307/2136658"
+ }
+}

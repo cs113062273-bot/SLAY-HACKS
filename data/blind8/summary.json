@@ -1,0 +1,179 @@
+{
+  "freezeCommit": "6b9e7b2eef3fbb6c39efd81bf7111fc416baf22b",
+  "startedAt": "2026-12-13T03:04:38.461Z",
+  "finishedAt": "2026-12-13T03:29:29.006Z",
+  "selectedPDFs": 14,
+  "selectionRejectedRecords": 319,
+  "extractionSuccesses": 14,
+  "extractionSuccessRate": 1.0,
+  "extractionFailures": [],
+  "references": 772,
+  "mainBibliographyTruthCount": 778,
+  "cappedCountCompleteness": 0.9922879177377892,
+  "excessEntries": 0,
+  "verified": 716,
+  "verifiedCoverage": 0.927461139896373,
+  "verifiedCountOverTruthCount": 0.9203084832904884,
+  "unverifiable": 18,
+  "unchecked": 2,
+  "unverifiableShare": 0.023316062176165803,
+  "uncheckedShare": 0.0025906735751295338,
+  "verdictCounts": {
+    "verified_minor": 239,
+    "verified": 477,
+    "unverifiable": 18,
+    "not_found": 18,
+    "id_mismatch": 4,
+    "metadata_error": 14,
+    "unchecked": 2
+  },
+  "flags": 36,
+  "flagReview": {
+    "real": 1,
+    "false": 35,
+    "uncertain": 0,
+    "pending": 0
+  },
+  "flagEvidencePending": 0,
+  "flagPrecision": 0.027777777777777776,
+  "falseAlarmsOverAllReferences": 0.04533678756476684,
+  "conditionalFalsePositiveRate": null,
+  "fieldSampleReferences": 70,
+  "fieldEvidencePending": 0,
+  "fields": {
+    "segmentation": {
+      "correct": 70,
+      "incorrect": 0,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 1.0
+    },
+    "title": {
+      "correct": 50,
+      "incorrect": 6,
+      "notApplicable": 14,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.8928571428571429
+    },
+    "authors": {
+      "correct": 67,
+      "incorrect": 3,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9571428571428572
+    },
+    "year": {
+      "correct": 70,
+      "incorrect": 0,
+      "notApplicable": 0,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 1.0
+    },
+    "venue": {
+      "correct": 62,
+      "incorrect": 6,
+      "notApplicable": 2,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9117647058823529
+    },
+    "identifiers": {
+      "correct": 35,
+      "incorrect": 2,
+      "notApplicable": 33,
+      "pending": 0,
+      "accuracyAmongReviewedApplicable": 0.9459459459459459
+    }
+  },
+  "missSample": {
+    "selected": 42,
+    "pending": 0,
+    "unclassified": 0,
+    "missed": 0
+  },
+  "endToEndSeconds": {
+    "median": 113.131,
+    "min": 10.462,
+    "max": 229.456
+  },
+  "parseSeconds": 5.887,
+  "verifySeconds": 1483.934,
+  "hostStats": {
+    "api.crossref.org": {
+      "200": 1167,
+      "404": 6,
+      "429": 1007,
+      "cache": 9
+    },
+    "api.datacite.org": {
+      "200": 172,
+      "404": 1,
+      "cache": 1
+    },
+    "api.openalex.org": {
+      "200": 100,
+      "404": 1,
+      "429": 67
+    },
+    "doi.org": {
+      "404": 1
+    },
+    "api.semanticscholar.org": {
+      "200": 82,
+      "404": 38,
+      "429": 262,
+      "cache": 2
+    },
+    "www.ebi.ac.uk": {
+      "200": 92,
+      "cache": 1
+    },
+    "inspirehep.net": {
+      "200": 16
+    }
+  },
+  "manualReviewComplete": true,
+  "numericTargetsMet": false,
+  "overallAcceptance": "failed",
+  "coverageComparators": {
+    "blind1": 0.7968503937007874,
+    "blind2": 0.7784946236559139
+  },
+  "caveats": [
+    "Selection requires a >=10-entry .bbl or JATS; source availability limits generality.",
+    "Node uses the browser core/settings but does not reproduce browser CORS behavior.",
+    "The intended scope is the main bibliography. Count completeness can include entries from the wrong scope.",
+    "Uncertain flags remain in precision denominator; no flags means undefined precision.",
+    "No sampled misses does not establish zero misses overall."
+  ],
+  "rawCappedCountCompleteness": 0.9922879177377892,
+  "scopeEvidencePending": 0,
+  "wrongScopeEntries": 0,
+  "separatelyExtractedSourceIdentities": 772,
+  "identityExtractionRecall": 0.9922879177377892,
+  "tiers": {
+    "not_located": {
+      "real": 0,
+      "false": 18,
+      "uncertain": 0,
+      "pending": 0
+    },
+    "possible": {
+      "real": 1,
+      "false": 15,
+      "uncertain": 0,
+      "pending": 0
+    },
+    "confirmed": {
+      "real": 0,
+      "false": 2,
+      "uncertain": 0,
+      "pending": 0
+    }
+  },
+  "confirmedTier": {
+    "flags": 2,
+    "precision": 0.0,
+    "falseAlarmsOverAllReferences": 0.0025906735751295338,
+    "shareOfRealErrors": 0.0
+  }
+}

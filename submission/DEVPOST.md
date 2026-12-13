@@ -48,7 +48,7 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden:
 
 - **It repairs claims instead of just flagging them, without letting a model write.** A correction may only delete words or copy phrases verbatim from the cited text. Every candidate is re-verified, and the smallest one that passes is shown. "Is this causal?" is judged from the study design: randomized methods vs association wording. When the source cannot support any version of the claim, BibWarden says so and offers nothing. On 201 naturally written unsupported citations it invented no rewrite. On planted errors it fixed direction, causal overstatement, wrong population and overgeneralization ([method](../docs/CLAIM_REPAIR.md)).
 - **It cross-verifies field by field.** Other checkers ask "does a paper with this title exist?" BibWarden aligns every candidate record back onto the raw reference string. The title, each author, year, venue and identifier must all point to *the same* work. This is what catches a hijacked DOI, swapped co-authors, a preprint cited as a journal paper, a near-miss title or a retracted work. It also recognizes when a difference is legitimate, such as an arXiv version's title or an online-first year.
-- **Every flag carries its evidence grade.** A flag is never just "not found". The confirmed tier is reserved for cases where independent fields agree, so the strongest accusations are the best supported ones.
+- **Every flag carries its evidence grade.** A flag is never just "not found". The confirmed tier is reserved for cases where independent fields agree. On unseen papers this has not yet held up (eighth audit: 0 of 2 confirmed flags were real), so every tier stays visible and the evidence sentence explains each grade.
 - **It checks claims scoped to their citation, on your laptop.** A sentence like "X does A [1], while Y does B [2]" is checked as two claims: A against [1] and B against [2]. A 102 MB fine-tuned DeBERTa verifier runs in WebAssembly in the tab. The manuscript text never leaves the device; only bibliographic metadata is sent to public indexes.
 - **It works for anyone, at no cost.** It is a static site with no server, account or API key, and it stays inside every free API tier.
 
@@ -73,11 +73,11 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden:
 |---|---|---|
 | 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | Hallucinator F1 .644 (28 of 71 flagged) |
 | HALLMARK v1.2 test, 825 citations, historical held-out run | **F1 .959**, no LLM | Claude Sonnet 4.6 alone .916; paid agent cascade .986 |
-| Seventh frozen PDF audit, 14 previously unseen papers | 717/727 bibliography entries recovered, 626/717 verified, 5 real errors and 39 false alarms (5.4% of extracted references); 0/42 sampled misses | Prospective run at a frozen commit, every flag reviewed by hand |
+| Eighth frozen PDF audit, 14 previously unseen papers | 772/778 bibliography entries recovered, 716/772 verified, 1 real error and 35 false alarms (4.5% of extracted references); 0/42 sampled misses | Prospective run at a frozen commit, every flag reviewed by hand with its evidence tier hidden |
 | Claim effect direction, 2,020 held-out assertions | Supported precision 76.8%; 331 of 335 Supported entailments kept | 69.5% from the same model and passages before the direction probe |
 | Manuscript review with 50 references | Same publisher-confirmed correction, all 50 entries preserved, 8 actions | 52 actions checking record by record |
 
-Seven frozen audits, each on 14 newly selected PDFs, track how the full pipeline behaves on papers nobody had looked at:
+Eight frozen audits, each on 14 newly selected PDFs, track how the full pipeline behaves on papers nobody had looked at:
 
 | Audit | Entries recovered | Verified | False alarms ÷ extracted |
 |---|---:|---:|---:|
@@ -88,6 +88,7 @@ Seven frozen audits, each on 14 newly selected PDFs, track how the full pipeline
 | 5 (Dec 2, stopped after 10 papers) | 503 extracted | 77.1% | 11.7% |
 | 6 (Dec 4) | 783/786 | 90.2% | 3.3% |
 | 7 (Dec 12) | 717/727 | 87.3% | 5.4% |
+| 8 (Dec 13) | 772/778 | 92.7% | 4.5% |
 
 The registered false-alarm target is 2%. No round has met it yet.
 
@@ -112,7 +113,7 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 ## Limitations (disclosed)
 
 - Claim support is weakest on subtle misrepresentation ("not substantiated"), a class where GPT-4 also fails. That is why the interface never states that verdict.
-- The seventh frozen audit recorded 5.4% false alarms (39 of 717 extracted references), above the 2% target. Most were reading errors: PDF layout, author boundaries and publication-version dates. Fixes made after an audit are measured only on development data until a new frozen audit runs.
+- The eighth frozen audit recorded 4.5% false alarms (35 of 772 extracted references), above the 2% target, and only 1 of its 36 flags was a real error. Half the false alarms were works no index held or could be reached for (mostly bare arXiv numbers in one physics paper); the rest were PDF reading errors and 2026 papers accepted but not yet indexed as published. Both flags in the *confirmed* tier were false alarms, so that tier is not yet a reliable signal on unseen papers. Fixes made after an audit are measured only on development data until a new frozen audit runs.
 - Separately numbered supplementary bibliographies are not included in the main-bibliography audit.
 - Superscript citations are read only when the paper uses no other citation style and the numbers form a citation sequence. On development PDFs this added claim checks for 5 papers without changing others. It has not yet been tested on independent papers.
 - Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable* and is reported that way. Free-tier rate limits slow long bibliographies.

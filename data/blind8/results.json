@@ -29274,7 +29274,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.9 prints three Nakanishi & Sofue PASJ papers in one entry with ditto dashes (2003, 55, 191; 2006, 58, 847; 2016, 68, 5). The 2003 paper exists in ADS; the run merged the three into one unsearchable row. https://ui.adsabs.harvard.edu/abs/2003PASJ...55..191N/abstract"
     },
     {
      "n": 31,
@@ -29305,7 +29306,8 @@
       ],
       "venue": "MPG.PuRe (Max Planck Society)"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.9 cites Sun, Zhang, Yang et al. 2026, Nature Astronomy, doi:10.1038/s41550-026-02938-y. Crossref resolves the DOI to Widespread corrugations superimposed on the Galactic warp in the outer CO disk by Sun, Zhang, Yang et al., Nat. Astron. 10, 1560 (2026). The alert compared it with an unrelated record. https://api.crossref.org/works/10.1038/s41550-026-02938-y"
     }
    ],
    "countCompleteness": 0.9512195121951219,
@@ -41225,7 +41227,8 @@
       "venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
       "doi": "10.1145/3292500.3330663"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.11 cites Chen, Zhao, Bian, Xing and Liu in KDD 2019, pp.2376-2384, which matches the ACM record. The venue CHI was read from the first author's given name Chi. https://doi.org/10.1145/3292500.3330663"
     },
     {
      "n": 8,
@@ -41252,7 +41255,8 @@
       "venue": "The Journal of Finance",
       "doi": "10.1111/j.1540-6261.1970.tb00518.x"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.11 cites Fama 1970, J. Finance 25(2), 383-417. The article is Fama's alone; the Crossref record adds Malkiel, the session discussant. https://api.crossref.org/works/10.1111/j.1540-6261.1970.tb00518.x"
     },
     {
      "n": 12,
@@ -41279,7 +41283,8 @@
       "venue": "The Journal of Alternative Investments",
       "doi": "10.3905/jai.2018.20.3.016"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.11 cites David Kuo Chuen Lee, Guo and Wang 2017 as the SSRN version. The record lists the same first author as Kuo Chuen (family name Lee); the authors and title match. https://doi.org/10.3905/jai.2018.20.3.016"
     }
    ],
    "countCompleteness": 1,
@@ -51690,7 +51695,8 @@
       "venue": "Discrete & Computational Geometry",
       "doi": "10.1007/pl00009293"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.14 prints Eppstein, Paterson and Yao, DCG 17(3):263-282, 1997, as entry 6 with its correct DOI. The run merged entries 6-9 and took 2024 from entry 9 (Iino and Sakiyama). https://doi.org/10.1007/PL00009293"
     }
    ],
    "countCompleteness": 0.8333333333333334,
@@ -55830,7 +55836,8 @@
       "No matching work in Crossref, OpenAlex, DataCite",
       "Nearest record: “Two-hidden-layer ReLU neural networks and finite elements” (53% title similarity)"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.13 cites the 2024 Muon blog post by Keller Jordan et al. The post exists; it is not indexed by scholarly databases. https://kellerjordan.github.io/posts/muon/"
     },
     {
      "n": 21,
@@ -55858,7 +55865,8 @@
       "venue": "arXiv.org",
       "doi": "10.48550/arxiv.2602.03515"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.13 cites Jung, Shin and Lee at ICML 2026 with arXiv:2602.03515. The arXiv record carries the comment ICML 2026, so the venue is confirmed. https://arxiv.org/abs/2602.03515"
     },
     {
      "n": 52,
@@ -55873,7 +55881,8 @@
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC",
       "Nearest record: “Towards optimal scheduling of deep learning training jobs in GPU clusters” (55% title similarity)"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.15 cites The Ultra-Scale Playbook (Tazi et al., 2025), a Hugging Face online book. It exists at the nanotron space; it is not indexed. https://huggingface.co/spaces/nanotron/ultrascale-playbook"
     }
    ],
    "countCompleteness": 1,
@@ -425068,7 +425077,8 @@
       "venue": "Oberwolfach Seminars",
       "doi": "10.1007/978-3-7643-8399-2_3"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.12 prints a ditto author (Hoyois, from [5]) with Homotopy invariance of the motivic sphere, Oberwolfach Rep. 22 (2025), pp.1955-1958, in Report 36/2025. Crossref holds that report, Algebraic K-theory, OWR 22, pp.1949-2012. https://doi.org/10.4171/owr/2025/36"
     },
     {
      "n": 10,
@@ -425093,7 +425103,8 @@
       "venue": "Journal of Algebra",
       "doi": "10.1016/j.jalgebra.2026.03.012"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.12 prints a ditto author (Park, from the previous entry) with Construction of logarithmic cohomology theories II, J. Algebra 698 (2026). The Elsevier record lists Park as sole author. https://doi.org/10.1016/j.jalgebra.2026.03.012"
     }
    ],
    "countCompleteness": 1,
@@ -427990,7 +428001,8 @@
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC",
       "Nearest record: “title 16368” (55% title similarity)"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.20 cites Agullo, Bonga, Martín-Martínez et al., PRD 111, 085013 (2025), arXiv 2409.16368. arXiv lists The multimode nature of spacetime entanglement in QFT by the same eight authors. https://arxiv.org/abs/2409.16368"
     },
     {
      "n": 20,
@@ -428004,7 +428016,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.20 cites Pye, Hingane and Jonsson (2026), arXiv 2605.23824. arXiv lists The negativity core of a 1+1D massless scalar quantum field by the same three authors. https://arxiv.org/abs/2605.23824"
     },
     {
      "n": 21,
@@ -428031,7 +428044,8 @@
       "venue": "30231",
       "doi": "10.5270/esa-nb6z3dq"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.20 cites Pye, Hingane and Jonsson (2026), arXiv 2606.30231. arXiv lists Exact calculation of entanglement negativity for a 1+1D massless scalar field by the same authors. https://arxiv.org/abs/2606.30231"
     },
     {
      "n": 43,
@@ -428044,7 +428058,8 @@
      "issues": [
       "arXiv:quant-ph/0008006 points to a different work: “Distillation of vacuum entanglement to EPR pairs”"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.20 cites B. Reznik (2000), quant-ph/0008006. arXiv lists Distillation of vacuum entanglement to EPR pairs by Benni Reznik, August 2000; the citation prints no title, so nothing contradicts it. https://arxiv.org/abs/quant-ph/0008006"
     },
     {
      "n": 48,
@@ -428058,7 +428073,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.21 cites Agullo, Bonga and Ribes-Metidieri, CQG 43, 01LT01 (2026), arXiv 2409.16366. arXiv lists Inflation does not create entanglement in local observables by the same three authors. https://arxiv.org/abs/2409.16366"
     },
     {
      "n": 49,
@@ -428083,7 +428099,8 @@
       "venue": "Art Sales Catalogues Online",
       "doi": "10.1163/2210-7886_asc-11055"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.21 cites Agullo, Martín-Martínez, Nadal-Gisbert, Ribes-Metidieri and Yamaguchi (2025), arXiv 2512.11055. arXiv lists the same five authors. https://arxiv.org/abs/2512.11055"
     },
     {
      "n": 50,
@@ -428098,7 +428115,8 @@
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC",
       "Nearest record: “title 18410” (55% title similarity)"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.21 cites Agullo, Martín-Martínez, Nadal-Gisbert and Yamaguchi (2025), arXiv 2512.18410. arXiv lists the same four authors. https://arxiv.org/abs/2512.18410"
     },
     {
      "n": 55,
@@ -428112,7 +428130,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.21 cites Jarema, Tajik, Schmiedmayer, Weinfurtner and Haas (2025), arXiv 2510.13783. arXiv lists Observation of area laws in an interacting quantum field simulator by the same authors. https://arxiv.org/abs/2510.13783"
     },
     {
      "n": 56,
@@ -428136,7 +428155,8 @@
       ],
       "doi": "10.58837/chula.taic.113"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.21 cites Jarema, Bunney, Barroso, Tajik, Goodwin and Weinfurtner (2025), arXiv 2508.07247. arXiv lists the same six authors. https://arxiv.org/abs/2508.07247"
     },
     {
      "n": 62,
@@ -428149,7 +428169,8 @@
      "issues": [
       "doi:10.1103/physreva.69.031802 points to a different work: “Squeezing in semiconductor microcavities in the strong-coupling regime”"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.21 cites Karr, Baas, Houdré and Giacobino, PRA 69, 031802(R) (2004) with its APS DOI. Crossref gives Squeezing in semiconductor microcavities in the strong-coupling regime by those four authors; the citation prints no title. https://api.crossref.org/works/10.1103/PhysRevA.69.031802"
     },
     {
      "n": 77,
@@ -428163,7 +428184,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.21 cites Muñoz de Nova, Golubkov, Kolobov and Steinhauer, Nature 569, 688 (2019), arXiv 1809.00913. arXiv gives the same authors with journal reference Nature 569, 688-691 (2019). https://arxiv.org/abs/1809.00913"
     },
     {
      "n": 109,
@@ -428186,7 +428208,8 @@
       "venue": "Quantum Private Communication",
       "doi": "10.1007/978-3-642-03296-7_8"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.22 cites a private communication from the Oberthaler group. It is not a publication and cannot be wrong as cited; the alert compared it with an unrelated book chapter. https://doi.org/10.1007/978-3-642-03296-7_8"
     },
     {
      "n": 118,
@@ -428199,7 +428222,8 @@
      "issues": [
       "doi:10.1103/physreva.69.031802 points to a different work: “Squeezing in semiconductor microcavities in the strong-coupling regime”"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.22 repeats Karr, Baas, Houdré and Giacobino, PRA 69 (2004) with the DOI. Crossref confirms the DOI is their article; the citation prints no title. https://api.crossref.org/works/10.1103/PhysRevA.69.031802"
     },
     {
      "n": 120,
@@ -428221,7 +428245,8 @@
       ],
       "doi": "10.1007/978-3-540-28574-8"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.22 cites Walls and Milburn, Quantum optics (Springer, Berlin, 2008), with catalogue punctuation. The Springer record is Quantum Optics, 2008. The publisher name was read into the title. https://doi.org/10.1007/978-3-540-28574-8"
     },
     {
      "n": 128,
@@ -428235,7 +428260,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.22 cites Ferrini, Gazeau, Coudreau, Fabre and Treps (2013), arXiv 1303.5355. arXiv lists the same five authors, March 2013. https://arxiv.org/abs/1303.5355"
     },
     {
      "n": 132,
@@ -428249,7 +428275,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.22 cites Delhom, Guerrero, Calizaya Cabrera et al., PRD 109, 105024 (2024), arXiv 2310.16031. arXiv lists the same eight authors and notes the published version. https://arxiv.org/abs/2310.16031"
     },
     {
      "n": 136,
@@ -428264,7 +428291,8 @@
       "No matching work in Crossref, OpenAlex, DataCite, Europe PMC",
       "Nearest record: “title 21740” (55% title similarity)"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.22 cites Agullo and Mele (2026), arXiv 2611.21740. arXiv lists the same two authors, November 2026. https://arxiv.org/abs/2611.21740"
     }
    ],
    "countCompleteness": 1,
@@ -468626,7 +468654,8 @@
       "venue": "Physical Review B",
       "doi": "10.1103/physrevb.82.014506"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.22 cites Risdiana et al., PRB 82, 014506 (2010) with the DOI; the title differs only by the PDF's broken subscript in high-Tc. The DOI resolves to this article. https://doi.org/10.1103/physrevb.82.014506"
     },
     {
      "n": 58,
@@ -468652,7 +468681,8 @@
       "venue": "Numerical Linear Algebra for High-Performance Computers",
       "doi": "10.1137/1.9780898719611.ch2"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.23 cites McCalpin, Memory bandwidth and machine balance in current high performance computers, TCCA Newsletter, Dec. 1995. The paper is hosted by its author; newsletters are not indexed. https://www.cs.virginia.edu/~mccalpin/papers/balance/"
     },
     {
      "n": 59,
@@ -468666,7 +468696,8 @@
       "Semantic Scholar did not respond; re-run later to confirm",
       "No matching work in OpenAlex, Europe PMC"
      ],
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.23 cites JEDEC DDR5 SDRAM standard JESD79-5 (2020). The standard exists in the JEDEC catalogue; standards are not indexed as works. https://www.jedec.org/standards-documents/docs/jesd79-5c"
     },
     {
      "n": 62,
@@ -468694,7 +468725,8 @@
       "venue": "arXiv",
       "doi": "10.48550/arxiv.1808.01590"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.23 cites Togo and Tanaka, Spglib, arXiv:1808.01590 (2018). Version 1 (August 2018) lists exactly Togo and Tanaka; Shinohara was added in a later version. https://arxiv.org/abs/1808.01590v1"
     }
    ],
    "countCompleteness": 1,
@@ -614903,7 +614935,8 @@
       "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
       "doi": "10.1111/1467-9868.00336"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.10 cites Barndorff-Nielsen and Shephard, JRSS B 64(2):253-280, 2002, matching the record. Ole is the first author's given name, not a missing author. https://doi.org/10.1111/1467-9868.00336"
     },
     {
      "n": 20,
@@ -614932,7 +614965,8 @@
       "venue": "NOAA National Centers for Environmental Information",
       "doi": "10.25921/82ty-9e16"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.11 cites IBTrACS v4r01 by Gahtan, Knapp, Schreck, Diamond, Kossin and Kruk (2024), doi:10.25921/82ty-9e16. NOAA's landing page gives exactly this Cite as line; the DataCite record stores given names in the family field. https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01552"
     },
     {
      "n": 26,
@@ -614963,7 +614997,8 @@
       "venue": "arXiv.org",
       "doi": "10.48550/arxiv.2604.27443"
      },
-     "judgement": ""
+     "judgement": "false alarm",
+     "review": "PDF p.11 cites Guo et al. in NeurIPS volume 39, 2026, to appear, with arXiv:2604.27443. OpenReview lists the same six authors as a NeurIPS 2026 poster (camera-ready title begins ABCD), so the venue is confirmed. https://openreview.net/forum?id=j5oO6647Tp"
     }
    ],
    "countCompleteness": 1,
@@ -648204,7 +648239,8 @@
       "venue": "Nature",
       "doi": "10.1038/514550a"
      },
-     "judgement": ""
+     "judgement": "real error",
+     "review": "PDF p.13 cites Van Noorden, The top 100 papers, Nature News 640:591, 2025. Nature 640, p.591 (2025) is Van Noorden's These are the most-cited research papers of all time; The top 100 papers is his 2014 feature in Nature 514. The title belongs to a different work. The alert named the 2014 record rather than the title error. https://doi.org/10.1038/d41586-025-01124-w https://doi.org/10.1038/514550a"
     }
    ],
    "countCompleteness": 1,

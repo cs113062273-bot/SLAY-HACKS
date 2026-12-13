@@ -29,17 +29,19 @@
       "placeholders": []
     },
     "n": 67,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 21,
+    "expected": {
+      "entry": "Skilling, J. 2004, in American Institute of Physics Conference Series, Vol. 735, Bayesian Inference and Maximum Entropy Methods in Science and Engineering: 24th International Workshop on Bayesian Inference and Maximum Entropy Methods in Science and Engineering, ed. R. Fischer, R. Preuss, & U. V. Toussaint (AIP), 395-405, doi: 10.1063/1.1835238"
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
+    },
+    "note": "AIP conference style prints the proceedings title, not the paper title."
   },
   {
     "file": "astro-ph.SR_2612.17070.pdf",
@@ -83,15 +85,17 @@
       "placeholders": []
     },
     "n": 78,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 22,
+    "expected": {
+      "entry": "Whittet, D. C. B., Shenoy, S. S., Clayton, G. C., & Gordon, K. D. 2004, ApJ, 602, 291, doi: 10.1086/380837"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -133,15 +137,17 @@
       "placeholders": []
     },
     "n": 69,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 21,
+    "expected": {
+      "entry": "Somers, G., Cao, L., & Pinsonneault, M. H. 2020, The Astrophysical Journal, 891, 29, doi: 10.3847/1538-4357/ab722e"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -183,15 +189,17 @@
       "placeholders": []
     },
     "n": 62,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 21,
+    "expected": {
+      "entry": "Rhode, K. L., Herbst, W., & Mathieu, R. D. 2001, AJ, 122, 3258, doi: 10.1086/324448"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -233,17 +241,19 @@
       "placeholders": []
     },
     "n": 79,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 22,
+    "expected": {
+      "entry": "Zú˜niga-Fernández, S., Bayo, A., Elliott, P., et al. 2020, Astronomy & Astrophysics, 645, A30, doi: 10.1051/0004-6361/202037830"
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": "na",
+      "authors": false,
+      "year": true,
+      "venue": true,
+      "identifiers": true
+    },
+    "note": "First author family name garbled (Zú˜niga for Zúñiga): the accent was misplaced during text extraction."
   },
   {
     "file": "astro-ph.GA_2612.15977.pdf",
@@ -285,15 +295,17 @@
       "placeholders": []
     },
     "n": 16,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 9,
+    "expected": {
+      "entry": "Marasco, A., Fraternali, F., van der Hulst, J. M., & Oosterloo, T. 2017, A&A, 607, A106"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -333,15 +345,17 @@
       "placeholders": []
     },
     "n": 33,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 9,
+    "expected": {
+      "entry": "Yang, J., Yan, Q.-Z., Su, Y., et al. 2026, ApJS, 282, 65"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -381,15 +395,17 @@
       "placeholders": []
     },
     "n": 27,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 9,
+    "expected": {
+      "entry": "Su, Y., Yang, J., Yan, Q.-Z., et al. 2021, ApJ, 910, 131"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -429,15 +445,17 @@
       "placeholders": []
     },
     "n": 36,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 9,
+    "expected": {
+      "entry": "Yim, K., Wong, T., Xue, R., et al. 2014, AJ, 148, 127"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -477,15 +495,17 @@
       "placeholders": []
     },
     "n": 30,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 9,
+    "expected": {
+      "entry": "Sun, Y., Yang, J., Yan, Q.-Z., et al. 2024b, ApJS, 275, 35"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -527,15 +547,17 @@
       "placeholders": []
     },
     "n": 10,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Rebecca Killick, Paul Fearnhead, and Idris A Eckley. 2012. Optimal detection of changepoints with a linear computational cost. J. Amer. Statist. Assoc. 107, 500 (2012), 1590-1598."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -569,15 +591,17 @@
       "placeholders": []
     },
     "n": 23,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Agnes Virlics. 2013. Investment decision making and risk. Procedia Economics and Finance 6 (2013), 169-177."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -615,15 +639,17 @@
       "placeholders": []
     },
     "n": 31,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Tian Zhu and Wei Zhu. 2022. Quantitative trading through random perturbation Q-network with nonlinear transaction costs. Stats 5, 2 (2022), 546-560."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -661,17 +687,19 @@
       "placeholders": []
     },
     "n": 5,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 11,
+    "expected": {
+      "entry": "James W Cooley and John W Tukey. 1965. An algorithm for the machine calculation of complex Fourier series. Mathematics of computation 19, 90 (1965), 297-301."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": false,
+      "identifiers": "na"
+    },
+    "note": "Volume in venue."
   },
   {
     "file": "cs.CE_2612.16415.pdf",
@@ -714,15 +742,17 @@
       "placeholders": []
     },
     "n": 33,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Jie Zou, Jiashu Lou, Baohua Wang, and Sixue Liu. 2024. A novel deep reinforcement learning based automated stock trading system using cascaded lstm networks. Expert Systems with Applications 242 (2024), 122801."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -763,15 +793,17 @@
       "placeholders": []
     },
     "n": 2,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 14,
+    "expected": {
+      "entry": "Franz Aurenhammer, Rolf Klein, and Der-Tsai Lee. Voronoi Diagrams and Delaunay Triangulations. World Scientific, 2013. doi:10.1142/8685."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -812,17 +844,19 @@
       "placeholders": []
     },
     "n": 8,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 15,
+    "expected": {
+      "entry": "Horst Martini, Luis Montejano, and Déborah Oliveros. Bodies of Constant Width: An Introduction to Convex Geometry with Applications. Birkhäuser, Cham, 2019. doi:10.1007/ 978-3-030-03868-7."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
+    },
+    "note": "DOI rejoined across the line break."
   },
   {
     "file": "cs.CG_2612.14520.pdf",
@@ -856,15 +890,17 @@
       "placeholders": []
     },
     "n": 14,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 15,
+    "expected": {
+      "entry": "Žarko Ranđelović. Realizing prespecified minimum and maximum distances in metric spaces. Congressus Numerantium, 237:143-167, 2026. arXiv:2409.14648, doi:10.61091/cn237-10."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -914,15 +950,17 @@
       "placeholders": []
     },
     "n": 1,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 14,
+    "expected": {
+      "entry": "Alok Aggarwal, Maria M. Klawe, Shlomo Moran, Peter Shor, and Robert Wilber. Geometric applications of a matrix-searching algorithm. Algorithmica, 2:195-208, 1987. doi:10.1007/ BF01840359."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -962,15 +1000,17 @@
       "placeholders": []
     },
     "n": 4,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 14,
+    "expected": {
+      "entry": "Peter Eades and Sue Whitesides. The logic engine and the realization problem for nearest neighbor graphs. Theoretical Computer Science, 169(1):23-37, 1996. doi:10.1016/S0304-3975(97) 84223-5."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -1020,15 +1060,17 @@
       "placeholders": []
     },
     "n": 5,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 12,
+    "expected": {
+      "entry": "Shane Bergsma, Nolan Simran Dey, Gurpreet Gosal, Gavia Gray, Daria Soboleva, and Joel Hestness. Power lines: Scaling laws for weight decay and batch size in LLM pre-training. In The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -1081,17 +1123,19 @@
       "placeholders": []
     },
     "n": 20,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 13,
+    "expected": {
+      "entry": "Keller Jordan, Yuchen Jin, Vlado Boza, Jiacheng You, Franz Cesista, Laker Newhouse, and Jeremy Bernstein. Muon: An optimizer for hidden layers in neural networks, 2024."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": "na",
+      "identifiers": "na"
+    },
+    "note": "Blog post; no venue printed."
   },
   {
     "file": "cs.LG_2612.17260.pdf",
@@ -1140,17 +1184,19 @@
       "placeholders": []
     },
     "n": 61,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 16,
+    "expected": {
+      "entry": "Huiping Zhuang, Zhenyu Weng, Fulin Luo, Toh Kar-Ann, Haizhou Li, and Zhiping Lin. Accumulated decoupled learning with gradient staleness mitigation for convolutional neural networks. In Marina Meila and Tong Zhang (eds.), Proceedings of the 38th International Conference on Machine Learning, volume 139 of Proceedings of Machine Learning Research, pp. 12935-12944. PMLR, 18-24 Jul 2021."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
+    },
+    "note": "Printed as Toh Kar-Ann; parsed literally as printed."
   },
   {
     "file": "cs.LG_2612.17260.pdf",
@@ -1194,17 +1240,19 @@
       "placeholders": []
     },
     "n": 62,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 16,
+    "expected": {
+      "entry": "Philip Zmushko, Egor Petrov, Nursultan Abdullaev, Khrushchev Mikhail, and Samuel Horváth. Onestep gradient delay is not a barrier for large-scale asynchronous pipeline parallel LLM pretraining. In Forty-third International Conference on Machine Learning, 2026."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
+    },
+    "note": "Printed as Khrushchev Mikhail; parsed literally as printed."
   },
   {
     "file": "cs.LG_2612.17260.pdf",
@@ -1263,15 +1311,17 @@
       "placeholders": []
     },
     "n": 49,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 15,
+    "expected": {
+      "entry": "Jie Ren, Samyam Rajbhandari, Reza Yazdani Aminabadi, Olatunji Ruwase, Shuangyan Yang, Minjia Zhang, Dong Li, and Yuxiong He. ZeRO-Offload: Democratizing billion-scale model training. In 2021 USENIX Annual Technical Conference (USENIX ATC 21), 2021. arXiv:2101.06840."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -1304,17 +1354,19 @@
       "placeholders": []
     },
     "n": 4,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 12,
+    "expected": {
+      "entry": "X. Chen, Logarithmic Suslin rigidity and comparisons of logarithmic motives. Preprint, arXiv:2611.39983, 2026."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": false,
+      "authors": true,
+      "year": true,
+      "venue": false,
+      "identifiers": true
+    },
+    "note": "Preprint and arXiv words appended to the title; the year read as the venue."
   },
   {
     "file": "math.AG_2612.15717.pdf",
@@ -1350,15 +1402,17 @@
       "placeholders": []
     },
     "n": 7,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 12,
+    "expected": {
+      "entry": "F. Morel and V. Voevodsky, A1-homotopy theory of schemes, Inst. Hautes Études Sci. Publ. Math., (1999), pp. 45-143 (2001)."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -1382,17 +1436,19 @@
       "placeholders": []
     },
     "n": 9,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 12,
+    "expected": {
+      "entry": ", On the log motivic stable homotopy groups, Homology, Homotopy Appl., 27 (2025), pp. 1-15."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": false,
+      "authors": false,
+      "year": true,
+      "venue": false,
+      "identifiers": "na"
+    },
+    "note": "The repeated-author dash for Park was not resolved; the whole entry became the title and the journal was lost."
   },
   {
     "file": "math.AG_2612.15717.pdf",
@@ -1423,17 +1479,19 @@
       "placeholders": []
     },
     "n": 5,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 12,
+    "expected": {
+      "entry": "M. Hoyois, Remarks on the motivic sphere without A1-invariance. Preprint, arXiv:2410.16757, 2024."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": false,
+      "authors": true,
+      "year": true,
+      "venue": false,
+      "identifiers": true
+    },
+    "note": "Preprint and arXiv words appended to the title; the year read as the venue."
   },
   {
     "file": "math.AG_2612.15717.pdf",
@@ -1464,17 +1522,19 @@
       "placeholders": []
     },
     "n": 8,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 12,
+    "expected": {
+      "entry": "D. Park, Construction of logarithmic cohomology theories I. Preprint, arXiv:2503.01043, 2025."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": false,
+      "authors": true,
+      "year": true,
+      "venue": false,
+      "identifiers": true
+    },
+    "note": "Preprint and arXiv words appended to the title; the year read as the venue."
   },
   {
     "file": "cond-mat.quant-gas_2612.15457.pdf",
@@ -1518,17 +1578,19 @@
       "placeholders": []
     },
     "n": 55,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 21,
+    "expected": {
+      "entry": "M. T. Jarema, M. Tajik, J. Schmiedmayer, S. Weinfurtner, and T. Haas (2025), 2510.13783."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": false,
+      "authors": true,
+      "year": true,
+      "venue": "na",
+      "identifiers": false
+    },
+    "note": "Titleless entry: the bare arXiv number 2510.13783 was read as the title and not extracted as an identifier."
   },
   {
     "file": "cond-mat.quant-gas_2612.15457.pdf",
@@ -1571,15 +1633,17 @@
       "placeholders": []
     },
     "n": 12,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 20,
+    "expected": {
+      "entry": "J. Trevison, K. Yamaguchi, and M. Hotta, Journal of Physics A: Mathematical and Theoretical 52, 125402 (2019), ISSN 1751-8121, URL http://dx.doi.org/10. 1088/1751-8121/ab065b."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -1652,15 +1716,17 @@
       "placeholders": []
     },
     "n": 71,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 21,
+    "expected": {
+      "entry": "M. Sparn, E. Kath, N. Liebster, J. Duchene, C. F. Schmidt, M. Tolosa-Simeón, Á. Parra-López, S. Floerchinger, H. Strobel, and M. K. Oberthaler, Phys. Rev. Lett. 133, 260201 (2024), URL https://link. aps.org/doi/10.1103/PhysRevLett.133.260201."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -1701,17 +1767,19 @@
       "placeholders": []
     },
     "n": 98,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 22,
+    "expected": {
+      "entry": "A. Karpishkov, M. Nefedov, and V. Saleev, Phys. Rev. D 104, 016008 (2021), 2008.07232."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": false
+    },
+    "note": "Bare arXiv number 2008.07232 not extracted."
   },
   {
     "file": "cond-mat.quant-gas_2612.15457.pdf",
@@ -1748,15 +1816,17 @@
       "placeholders": []
     },
     "n": 91,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 21,
+    "expected": {
+      "entry": "G. Vidal and R. F. Werner, Phys. Rev. A 65, 032314 (2002), quant-ph/0102117."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": "na",
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -1794,15 +1864,17 @@
       "placeholders": []
     },
     "n": 55,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 23,
+    "expected": {
+      "entry": "K. Schwarz, P. Mohn, Itinerant metamagnetism in YCo2, J. Phys. F: Met. Phys. 14 (1984) L129. doi: 10.1088/0305-4608/14/7/008."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -1844,17 +1916,19 @@
       "placeholders": []
     },
     "n": 32,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 22,
+    "expected": {
+      "entry": "A. I. Liechtenstein, V. I. Anisimov, J. Zaanen, Density-functional theory and strong interactions: Orbital ordering in Mott-Hubbard insulators, Phys. Rev. B 52 (1995) R5467-R5470. doi:10.1103/ PhysRevB.52.R5467."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
+    },
+    "note": "DOI rejoined across the line break."
   },
   {
     "file": "physics.comp-ph_2612.17003.pdf",
@@ -1894,17 +1968,19 @@
       "placeholders": []
     },
     "n": 3,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 21,
+    "expected": {
+      "entry": "V. I. Anisimov, J. Zaanen, O. K. Andersen, Band theory and Mott insulators: Hubbard U instead of Stoner I, Phys. Rev. B 44 (1991) 943-954. doi:10. 1103/PhysRevB.44.943."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
+    },
+    "note": "DOI rejoined across the line break."
   },
   {
     "file": "physics.comp-ph_2612.17003.pdf",
@@ -1934,15 +2010,17 @@
       "placeholders": []
     },
     "n": 58,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 23,
+    "expected": {
+      "entry": "J. D. McCalpin, Memory bandwidth and machine balance in current high performance computers, IEEE Computer Society Technical Committee on Computer Architecture (TCCA) Newsletter, pp. 19-25 (Dec. 1995)."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -1988,15 +2066,17 @@
       "placeholders": []
     },
     "n": 18,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 21,
+    "expected": {
+      "entry": "Y. Fukuzumi, K. Mizuhashi, K. Takenaka, S. Uchida, Universal superconductor-insulator transition and Tc depression in Zn-substituted high-Tc cuprates in the underdoped regime, Phys. Rev. Lett. 76 (1996) 684- 687. doi:10.1103/PhysRevLett.76.684."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -2065,15 +2145,17 @@
       "placeholders": []
     },
     "n": 13,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 9,
+    "expected": {
+      "entry": "Agustin O Alvarez, Marisé García-Batlle, Ferdinand Lédée, Eric Gros-Daillon, Javier Mayén Guillén, Jean-Marie Verilhac, Thibault Lemercier, Julien Zaccaro, Lluis F Marsal, Osbel Almora, et al. Ion migration and space-charge zones in metal halide perovskites through short-circuit transient current and numerical simulations. Advanced Electronic Materials, 10(11):2400241, 2024."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2142,15 +2224,17 @@
       "placeholders": []
     },
     "n": 9,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 8,
+    "expected": {
+      "entry": "Nathan S Hill, Matthew V Cowley, Nadja Gluck, Miriam H Fsadni, Will Clarke, Yinghong Hu, Matthew J Wolf, Noel Healy, Marina Freitag, Thomas J Penfold, et al. Ionic accumulation as a diagnostic tool in perovskite solar cells: characterizing band alignment with rapid voltage pulses. Advanced Materials, 35(32):2302146, 2023."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2220,15 +2304,17 @@
       "placeholders": []
     },
     "n": 14,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 9,
+    "expected": {
+      "entry": "Xiaopeng Zheng, Zhen Li, Yi Zhang, Min Chen, Tuo Liu, Chuanxiao Xiao, Danpeng Gao, Jay B Patel, Darius Kuciauskas, Artiom Magomedov, et al. Co-deposition of hole-selective contact and absorber for improving the processability of perovskite solar cells. Nature Energy, 8(5):462-472, 2023."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2281,15 +2367,17 @@
       "placeholders": []
     },
     "n": 7,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 8,
+    "expected": {
+      "entry": "Biruk Alebachew Seid, Sercan Ozen, Andrés-Felipe Castro-Méndez, Dieter Neher, Martin Stolterfoht, and Felix Lang. Mitigating mobile-ion-induced instabilities and performance losses in 2d passivated perovskite solar cells. Advanced Materials, 37(30):2501588, 2025."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2326,15 +2414,17 @@
       "placeholders": []
     },
     "n": 11,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 8,
+    "expected": {
+      "entry": "Moritz C Schmidt and Bruno Ehrler. How many mobile ions can electrical measurements detect in perovskite solar cells? ACS Energy Letters, 10(5):2457, 2025."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2376,17 +2466,19 @@
       "placeholders": []
     },
     "n": 27,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Mohamed Hamdouche, Pierre Henry-Labordère, and Huyˆen Pham. Nonparametric generative modeling for time series via Schrödinger bridge. Journal of Machine Learning Research, 27(58):1-23, 2026."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
+    },
+    "note": "Given name Huyên keeps a detached accent (Huyˆen); family names correct."
   },
   {
     "file": "stat.ML_2612.17252.pdf",
@@ -2423,15 +2515,17 @@
       "placeholders": []
     },
     "n": 28,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Calypso Herrera, Florian Krach, and Josef Teichmann. Neural jump ordinary differential equations: Consistent continuous-time prediction and filtering. In International Conference on Learning Representations, 2021."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2472,15 +2566,17 @@
       "placeholders": []
     },
     "n": 49,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 12,
+    "expected": {
+      "entry": "Santanu Subhash Rathod, Pietro Liò, and Xiao Zhang. SplineFlow: Flow matching for dynamical systems with B-spline interpolants, 2026. arXiv:2601.23072."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -2540,15 +2636,17 @@
       "placeholders": []
     },
     "n": 60,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 12,
+    "expected": {
+      "entry": "Alexander Tong, Nikolay Malkin, Kilian Fatras, Lazar Atanackovic, Yanlei Zhang, Guillaume Huguet, Guy Wolf, and Yoshua Bengio. Simulation-free Schrödinger bridges via score and flow matching. In Proceedings of the 27th International Conference on Artificial Intelligence and Statistics, volume 238 of Proceedings of Machine Learning Research, pages 1279-1287, 2024."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2586,15 +2684,17 @@
       "placeholders": []
     },
     "n": 3,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 10,
+    "expected": {
+      "entry": "Federico M. Bandi and Peter C. B. Phillips. Fully nonparametric estimation of scalar diffusion models. Econometrica, 71(1):241-283, 2003."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2629,17 +2729,19 @@
       "placeholders": []
     },
     "n": 34,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 6,
+    "expected": {
+      "entry": "P. Bermejo and M. Cerezo, Coherent-core simulation of out-of-time-order correlators (2026), companion manuscript."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": false,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
+    },
+    "note": "The year (2026) was kept inside the title."
   },
   {
     "file": "quant-ph_2612.17309.pdf",
@@ -2670,15 +2772,17 @@
       "placeholders": []
     },
     "n": 37,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 6,
+    "expected": {
+      "entry": "R. B. Griffiths, Consistent histories and the interpretation of quantum mechanics, Journal of Statistical Physics 36, 219 (1984)."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2710,17 +2814,19 @@
       "placeholders": []
     },
     "n": 3,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 5,
+    "expected": {
+      "entry": "U. Schollwock, The density-matrix renormalization group in the age of matrix product states, Annals of physics 326, 96 (2011)."
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": false,
+      "identifiers": "na"
+    },
+    "note": "Volume in venue."
   },
   {
     "file": "quant-ph_2612.17309.pdf",
@@ -2771,15 +2877,17 @@
       "placeholders": []
     },
     "n": 9,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 6,
+    "expected": {
+      "entry": "A. Angrisani, A. Schmidhuber, M. S. Rudolph, M. Cerezo, Z. Holmes, and H.-Y. Huang, Classically Estimating Observables of Noiseless Quantum Circuits, Phys. Rev. Lett. 135, 170602 (2025)."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2828,15 +2936,17 @@
       "placeholders": []
     },
     "n": 14,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 6,
+    "expected": {
+      "entry": "M. L. Goh, M. Larocca, L. Cincio, M. Cerezo, and F. Sauvage, Lie-algebraic classical simulations for quantum computing, Physical Review Research 7, 033266 (2025)."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -2892,15 +3002,17 @@
       "placeholders": []
     },
     "n": 94,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 15,
+    "expected": {
+      "entry": "David A. Jacques, William A. McEwan, Laura Hilditch, Amanda J. Price, Greg J. Towers, and Leo C. James. HIV-1 uses dynamic capsid pores to import nucleotides and fuel encapsidated DNA synthesis. Nature, 536(7616):349-353, 2016. doi: 10.1038/nature19098."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -2949,15 +3061,17 @@
       "placeholders": []
     },
     "n": 85,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 14,
+    "expected": {
+      "entry": "Saori Maki-Yonekura, Keisuke Kawakami, Kiyofumi Takaba, Tasuku Hamaguchi, and Koji Yonekura. Measurement of charges and chemical bonding in a cryo-em structure. Communications Chemistry, 6(1):98, 2023."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -3008,15 +3122,17 @@
       "placeholders": []
     },
     "n": 19,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 13,
+    "expected": {
+      "entry": "Teddy Koker, Keegan Quigley, Eric Taw, Kevin Tibbetts, and Lin Li. Higher-order equivariant neural networks for charge density prediction in materials. npj Computational Materials, 10(1):161, Jul 2024. ISSN 2057-3960. doi: 10.1038/s41524-024-01343-1."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3065,15 +3181,17 @@
       "placeholders": []
     },
     "n": 109,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 15,
+    "expected": {
+      "entry": "Zhandos A Moldabekov, Xuecheng Shao, Michele Pavanello, Jan Vorberger, and Tobias Dornheim. Nonlocal vs local pseudopotentials affect kinetic energy kernels in orbital-free dft. Electronic Structure, 7(1):015006, 2025."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": "na"
     },
     "note": ""
   },
@@ -3138,15 +3256,17 @@
       "placeholders": []
     },
     "n": 9,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 13,
+    "expected": {
+      "entry": "Daan Camps, Ermal Rrapaj, Katherine Klymko, Hyeongjin Kim, Kevin Gott, Siva Darbha, Jan Balewski, Brian Austin, and Nicholas J Wright. Quantum computing technology roadmaps and capability assessment for scientific computing-an analysis of use cases from the nersc workload. arXiv preprint arXiv:2509.09882, 2025."
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3192,15 +3312,17 @@
       "placeholders": []
     },
     "n": 12,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Aliyu ZY, Babadoko A, Mamman A. Hydroxyurea Utilization in Nigeria, a Lesson in Public Health. Blood. 2007;110(11):80-80. https://doi. org/10.1182/blood.v110.11.80.80"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3257,17 +3379,19 @@
       "placeholders": []
     },
     "n": 20,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Ambrose EE, Kidenya BR, Charles M, Ndunguru J, Jonathan A, Makani J, et al. Outcomes of hydroxyurea accessed via various means and barriers affecting its usage among children with sickle cell anaemia in North-Western Tanzania. J Blood Med. 2023;14:37-47. https://doi.org/10.2147/ JBM.S380901 PMID: 36712580"
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
+    },
+    "note": "DOI rejoined across the line break."
   },
   {
     "file": "plos_10_1371_journal_pone_0358962.pdf",
@@ -3317,15 +3441,17 @@
       "placeholders": []
     },
     "n": 19,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Creary S, Zickmund S, Ross D, Krishnamurti L, Bogen DL. Hydroxyurea therapy for children with sickle cell disease: describing how caregivers make this decision. BMC Res Notes. 2015;8:372. https://doi.org/10.1186/s13104-015-1344-0 PMID: 26303306"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3383,15 +3509,17 @@
       "placeholders": []
     },
     "n": 11,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Osati EO, Kija E, Urio F, Nkya S, Mmbando B, Sangeda R, et al. Clinical epidemiology of individuals with Sickle cell anemia using Hydroxyurea at Muhimbili National Hospital, Dar Es Salaam, Tanzania. TMJ. 2020;31(1):106-19. https://doi.org/10.4314/tmj.v31i1.346"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3445,15 +3573,17 @@
       "placeholders": []
     },
     "n": 13,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 11,
+    "expected": {
+      "entry": "Namaganda P, Nantume P, Mubiru KR, Twimukye A, Wiltshire CS. Understanding patient-related barriers to hydroxyurea use among adolescent and adult patients with sickle cell disease in Mulago and Kiruddu hospitals, Uganda, a qualitative study. BMC Health Serv Res. 2024;24(1):666. https://doi.org/10.1186/s12913-024-11125-6 PMID: 38802815"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3511,15 +3641,17 @@
       "placeholders": []
     },
     "n": 11,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 16,
+    "expected": {
+      "entry": "Sisto A, Vicinanza F, Campanozzi LL, Ricci G, Tartaglini D, Tambone V. Towards a Transversal Definition of Psychological Resilience: A Literature Review. Medicina (Kaunas). 2019;55(11):745. https://doi.org/10.3390/medicina55110745 PMID: 31744109"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3573,17 +3705,19 @@
       "placeholders": []
     },
     "n": 22,
-    "pdfPage": null,
-    "expected": {},
-    "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+    "pdfPage": 16,
+    "expected": {
+      "entry": "Earnshaw VA, Smith LR, Chaudoir SR, Amico KR, Copenhaver MM. HIV stigma mechanisms and well-being among PLWH: a test of the HIV stigma framework. AIDS Behav. 2013;17(5):1785-95. https://doi.org/10.1007/s10461-013-0437-9 PMID: 23456594"
     },
-    "note": ""
+    "correct": {
+      "segmentation": true,
+      "title": true,
+      "authors": false,
+      "year": true,
+      "venue": true,
+      "identifiers": true
+    },
+    "note": "Third author Chaudoir SR lost the initials SR."
   },
   {
     "file": "plos_10_1371_journal_pone_0363281.pdf",
@@ -3635,15 +3769,17 @@
       "placeholders": []
     },
     "n": 32,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 17,
+    "expected": {
+      "entry": "Pendergrass A, Malnis C, Graf U, Engel S, Graessel E. Screening for caregivers at risk: Extended validation of the short version of the Burden Scale for Family Caregivers (BSFC-s) with a valid classification system for caregivers caring for an older person at home. BMC Health Serv Res. 2018;18(1):229. https://doi.org/10.1186/s12913-018-3047-4 PMID: 29609600"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3702,15 +3838,17 @@
       "placeholders": []
     },
     "n": 36,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 17,
+    "expected": {
+      "entry": "Takada S, Weiser SD, Kumbakumba E, Muzoora C, Martin JN, Hunt PW, et al. The dynamic relationship between social support and HIV-related stigma in rural Uganda. Ann Behav Med. 2014;48(1):26-37. https://doi.org/10.1007/s12160-013-9576-5 PMID: 24500077"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   },
@@ -3753,15 +3891,17 @@
       "placeholders": []
     },
     "n": 41,
-    "pdfPage": null,
-    "expected": {},
+    "pdfPage": 17,
+    "expected": {
+      "entry": "Schetter CD, Dolbier C. Resilience in the Context of Chronic Stress and Health in Adults. Soc Personal Psychol Compass. 2011;5(9):634-52. https://doi.org/10.1111/j.1751-9004.2011.00379.x PMID: 26161137"
+    },
     "correct": {
-      "segmentation": null,
-      "title": null,
-      "authors": null,
-      "year": null,
-      "venue": null,
-      "identifiers": null
+      "segmentation": true,
+      "title": true,
+      "authors": true,
+      "year": true,
+      "venue": true,
+      "identifiers": true
     },
     "note": ""
   }

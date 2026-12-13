@@ -38,7 +38,7 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 | Criterion (weight) | Where the evidence is |
 |---|---|
 | Innovation & Creativity (30) / Innovation & Originality (25) | Field-level cross-verification + claim support with evidence in one free in-browser tool; comparison in `COMPARISON.md` |
-| Technical Execution & Complexity (30) / Technical Implementation (25) | Layout-aware PDF parsing, scholarly index integrations with failure handling, a fine-tuned 4-bit DeBERTa running in WebAssembly, public benchmarks and seven frozen PDF audits |
+| Technical Execution & Complexity (30) / Technical Implementation (25) | Layout-aware PDF parsing, scholarly index integrations with failure handling, a fine-tuned 4-bit DeBERTa running in WebAssembly, public benchmarks and eight frozen PDF audits |
 | Design & UX (20) / UX & Presentation (15) | Landing shows a real confirmed error with its correction; flags graded Confirmed / Possible / Not located with the evidence sentence; two audit scopes, streamed results, three-panel review workspace with manuscript and published record side by side, approved bibliography changes, keyboard navigation |
 | Presentation & Impact (20) / Real-World Impact (20) | Fabricated-citation statistics from *The Lancet* and NeurIPS 2025; deployable static site, no account |
 | AI Integration & Responsible Use (15) | Calibrated labels (no verdict where the model is unreliable), evidence shown for every claim, compound claims scored part by part, your own PDF of the cited paper checked locally, private by design, limitations disclosed |
@@ -72,5 +72,7 @@ Live target: https://cs113062273-bot.github.io/SLAY-HACKS/. No video will be rec
 Fourth frozen PDF audit complete. The candidate at `5155430` scored 469/589 (79.6%) capped count completeness, 18/469 (3.84%) false alarms and 373/469 (79.5%) verified coverage. Full review and scope corrections are in `docs/EVALUATION.md` and `data/blind4/`. All three pre-registered quality targets remain open for a new independent end-to-end evaluation of the repaired candidate.
 
 ## December 12 acceptance update
+
+Eighth frozen PDF audit complete at `6b9e7b2`: 772/778 (99.23%) main-bibliography recall, 716/772 (92.75%) verified coverage, 35/772 (4.53%) false alarms and 1/36 alert precision; confirmed tier 0/2 precision and 2/772 (0.26%) false alarms. Recall, coverage and the confirmed-tier false-alarm ceiling passed; all-flag false alarms, precision and confirmed-tier precision failed. Flags were judged with tiers hidden; 70 parsed references, 42 verified references and each paper's scope were reviewed (`data/blind8/`, `docs/EVALUATION.md`). The landing page, README, COMPARISON and DEVPOST show the eighth-audit numbers.
 
 Seventh frozen PDF audit complete at `054ec1d`: 717/727 (98.62%) main-bibliography recall, 626/717 (87.31%) verified coverage, 39/717 (5.44%) confirmed false alarms and 5/45 alert precision. Recall passed; coverage, false alarms and precision failed. Every flag, 70 parsed references, 42 verified references and each paper's scope were reviewed (`data/blind7/`, `docs/EVALUATION.md`). Fixes since the audit are development evidence on spent data. The landing page, README, COMPARISON and DEVPOST now show the same seventh-audit numbers.

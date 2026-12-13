@@ -18,7 +18,7 @@ Five checkers, published results (arXiv:2607.22693, Zenodo 10.5281/zenodo.214574
 | paper-preflight 1.0 (its author's run, published in its README) | .879 | — | .725 | .795 | 11 of 71 |
 | **BibWarden** | **1.000** | **.972** | **.943** | **.971** | **2 of 71** |
 
-The benchmark supplies clean reference strings and was used during development. In the seventh frozen PDF audit, 717 of 727 bibliography entries were recovered, 626 of 717 were verified and 39 of 717 were confirmed false alarms. The 45 flags included five real errors and one unresolved case. [PDF evaluation](../docs/EVALUATION.md)
+The benchmark supplies clean reference strings and was used during development. In the eighth frozen PDF audit, 772 of 778 bibliography entries were recovered, 716 of 772 were verified and 35 of 772 were false alarms. The 36 flags included one real error. [PDF evaluation](../docs/EVALUATION.md)
 
 ### Hallucinated-citation detection: HALLMARK v1.2 `test_public`, 825 citations, held out
 
@@ -47,7 +47,7 @@ Both appeared after the main comparison above was written. Neither has been run 
 
 | Measure | paper-preflight 1.0 (published) | BibWarden |
 |---|---|---|
-| Real papers, false alarms per 100 references | **0.79** (60 held-out arXiv papers, 2,714 references) | 5.44 (seventh frozen audit, 14 PDFs, 717 references) |
+| Real papers, false alarms per 100 references | **0.79** (60 held-out arXiv papers, 2,714 references) | 4.53 (eighth frozen audit, 14 PDFs, 772 references) |
 | HALLMARK `test_public`, any issue | P .985, R .935, F1 .959, FPR .019 (v1.2.3, 831 entries, three stress types and abstentions left out) | DR .949, FPR .054, F1 .959 (v1.2, 825 entries, all types, historical run) |
 | Badalova & Mayr, 104 references | P .725, R .879, F1 .795 | P .943, R 1.000, F1 .971 |
 | Claim support | experimental passage finder | local verifier, five passages, opposite-direction check |

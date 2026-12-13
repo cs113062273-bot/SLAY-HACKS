@@ -79,7 +79,7 @@ raw_completeness = sum(min(p['refs'], p['truthRefs']) for p in papers) / truth i
 completeness = raw_completeness
 scope_pending = 0
 wrong_scope = 0
-if ROOT.name in ('blind5', 'blind6', 'blind7'):
+if ROOT.name in ('blind5', 'blind6', 'blind7', 'blind8'):
     scope_path = ROOT / 'scope_review.json'
     scopes = json.loads(scope_path.read_text(encoding='utf-8')) if scope_path.exists() else {}
     main_entries = 0
@@ -133,16 +133,16 @@ summary = {
 if coverage_target is not None:
     summary['coverageComparators']['blind3'] = coverage_target
     summary['overallAcceptance'] = 'passed' if summary['numericTargetsMet'] else 'failed' if review_complete else 'manual review pending'
-if ROOT.name in ('blind5', 'blind6', 'blind7'):
+if ROOT.name in ('blind5', 'blind6', 'blind7', 'blind8'):
     summary['rawCappedCountCompleteness'] = raw_completeness
     summary['scopeEvidencePending'] = scope_pending
     summary['wrongScopeEntries'] = wrong_scope if scope_pending == 0 else None
-if ROOT.name in ('blind6', 'blind7'):
+if ROOT.name in ('blind6', 'blind7', 'blind8'):
     identities = [scopes.get(p['file'], {}).get('separateSourceIdentities') for p in papers]
     if all(type(n) is int and 0 <= n <= min(p['refs'], p['truthRefs']) for p, n in zip(papers, identities)):
         summary['separatelyExtractedSourceIdentities'] = sum(identities)
         summary['identityExtractionRecall'] = sum(identities) / truth if truth else None
-if ROOT.name == 'blind7':
+if ROOT.name in ('blind7', 'blind8'):
     identity_recall = summary.get('identityExtractionRecall')
     precision = summary['flagPrecision']
     summary['numericTargetsMet'] = None
@@ -156,5 +156,26 @@ if ROOT.name == 'blind7':
         else 'failed' if summary['numericTargetsMet'] is False
         else 'manual review or required evidence pending'
     )
+if ROOT.name == 'blind8':
+    # Registered tier measures (data/blind8/PROTOCOL.md). Tiers were hidden from the reviewer until judgements were recorded.
+    tiers = {}
+    for flag in flags:
+        t = (flag.get('alert') or {}).get('tier', 'none')
+        label = flag.get('judgement', '').strip().lower()
+        key = next((k for k in ('real', 'false', 'uncertain') if label.startswith(k)), 'pending')
+        tiers.setdefault(t, {'real': 0, 'false': 0, 'uncertain': 0, 'pending': 0})[key] += 1
+    conf = tiers.get('confirmed', {'real': 0, 'false': 0, 'uncertain': 0, 'pending': 0})
+    n_conf = sum(conf.values())
+    summary['tiers'] = tiers
+    summary['confirmedTier'] = {
+        'flags': n_conf,
+        'precision': conf['real'] / n_conf if n_conf and not conf['pending'] else None,
+        'falseAlarmsOverAllReferences': conf['false'] / refs if refs else None,
+        'shareOfRealErrors': conf['real'] / judged['real'] if judged['real'] else None,
+    }
+    if summary['numericTargetsMet'] is not None:
+        summary['numericTargetsMet'] = summary['numericTargetsMet'] and summary['confirmedTier']['precision'] is not None \
+            and summary['confirmedTier']['precision'] >= .8 and summary['confirmedTier']['falseAlarmsOverAllReferences'] <= .01
+        summary['overallAcceptance'] = 'passed' if summary['numericTargetsMet'] else 'failed'
 (ROOT / 'summary.json').write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 print(json.dumps(summary, indent=2, ensure_ascii=False))

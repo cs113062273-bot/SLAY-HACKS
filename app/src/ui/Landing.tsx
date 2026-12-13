@@ -169,15 +169,15 @@ export function Landing() {
             <div className="evaluation-heading">
               <div>
                 <h2 id="evaluation-heading">Measured results</h2>
-                <p>Public benchmarks and seven frozen audits of previously unseen PDFs</p>
+                <p>Public benchmarks and eight frozen audits of previously unseen PDFs</p>
               </div>
               <a href={`${repo}/blob/main/docs/EVALUATION.md`} target="_blank" rel="noreferrer">Read the evaluation <span aria-hidden="true">↗</span></a>
             </div>
             <dl className="evaluation-metrics">
               <div><dt>Reference benchmark</dt><dd><strong>.971 F1</strong><span>best of five published checkers: .644</span></dd></div>
               <div><dt>HALLMARK held-out test</dt><dd><strong>.959 F1</strong><span>825 citations, no language model</span></dd></div>
-              <div><dt>References recovered</dt><dd><strong>98.6%</strong><span>717 of 727 entries in 14 unseen PDFs</span></dd></div>
-              <div><dt>False alarms</dt><dd><strong>5.4%</strong><span>39 of 717 references in the same audit</span></dd></div>
+              <div><dt>References recovered</dt><dd><strong>99.2%</strong><span>772 of 778 entries in 14 unseen PDFs</span></dd></div>
+              <div><dt>False alarms</dt><dd><strong>4.5%</strong><span>35 of 772 references in the same audit</span></dd></div>
             </dl>
           </div>
         </section>
