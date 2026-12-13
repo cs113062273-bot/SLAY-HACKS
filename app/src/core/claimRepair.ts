@@ -65,19 +65,31 @@ const VERBS: Record<string, { base: string; dir: 'down' | 'up' | 'better' | 'non
   halve: { base: 'halve', dir: 'down' }, increase: { base: 'increase', dir: 'up' }, raise: { base: 'raise', dir: 'up' },
   boost: { base: 'boost', dir: 'up' }, double: { base: 'double', dir: 'up' }, improve: { base: 'improve', dir: 'better' },
   cause: { base: 'cause', dir: 'none' }, 'lead to': { base: 'lead to', dir: 'none' }, 'protect against': { base: 'protect against', dir: 'down' },
+  // the verbs of laboratory and molecular findings
+  inhibit: { base: 'inhibit', dir: 'down' }, suppress: { base: 'suppress', dir: 'down' }, attenuate: { base: 'attenuate', dir: 'down' },
+  diminish: { base: 'diminish', dir: 'down' }, downregulate: { base: 'downregulate', dir: 'down' }, impair: { base: 'impair', dir: 'down' },
+  promote: { base: 'promote', dir: 'up' }, enhance: { base: 'enhance', dir: 'up' }, upregulate: { base: 'upregulate', dir: 'up' },
+  elevate: { base: 'elevate', dir: 'up' }, stimulate: { base: 'stimulate', dir: 'up' },
 };
-const VERB = /\b(?:(significantly|statistically significantly|substantially|markedly|dramatically|greatly|strongly|consistently|effectively)\s+)?(reduc(?:es|ed|e)|lower(?:s|ed)?|decreas(?:es|ed|e)|increas(?:es|ed|e)|rais(?:es|ed|e)|improv(?:es|ed|e)|prevent(?:s|ed)?|caus(?:es|ed|e)|cuts?|boost(?:s|ed)?|protect(?:s|ed)? against|leads? to|led to|eliminat(?:es|ed|e)|halv(?:es|ed|e)|doubl(?:es|ed|e))\b/gi;
+const VERB = /\b(?:(significantly|statistically significantly|substantially|markedly|dramatically|greatly|strongly|consistently|effectively)\s+)?(reduc(?:es|ed|e)|lower(?:s|ed)?|decreas(?:es|ed|e)|increas(?:es|ed|e)|rais(?:es|ed|e)|improv(?:es|ed|e)|prevent(?:s|ed)?|caus(?:es|ed|e)|cuts?|boost(?:s|ed)?|protect(?:s|ed)? against|leads? to|led to|eliminat(?:es|ed|e)|halv(?:es|ed|e)|doubl(?:es|ed|e)|inhibit(?:s|ed)?|suppress(?:es|ed)?|attenuat(?:es|ed|e)|diminish(?:es|ed)?|(?:down|up)-?regulat(?:es|ed|e)|impair(?:s|ed)?|promot(?:es|ed|e)|enhanc(?:es|ed|e)|elevat(?:es|ed|e)|stimulat(?:es|ed|e))\b/gi;
+/** A copular comparative: "X was higher in Y", "levels are significantly lower", "expression is elevated". */
+const COMPARATIVE = /\b(is|are|was|were)\s+(?:(significantly|statistically significantly|substantially|markedly|consistently)\s+)?(higher|lower|greater|smaller|elevated|reduced|increased|decreased|upregulated|downregulated)\b/gi;
+const COMPARATIVE_DIR: Record<string, 'up' | 'down'> = { higher: 'up', greater: 'up', elevated: 'up', increased: 'up', upregulated: 'up', lower: 'down', smaller: 'down', reduced: 'down', decreased: 'down', downregulated: 'down' };
+const OPPOSITE_ADJ: Record<string, string> = { higher: 'lower', lower: 'higher', greater: 'smaller', smaller: 'greater', elevated: 'reduced', reduced: 'elevated', increased: 'decreased', decreased: 'increased', upregulated: 'downregulated', downregulated: 'upregulated' };
 
-const DOWN_WORD = /\b(?:reduc|lower|decreas|declin|attenuat|diminish)\w*|\b(?:fell|dropped)\b/i;
-const UP_WORD = /\b(?:increas|higher|elevat|rais)\w*|\b(?:rose|doubled)\b/i;
+const EFFECT_WORD = /\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i;
+// "promoter" and "enhancer" are genomic elements, not changes
+const DOWN_WORD = /\b(?:reduc|lower|decreas|declin|attenuat|diminish|inhibit|suppress|down-?regulat)\w*|\b(?:fell|dropped|smaller)\b/i;
+const UP_WORD = /\b(?:increas|higher|elevat|rais|up-?regulat)\w*|\b(?:promot(?:e|es|ed|ing)|enhanc(?:e|es|ed|ing|ement)|rose|doubled|greater)\b/i;
 
 /**
  * The source's word for the opposite change, when it sits within a few words of the claim's outcome ("reduced the
  * incidence of cancer" against "increases cancer incidence") and no same-direction word does. A change word elsewhere
  * in a long sentence belongs to another clause and says nothing about this outcome.
  */
-function oppositeNear(sentence: string, object: string, same: RegExp, other: RegExp): string | undefined {
-  const target = new Set(words(object).slice(0, 3));
+function oppositeNear(sentence: string, object: string, same: RegExp, other: RegExp, before = false): string | undefined {
+  const w = words(object);
+  const target = new Set(before ? w.slice(-3) : w.slice(0, 3));
   if (!target.size) return undefined;
   const toks = sentence.split(/\s+/);
   const near = (k: number) => toks.slice(Math.max(0, k - 5), k + 6).some((t) => words(t).some((w) => target.has(w)));
@@ -100,10 +112,33 @@ export interface Predicate {
   base: string;
   dir: 'down' | 'up' | 'better' | 'none';
   tense: 'past' | 'singular' | 'plural';
+  /** "was" in "was higher": a copular comparative, negated and reversed on the adjective */
+  copula?: string;
 }
 
 /** The claim's main effect predicate ("significantly reduces"), skipping adjectives ("a reduced ejection fraction") and negated verbs. */
 export function mainPredicate(claim: string): Predicate | undefined {
+  const verb = verbPredicate(claim);
+  const cmp = comparativePredicate(claim);
+  return cmp && (!verb || cmp.start < verb.start) ? cmp : verb;
+}
+
+function comparativePredicate(claim: string): Predicate | undefined {
+  for (const m of claim.matchAll(COMPARATIVE)) {
+    // "which was higher" and "that were lower" describe something else; a negated copula is already a null claim
+    if (/\b(?:who|which|that|not)\s*$/i.test(claim.slice(Math.max(0, m.index! - 12), m.index!))) continue;
+    const copula = m[1].toLowerCase();
+    const adj = m[3].toLowerCase();
+    const adjStart = m.index! + m[0].length - m[3].length;
+    return {
+      start: m.index!, end: m.index! + m[0].length, verbStart: adjStart, adverb: m[2]?.toLowerCase(), verb: adj, base: adj,
+      dir: COMPARATIVE_DIR[adj], tense: copula === 'was' || copula === 'were' ? 'past' : copula === 'is' ? 'singular' : 'plural', copula,
+    };
+  }
+  return undefined;
+}
+
+function verbPredicate(claim: string): Predicate | undefined {
   for (const m of claim.matchAll(VERB)) {
     const before = claim.slice(Math.max(0, m.index! - 24), m.index!);
     if (/\b(?:a|an|the|of|with|and|in|to|by|for|than|not|no|never|n't|did|does|do|may|might|could|can|would|will|should|to)\s*$/i.test(before)) continue;
@@ -112,10 +147,10 @@ export function mainPredicate(claim: string): Predicate | undefined {
     const key = verb.replace(/^(led|leads?) to$/, 'lead to').replace(/^protect(?:s|ed)? against$/, 'protect against')
       .replace(/(?:es|ed|s)$/, '').replace(/^reduc$/, 'reduce').replace(/^decreas$/, 'decrease').replace(/^increas$/, 'increase')
       .replace(/^rais$/, 'raise').replace(/^improv$/, 'improve').replace(/^caus$/, 'cause').replace(/^eliminat$/, 'eliminate')
-      .replace(/^halv$/, 'halve').replace(/^doubl$/, 'double').replace(/^cuts$/, 'cut');
+      .replace(/^halv$/, 'halve').replace(/^doubl$/, 'double').replace(/^cuts$/, 'cut').replace(/-/g, '');
     const v = VERBS[key] ?? VERBS[key + 'e'];
     if (!v) continue;
-    const tense = /ed\b|^led to$|^cut$/.test(verb) ? 'past' : /^\w+s\b/.test(verb) ? 'singular' : 'plural';
+    const tense = /ed\b|^led to$|^cut$/.test(verb) ? 'past' : /^[\w-]+(?<!s)s\b|sses\b|shes\b/.test(verb) ? 'singular' : 'plural';
     return { start: m.index!, end: m.index! + m[0].length, verbStart: m.index! + m[0].length - m[2].length, adverb: m[1]?.toLowerCase(), verb, base: v.base, dir: v.dir, tense };
   }
   return undefined;
@@ -211,12 +246,14 @@ export function alignClaim(claim: string, passages: SourceSentence[], context: S
     if (nul && nul.o >= 2) {
       facets.push({ dimension: 'Direction', status: 'conflict', claim: said, source: /signific/i.test(nul.s.text) ? 'No significant effect' : 'No effect', at: nul.i, quote: nul.s.text.match(NULL_RESULT)![0] });
     } else {
-      const fx = best((t) => /\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i.test(t), passages.length ? passages : all);
+      const fx = best((t) => EFFECT_WORD.test(t) || DOWN_WORD.test(t) || UP_WORD.test(t), passages.length ? passages : all);
       // the closest result sentence reports only the opposite change ("increased" claimed, "decreased" reported)
       const [same, other] = predicate.dir === 'down' ? [DOWN_WORD, UP_WORD] : predicate.dir === 'up' ? [UP_WORD, DOWN_WORD] : [undefined, undefined];
-      const opposite = fx && fx.o >= 2 && same ? oppositeNear(fx.s.text, claim.slice(predicate.end), same, other!) : undefined;
+      // the outcome follows an active verb ("reduces mortality") and precedes a comparative ("mortality was lower")
+      const outcome = predicate.copula ? claim.slice(0, predicate.start) : claim.slice(predicate.end);
+      const opposite = fx && fx.o >= 2 && same ? oppositeNear(fx.s.text, outcome, same, other!, !!predicate.copula) : undefined;
       if (opposite) facets.push({ dimension: 'Direction', status: 'conflict', claim: said, source: 'Opposite effect', at: fx!.i, quote: opposite });
-      else if (fx && fx.o >= 2) facets.push({ dimension: 'Direction', status: 'match', claim: said, source: nul ? 'Effect reported' : fx.s.text.match(/\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i)![0], at: fx.i });
+      else if (fx && fx.o >= 2) facets.push({ dimension: 'Direction', status: 'match', claim: said, source: nul ? 'Effect reported' : (fx.s.text.match(EFFECT_WORD) ?? fx.s.text.match(DOWN_WORD) ?? fx.s.text.match(UP_WORD))![0], at: fx.i });
     }
     // Certainty: a causal verb for an observational finding.
     if (design === 'observational study') {
@@ -303,6 +340,7 @@ function conjugate(p: Predicate, negate: boolean, assocDir?: string) {
     const be = p.tense === 'past' ? 'was' : p.tense === 'singular' ? 'is' : 'are';
     return `${be} associated with${assocDir ? ' ' + assocDir : ''}`;
   }
+  if (p.copula) return `${p.copula} not${negate && p.adverb?.includes('significantly') ? ' significantly' : ''} ${p.base}`;
   const aux = p.tense === 'past' ? 'did not' : p.tense === 'singular' ? 'does not' : 'do not';
   return `${aux}${negate && p.adverb?.includes('significantly') ? ' significantly' : ''} ${p.base}`;
 }
@@ -320,8 +358,12 @@ export function repairEdits(claim: string, a: Alignment, context: SourceSentence
   // predicate ("significantly reduces" → "did not significantly reduce").
   const dir = f('Direction');
   if (p && dir && dir.source === 'Opposite effect') {
-    const base = /^increas/i.test(dir.quote!) ? 'increase' : /^rais/i.test(dir.quote!) ? 'raise' : /^reduc/i.test(dir.quote!) ? 'reduce' : /^lower/i.test(dir.quote!) ? 'lower' : p.dir === 'down' ? 'increase' : 'decrease';
-    const text = p.tense === 'past' ? base.replace(/e?$/, 'ed') : p.tense === 'singular' ? `${base}s` : base;
+    const q = dir.quote!.toLowerCase();
+    const base = /^increas/.test(q) ? 'increase' : /^rais/.test(q) ? 'raise' : /^reduc/.test(q) ? 'reduce' : /^lower/.test(q) ? 'lower'
+      : /^inhibit/.test(q) ? 'inhibit' : /^suppress/.test(q) ? 'suppress' : /^promot/.test(q) ? 'promote' : /^enhanc/.test(q) ? 'enhance'
+      : p.dir === 'down' ? 'increase' : 'decrease';
+    const text = p.copula ? OPPOSITE_ADJ[p.base] ?? p.base
+      : p.tense === 'past' ? base.replace(/e?$/, 'ed') : p.tense === 'singular' ? base.replace(/(s|sh)?$/, (x) => (x ? `${x}es` : 's')) : base;
     edits.push({ dimension: 'Direction', start: p.verbStart, end: p.end, text, at: dir.at, quote: dir.quote });
   } else if (p && dir) edits.push({ dimension: 'Direction', start: p.start, end: p.end, text: conjugate(p, true), at: dir.at, quote: dir.quote });
 

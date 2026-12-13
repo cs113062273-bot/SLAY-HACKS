@@ -104,19 +104,30 @@ Taken together, the trail is quiet and rarely wrong about *bad* citations. Its s
 
 ## Does the study-result test separate the same finding from the same topic?
 
-`app/scripts/eval-same-finding.ts`. Citation-Integrity claims that experts marked ACCURATE against one cited abstract, with the evidence sentences they chose, are pairs where the cited text states the finding (2,881 pairs, all splits). Each claim was then changed by a fixed rule so that the topic and almost every word stay but the finding differs: the first effect verb reversed, the first population swapped, "associated with" → "caused", the first percentage doubled. A variant is counted only where the wording test accepted the original.
+This is a **controlled development experiment, not an independent validation**. Its rules were changed twice after seeing its results, as described below.
 
-| Still called "the same finding" | n | Wording test alone | Wording + study result |
-|---|---|---|---|
-| Original claims (should stay) | 2,881 | 302 (10%) | 294 (10%) |
-| Direction reversed | 54 | 47 (87%) | 35 (65%) |
-| Population swapped | 17 | 12 (71%) | 11 (65%) |
-| Association → "caused" | 7 | 7 (100%) | 4 (57%) |
-| Percentage doubled | 7 | 0 | 0 |
+`app/scripts/eval-same-finding.ts` uses Citation-Integrity claims that experts marked ACCURATE against one cited abstract, together with the evidence sentences they chose. In these pairs the cited text states the finding (2,881 pairs). Each claim was then changed by a fixed rule so that the topic and almost every word stay but the finding differs: the first effect verb reversed, the first population swapped, "associated with" → "caused", the first percentage doubled. A variant is counted only where the wording test accepted the original. Dev and train were used to develop the parser. Test is reported apart; its cases were not read one by one, but its totals were seen in the first round.
 
-The structured test rejects 12 of 47 reversed directions, 1 of 12 swapped populations and 3 of 7 claims upgraded to causal, all of which the wording test let through. It costs 8 of 302 accurate pairs. The wording test alone already catches changed numbers.
+Counts are how many each test still calls "the same finding" (lower is better for variants, higher for originals):
 
-The direction row first read 40 of 47. The shared alignment then flagged a reversed direction only when the source reported *no* effect: a source reporting the opposite change counted as a match. That case was added for both the trail and claim repair ("Opposite effect"). The source's change word must sit within five words of the claim's outcome, and no same-direction word may. A looser first version flagged 15 of 2,881 accurate claims against their own evidence; this one flags 4. Most of the 35 reversals still accepted (24) have no main verb the claim parser knows ("inhibits", "promotes", or "higher" and "lower" used as adjectives), so there is nothing structured to compare.
+| | n | Wording test alone | + study result, first version | + study result, now |
+|---|---|---|---|---|
+| **Dev + train:** original claims | 2,273 | 236 | 233 | 232 |
+| Direction reversed | 33 | 28 | 21 | 15 |
+| Population swapped | 10 | 8 | 7 | 7 |
+| Association → "caused" | 5 | 5 | 4 | 4 |
+| Percentage doubled | 7 | 0 | 0 | 0 |
+| **Test:** original claims | 608 | 66 | 61 | 61 |
+| Direction reversed | 21 | 19 | 14 | 13 |
+| Population swapped | 7 | 4 | 4 | 4 |
+| Association → "caused" | 2 | 2 | 0 | 0 |
+
+Two changes were made, both to the shared alignment (so claim repair gets them too) and both general, not tied to any sentence:
+
+1. **Opposite effect.** The alignment had flagged a reversed direction only when the source reported *no* effect: a source reporting the opposite change counted as a match. It now flags "Opposite effect" when the source's change word sits within five words of the claim's outcome and no same-direction word does. A looser first version flagged 15 of 2,881 accurate claims against their own evidence.
+2. **Research verbs and comparatives.** The first version knew only clinical verbs (reduce, increase, prevent…). It now reads inhibit/promote, suppress/enhance, attenuate, diminish, impair, stimulate, elevate and up-/down-regulate, and copular comparatives ("was higher", "were lower", "is elevated"). For a comparative the outcome is the subject in front of it. "Promoter" and "enhancer" are not read as changes.
+
+On dev and train, the reversed claims still accepted fell from 21 to 15 of 28. On test the gain is smaller, from 14 to 13 of 19, so the second change generalises weakly beyond the sentences it was developed on. The cost to originals is 1 of 2,273 and 0 of 608. On natural claims checked against their own expert evidence, an opposite effect is now flagged on 7 of 2,881 accurate claims (0.24%) and 3 of 116 contradicted ones. The accurate ones are mostly long sentences about findings that conflict in the literature (miR-200 in metastasis). A dimension the claim does not state, or that the parser does not read, is listed as "not compared" in the pane, never as agreeing.
 
 Re-scoring the dev, train and test trail runs with the combined test (`app/scripts/rescore-trail.ts`, on the stored passages) changes no outcome. Only 84 of the 434 followed claims carry any study-result field, and none of the 22 that ended as a secondary citation or an original source found does. They are background statements. So the structured test guards quantitative claims such as the Lindström example. It does not explain the 13 accurate train claims marked secondary.
 
@@ -125,5 +136,5 @@ Re-scoring the dev, train and test trail runs with the combined test (`app/scrip
 - Only open full text carries per-sentence citations. On abstracts, the trail does not run.
 - One step only: the credited work is not itself followed.
 - The wording test misses a credited work that states the finding in other words. This keeps false suggestions down and makes the trail quiet.
-- The study-result test only sees what the claim parser recognises. Verbs such as "inhibits" and "promotes", and "higher" or "lower" used as adjectives, give it nothing to compare (see the controlled test above).
+- The study-result test only sees what the claim parser reads: a main effect verb or a copular comparative. Attributive phrases ("decreased CCAT2 was associated with …"), modal claims ("can lead to") and sentences that report changes in both directions give it nothing to compare, and the pane says so.
 - A credited work identified only from its printed reference text depends on reference verification and is skipped when that fails.

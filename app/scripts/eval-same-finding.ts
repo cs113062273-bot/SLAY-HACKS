@@ -42,12 +42,16 @@ const variants: Record<string, (c: string) => string | undefined> = {
 };
 
 const tally: Record<string, { n: number; words: number; shared: number }> = {};
-const add = (k: string, words: boolean, shared: boolean) => {
+let group = '';
+const add = (name: string, words: boolean, shared: boolean) => {
+  const k = `${group} ${name}`;
   const t = (tally[k] ??= { n: 0, words: 0, shared: 0 });
   t.n++; if (words) t.words++; if (shared) t.shared++;
 };
 const examples: string[] = [];
+// dev and train are used to develop the parser; test is reported apart and was not inspected case by case
 for (const split of ['dev', 'train', 'test']) {
+  group = split === 'test' ? 'test' : 'dev+train';
   for (const l of readFileSync(`${CI}/claims-${split}.jsonl`, 'utf8').trim().split('\n')) {
     const r = JSON.parse(l);
     const claim = r.claim.replace(/\s*\[?<\|(?:multi_)?cit\|>\]?/g, '').replace(/\s+([.,;:])/g, '$1').trim();
@@ -72,6 +76,6 @@ for (const split of ['dev', 'train', 'test']) {
   }
 }
 console.log('pairs and variants: how many each test still calls "the same finding"');
-for (const [k, t] of Object.entries(tally)) console.log(`${k.padEnd(11)} n=${String(t.n).padStart(4)}  words ${t.words} (${(100 * t.words / t.n).toFixed(0)}%)  shared ${t.shared} (${(100 * t.shared / t.n).toFixed(0)}%)`);
+for (const [k, t] of Object.entries(tally).sort(([a], [b]) => a.localeCompare(b))) console.log(`${k.padEnd(22)} n=${String(t.n).padStart(4)}  words ${t.words} (${(100 * t.words / t.n).toFixed(0)}%)  shared ${t.shared} (${(100 * t.shared / t.n).toFixed(0)}%)`);
 console.log('\nexamples the wording test accepted and the shared alignment rejected:');
 for (const e of examples) console.log(' ', e);

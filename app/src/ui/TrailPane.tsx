@@ -125,6 +125,8 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
   );
 }
 
+const MAIN = ['Direction', 'Population', 'Outcome', 'Effect size'];
+
 /** The claim's study result compared with the credited work's (the alignment claim repair uses), one chip per dimension. */
 function FindingCheck({ o }: { o: TrailOrigin }) {
   const seen = new Set<string>();
@@ -138,6 +140,8 @@ function FindingCheck({ o }: { o: TrailOrigin }) {
           {f.dimension}{f.status === 'match' ? ' ✓' : ` · ${f.status === 'conflict' ? 'differs' : f.status}`}
         </span>
       ))}
+      {/* a dimension the claim does not state, or the parser does not read, is not checked: say so rather than imply agreement */}
+      {MAIN.filter((d) => !seen.has(d)).length > 0 && <span>· not compared: {MAIN.filter((d) => !seen.has(d)).join(', ').toLowerCase()}</span>}
     </p>
   );
 }

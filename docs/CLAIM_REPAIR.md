@@ -8,7 +8,7 @@ When a citing sentence departs from its source, BibWarden names the dimension it
 
    | Dimension | What departs | Example |
    |---|---|---|
-   | Direction | The claim invents an effect the source reports as absent, or reverses one. A reversal counts only when the source's change word sits within five words of the claim's outcome and no same-direction word does. | "significantly reduces" vs "did not reduce"; "increases" vs "decreased" |
+   | Direction | The claim invents an effect the source reports as absent, or reverses one. A reversal counts only when the source's change word sits within five words of the claim's outcome and no same-direction word does. The predicate is a clinical or laboratory effect verb (reduce, inhibit, promote, up-/down-regulate…) or a copular comparative ("was higher"). | "significantly reduces" vs "did not reduce"; "increases" vs "decreased" |
    | Certainty | Causal wording for an observational design. The design comes from the source: randomized methods vs cohort or association wording. | "reduces" vs "inverse association" |
    | Population | A different or contradicted group | "with type 2 diabetes" vs "without diabetes" |
    | Scope | A generalization past the studied group | "all adults" vs "aged 50 to 71 years" |
@@ -20,7 +20,7 @@ When a citing sentence departs from its source, BibWarden names the dimension it
    - deleting words;
    - copying a phrase verbatim from a source sentence;
    - a fixed vocabulary for negation and association ("did not significantly reduce", "is associated with lower");
-   - for a reversed effect, the source's own change verb in the claim's tense ("increased" → "decreased").
+   - for a reversed effect, the source's own change verb in the claim's tense ("increased" → "decreased"), or the opposite comparative ("higher" → "lower").
 
    No language model writes text. A word the source does not contain cannot appear in a correction.
 3. **Re-verify.** `searchRepair` (`app/src/engine/repair.ts`) combines the edits for every blocking dimension, at most 24 combinations and 30 verifier calls per claim. Each candidate is rechecked with retrieval and the verifier. A candidate is accepted only when the verifier labels it Supported and a fresh alignment finds no blocking departure. Among accepted candidates, the one with the fewest edits wins.
