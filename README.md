@@ -6,6 +6,8 @@ Built for SLAY HACKS 2026.
 
 **Try it:** [cs113062273-bot.github.io/SLAY-HACKS](https://cs113062273-bot.github.io/SLAY-HACKS/). No account, install or API key. Validated on desktop Chrome. Deployed from `main` by GitHub Actions; production acceptance evidence is in `submission/VALIDATION.md`. Local setup is below.
 
+![A planted claim error in the claims sample: the sentence says aspirin significantly reduced risk, the cited trial says it did not, and BibWarden proposes a correction built from the source's own words, re-verified at 99% support](submission/shots/8-claim-repair.png)
+
 | At a glance | |
 |---|---|
 | Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |

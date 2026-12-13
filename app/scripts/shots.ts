@@ -1,12 +1,16 @@
-/** Showcase screenshots for the Devpost gallery (3:2, 1500×1000). Usage: npx tsx scripts/shots.ts (preview on 127.0.0.1:4180) */
+/** Showcase screenshots for the Devpost gallery (3:2, 1500×1000).
+ * Usage: [VERACITE_URL=<site>] [SHOTS_OUT=<dir>] npx tsx scripts/shots.ts (default: preview on 127.0.0.1:4180, ../submission/shots)
+ * Rows are found by their reference number or claim text, since the lists sort by what needs action. OpenAlex is blocked. */
 import { mkdirSync } from 'node:fs';
 import puppeteer from 'puppeteer-core';
 const base = process.env.VERACITE_URL ?? 'http://127.0.0.1:4180/';
-const out = '../submission/shots';
+const out = process.env.SHOTS_OUT ?? '../submission/shots';
 mkdirSync(out, { recursive: true });
 const browser = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
 const page = await browser.newPage();
 await page.setViewport({ width: 1500, height: 1000 });
+await page.setRequestInterception(true);
+page.on('request', (req) => (req.url().includes('api.openalex.org') ? req.respond({ status: 429, headers: { 'Access-Control-Allow-Origin': '*' }, body: '' }) : req.continue()));
 const st = () => page.evaluate(() => (globalThis as any).__veracite?.());
 const wait = async (ok: (s: any) => boolean, min = 10) => {
   const t0 = Date.now();
@@ -18,7 +22,28 @@ const wait = async (ok: (s: any) => boolean, min = 10) => {
   throw new Error('timeout');
 };
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
-const clickRow = (i: number) => page.evaluate((k) => (document.querySelectorAll('.list .row')[k] as HTMLElement).click(), i);
+/** the issue row of reference number n (1-based); with `fix`, the one whose correction is ready */
+const clickIssue = async (n: number, fix = false) => {
+  await page.click('#review-tab-issues');
+  await pause(300);
+  const ok = await page.evaluate((n, fix) => {
+    const row = [...document.querySelectorAll<HTMLElement>('.issue-row')].find((r) => r.querySelector('.mono')?.textContent === `[${n}]` && (!fix || !!r.querySelector('.row-state.fix')));
+    row?.click();
+    return !!row;
+  }, n, fix);
+  if (!ok) throw new Error(`no issue row for [${n}]`);
+};
+/** the claim row whose sentence is `claim` */
+const clickClaim = async (claim: string) => {
+  await page.click('#review-tab-claims');
+  await pause(300);
+  const ok = await page.evaluate((claim) => {
+    const row = [...document.querySelectorAll<HTMLElement>('.list .row')].find((r) => r.querySelector('.cite')?.textContent === claim);
+    row?.click();
+    return !!row;
+  }, claim);
+  if (!ok) throw new Error(`no claim row for: ${claim.slice(0, 60)}`);
+};
 const open = async (hash: string, mode: 'full' | 'quick') => {
   await page.goto(base);
   await page.waitForSelector('.mode input[type="radio"]');
@@ -39,16 +64,16 @@ await open('sample-neurips', 'quick');
 let s = await wait((x) => x.phase === 'done');
 const fab = s.results.findIndex((r: any) => r?.verdict === 'fabricated');
 const idm = s.results.findIndex((r: any) => r?.verdict === 'id_mismatch');
-await clickRow(fab);
+await clickIssue(fab + 1);
 await pause(600);
 await page.screenshot({ path: `${out}/2-fabricated.png` });
-await clickRow(idm);
+await clickIssue(idm + 1);
 await pause(600);
 await page.screenshot({ path: `${out}/3-wrong-identifier.png` });
 
 // 4. corrected details for a metadata error
 const md = s.results.findIndex((r: any) => r?.verdict === 'metadata_error');
-await clickRow(md);
+await clickIssue(md + 1);
 await pause(600);
 await page.screenshot({ path: `${out}/4-wrong-details.png` });
 
@@ -57,7 +82,7 @@ await open('sample-planted', 'quick');
 s = await wait((x) => x.phase === 'done');
 const ret = s.results.findIndex((r: any) => r?.verdict === 'retracted');
 if (ret >= 0) {
-  await clickRow(ret);
+  await clickIssue(ret + 1);
   await pause(600);
   await page.screenshot({ path: `${out}/5-retracted.png` });
 }
@@ -65,35 +90,29 @@ if (ret >= 0) {
 // 6–7. claim support on Attention (full audit)
 await open('sample-attention', 'full');
 s = await wait((x) => x.claimPhase === 'done', 15);
-await page.evaluate(() => (document.querySelectorAll('.tabs [role=tab]')[1] as HTMLElement).click());
-await pause(400);
-// rows are sorted (needs review, supported, …) once checks finish: click by the row's position in that order
-const rank = (c: any) => (c.label ? ({ review: 0, supported: 1, unclear: 2, mention: 4 } as any)[c.label] : c.status === 'no_source' ? 3 : 2);
-const order = s.claims.map((c: any, i: number) => ({ c, i })).sort((a: any, b: any) => rank(a.c) - rank(b.c) || a.i - b.i);
-const pos = (i: number) => order.findIndex((x: any) => x.i === i);
-const supported = s.claims.map((c: any, i: number) => ({ c, i })).filter(({ c }: any) => c.label === 'supported' && s.doc.citances[c.citanceId].refIndices.length === 1);
-supported.sort((a: any, b: any) => b.c.probs.ACCURATE - a.c.probs.ACCURATE);
-if (process.env.VERBOSE) for (const { c } of supported) console.log(`SUPPORTED p=${c.probs.ACCURATE.toFixed(2)} | ${s.doc.citances[c.citanceId].claim.slice(0, 140)}
-   EV: ${c.evidence[0]?.text.slice(0, 160)}`);
-if (process.env.VERBOSE) for (const c of s.claims.filter((c: any) => c.label === 'review')) console.log(`REVIEW | ${s.doc.citances[c.citanceId].claim.slice(0, 140)}
-   EV: ${c.evidence[0]?.text.slice(0, 160)}`);
-const claimOf = (x: any) => s.doc.citances[x.c.citanceId].claim as string;
-const sup = pos((supported.find((x: any) => /memory network/i.test(claimOf(x))) ?? supported[0]).i);
-await clickRow(sup);
+const supported = s.claims.filter((c: any) => c.label === 'supported' && s.doc.citances[c.citanceId].refIndices.length === 1);
+supported.sort((a: any, b: any) => b.probs.ACCURATE - a.probs.ACCURATE);
+const claimOf = (c: any) => s.doc.citances[c.citanceId].claim as string;
+if (process.env.VERBOSE) for (const c of supported) console.log(`SUPPORTED p=${c.probs.ACCURATE.toFixed(2)} | ${claimOf(c).slice(0, 140)}`);
+await clickClaim(claimOf(supported.find((c: any) => /memory network/i.test(claimOf(c))) ?? supported[0]));
 await pause(600);
 await page.screenshot({ path: `${out}/6-claim-supported.png` });
-const rev = s.claims.findIndex((c: any) => c.label === 'review');
-if (rev >= 0) {
-  await clickRow(pos(rev));
+const rev = s.claims.find((c: any) => c.label === 'review');
+if (rev) {
+  await clickClaim(claimOf(rev));
   await pause(600);
   await page.screenshot({ path: `${out}/7-claim-review.png` });
 }
 
-// 8. dark mode
-await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
-await clickRow(sup);
-await pause(600);
-await page.screenshot({ path: `${out}/8-dark.png` });
+// 8. claim repair on the claims sample: a misstated claim and the correction copied from the cited source
+await open('sample-claims', 'full');
+s = await wait((x) => x.claimPhase === 'done' && x.claims.length && x.claims.every((c: any) => !['queued', 'running'].includes(c.status) && !['queued', 'running'].includes(c.repairState ?? '')), 15);
+const fixed = s.claims.filter((c: any) => c.repair?.status === 'repaired').sort((a: any, b: any) => (b.repair.after - b.repair.before) - (a.repair.after - a.repair.before));
+if (fixed.length) {
+  await clickIssue(fixed[0].refIndex + 1, true);
+  await pause(800);
+  await page.screenshot({ path: `${out}/8-claim-repair.png` });
+}
 await browser.close();
 console.log('ok');
 process.exit(0);
