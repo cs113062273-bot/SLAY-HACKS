@@ -1,0 +1,79 @@
+/** Word round trip in the browser: upload a DOCX (full audit), approve every ready correction, export the Word file
+ * and read it back. The exported file must carry tracked changes, and its accepted text (mammoth reads insertions and
+ * skips deletions) must contain each approved sentence exactly. OpenAlex is blocked so no allowance is spent.
+ * Usage: npx tsx scripts/docx-e2e.ts <file.docx> <download-dir> [base-url]
+ */
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+import JSZip from 'jszip';
+import mammoth from 'mammoth';
+import puppeteer from 'puppeteer-core';
+
+const [file, dir, base = 'http://127.0.0.1:4180/'] = process.argv.slice(2);
+const browser = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true, protocolTimeout: 600_000 });
+try {
+  const page = await browser.newPage();
+  await page.setViewport({ width: 1440, height: 900 });
+  page.on('pageerror', (e) => console.log('pageerror', String(e)));
+  await page.setRequestInterception(true);
+  page.on('request', (req) => (req.url().includes('api.openalex.org') ? req.respond({ status: 429, headers: { 'Access-Control-Allow-Origin': '*' }, body: '' }) : req.continue()));
+  await page.evaluateOnNewDocument(() => localStorage.setItem('veracite-mode', 'full'));
+  await page.goto(base);
+  const input = (await page.waitForSelector('#file-input'))!;
+  await (input as any).uploadFile(resolve(file));
+  const t0 = Date.now();
+  for (;;) {
+    await new Promise((r) => setTimeout(r, 5000));
+    const st = await page.evaluate(() => {
+      const s = (window as any).__veracite?.();
+      if (!s) return null;
+      const busy = s.claims.filter((c: any) => ['queued', 'running'].includes(c.status) || ['queued', 'running'].includes(c.repairState ?? '') || c.trailState === 'running').length;
+      return { phase: s.phase, claimPhase: s.claimPhase, claims: s.claims.length, busy, error: s.error };
+    });
+    if (Math.round((Date.now() - t0) / 1000) % 30 < 5) console.log(Math.round((Date.now() - t0) / 1000), 's', JSON.stringify(st));
+    if (st?.error) throw new Error(st.error);
+    if (st && st.claimPhase === 'done' && st.claims && !st.busy) break;
+    if (Date.now() - t0 > 900_000) throw new Error('timed out');
+  }
+  const cdp = await page.createCDPSession();
+  await cdp.send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: resolve(dir) });
+  await page.click('#review-tab-issues');
+  for (let k = 0; k < 12; k++) {
+    const more = await page.evaluate(async (k) => {
+      const row = document.querySelectorAll<HTMLButtonElement>('.issue-row')[k];
+      if (!row) return false;
+      row.click();
+      await new Promise((r) => setTimeout(r, 250));
+      document.querySelector<HTMLButtonElement>('.correction-pane .btn.approve')?.click();
+      await new Promise((r) => setTimeout(r, 150));
+      return true;
+    }, k);
+    if (!more) break;
+  }
+  const approved: Record<string, string> = await page.evaluate(() => (window as any).__veracite().approvedRepairs);
+  console.log('approved', Object.keys(approved).length);
+  assert.ok(Object.keys(approved).length > 0, 'no correction was ready to approve');
+  await page.click('.menu > .btn');
+  await (await page.waitForSelector('.menu-pop ::-p-text(Revised manuscript (Word))'))!.click();
+  const toast = await page.waitForSelector('.toast', { timeout: 20_000 }).then((t) => t!.evaluate((x) => x.textContent)).catch(() => null);
+  console.log('export:', toast);
+  await new Promise((r) => setTimeout(r, 2500));
+  const out = readdirSync(dir).find((f) => f.endsWith('-revised.docx'));
+  assert.ok(out, 'no Word file was downloaded');
+  const bytes = readFileSync(resolve(dir, out!));
+  const xml = await (await JSZip.loadAsync(bytes)).file('word/document.xml')!.async('string');
+  const dels = (xml.match(/<w:del /g) ?? []).length;
+  const inss = (xml.match(/<w:ins /g) ?? []).length;
+  console.log('tracked deletions', dels, 'insertions', inss, 'author', /w:author="BibWarden"/.test(xml));
+  assert.ok(dels + inss > 0, 'the Word file has no tracked changes');
+  const accepted = (await mammoth.extractRawText({ buffer: bytes })).value.replace(/\s+/g, ' ');
+  for (const sentence of Object.values(approved)) {
+    assert.ok(accepted.includes(sentence.replace(/\s+/g, ' ')), `approved sentence missing after accepting changes: ${sentence}`);
+    console.log('ok:', sentence);
+  }
+  // formatting kept: the italic and bold runs of the original survive outside the changed words
+  console.log('italic runs', (xml.match(/<w:i\/>/g) ?? []).length, 'bold runs', (xml.match(/<w:b\/>/g) ?? []).length);
+} finally {
+  await browser.close();
+}

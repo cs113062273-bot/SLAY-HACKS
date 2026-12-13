@@ -20,7 +20,7 @@ export interface Issue {
   /** reference number as printed */
   refNo: string;
   resolved: boolean;
-  /** a claim with an evidence-grounded correction ready */
+  /** a claim with an evidence-grounded correction (or a citation from its trail) ready */
   fix?: boolean;
   order: number;
 }
@@ -36,7 +36,9 @@ export function claimIssue(c: ClaimCheck): { label: string; tone: Tone } | undef
   if (f('Certainty', 'overstated')) return { label: 'Overstated effect', tone: 'warn' };
   if (f('Scope', 'overstated')) return { label: 'Overgeneralized', tone: 'warn' };
   if (f('Effect size', 'unsupported')) return { label: 'Number not in source', tone: 'warn' };
+  if (c.trail?.outcome === 'recovered') return { label: 'Original source found', tone: 'warn' };
   if (c.label === 'review') return { label: c.unrelated ? 'Source looks unrelated' : 'Not supported', tone: 'warn' };
+  if (c.trail?.outcome === 'origin-supports') return { label: 'Secondary citation', tone: 'muted' };
   if (c.repair?.status === 'repaired') return { label: 'Inconclusive', tone: 'muted' };
   return undefined;
 }
@@ -58,7 +60,7 @@ const label = (doc: Doc, i: number) => {
   return l && l.length <= 4 ? l : String(i + 1);
 };
 
-export function buildIssues(doc: Doc, results: (RefResult | null)[], claims: ClaimCheck[], reviewed: Record<number, boolean>, approved: Record<string, string>): Issue[] {
+export function buildIssues(doc: Doc, results: (RefResult | null)[], claims: ClaimCheck[], reviewed: Record<number, boolean>, approved: Record<string, string>, swaps: Record<string, string> = {}): Issue[] {
   const out: Issue[] = [];
   results.forEach((r, i) => {
     const x = r && refIssue(r);
@@ -70,7 +72,7 @@ export function buildIssues(doc: Doc, results: (RefResult | null)[], claims: Cla
     const x = claimIssue(c);
     if (!x) return;
     const ci = doc.citances[c.citanceId];
-    out.push({ kind: 'claim', i, ...x, text: ci.claim, refNo: label(doc, c.refIndex), resolved: !!approved[repairKey(c)], fix: c.repair?.status === 'repaired', order: ci.sentenceIndex * 1000 + c.refIndex });
+    out.push({ kind: 'claim', i, ...x, text: ci.claim, refNo: label(doc, c.refIndex), resolved: !!approved[repairKey(c)] || !!swaps[repairKey(c)], fix: c.repair?.status === 'repaired' || (!!c.trail && ['recovered', 'origin-supports'].includes(c.trail.outcome)), order: ci.sentenceIndex * 1000 + c.refIndex });
   });
   return out.sort((a, b) => Number(a.resolved) - Number(b.resolved) || TONE_ORDER[a.tone] - TONE_ORDER[b.tone] || a.order - b.order);
 }

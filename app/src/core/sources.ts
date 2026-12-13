@@ -378,6 +378,12 @@ export async function europePmcByDoi(http: Http, doi: string): Promise<{ abstrac
   return { abstract: stripTags(r.abstractText), pmcid: r.pmcid, isOA: r.isOpenAccess === 'Y' || r.inPMC === 'Y' };
 }
 
+/** Open-access full text from Europe PMC as JATS XML (body, citations and reference list). */
+export async function europePmcXml(http: Http, pmcid: string): Promise<string | null> {
+  // an article in PMC without open full text (author manuscripts) answers 500, not 404
+  return (await http.get<string>(`https://www.ebi.ac.uk/europepmc/webservices/rest/${enc(pmcid)}/fullTextXML`, { as: 'text', absentOn: [500] })) || null;
+}
+
 /** Open-access full text (JATS XML) from Europe PMC → body paragraphs as plain text. */
 export async function europePmcFullText(http: Http, pmcid: string): Promise<string[] | null> {
   // an article in PMC without open full text (author manuscripts) answers 500, not 404

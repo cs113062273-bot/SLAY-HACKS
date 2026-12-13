@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react';
 import { applyToSentence, wordDiff, type Edit, type Facet, type SourceSentence } from '../core/claimRepair';
 import { approveRepair, repairClaimNow, repairKey, useSession, type ClaimCheck } from '../engine/session';
 import { claimIssue } from './issues';
+import { TrailPane } from './TrailPane';
 
 const STATUS: Record<Facet['status'], { label: string; tone: string }> = {
   match: { label: 'Matches', tone: 'ok' },
@@ -151,7 +152,9 @@ export function ClaimReview({ i, sourceUrl, sourceName }: { i: number; sourceUrl
         </section>
       </div>
 
-      {(issue || repair || c.repairState) && (
+      <TrailPane i={i} sourceName={sourceName} />
+
+      {(issue || repair || c.repairState) && c.trail?.outcome !== 'recovered' && (
         <section className={`pane correction-pane${approved ? ' approved' : ''}`} aria-label="Evidence-grounded correction">
           <header>
             <h3>Evidence-grounded correction</h3>

@@ -11,7 +11,7 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 | Problem and solution | drafted | done |
 | AI implementation (models, frameworks) | drafted, with model sizes and training data | done |
 | **Working demo link** with access instructions | live at https://cs113062273-bot.github.io/SLAY-HACKS/; production E2E passed; five live inputs passed again on amended source 3e47ac9 (VALIDATION.md) | agent |
-| Screenshots | `submission/shots/` at 1500×1000 (3:2): landing, fabricated reference, wrong identifier, wrong details, retracted work, supported claim, needs-review claim, dark mode. Regenerate with `npx tsx scripts/shots.ts` | done; pick 4–6 |
+| Screenshots | `submission/shots/` at 1500×1000 (3:2): landing, fabricated reference, wrong identifier, wrong details, retracted work, supported claim, needs-review claim, dark mode; `9-citation-trail.png` (secondary citation in the sample, from `npx tsx scripts/trail-e2e.ts`). Regenerate the others with `npx tsx scripts/shots.ts` | done; pick 4–6 |
 | **Source repository** with docs and setup steps | README.md; repo `cs113062273-bot/SLAY-HACKS` | public repository confirmed |
 | Disclose significant limitations and external dependencies | README "Responsible use" and DEVPOST "Limitations" | done |
 | Description matches what the product actually does (misrepresentation = disqualification) | every claim is tied to a reproducible script | done |

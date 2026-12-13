@@ -8,7 +8,7 @@ import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verif
 import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, removeSourcePdf, reset, retryClaimModel, retryUnchecked, runClaimAudit, SourceIdentityError, useSession, type ClaimCheck, type SourceIdentity } from '../engine/session';
 import { Brand } from './Brand';
 import { Tabs } from './Tabs';
-import { bibliographyCorrection, correctedBibtex, correctionLog, download, jsonReport, markdownReport, revisedManuscript } from './exporters';
+import { approvedSentences, bibliographyCorrection, correctedBibtex, correctionLog, download, jsonReport, markdownReport, revisedManuscript } from './exporters';
 import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, VERDICT_ORDER, alertTier, isProblem, shortLabel } from './labels';
 import { buildIssues, claimIssue, type Issue } from './issues';
 import { ClaimReview } from './ClaimReview';
@@ -29,6 +29,7 @@ export function Report() {
   const focusReference = useSession((s) => s.focusReference);
   const reviewed = useSession((s) => s.reviewed);
   const approvedRepairs = useSession((s) => s.approvedRepairs);
+  const approvedSwaps = useSession((s) => s.approvedSwaps);
   const [tab, setTab] = useState<Tab>('issues');
   const [filter, setFilter] = useState<Filter>(null);
   const [q, setQ] = useState('');
@@ -84,7 +85,7 @@ export function Report() {
     return rows.sort((a, b) => rank(a.c) - rank(b.c) || a.i - b.i);
   }, [claims, q, doc, claimPhase]);
 
-  const issues = useMemo(() => doc ? buildIssues(doc, results, claims, reviewed, approvedRepairs) : [], [doc, results, claims, reviewed, approvedRepairs]);
+  const issues = useMemo(() => doc ? buildIssues(doc, results, claims, reviewed, approvedRepairs, approvedSwaps) : [], [doc, results, claims, reviewed, approvedRepairs, approvedSwaps]);
   const issueRows = useMemo(() => {
     const ql = q.trim().toLowerCase();
     return ql ? issues.filter((x) => x.text.toLowerCase().includes(ql) || x.label.toLowerCase().includes(ql)) : issues;
@@ -893,12 +894,11 @@ function SourceStatus() {
 function ExportMenu({ onDone }: { onDone: (m: string) => void }) {
   const [open, setOpen] = useState(false);
   const approvedCount = useSession((s) => Object.keys(s.approvedRepairs).length);
-  const correctionCount = useSession((s) => s.claims.filter((c) => c.repair).length);
+  const correctionCount = useSession((s) => s.claims.filter((c) => c.repair || (c.trail && (c.trail.outcome === 'origin-supports' || c.trail.outcome === 'recovered'))).length);
   const name = (getState().inputName ?? 'audit').replace(/\.[a-z]+$/i, '').replace(/[^\w.-]+/g, '_');
-  const run = (fn: () => void, msg: string) => {
-    fn();
+  const run = (fn: () => unknown, msg: string) => {
     setOpen(false);
-    onDone(msg);
+    Promise.resolve().then(fn).then(() => onDone(msg), (e: Error) => onDone(`Export failed: ${e.message}`));
   };
   return (
     <div className="menu" onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); }}
@@ -908,10 +908,18 @@ function ExportMenu({ onDone }: { onDone: (m: string) => void }) {
       </button>
       {open && (
         <div className="menu-pop">
-          {approvedCount > 0 && getState().sourceText && <button onClick={() => run(() => download(`${name}-revised.txt`, revisedManuscript(getState())!, 'text/plain'), 'Revised manuscript downloaded')}>
+          {approvedCount > 0 && getState().sourceDocx && <button onClick={() => run(async () => {
+            const { revisedDocx } = await import('./docxRevise');
+            const { blob, applied } = await revisedDocx(getState().sourceDocx!, approvedSentences(getState()));
+            if (!applied) throw new Error('none of the corrected sentences was found in the Word file');
+            download(`${name}-revised.docx`, blob);
+          }, 'Word file downloaded with tracked changes')}>
+            Revised manuscript (Word)<small>Your file, each approved correction as a tracked change</small>
+          </button>}
+          {approvedCount > 0 && getState().sourceText && !getState().sourceDocx && <button onClick={() => run(() => download(`${name}-revised.txt`, revisedManuscript(getState())!, 'text/plain'), 'Revised manuscript downloaded')}>
             Revised manuscript<small>{approvedCount} approved {approvedCount === 1 ? 'correction' : 'corrections'} applied</small>
           </button>}
-          {correctionCount > 0 && <button onClick={() => run(() => download(`${name}-corrections.md`, [`# Claim corrections: ${getState().inputName ?? 'manuscript'}`, '', ...correctionLog(getState()).slice(2)].join('\n'), 'text/markdown'), 'Correction log downloaded')}>
+          {correctionCount > 0 && <button onClick={() => run(() => download(`${name}-corrections.md`, [`# Claim corrections: ${getState().inputName ?? 'manuscript'}`, '', ...correctionLog(getState()).filter((l, k) => !(k < 2 && (l === '## Claim corrections' || l === '')))].join('\n'), 'text/markdown'), 'Correction log downloaded')}>
             Correction log<small>Each change with the source words it rests on</small>
           </button>}
           <button onClick={() => run(() => download(`${name}-audit.md`, markdownReport(getState()), 'text/markdown'), 'Report downloaded')}>

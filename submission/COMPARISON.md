@@ -69,6 +69,8 @@ The rows are not like-for-like. paper-preflight reads LaTeX sources or `.bbl` fi
 | Retraction notices | no | no | yes | yes (Crossref, OpenAlex) |
 | Corrected BibTeX built from the published record | no | no | no | **yes** |
 | Rewrites a misstated claim from the cited text, re-verified | no | no | no | **yes, copy-only edits, approved by the user** |
+| Follows a claim to the work the cited paper credits, and checks the original | no | not documented | no | **yes, from the cited paper's own reference list** |
+| Returns a Word manuscript with corrections as tracked changes | no | not documented | no | **yes** |
 | Document stays on the user's device | CLI tools: yes | no (cloud upload) | no | **yes** |
 | Cost and setup | install; some need GROBID or API keys | paid tiers | paid tiers | **free, no account, no install** |
 

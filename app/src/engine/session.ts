@@ -7,6 +7,7 @@ import { verifyReference } from '../core/verify';
 import { IdbCache } from './idbCache';
 import type { Facet } from '../core/claimRepair';
 import type { Repair } from './repair';
+import type { CitedWork } from '../core/trail';
 import { docFromBibtex, docFromDocx, docFromPdf, docFromText, fetchArxivPdf, parseArxivInput } from './inputs';
 
 /** Calibrated triage (precision on Citation-Integrity dev: supported .83, review .76); see ml/calib.py */
@@ -75,6 +76,38 @@ export interface ClaimCheck {
   /** evidence-grounded correction: queued, being searched, or its result */
   repairState?: 'queued' | 'running' | 'done';
   repair?: Repair;
+  /** citation trail: the cited passage itself cites other works; the claim followed back to them (claims.ts) */
+  trailState?: 'queued' | 'running' | 'done';
+  trail?: Trail;
+}
+
+/** A work that the cited source credits for the passage, read and checked against the claim. */
+export interface TrailOrigin {
+  work: CitedWork;
+  status: 'done' | 'no_source';
+  label?: SupportLabel;
+  support?: number;
+  sourceKind?: 'abstract' | 'full text';
+  url?: string;
+  evidence?: Evidence[];
+  /** the origin's own closest passage cites further works: it may be a relay too */
+  relays?: boolean;
+  /** its passages repeat the claim's anchors and most of its content words (core/trail.ts statesSameFinding) */
+  same?: boolean;
+}
+
+export interface Trail {
+  /** the passage of the cited source that carries the citation, and its support for the claim on its own */
+  passage: Evidence;
+  passageSupport: number;
+  origins: TrailOrigin[];
+  /**
+   * origin-supports: the cited source repeats a finding that a work it credits reports (cite the original)
+   * recovered: the cited source does not support the claim, but a work it credits for the closest passage does
+   * source-own: the cited source supports the claim and none of the works it credits does: the finding is its own
+   * unresolved: the credited works could not be read, or the result settles nothing
+   */
+  outcome: 'origin-supports' | 'recovered' | 'source-own' | 'unresolved';
 }
 
 /** quick = references only (no model download); full = references, then claim support */
@@ -120,8 +153,12 @@ export interface State {
   approvedFields: Record<number, Record<string, string>>;
   /** approved claim corrections: repairKey(claim) → corrected manuscript sentence */
   approvedRepairs: Record<string, string>;
+  /** approved citation swaps: repairKey(claim) → the original work's reference, as its relaying source prints it */
+  approvedSwaps: Record<string, string>;
   /** the manuscript's own text, for inputs that have one (pasted text, TXT, Markdown, DOCX): revised on export */
   sourceText?: string;
+  /** a Word input's own file, kept in memory so approved corrections can be written into it as tracked changes */
+  sourceDocx?: ArrayBuffer;
   /** the reader's own PDF of a cited work, by reference index: text extracted locally, never uploaded or cached */
   userSources: Record<number, UserSource>;
   claimPhase: 'idle' | 'loading-model' | 'running' | 'done' | 'unavailable';
@@ -135,7 +172,7 @@ export interface State {
 }
 
 const initial: State = {
-  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, approvedRepairs: {}, sourceText: undefined, userSources: {}, eligibleClaims: undefined, claimSelection: undefined,
+  mode: 'quick', phase: 'idle', readProgress: 0, doc: null, results: [], claims: [], reviewed: {}, approvedFields: {}, approvedRepairs: {}, approvedSwaps: {}, sourceText: undefined, sourceDocx: undefined, userSources: {}, eligibleClaims: undefined, claimSelection: undefined,
   claimPhase: 'idle', modelProgress: 0, sourceStatus: {},
   inputName: undefined, focusReference: undefined, manuscriptUrl: undefined, error: undefined, startedAt: undefined, finishedAt: undefined, replayed: undefined,
 };
@@ -175,6 +212,19 @@ export function approveRepair(key: string, sentence?: string) {
     else approvedRepairs[key] = sentence;
     return { approvedRepairs };
   });
+}
+export function approveSwap(key: string, reference?: string) {
+  set((s) => {
+    const approvedSwaps = { ...s.approvedSwaps };
+    if (reference === undefined) delete approvedSwaps[key];
+    else approvedSwaps[key] = reference;
+    return { approvedSwaps };
+  });
+}
+/** Follow one claim's citation trail now (claims not reached by the automatic pass). */
+export async function traceClaimNow(claimIndex: number) {
+  const mod = await import('./claims').catch(() => null);
+  await mod?.traceClaim(claimIndex);
 }
 /** Search for an evidence-grounded correction of one claim now (claims not reached by the automatic pass). */
 export async function repairClaimNow(claimIndex: number) {
@@ -278,7 +328,7 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
       }
       else if (name.endsWith('.docx')) {
         doc = await docFromDocx(buf);
-        set({ sourceText: doc.sentences.join(' ') });
+        set({ sourceText: doc.sentences.join(' '), sourceDocx: buf });
       }
       else if (name.endsWith('.bib')) doc = docFromBibtex(new TextDecoder().decode(buf));
       else {

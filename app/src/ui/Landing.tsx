@@ -85,7 +85,7 @@ export function Landing() {
         <section className="hero page-width" aria-labelledby="audit-heading">
           <div className="hero-intro">
             <h1 id="audit-heading">Make every citation<br />say what the <em>source</em> says.</h1>
-            <p className="lede">BibWarden checks each reference and citing sentence against the cited paper, then proposes a correction built from the paper’s own words.</p>
+            <p className="lede">BibWarden checks each reference and citing sentence against the cited paper, follows the claim back to the work that paper credits, and proposes a correction built from the source’s own words.</p>
             <figure className="finding-preview repair-preview" aria-labelledby="finding-caption">
               <figcaption id="finding-caption"><span className="chip issue-chip tone-warn">Overstated effect</span><span>Sample manuscript, checked against Freedman et al., <i>N Engl J Med</i> 2012</span></figcaption>
               <p className="cite before">Drinking coffee <mark>reduces</mark> mortality <mark>by 30%</mark> in <mark>all adults</mark> [1].</p>
