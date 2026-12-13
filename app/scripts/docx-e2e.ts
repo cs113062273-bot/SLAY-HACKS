@@ -1,4 +1,4 @@
-/** Word round trip in the browser: upload a DOCX (full audit), approve every ready correction, export the Word file
+/** Word round trip in the browser: upload a DOCX (full audit), approve every ready correction and citation change, export the Word file
  * and read it back. The exported file must carry tracked changes, and its accepted text (mammoth reads insertions and
  * skips deletions) must contain each approved sentence exactly. OpenAlex is blocked so no allowance is spent.
  * Usage: npx tsx scripts/docx-e2e.ts <file.docx> <download-dir> [base-url]
@@ -36,23 +36,25 @@ try {
     if (st && st.claimPhase === 'done' && st.claims && !st.busy) break;
     if (Date.now() - t0 > 900_000) throw new Error('timed out');
   }
+  const trails = await page.evaluate(() => (window as any).__veracite().claims.filter((c: any) => c.trail || c.trailState).map((c: any) => `[${c.refIndex + 1}] ${c.trailState} ${c.trail?.outcome ?? ''}`));
+  console.log('trails', JSON.stringify(trails));
   const cdp = await page.createCDPSession();
   await cdp.send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: resolve(dir) });
   await page.click('#review-tab-issues');
-  for (let k = 0; k < 12; k++) {
-    const more = await page.evaluate(async (k) => {
-      const row = document.querySelectorAll<HTMLButtonElement>('.issue-row')[k];
-      if (!row) return false;
-      row.click();
-      await new Promise((r) => setTimeout(r, 250));
-      document.querySelector<HTMLButtonElement>('.correction-pane .btn.approve')?.click();
-      await new Promise((r) => setTimeout(r, 150));
-      return true;
-    }, k);
-    if (!more) break;
-  }
+  // open each issue and approve its ready correction or "Cite original" offer, as a reviewer would. Rows re-sort after an
+  // approval, so each is found again by its text; the closing "Verified" row is not an issue
+  await page.evaluate(async () => {
+    const labels = [...document.querySelectorAll('.issue-row')].map((r) => r.textContent ?? '').filter((t) => !t.startsWith('Verified'));
+    for (const label of labels) {
+      [...document.querySelectorAll<HTMLButtonElement>('.issue-row')].find((r) => r.textContent === label)?.click();
+      await new Promise((r) => setTimeout(r, 400));
+      for (const b of document.querySelectorAll<HTMLButtonElement>('.correction-pane .btn.approve, .trail-pane .btn.approve')) b.click();
+      await new Promise((r) => setTimeout(r, 200));
+    }
+  });
   const approved: Record<string, string> = await page.evaluate(() => (window as any).__veracite().approvedRepairs);
-  console.log('approved', Object.keys(approved).length);
+  const swaps: Record<string, string> = await page.evaluate(() => (window as any).__veracite().approvedSwaps);
+  console.log('approved', Object.keys(approved).length, 'citation changes', Object.keys(swaps).length);
   assert.ok(Object.keys(approved).length > 0, 'no correction was ready to approve');
   await page.click('.menu > .btn');
   await (await page.waitForSelector('.menu-pop ::-p-text(Revised manuscript (Word))'))!.click();
@@ -71,6 +73,21 @@ try {
   for (const sentence of Object.values(approved)) {
     assert.ok(accepted.includes(sentence.replace(/\s+/g, ' ')), `approved sentence missing after accepting changes: ${sentence}`);
     console.log('ok:', sentence);
+  }
+  // each approved citation change: the cited work is added to the reference list as a tracked paragraph
+  const inserted = [...xml.matchAll(/<w:ins\b[^>]*>([\s\S]*?)<\/w:ins>/g)].map((m) => m[1].replace(/<[^>]+>/g, ''));
+  for (const work of Object.values(swaps)) {
+    const head = work.slice(0, 30);
+    const entry = inserted.find((t) => t.includes(head));
+    assert.ok(entry, `the approved citation is not a tracked reference: ${work}`);
+    console.log('ok reference:', entry);
+    // and the sentence cites it: after accepting, its number appears in the text as well as in the list
+    const label = entry!.match(/^\s*([[(]?\d+[\].):]?)/)?.[1];
+    if (label) {
+      const cites = accepted.split(label).length - 1;
+      assert.ok(cites >= 2, `no sentence cites ${label}`);
+      console.log('ok sentence:', accepted.slice(Math.max(0, accepted.indexOf(label) - 90), accepted.indexOf(label) + label.length));
+    }
   }
   // formatting kept: the italic and bold runs of the original survive outside the changed words
   console.log('italic runs', (xml.match(/<w:i\/>/g) ?? []).length, 'bold runs', (xml.match(/<w:b\/>/g) ?? []).length);

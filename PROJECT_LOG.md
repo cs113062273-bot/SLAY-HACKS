@@ -16,6 +16,12 @@ Read this first in any new session. Details are in research/competition_and_land
 - **Trail train split** (1,003 claims, gates unchanged; `.runs/trail-train.json`): 406 traceable, 311 followed. Secondary citation 15 = 2 INDIRECT + 13 ACCURATE, none on not-accurate or no-evidence claims. Original source found 2, both the right paper (lncRNA classes → GENCODE v7 on a *no evidence* claim; hACE2 mice → McCray 2007). INDIRECT recall 2/19. The 13 accurate ones are methods citations, a companion review and background statements, some weak lexical matches; no gate change made after train. Written up in `docs/CITATION_TRAIL.md`. Test split run once with the same code (266 claims, 76 followed): secondary citation 2 and original source found 2, all on expert-accurate claims; no inaccurate claim vouched for; the 2 INDIRECT claims stayed unresolved.
 - Python relay statistic over gold evidence sentences was discarded: corpus sentences keep citation text, so cited sentences never matched the JATS stream.
 
+## December 13 (late): fourth review (96/100), final acceptance
+
+- Review: freeze features, model, parser and UI. Remaining work: HALLMARK v1.2.3 and paper-preflight under the same conditions, the reason the `5c467b3` deploy failed, a live Word export through the normal user path. Do not tune repair on Zhang & Abernethy. No video, no Devpost yet.
+- Deploy failure of `5c467b3` (run 49107786552): `npm ci` timed out connecting to the npm registry (ETIMEDOUT/ENETUNREACH) on the runner. Not the code. The rerun succeeded.
+- Live Word export, user path: `docx-e2e.ts` now opens issues by their text, because rows re-sort after an approval and the old index loop missed the aspirin correction and the trail. It also approves "Cite original" and asserts the new reference is a tracked paragraph cited by a sentence. On Pages it approved 4 corrections and 1 citation change: 7 tracked deletions, 10 insertions, `… 7 years [9]`, `[9] Lindström …`, italics kept (`.runs/docx-live-1213b/log.txt`). One earlier live run had no trail: Hu's full text did not arrive, so the claim fell back to the abstract. Transient; not changed.
+
 ## December 13 (night): third review (95/100) follow-up
 
 - Review asked: generalisable parsing of common direction verbs and comparatives (no test-sentence hard-coding), unparsed dimensions never shown as agreeing, natural repair rerun checked against real sources, HALLMARK/preflight comparison, final build/deploy/docs check. No new features.
