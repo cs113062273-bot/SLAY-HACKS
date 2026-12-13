@@ -1205,6 +1205,13 @@ export function alertEvidence(p: ParsedRef, verdict: Verdict, checks: FieldCheck
   const supports: AlertEvidence[] = [];
   // a reference that prints several identifiers may pair a companion record (data, erratum) with the work, or be two references read as one
   const singleId = new Set([...p.dois, ...p.arxivIds].map((x) => x.toLowerCase())).size === 1;
+  // two article DOIs, or a numbered entry starting inside this one ("… 1997. 7 Paul Erdős. …"): the PDF may have run
+  // several references together, so the disputed value may belong to a neighbour
+  const merged = new Set(p.dois.filter((d) => !/^10\.48550\//i.test(d)).map((d) => d.toLowerCase())).size > 1
+    || /(?<!\b(?:[Pp]p?|[Vv]ols?|[Nn]os?|[Cc]h|[Ss]ec|[Aa]rt|[Ee]q|[Ff]igs?|[Ee]ds?))\.\s+(?:\[\d{1,3}\]|\d{1,3})\s+\p{Lu}[\p{Ll}\p{M}]+(?:\s+\p{Lu}|,)/u.test(raw.slice(15));
+  if (merged) return possible('This entry may contain more than one reference, so the difference may come from a neighbouring entry.');
+  // an arXiv record carries the authors of its latest version; a citation of an earlier version can list fewer
+  const versioned = !!r.arxivId || /^10\.48550\//i.test(r.doi ?? '');
 
   // the cited identifier resolves to another work, while the cited title and authors identify the intended one
   if (bad.has('identifier') && issues.some((i) => i.includes('different work'))) {
@@ -1227,7 +1234,7 @@ export function alertEvidence(p: ParsedRef, verdict: Verdict, checks: FieldCheck
     const omittedPeople = au.missing.length > 0 && au.missing.every((x) => /^\p{Script=Latin}[\p{Script=Latin}\p{M}'’ -]+$/u.test(x.family) && !isGroupName(x) && !/["“”«»]/.test(x.family));
     // (a thesis has one author: a second name in its record is usually the supervisor or a committee member)
     const thesis = p.kind === 'thesis' || /dissertation|thesis/i.test(r.type ?? '') || /\b(?:thesis|dissertation|ph\.?\s?d|doctoral)\b/i.test(raw) || (p.authors.length === 1 && /\buniversity\b|\bcollege\b/i.test(p.venue ?? raw) && !p.volume);
-    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !thesis && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
+    if (title && anchors.length && au.firstOk && !au.unmatched.length && noEllipsis && omittedPeople && !thesis && !versioned && !r.authorsTruncated && r.authors.length <= 12 && REGISTRY_SOURCES.has(r.source) && otherRecordsAgree)
       supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the registered record, which lists ${r.authors.length} authors; the reference names ${au.cited.length} without “et al.”` });
   }
   // a named co-author replaced by another person: same number of authors, the rest in place
@@ -1235,7 +1242,7 @@ export function alertEvidence(p: ParsedRef, verdict: Verdict, checks: FieldCheck
     const anchors = anchorNames([[coords, 'volume and page'], [doi, 'DOI'], [year, 'year']]);
     const people = r.authors.filter((x) => !isGroupName(x));
     const properNames = au.unmatched.every((x) => /^\p{Lu}[\p{Ll}'’-]{2,}(?:[\s-]\p{Lu}[\p{Ll}'’-]+)*$/u.test(x.family) && !fold(`${r.title} ${r.venue ?? ''} ${p.title ?? ''} ${p.venue ?? ''}`).split(/\s+/).includes(fold(x.family)) && fold(raw).includes(fold(x.family)));
-    if (title && anchors.length && au.firstOk && au.unmatched.length >= 1 && au.unmatched.length <= 2 && au.cited.length === people.length && au.missing.length === au.unmatched.length && properNames)
+    if (title && anchors.length && !versioned && au.firstOk && au.unmatched.length >= 1 && au.unmatched.length <= 2 && au.cited.length === people.length && au.missing.length === au.unmatched.length && properNames)
       supports.push({ tier: 'confirmed', basis: `Title, ${listed(anchors)} match the record; ${au.unmatched.map((x) => x.family).join(', ')} is cited where the record lists ${au.missing.map((x) => x.family).join(', ')}.` });
   }
   // a year that the matching volume and page (or DOI) place elsewhere

@@ -223,4 +223,9 @@ assert.deepEqual(claimParts('Instances of diabetes have increased and it is expe
   assert.ok(!d.citances.some((c) => /r²|r2/.test(c.marker)));
   assert.equal(d.citances.length, 5);
 }
-console.log(JSON.stringify({ passed: true, claimPartAssertions: 15, sourceIdentityAssertions: 8, jointSupportAssertions: 5, superscriptCitationAssertions: 4, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, networkRequests: 0 }));
+{
+  // REVTeX prints a bare identifier last; a DOI suffix that looks like one is not an identifier
+  assert.deepEqual(parseReference('[55] M. T. Jarema, M. Tajik, and T. Haas (2025), 2510.13783.').arxivIds, ['2510.13783']);
+  assert.deepEqual(parseReference('Costigan, G., et al. 2012, MNRAS, 427, 1344, doi: 10.1111/j.1365-2966.2012.22008.x').arxivIds, []);
+}
+console.log(JSON.stringify({ passed: true, claimPartAssertions: 15, sourceIdentityAssertions: 8, jointSupportAssertions: 5, superscriptCitationAssertions: 4, liveSmokeParsingAssertions: 5, fieldSampleParsingAssertions: 4, fuzzyEquivalenceCases: examples.length + 4, structuralYearDateAssertions: 8, venueAssertions: 3, titlelessDecisions: 7, titlelessParsingAssertions: 4, parsedAuthorshipAssertions: 7, adjacentIdentifierAssertions: 2, titledPreprintAssertions: 2, roundSevenParsingAssertions: 6, bareArxivAssertions: 2, networkRequests: 0 }));
