@@ -38,7 +38,7 @@ Browser test: `npx tsx app/scripts/trail-e2e.ts <screenshot-dir>` (OpenAlex bloc
 
 ## Evaluation on Citation-Integrity
 
-`app/scripts/eval-trail.ts` runs the product code on Citation-Integrity claims that cite one of its 100 open-access PMC articles. The cited article's JATS from Europe PMC is the source, and the credited works are fetched by DOI or PMID. Claims whose article has no open full text are skipped. Splits are the corpus's own. Dev and train were used to set the gates; test is reserved for one run.
+`app/scripts/eval-trail.ts` runs the product code on Citation-Integrity claims that cite one of its 100 open-access PMC articles. The cited article's JATS from Europe PMC is the source, and the credited works are fetched by DOI or PMID. Claims whose article has no open full text are skipped. Splits are the corpus's own. Dev and train were used to set the gates; test was run once, afterwards, with no changes.
 
 ### Development split (184 single-citation claims)
 
@@ -73,6 +73,24 @@ What this shows:
 - **Recall of INDIRECT is low:** 2 of 19. Six INDIRECT claims were judged to be the source's own statement, five stayed unresolved, and three had no followable passage.
 
 No gate was changed after the train run. The two failure kinds (methods citations, weak lexical matches) are visible, but neither suggests a gate that would not also be fitted to these 15 cases.
+
+### Test split (held out, one run)
+
+266 single-citation claims, same code as train. 82 skipped, 102 traceable, 76 followed.
+
+| Expert label | Traceable | Followed | Secondary citation | Original source found | Source's own | Unresolved |
+|---|---|---|---|---|---|---|
+| Accurate | 72 | 50 | 2 | 2 | 14 | 32 |
+| Indirect | 2 | 2 | 0 | 0 | 0 | 2 |
+| Not accurate (other) | 16 | 12 | 0 | 0 | 2 | 10 |
+| No evidence | 12 | 12 | 0 | 0 | 0 | 12 |
+
+- Again, no inaccurate or unsupported claim was told "Secondary citation".
+- The test split has only two INDIRECT claims, and both stayed unresolved, so it says nothing about recall.
+- The two "Secondary citation" notes are both on accurate background claims: an EHR case–control design credited to the authors' earlier studies, and the CD44+/CD24− signature credited to Hennessy 2009 and Creighton 2009. Each is a reasonable optional change, not an error the experts would flag.
+- **Both "Original source found" results are unneeded.** In each, experts judged the cited paper accurate, but the main verifier did not find the support. The trail then offered a related paper: Chandrashekar 2020 for a macaque re-challenge claim, and Mercado 2020 for "the protection level established in nonhuman primates". Both papers are on topic, but the original citation was already right. On train, both results of this kind were correct. On test, neither was needed.
+
+Taken together, the trail is quiet and rarely wrong about *bad* citations. Its suggestions are optional, and they fire mostly on citations that were already acceptable. It is a tool for reading the citation chain, not a detector of indirect citation.
 
 ## Limits
 
