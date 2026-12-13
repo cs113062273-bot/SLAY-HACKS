@@ -51,9 +51,13 @@ async function fresh(): Promise<Page> {
 
 // 0. first visit: the COI service worker reloads once; then choose Quick check (remembered)
 let page = await fresh();
-await new Promise((r) => setTimeout(r, 3000));
+// the service worker reloads the page once; allow it up to 15 s rather than reading a fixed moment
+let coi = false;
+for (let k = 0; k < 15 && !coi; k++) {
+  await new Promise((r) => setTimeout(r, 1000));
+  coi = await page.evaluate(() => (globalThis as any).crossOriginIsolated as boolean).catch(() => false);
+}
 await page.waitForSelector('.mode input[type="radio"]');
-const coi = await page.evaluate(() => (globalThis as any).crossOriginIsolated as boolean);
 await page.click('.mode input[value="quick"]');
 await page.close();
 
@@ -102,7 +106,7 @@ for (const [name, act, min] of cases.filter(([n]) => !only || only.includes(n)))
   }
   if (name === 'sample-attention') {
     // quick → one click to claim support
-    await page.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.textContent?.includes('Check claim support'))?.click());
+    await page.evaluate(() => [...document.querySelectorAll('button')].find((b) => /^Check \d+ citing sentences?$/.test(b.textContent?.trim() ?? ''))?.click());
     const t1 = Date.now();
     const u = await until(page, (x) => ['done', 'unavailable'].includes(x.claimPhase), 12);
     results.push({ name: 'claim-upgrade', sec: Math.round((Date.now() - t1) / 1000), claimPhase: u.s?.claimPhase, claims: u.s?.c });
@@ -111,4 +115,4 @@ for (const [name, act, min] of cases.filter(([n]) => !only || only.includes(n)))
 }
 console.log(JSON.stringify({ base, crossOriginIsolated: coi, results, http4xx: bad, pageErrors: errs }, null, 1));
 await browser.close();
-process.exit(coi && !bad.length && !errs.length && results.every((r) => !r.phase || r.phase === 'done') ? 0 : 1);
+process.exit(coi && !bad.length && !errs.length && results.every((r) => (!r.phase || r.phase === 'done') && (!('claimPhase' in r) || r.claimPhase === 'done')) ? 0 : 1);

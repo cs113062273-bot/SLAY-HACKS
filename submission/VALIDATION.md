@@ -1,5 +1,18 @@
 # Production acceptance evidence
 
+## Production acceptance (December 13, deployed `90aa98b`)
+
+The served bundle is `index-DMied_He.js`, built from application source `e45e937`. Later commits change only docs and test scripts. The anonymous OpenAlex allowance was spent for the day, so live lookups ran without OpenAlex.
+
+| Check | Result |
+|---|---|
+| Every user path (`app/scripts/live-e2e.ts`, fresh Chrome profile; [log](../data/production-live-e2e-90aa98b.txt)) | Exit 0. crossOriginIsolated true, no HTTP 4xx, no page errors. Planted sample: 12 references (5 verified, 1 wrong ID, 2 wrong details, 3 fabricated, 1 retracted) and three non-empty exports. NeurIPS sample 65 references; Attention 40/40 verified or minor. Claim upgrade finished all 56 checks in 212 s: 15 supported, 1 needs review, 21 inconclusive, 14 mentions, 5 without source text. PDF 50 references in 75 s; DOCX 3 in 23 s; BibTeX 3 (verified, wrong ID, fabricated) in 40 s; pasted text 2 in 55 s; arXiv ID 40 in 109 s |
+| Word round trip (`app/scripts/docx-e2e.ts`) | 9 live runs, 5 of them with a forced Europe PMC 500. All 9 approved 4 corrections and returned a Word file with tracked changes. 8 of 9 also offered and applied the Lindström 2006 citation; one trail ended unresolved (see [CITATION_TRAIL.md](../docs/CITATION_TRAIL.md)) |
+| Claim repair (`app/scripts/repair-e2e.ts`) | Claims sample: 4/4 planted errors repaired, the same as the local build |
+| Gallery | `submission/shots/1-8` retaken from the deployed site |
+
+The first `live-e2e` run that day exited 1, but the cause was the test, not the site. The test read crossOriginIsolated at a fixed 3 s after the first visit, before the service worker's one reload. It also clicked a "Check claim support" button, which the December 12 workspace shows only in an empty Claims tab, so the claim upgrade never started; the old exit code did not count that. A separate probe found isolation true after the reload, and the visible "Check 63 citing sentences" button finished all 56 checks in 195 s. The test now waits up to 15 s for isolation, clicks the current button, and fails if the claim upgrade does not finish. Claim counts differ slightly between runs (for example 16 or 14 mentions) because the cited papers' text is fetched live; the reference results come from recorded responses and were identical.
+
 ## Attached source PDF, claim scope and identity (December 12, local build)
 
 `app/scripts/claim-scope-e2e.ts` drives the NeurIPS sample in headless Chrome against the local preview, with every request outside the page, arXiv PDFs, blob: and data: answered locally.
