@@ -1,0 +1,437 @@
+{
+ "about": "Manual judgements of paper-preflight 1.0.0 error and warning findings on the eighth-audit papers, with the blind8 rubric. Keys: paper|form|preflight key. Advice (REF015/016/017) and LaTeX citation-command findings are counted apart in summary.json.",
+ "flags": {
+  "astro-ph.SR_2612.17070|pdf|ref1": {
+   "judgement": "false alarm",
+   "review": "DOI 10.2458/azu_uapress_9780816531240-ch021 (Alexander et al. 2014, PPVI) lost its underscores in the PDF text; the printed DOI is valid."
+  },
+  "astro-ph.SR_2612.17070|pdf|ref3": {
+   "judgement": "false alarm",
+   "review": "Year 2026 read into the title; the printed arXiv reference is correct."
+  },
+  "astro-ph.SR_2612.17070|pdf|ref4": {
+   "judgement": "false alarm",
+   "review": "Matched to Astropy 2018 (AJ); the printed reference is a different, correctly cited Astropy paper."
+  },
+  "astro-ph.SR_2612.17070|pdf|ref8": {
+   "judgement": "false alarm",
+   "review": "Costigan et al. 2014 matched to Costigan et al. 2012 (LAMP); both are printed correctly."
+  },
+  "astro-ph.SR_2612.17070|pdf|ref13": {
+   "judgement": "false alarm",
+   "review": "Matched to an unrelated ApJ 2012 paper by a similar author list; the printed A&A reference is correct."
+  },
+  "cs.CG_2612.14520|arxiv|Lee13": {
+   "judgement": "false alarm",
+   "review": "Lee, Introduction to Smooth Manifolds, 2nd ed., Springer 2013: Crossref records the online date 2012."
+  },
+  "cs.CG_2612.14520|arxiv|PA95": {
+   "judgement": "false alarm",
+   "review": "Pach & Agarwal, Combinatorial Geometry (Wiley 1995): the entry names the chapter; the book is cited correctly."
+  },
+  "cs.CG_2612.14520|pdf|ref2": {
+   "judgement": "false alarm",
+   "review": "DOI 10.61091/cn237-10 broken across lines and joined with the next number; the printed reference is correct."
+  },
+  "cs.LG_2612.17260|arxiv|maranjyan2025mindflayer": {
+   "judgement": "false alarm",
+   "review": "Artavazd vs Arto Maranjyan: the same person."
+  },
+  "cs.LG_2612.17260|arxiv|recht2011hogwild": {
+   "judgement": "real error",
+   "review": "Printed 'Benjamin Recht, Christopher Re, Stephen Wright, and Feng Niu'. arXiv 1106.5730 and NeurIPS 2011 list Feng Niu first (Niu, Recht, Ré, Wright): the first author is moved to last place, so the work is cited as Recht et al. BibWarden verified this entry (a miss). https://arxiv.org/abs/1106.5730"
+  },
+  "cs.LG_2612.17260|arxiv|bst": {
+   "judgement": "false alarm",
+   "review": "Tony vs Antonio Silveti-Falls: the same person."
+  },
+  "cs.LG_2612.17260|arxiv|zhuang2021accumulated": {
+   "judgement": "false alarm",
+   "review": "Toh Kar-Ann printed family name first; dblp records Kar-Ann Toh."
+  },
+  "cs.LG_2612.17260|pdf|ref1": {
+   "judgement": "false alarm",
+   "review": "Ajroldi et al., arXiv:2608.28308: the identifier resolves to the cited work."
+  },
+  "cs.LG_2612.17260|pdf|ref4": {
+   "judgement": "false alarm",
+   "review": "Chen, Yang & Cheng, arXiv:1809.02839: the identifier resolves to the cited work."
+  },
+  "cs.LG_2612.17260|pdf|ref40": {
+   "judgement": "false alarm",
+   "review": "Poolside Team, Laguna M.1/XS.2, arXiv:2605.27605: team name vs individual authors of the same work."
+  },
+  "cs.LG_2612.17260|pdf|ref7": {
+   "judgement": "false alarm",
+   "review": "Dozat 2016 (ICLR workshop) matched to an unrelated 2026 arXiv record."
+  },
+  "cs.LG_2612.17260|pdf|ref16": {
+   "judgement": "false alarm",
+   "review": "Tony vs Antonio Silveti-Falls: the same person."
+  },
+  "cs.LG_2612.17260|pdf|ref29": {
+   "judgement": "false alarm",
+   "review": "Artavazd vs Arto Maranjyan: the same person."
+  },
+  "cs.LG_2612.17260|pdf|ref43": {
+   "judgement": "real error",
+   "review": "Printed 'Benjamin Recht, Christopher Re, Stephen Wright, and Feng Niu'. arXiv 1106.5730 and NeurIPS 2011 list Feng Niu first (Niu, Recht, Ré, Wright): the first author is moved to last place, so the work is cited as Recht et al. BibWarden verified this entry (a miss). https://arxiv.org/abs/1106.5730"
+  },
+  "cs.LG_2612.17260|pdf|ref55": {
+   "judgement": "false alarm",
+   "review": "Toh Kar-Ann printed family name first; dblp records Kar-Ann Toh."
+  },
+  "math.AG_2612.15717|arxiv|logSH": {
+   "judgement": "false alarm",
+   "review": "Printed with a ditto dash for the authors of the previous entry; arXiv:2303.02729 is the cited work."
+  },
+  "math.AG_2612.15717|pdf|ref3": {
+   "judgement": "false alarm",
+   "review": "'Preprint' read into the title; the arXiv reference is correct."
+  },
+  "math.AG_2612.15717|pdf|ref4": {
+   "judgement": "false alarm",
+   "review": "'Preprint' read into the title; the arXiv reference is correct."
+  },
+  "math.AG_2612.15717|pdf|ref5": {
+   "judgement": "false alarm",
+   "review": "'Preprint' read into the title; the arXiv reference is correct."
+  },
+  "math.AG_2612.15717|pdf|ref8": {
+   "judgement": "false alarm",
+   "review": "'Preprint' read into the title; the arXiv reference is correct."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref65": {
+   "judgement": "false alarm",
+   "review": "Lüders & Aßmann, Sci. Rep. 10, 22411 (2020): the DOI resolves to the cited work (no title printed)."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref126": {
+   "judgement": "false alarm",
+   "review": "Beck, PRL 84, 5748 (2000): the DOI resolves to the cited work (no title printed)."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref2": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref3": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref8": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref10": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref12": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref14": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref15": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref18": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref42": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref58": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref62": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref63": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref64": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref66": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref67": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref68": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref71": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref79": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref110": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref111": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref112": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref115": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref116": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref118": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref121": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref122": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref124": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref127": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "cond-mat.quant-gas_2612.15457|pdf|ref129": {
+   "judgement": "false alarm",
+   "review": "Physics-style reference with no printed title: journal, author fragments or URL read as title/authors; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Lowdin1950": {
+   "judgement": "false alarm",
+   "review": "The DOI resolves to the cited work; the entry is correct."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Czyzyk1994": {
+   "judgement": "false alarm",
+   "review": "The DOI resolves to the cited work; the entry is correct."
+  },
+  "physics.comp-ph_2612.17003|arxiv|McCalpin1995": {
+   "judgement": "false alarm",
+   "review": "McCalpin 1995, TCCA Newsletter: exists, not indexed (also a BibWarden false alarm)."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Kresse1996": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|DFTK2021": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Bosoni2024": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Risdiana2018": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Risdiana2010": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Freysoldt2014": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Chupin2021": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Cances2022": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|arxiv|Maryati2022": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref29": {
+   "judgement": "false alarm",
+   "review": "Hamann, PRB 88, 085117 (2013): the DOI resolves to the cited work."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref48": {
+   "judgement": "false alarm",
+   "review": "DOI 10.1016/0009-2614(80)80396-4 split by a line break in the PDF; the printed DOI is valid."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref58": {
+   "judgement": "false alarm",
+   "review": "McCalpin 1995, TCCA Newsletter: exists, not indexed (also a BibWarden false alarm)."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref4": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref9": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref10": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref13": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref17": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref19": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref24": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref25": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref41": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "physics.comp-ph_2612.17003|pdf|ref55": {
+   "judgement": "false alarm",
+   "review": "Title and venue run together in the entry, so they were compared as a title or an author; the printed reference matches its DOI record."
+  },
+  "stat.ML_2612.17252|arxiv|silva2012predicting": {
+   "judgement": "false alarm",
+   "review": "Silva et al., Computing in Cardiology 39 (2012) 245-248: exists, not in Crossref or dblp."
+  },
+  "stat.ML_2612.17252|arxiv|bocchi2026triangular": {
+   "judgement": "false alarm",
+   "review": "Year or year suffix read into the title from the .bbl; the arXiv reference is correct."
+  },
+  "stat.ML_2612.17252|arxiv|chen2026variational": {
+   "judgement": "false alarm",
+   "review": "Year or year suffix read into the title from the .bbl; the arXiv reference is correct."
+  },
+  "stat.ML_2612.17252|arxiv|chen2024recurrent": {
+   "judgement": "false alarm",
+   "review": "Year or year suffix read into the title from the .bbl; the arXiv reference is correct."
+  },
+  "stat.ML_2612.17252|arxiv|debortoli2023augmented": {
+   "judgement": "false alarm",
+   "review": "Year or year suffix read into the title from the .bbl; the arXiv reference is correct."
+  },
+  "stat.ML_2612.17252|arxiv|demarco2026schrodinger": {
+   "judgement": "false alarm",
+   "review": "Year or year suffix read into the title from the .bbl; the arXiv reference is correct."
+  },
+  "stat.ML_2612.17252|arxiv|lim2026flow": {
+   "judgement": "false alarm",
+   "review": "Year or year suffix read into the title from the .bbl; the arXiv reference is correct."
+  },
+  "stat.ML_2612.17252|arxiv|pfohl2026jump": {
+   "judgement": "false alarm",
+   "review": "Year or year suffix read into the title from the .bbl; the arXiv reference is correct."
+  },
+  "stat.ML_2612.17252|pdf|ref5": {
+   "judgement": "false alarm",
+   "review": "Bartosh et al., ICML 2025, PMLR 267: exists."
+  },
+  "stat.ML_2612.17252|pdf|ref20": {
+   "judgement": "false alarm",
+   "review": "IBTrACS v4r01 dataset (NOAA), correctly cited (also a BibWarden false alarm)."
+  },
+  "stat.ML_2612.17252|pdf|ref56": {
+   "judgement": "false alarm",
+   "review": "Silva et al., Computing in Cardiology 39 (2012) 245-248: exists, not in Crossref or dblp."
+  },
+  "stat.ML_2612.17252|pdf|ref57": {
+   "judgement": "false alarm",
+   "review": "Somnath et al., UAI 2023, PMLR 216: exists."
+  },
+  "stat.ML_2612.17252|pdf|ref60": {
+   "judgement": "false alarm",
+   "review": "Tong et al., AISTATS 2024, PMLR 238: exists."
+  },
+  "quant-ph_2612.17309|arxiv|google2025observation": {
+   "judgement": "false alarm",
+   "review": "Google Quantum AI and Collaborators, Nature 646, 825 (2025): collaboration author, correctly cited."
+  },
+  "quant-ph_2612.17309|arxiv|feynman2000theory": {
+   "judgement": "false alarm",
+   "review": "Annals of Physics 281, 547 (2000) is the cited reprint of the 1963 paper; Jr. suffix."
+  },
+  "physics.chem-ph_2612.17340|arxiv|sun2020pyscf": {
+   "judgement": "false alarm",
+   "review": "Sun et al., J. Chem. Phys. 153, 024109 (2020): exists."
+  },
+  "physics.chem-ph_2612.17340|arxiv|ideepdft": {
+   "judgement": "false alarm",
+   "review": "Year 2057 read from ISSN 2057-3960; the printed year is right."
+  },
+  "physics.chem-ph_2612.17340|arxiv|charge3net2024": {
+   "judgement": "false alarm",
+   "review": "Year 2057 read from ISSN 2057-3960; the printed year is right."
+  },
+  "physics.chem-ph_2612.17340|arxiv|2508.19118": {
+   "judgement": "false alarm",
+   "review": "Cited as the 2025 arXiv preprint; published 2026."
+  },
+  "physics.chem-ph_2612.17340|arxiv|Zhang2026": {
+   "judgement": "false alarm",
+   "review": "Year 2057 read from ISSN 2057-3960; the printed year is right."
+  },
+  "physics.chem-ph_2612.17340|pdf|ref110": {
+   "judgement": "false alarm",
+   "review": "Sun et al., J. Chem. Phys. 153, 024109 (2020): exists."
+  },
+  "physics.chem-ph_2612.17340|pdf|ref120": {
+   "judgement": "false alarm",
+   "review": "DOI 10.1016/j.cell.2024.12.008 joined with the following text; the printed DOI is valid."
+  },
+  "physics.chem-ph_2612.17340|pdf|ref27": {
+   "judgement": "false alarm",
+   "review": "Cited as the 2025 arXiv preprint; published 2026."
+  },
+  "plos_10_1371_journal_pone_0358962|pdf|ref25": {
+   "judgement": "false alarm",
+   "review": "Printed Okocha EC, Gyamfi J, ... as on the record; author names merged while reading."
+  },
+  "plos_10_1371_journal_pone_0363281|pdf|ref6": {
+   "judgement": "false alarm",
+   "review": "Reference 6 runs over a page break; the page footer's DOI (the citing paper's own) was read into it."
+  },
+  "plos_10_1371_journal_pone_0363281|pdf|ref17": {
+   "judgement": "false alarm",
+   "review": "Printed Lee S-J, Li L, ... as on the record; author names merged while reading."
+  },
+  "plos_10_1371_journal_pone_0363281|pdf|ref39": {
+   "judgement": "false alarm",
+   "review": "Crossref title has a typo ('nderstanding'); the printed title is right."
+  }
+ }
+}

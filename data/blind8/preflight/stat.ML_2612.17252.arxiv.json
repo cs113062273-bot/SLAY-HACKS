@@ -1,0 +1,2082 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:16:52+00:00",
+    "finished_at": "2026-12-14T02:21:31+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from main.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-5yhhds8w/2612.17252v1",
+    "main": "main.tex",
+    "bib_files": [
+      "main.bbl"
+    ],
+    "entries": 62,
+    "cited_keys": 62
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 7,
+    "infos": 33,
+    "total_findings": 41
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 51,
+      "metadata_mismatch": 7,
+      "identifier_conflict": 0,
+      "not_found": 1,
+      "cannot_determine": 3
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 51,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 8,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "albergo2023building",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/AlbergoV23",
+        "title": "Building Normalizing Flows with Stochastic Interpolants",
+        "year": 2023,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "albergo2025stochastic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/jmlr/AlbergoBV25",
+        "title": "Stochastic Interpolants: A Unifying Framework for Flows and Diffusions",
+        "year": 2025,
+        "venue": "J. Mach. Learn. Res.",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "bandi2003fully",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/1468-0262.00395",
+        "title": "Fully Nonparametric Estimation of Scalar Diffusion Models",
+        "year": 2003,
+        "venue": "Econometrica",
+        "doi": "10.1111/1468-0262.00395"
+      },
+      "findings": [
+        "f-247373d6fd"
+      ]
+    },
+    {
+      "key": "barndorffnielsen2002econometric",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/1467-9868.00336",
+        "title": "Econometric Analysis of Realized Volatility and its Use in Estimating Stochastic Volatility Models",
+        "year": 2002,
+        "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+        "doi": "10.1111/1467-9868.00336"
+      },
+      "findings": [
+        "f-bc4ad1a9a4"
+      ]
+    },
+    {
+      "key": "bartosh2025sde",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/BartoshVN25",
+        "title": "SDE Matching: Scalable and Simulation-Free Training of Latent Stochastic Differential Equations",
+        "year": 2025,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "bennett2023ricu",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/gigascience/giad041",
+        "title": "ricu: R’s interface to intensive care data",
+        "year": 2022,
+        "venue": "GigaScience",
+        "doi": "10.1093/gigascience/giad041"
+      },
+      "findings": []
+    },
+    {
+      "key": "bilos2023modeling",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/BilosRSNG23",
+        "title": "Modeling Temporal Data as Continuous Functions with Stochastic Process Diffusion",
+        "year": 2023,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "bocchi2026triangular",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2605.27478",
+        "title": "Triangular-Reference Schrödinger Bridges for Time Series Generation",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-c55b17169d"
+      ]
+    },
+    {
+      "key": "chen2025flowdas",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/085713-3445",
+        "title": "FlowDAS: A Stochastic Interpolant-based Framework for Data Assimilation",
+        "year": 2025,
+        "venue": "Advances in Neural Information Processing Systems 38",
+        "doi": "10.52202/085713-3445"
+      },
+      "findings": [
+        "f-b02cd79807"
+      ]
+    },
+    {
+      "key": "chen2026variational",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2602.10989",
+        "title": "Variational Optimality of Föllmer Processes in Generative Diffusions",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-c2b3fc16e6"
+      ]
+    },
+    {
+      "key": "chen2024probabilistic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/ChenGHABV24",
+        "title": "Probabilistic Forecasting with Stochastic Interpolants and Föllmer Processes",
+        "year": 2024,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "chen2024recurrent",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2409.11684",
+        "title": "Recurrent Interpolants for Probabilistic Time Series Prediction",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-85d7746693"
+      ]
+    },
+    {
+      "key": "course2023amortized",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/075280-3423",
+        "title": "Amortized Reparametrization: Efficient and Scalable Variational Inference for Latent SDEs",
+        "year": 2023,
+        "venue": "Advances in Neural Information Processing Systems 36",
+        "doi": "10.52202/075280-3423"
+      },
+      "findings": [
+        "f-0ce8b816f4"
+      ]
+    },
+    {
+      "key": "debortoli2023augmented",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2311.06978",
+        "title": "Augmented Bridge Matching",
+        "year": 2023,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-ba518c3150"
+      ]
+    },
+    {
+      "key": "demarco2026schrodinger",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2602.20011",
+        "title": "Schrödinger bridges with jumps for time series generation",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-4df6560ae7"
+      ]
+    },
+    {
+      "key": "delyon2006simulation",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.spa.2006.04.004",
+        "title": "Simulation of conditioned diffusion and application to parameter estimation",
+        "year": 2006,
+        "venue": "Stochastic Processes and their Applications",
+        "doi": "10.1016/j.spa.2006.04.004"
+      },
+      "findings": [
+        "f-b40c0deb42"
+      ]
+    },
+    {
+      "key": "dietrich2023learning",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0113632",
+        "title": "Learning effective stochastic differential equations from microscopic simulations: Linking stochastic numerics to deep learning",
+        "year": 2023,
+        "venue": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+        "doi": "10.1063/5.0113632"
+      },
+      "findings": [
+        "f-15a28fcc70"
+      ]
+    },
+    {
+      "key": "durham2002numerical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1198/073500102288618397",
+        "title": "Numerical Techniques for Maximum Likelihood Estimation of Continuous-Time Diffusion Processes",
+        "year": 2002,
+        "venue": "Journal of Business &amp; Economic Statistics",
+        "doi": "10.1198/073500102288618397"
+      },
+      "findings": [
+        "f-392fc1eed1"
+      ]
+    },
+    {
+      "key": "florenszmirou1993estimating",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2307/3214513",
+        "title": "On estimating the diffusion coefficient from discrete observations",
+        "year": 1993,
+        "venue": "Journal of Applied Probability",
+        "doi": "10.2307/3214513"
+      },
+      "findings": [
+        "f-36621471d1"
+      ]
+    },
+    {
+      "key": "gahtan2024ibtracs",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ad7345f421"
+      ]
+    },
+    {
+      "key": "gasser1986residual",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/biomet/73.3.625",
+        "title": "Residual variance and residual pattern in nonlinear regression",
+        "year": 1986,
+        "venue": "Biometrika",
+        "doi": "10.1093/biomet/73.3.625"
+      },
+      "findings": [
+        "f-614bc4362d"
+      ]
+    },
+    {
+      "key": "gneiting2007strictly",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1198/016214506000001437",
+        "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+        "year": 2007,
+        "venue": "Journal of the American Statistical Association",
+        "doi": "10.1198/016214506000001437"
+      },
+      "findings": [
+        "f-b9a3fd4cc2"
+      ]
+    },
+    {
+      "key": "gobet2004nonparametric",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1214/009053604000000797",
+        "title": "Nonparametric estimation of scalar diffusions based on low frequency data",
+        "year": 2004,
+        "venue": "The Annals of Statistics",
+        "doi": "10.1214/009053604000000797"
+      },
+      "findings": [
+        "f-e8a4c531d5"
+      ]
+    },
+    {
+      "key": "goldberger2000physiobank",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1161/01.cir.101.23.e215",
+        "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+        "year": 2000,
+        "venue": "Circulation",
+        "doi": "10.1161/01.cir.101.23.e215"
+      },
+      "findings": [
+        "f-699ae107e7"
+      ]
+    },
+    {
+      "key": "guan2024identifying",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2410.22729",
+        "title": "Identifying Drift, Diffusion, and Causal Structure from Temporal Snapshots",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "guo2026abc",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2604.27443",
+        "title": "ABC: Any-Subset Autoregression via Non-Markovian Diffusion Bridges in Continuous Time and Space",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "hamdouche2023generative",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW",
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a1715d0219"
+      ]
+    },
+    {
+      "key": "herrera2021neural",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/HerreraKT21",
+        "title": "Neural Jump Ordinary Differential Equations: Consistent Continuous-Time Prediction and Filtering",
+        "year": 2021,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "holderrieth2025generator",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/HolderriethHYSG25",
+        "title": "Generator Matching: Generative modeling with arbitrary Markov processes",
+        "year": 2025,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "horne2007analyzing",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1890/06-0957.1",
+        "title": "ANALYZING ANIMAL MOVEMENTS USING BROWNIAN BRIDGES",
+        "year": 2007,
+        "venue": "Ecology",
+        "doi": "10.1890/06-0957.1"
+      },
+      "findings": [
+        "f-0042645689"
+      ]
+    },
+    {
+      "key": "islam2025longitudinal",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2510-03569",
+        "title": "Longitudinal Flow Matching for Trajectory Modeling",
+        "year": 2025,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "kidger2021neural",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/KidgerFLL21",
+        "title": "Neural SDEs as Infinite-Dimensional GANs",
+        "year": 2021,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "knapp2010international",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1175/2009bams2755.1",
+        "title": "The International Best Track Archive for Climate Stewardship (IBTrACS)",
+        "year": 2010,
+        "venue": "Bulletin of the American Meteorological Society",
+        "doi": "10.1175/2009bams2755.1"
+      },
+      "findings": [
+        "f-091d3efccc"
+      ]
+    },
+    {
+      "key": "kollovieh2025flowmatchinggaussianprocess",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/KolloviehLLSG25",
+        "title": "Flow Matching with Gaussian Process Priors for Probabilistic Time Series Forecasting",
+        "year": 2025,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "kranstauber2012dynamic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1365-2656.2012.01955.x",
+        "title": "A dynamic Brownian bridge movement model to estimate utilization distributions for heterogeneous animal movement",
+        "year": 2012,
+        "venue": "Journal of Animal Ecology",
+        "doi": "10.1111/j.1365-2656.2012.01955.x"
+      },
+      "findings": [
+        "f-6bf5d128ae"
+      ]
+    },
+    {
+      "key": "lavenant2024toward",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1214/23-aap1969",
+        "title": "Toward a mathematical theory of trajectory inference",
+        "year": 2024,
+        "venue": "The Annals of Applied Probability",
+        "doi": "10.1214/23-aap1969"
+      },
+      "findings": [
+        "f-ba0b2169ad"
+      ]
+    },
+    {
+      "key": "li2020scalable",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/aistats/LiWCD20",
+        "title": "Scalable Gradients for Stochastic Differential Equations",
+        "year": 2020,
+        "venue": "AISTATS",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "lim2025elucidating",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/tmlr/LimWYHMLE25",
+        "title": "Elucidating the Design Choice of Probability Paths in Flow Matching for Forecasting",
+        "year": 2025,
+        "venue": "Trans. Mach. Learn. Res.",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "lim2026flow",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2602.08318",
+        "title": "Is Flow Matching Just Trajectory Replay for Sequential Data?",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-f10c2bc3a5"
+      ]
+    },
+    {
+      "key": "lipman2023flow",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/LipmanCBNL23",
+        "title": "Flow Matching for Generative Modeling",
+        "year": 2023,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "liu2023flow",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/LiuG023",
+        "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+        "year": 2023,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "lou2026flowsde",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1098/rsta.2024.0492",
+        "title": "FlowSDE: a flow-matching-based SDE framework for predicting state transitions",
+        "year": 2026,
+        "venue": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+        "doi": "10.1098/rsta.2024.0492"
+      },
+      "findings": []
+    },
+    {
+      "key": "muller1987estimation",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1214/aos/1176350364",
+        "title": "Estimation of Heteroscedasticity in Regression Analysis",
+        "year": 1987,
+        "venue": "The Annals of Statistics",
+        "doi": "10.1214/aos/1176350364"
+      },
+      "findings": [
+        "f-b161bdaf0a"
+      ]
+    },
+    {
+      "key": "ojeda2026prior",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3da82abe79"
+      ]
+    },
+    {
+      "key": "peluchetti2023diffusion",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/jmlr/Peluchetti23",
+        "title": "Diffusion Bridge Mixture Transports, Schrödinger Bridge Problems and Generative Modeling",
+        "year": 2023,
+        "venue": "J. Mach. Learn. Res.",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "pfohl2026jump",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2505.23215",
+        "title": "A Jump-Diffusion Framework for Irregular Time Series Generation",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-b7da485bcb"
+      ]
+    },
+    {
+      "key": "pollard2026physionet",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s44360-026-00096-z",
+        "title": "PhysioNet as a global platform for biomedical research",
+        "year": 2026,
+        "venue": "Nature Health",
+        "doi": "10.1038/s44360-026-00096-z"
+      },
+      "findings": [
+        "f-f4e1721b49"
+      ]
+    },
+    {
+      "key": "ragwitz2001indispensable",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.87.254501",
+        "title": "Indispensable Finite Time Corrections for Fokker-Planck Equations from Time Series Data",
+        "year": 2001,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.87.254501"
+      },
+      "findings": [
+        "f-8fff3e8881"
+      ]
+    },
+    {
+      "key": "rathod2026splineflowflowmatchingdynamical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2601.23072",
+        "title": "SplineFlow: Flow Matching for Dynamical Systems with B-Spline Interpolants",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "roberts2001inference",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/biomet/88.3.603",
+        "title": "On inference for partially observed nonlinear diffusion models using the Metropolis-Hastings algorithm",
+        "year": 2001,
+        "venue": "Biometrika",
+        "doi": "10.1093/biomet/88.3.603"
+      },
+      "findings": [
+        "f-426f04bfe8",
+        "f-6f1d9d74a9"
+      ]
+    },
+    {
+      "key": "schauer2017guided",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3150/16-bej833",
+        "title": "Guided proposals for simulating multi-dimensional diffusion bridges",
+        "year": 2017,
+        "venue": "Bernoulli",
+        "doi": "10.3150/16-bej833"
+      },
+      "findings": [
+        "f-fb954eb0dd"
+      ]
+    },
+    {
+      "key": "scheuerer2015variogram",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1175/mwr-d-14-00269.1",
+        "title": "Variogram-Based Proper Scoring Rules for Probabilistic Forecasts of Multivariate Quantities*",
+        "year": 2015,
+        "venue": "Monthly Weather Review",
+        "doi": "10.1175/mwr-d-14-00269.1"
+      },
+      "findings": [
+        "f-6a7daf03c0"
+      ]
+    },
+    {
+      "key": "scott2013accessing",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/1472-6947-13-9",
+        "title": "Accessing the public MIMIC-II intensive care relational database for clinical research",
+        "year": 2013,
+        "venue": "BMC Medical Informatics and Decision Making",
+        "doi": "10.1186/1472-6947-13-9"
+      },
+      "findings": [
+        "f-fb0be7a5ee"
+      ]
+    },
+    {
+      "key": "shi2023diffusion",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/075280-2717",
+        "title": "Diffusion Schrödinger Bridge Matching",
+        "year": 2023,
+        "venue": "Advances in Neural Information Processing Systems 36",
+        "doi": "10.52202/075280-2717"
+      },
+      "findings": [
+        "f-70ec077c16"
+      ]
+    },
+    {
+      "key": "siegert1998analysis",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/s0375-9601(98)00283-7",
+        "title": "Analysis of data sets of stochastic systems",
+        "year": 1998,
+        "venue": "Physics Letters A",
+        "doi": "10.1016/s0375-9601(98)00283-7"
+      },
+      "findings": [
+        "f-79770fae49"
+      ]
+    },
+    {
+      "key": "silva2012predicting",
+      "verdict": "not_found",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0a0eca5410"
+      ]
+    },
+    {
+      "key": "somnath2023aligned",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/uai/SomnathPHM0B23",
+        "title": "Aligned Diffusion Schrödinger Bridges",
+        "year": 2023,
+        "venue": "UAI",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "song2021scorebased",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/0011SKKEP21",
+        "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+        "year": 2021,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "szekely2013energy",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.jspi.2013.03.018",
+        "title": "Energy statistics: A class of statistics based on distances",
+        "year": 2013,
+        "venue": "Journal of Statistical Planning and Inference",
+        "doi": "10.1016/j.jspi.2013.03.018"
+      },
+      "findings": [
+        "f-05c3ce5a06"
+      ]
+    },
+    {
+      "key": "tong2024simulation",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/aistats/0001MFAZHWB24",
+        "title": "Simulation-Free Schrödinger Bridges via Score and Flow Matching",
+        "year": 2024,
+        "venue": "AISTATS",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "weinreb2018fundamental",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.1714723115",
+        "title": "Fundamental limits on dynamic inference from single-cell snapshots",
+        "year": 2018,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.1714723115"
+      },
+      "findings": [
+        "f-96fcefcf15"
+      ]
+    },
+    {
+      "key": "zhang2024trajectory",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/079017-3404",
+        "title": "Trajectory Flow Matching with Applications to Clinical Time Series Modelling",
+        "year": 2024,
+        "venue": "Advances in Neural Information Processing Systems 37",
+        "doi": "10.52202/079017-3404"
+      },
+      "findings": [
+        "f-42f35ae9a4"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-0a0eca5410",
+      "rule": "REF003",
+      "severity": "error",
+      "key": "silva2012predicting",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 414,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'silva2012predicting' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.",
+        "zh": "在 Crossref 和 dblp 中均未找到 'silva2012predicting'，且所有来源都已正常应答。请确认该作品确实存在、标题无误。"
+      },
+      "data": {
+        "sources": "Crossref and dblp",
+        "sources_zh": "Crossref 和 dblp",
+        "searched": [
+          "crossref",
+          "dblp"
+        ]
+      }
+    },
+    {
+      "id": "f-c55b17169d",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "bocchi2026triangular",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 59,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'bocchi2026triangular' differs from arXiv: \"Triangular-Reference Schrödinger Bridges for Time Series Generation\" (\"2026\" is not in the record).",
+        "zh": "条目 'bocchi2026triangular' 的标题与 arXiv 的记录不符：\"Triangular-Reference Schrödinger Bridges for Time Series Generation\"（多出“2026”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Triangular-Reference Schrödinger Bridges for Time Series Generation",
+        "score": "0.96",
+        "difference": "\"2026\" is not in the record",
+        "difference_zh": "多出“2026”",
+        "suggestion": "{Triangular-Reference} Schrödinger Bridges for Time Series Generation"
+      }
+    },
+    {
+      "id": "f-c2b3fc16e6",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "chen2026variational",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 72,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'chen2026variational' differs from arXiv: \"Variational Optimality of Föllmer Processes in Generative Diffusions\" (\"2026\" is not in the record).",
+        "zh": "条目 'chen2026variational' 的标题与 arXiv 的记录不符：\"Variational Optimality of Föllmer Processes in Generative Diffusions\"（多出“2026”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Variational Optimality of Föllmer Processes in Generative Diffusions",
+        "score": "0.96",
+        "difference": "\"2026\" is not in the record",
+        "difference_zh": "多出“2026”",
+        "suggestion": "Variational Optimality of Föllmer Processes in Generative Diffusions"
+      }
+    },
+    {
+      "id": "f-85d7746693",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "chen2024recurrent",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 88,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'chen2024recurrent' differs from arXiv: \"Recurrent Interpolants for Probabilistic Time Series Prediction\" (\"2024b\" is not in the record).",
+        "zh": "条目 'chen2024recurrent' 的标题与 arXiv 的记录不符：\"Recurrent Interpolants for Probabilistic Time Series Prediction\"（多出“2024b”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Recurrent Interpolants for Probabilistic Time Series Prediction",
+        "score": "0.95",
+        "difference": "\"2024b\" is not in the record",
+        "difference_zh": "多出“2024b”",
+        "suggestion": "Recurrent Interpolants for Probabilistic Time Series Prediction"
+      }
+    },
+    {
+      "id": "f-ba518c3150",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "debortoli2023augmented",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 103,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'debortoli2023augmented' differs from arXiv: \"Augmented Bridge Matching\" (\"2023\" is not in the record).",
+        "zh": "条目 'debortoli2023augmented' 的标题与 arXiv 的记录不符：\"Augmented Bridge Matching\"（多出“2023”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Augmented Bridge Matching",
+        "score": "0.91",
+        "difference": "\"2023\" is not in the record",
+        "difference_zh": "多出“2023”",
+        "suggestion": "Augmented Bridge Matching"
+      }
+    },
+    {
+      "id": "f-4df6560ae7",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "demarco2026schrodinger",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 110,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'demarco2026schrodinger' differs from arXiv: \"Schrödinger bridges with jumps for time series generation\" (\"2026\" is not in the record).",
+        "zh": "条目 'demarco2026schrodinger' 的标题与 arXiv 的记录不符：\"Schrödinger bridges with jumps for time series generation\"（多出“2026”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Schrödinger bridges with jumps for time series generation",
+        "score": "0.96",
+        "difference": "\"2026\" is not in the record",
+        "difference_zh": "多出“2026”",
+        "suggestion": "Schrödinger bridges with jumps for time series generation"
+      }
+    },
+    {
+      "id": "f-f10c2bc3a5",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "lim2026flow",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 294,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'lim2026flow' differs from arXiv: \"Is Flow Matching Just Trajectory Replay for Sequential Data?\" (\"2026\" is not in the record).",
+        "zh": "条目 'lim2026flow' 的标题与 arXiv 的记录不符：\"Is Flow Matching Just Trajectory Replay for Sequential Data?\"（多出“2026”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Is Flow Matching Just Trajectory Replay for Sequential Data?",
+        "score": "0.96",
+        "difference": "\"2026\" is not in the record",
+        "difference_zh": "多出“2026”",
+        "suggestion": "Is Flow Matching Just Trajectory Replay for Sequential Data?"
+      }
+    },
+    {
+      "id": "f-b7da485bcb",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "pfohl2026jump",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 343,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'pfohl2026jump' differs from arXiv: \"A Jump-Diffusion Framework for Irregular Time Series Generation\" (\"2026\" is not in the record).",
+        "zh": "条目 'pfohl2026jump' 的标题与 arXiv 的记录不符：\"A Jump-Diffusion Framework for Irregular Time Series Generation\"（多出“2026”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "A Jump-Diffusion Framework for Irregular Time Series Generation",
+        "score": "0.96",
+        "difference": "\"2026\" is not in the record",
+        "difference_zh": "多出“2026”",
+        "suggestion": "A {Jump-Diffusion} Framework for Irregular Time Series Generation"
+      }
+    },
+    {
+      "id": "f-247373d6fd",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "bandi2003fully",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 21,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bandi2003fully' has no DOI; Crossref records 10.1111/1468-0262.00395 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'bandi2003fully' 没有 DOI；Crossref 记录的 DOI 是 10.1111/1468-0262.00395。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1111/1468-0262.00395",
+        "suggestion": "10.1111/1468-0262.00395"
+      }
+    },
+    {
+      "id": "f-bc4ad1a9a4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "barndorffnielsen2002econometric",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 26,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'barndorffnielsen2002econometric' has no DOI; Crossref records 10.1111/1467-9868.00336 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'barndorffnielsen2002econometric' 没有 DOI；Crossref 记录的 DOI 是 10.1111/1467-9868.00336。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1111/1467-9868.00336",
+        "suggestion": "10.1111/1467-9868.00336"
+      }
+    },
+    {
+      "id": "f-b02cd79807",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "chen2025flowdas",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 65,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'chen2025flowdas' has no DOI; Crossref records 10.52202/085713-3445 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'chen2025flowdas' 没有 DOI；Crossref 记录的 DOI 是 10.52202/085713-3445。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/085713-3445",
+        "suggestion": "10.52202/085713-3445"
+      }
+    },
+    {
+      "id": "f-0ce8b816f4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "course2023amortized",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 96,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'course2023amortized' has no DOI; Crossref records 10.52202/075280-3423 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'course2023amortized' 没有 DOI；Crossref 记录的 DOI 是 10.52202/075280-3423。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/075280-3423",
+        "suggestion": "10.52202/075280-3423"
+      }
+    },
+    {
+      "id": "f-b40c0deb42",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "delyon2006simulation",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 117,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'delyon2006simulation' has no DOI; Crossref records 10.1016/j.spa.2006.04.004 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'delyon2006simulation' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.spa.2006.04.004。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.spa.2006.04.004",
+        "suggestion": "10.1016/j.spa.2006.04.004"
+      }
+    },
+    {
+      "id": "f-15a28fcc70",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "dietrich2023learning",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 124,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'dietrich2023learning' has no DOI; Crossref records 10.1063/5.0113632 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'dietrich2023learning' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0113632。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0113632",
+        "suggestion": "10.1063/5.0113632"
+      }
+    },
+    {
+      "id": "f-392fc1eed1",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "durham2002numerical",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 133,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'durham2002numerical' has no DOI; Crossref records 10.1198/073500102288618397 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'durham2002numerical' 没有 DOI；Crossref 记录的 DOI 是 10.1198/073500102288618397。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1198/073500102288618397",
+        "suggestion": "10.1198/073500102288618397"
+      }
+    },
+    {
+      "id": "f-36621471d1",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "florenszmirou1993estimating",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 140,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'florenszmirou1993estimating' has no DOI; Crossref records 10.2307/3214513 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'florenszmirou1993estimating' 没有 DOI；Crossref 记录的 DOI 是 10.2307/3214513。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.2307/3214513",
+        "suggestion": "10.2307/3214513"
+      }
+    },
+    {
+      "id": "f-24b1fb0766",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "gahtan2024ibtracs",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 146,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gahtan2024ibtracs' (@article) lacks required field(s): year.",
+        "zh": "条目 'gahtan2024ibtracs'（@article）缺少必填字段：year。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "year"
+      }
+    },
+    {
+      "id": "f-ad7345f421",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "gahtan2024ibtracs",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 146,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'gahtan2024ibtracs' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'gahtan2024ibtracs'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-614bc4362d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "gasser1986residual",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 155,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'gasser1986residual' has no DOI; Crossref records 10.1093/biomet/73.3.625 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'gasser1986residual' 没有 DOI；Crossref 记录的 DOI 是 10.1093/biomet/73.3.625。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/biomet/73.3.625",
+        "suggestion": "10.1093/biomet/73.3.625"
+      }
+    },
+    {
+      "id": "f-b9a3fd4cc2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "gneiting2007strictly",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 161,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'gneiting2007strictly' has no DOI; Crossref records 10.1198/016214506000001437 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'gneiting2007strictly' 没有 DOI；Crossref 记录的 DOI 是 10.1198/016214506000001437。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1198/016214506000001437",
+        "suggestion": "10.1198/016214506000001437"
+      }
+    },
+    {
+      "id": "f-e8a4c531d5",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "gobet2004nonparametric",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 167,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'gobet2004nonparametric' has no DOI; Crossref records 10.1214/009053604000000797 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'gobet2004nonparametric' 没有 DOI；Crossref 记录的 DOI 是 10.1214/009053604000000797。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1214/009053604000000797",
+        "suggestion": "10.1214/009053604000000797"
+      }
+    },
+    {
+      "id": "f-699ae107e7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "goldberger2000physiobank",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 175,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'goldberger2000physiobank' has no DOI; Crossref records 10.1161/01.cir.101.23.e215 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'goldberger2000physiobank' 没有 DOI；Crossref 记录的 DOI 是 10.1161/01.cir.101.23.e215。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1161/01.cir.101.23.e215",
+        "suggestion": "10.1161/01.cir.101.23.e215"
+      }
+    },
+    {
+      "id": "f-a1715d0219",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "hamdouche2023generative",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 203,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hamdouche2023generative' could not be verified: too recent to be indexed yet; similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'hamdouche2023generative'：过新，可能尚未被收录；存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW",
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "too recent to be indexed yet; similar works exist but none matches unambiguously",
+        "reasons_text_zh": "过新，可能尚未被收录；存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-0042645689",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "horne2007analyzing",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 225,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'horne2007analyzing' has no DOI; Crossref records 10.1890/06-0957.1 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'horne2007analyzing' 没有 DOI；Crossref 记录的 DOI 是 10.1890/06-0957.1。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1890/06-0957.1",
+        "suggestion": "10.1890/06-0957.1"
+      }
+    },
+    {
+      "id": "f-091d3efccc",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "knapp2010international",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 246,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'knapp2010international' has no DOI; Crossref records 10.1175/2009bams2755.1 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'knapp2010international' 没有 DOI；Crossref 记录的 DOI 是 10.1175/2009bams2755.1。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1175/2009bams2755.1",
+        "suggestion": "10.1175/2009bams2755.1"
+      }
+    },
+    {
+      "id": "f-6bf5d128ae",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "kranstauber2012dynamic",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 263,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'kranstauber2012dynamic' has no DOI; Crossref records 10.1111/j.1365-2656.2012.01955.x for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'kranstauber2012dynamic' 没有 DOI；Crossref 记录的 DOI 是 10.1111/j.1365-2656.2012.01955.x。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1111/j.1365-2656.2012.01955.x",
+        "suggestion": "10.1111/j.1365-2656.2012.01955.x"
+      }
+    },
+    {
+      "id": "f-ba0b2169ad",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "lavenant2024toward",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 272,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'lavenant2024toward' has no DOI; Crossref records 10.1214/23-aap1969 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'lavenant2024toward' 没有 DOI；Crossref 记录的 DOI 是 10.1214/23-aap1969。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1214/23-aap1969",
+        "suggestion": "10.1214/23-aap1969"
+      }
+    },
+    {
+      "id": "f-b161bdaf0a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "muller1987estimation",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 319,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'muller1987estimation' has no DOI; Crossref records 10.1214/aos/1176350364 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'muller1987estimation' 没有 DOI；Crossref 记录的 DOI 是 10.1214/aos/1176350364。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1214/aos/1176350364",
+        "suggestion": "10.1214/aos/1176350364"
+      }
+    },
+    {
+      "id": "f-3da82abe79",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ojeda2026prior",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 325,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ojeda2026prior' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'ojeda2026prior'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-f4e1721b49",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "pollard2026physionet",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 351,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'pollard2026physionet' has no DOI; Crossref records 10.1038/s44360-026-00096-z for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'pollard2026physionet' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s44360-026-00096-z。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s44360-026-00096-z",
+        "suggestion": "10.1038/s44360-026-00096-z"
+      }
+    },
+    {
+      "id": "f-8fff3e8881",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ragwitz2001indispensable",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 358,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ragwitz2001indispensable' has no DOI; Crossref records 10.1103/physrevlett.87.254501 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ragwitz2001indispensable' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.87.254501。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.87.254501",
+        "suggestion": "10.1103/physrevlett.87.254501"
+      }
+    },
+    {
+      "id": "f-426f04bfe8",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "roberts2001inference",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 372,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'roberts2001inference' differ from Crossref: not on the record: Osnat Stramer.",
+        "zh": "条目 'roberts2001inference' 的作者与 Crossref 的记录不一致：记录中没有：Osnat Stramer。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Osnat Stramer"
+        ],
+        "suggestion": "Roberts, G. O.",
+        "detail": "not on the record: Osnat Stramer",
+        "detail_zh": "记录中没有：Osnat Stramer"
+      }
+    },
+    {
+      "id": "f-6f1d9d74a9",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "roberts2001inference",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 372,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'roberts2001inference' has no DOI; Crossref records 10.1093/biomet/88.3.603 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'roberts2001inference' 没有 DOI；Crossref 记录的 DOI 是 10.1093/biomet/88.3.603。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/biomet/88.3.603",
+        "suggestion": "10.1093/biomet/88.3.603"
+      }
+    },
+    {
+      "id": "f-fb954eb0dd",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "schauer2017guided",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 378,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'schauer2017guided' has no DOI; Crossref records 10.3150/16-bej833 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'schauer2017guided' 没有 DOI；Crossref 记录的 DOI 是 10.3150/16-bej833。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3150/16-bej833",
+        "suggestion": "10.3150/16-bej833"
+      }
+    },
+    {
+      "id": "f-6a7daf03c0",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "scheuerer2015variogram",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 384,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'scheuerer2015variogram' has no DOI; Crossref records 10.1175/mwr-d-14-00269.1 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'scheuerer2015variogram' 没有 DOI；Crossref 记录的 DOI 是 10.1175/mwr-d-14-00269.1。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1175/mwr-d-14-00269.1",
+        "suggestion": "10.1175/mwr-d-14-00269.1"
+      }
+    },
+    {
+      "id": "f-fb0be7a5ee",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "scott2013accessing",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 391,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'scott2013accessing' has no DOI; Crossref records 10.1186/1472-6947-13-9 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'scott2013accessing' 没有 DOI；Crossref 记录的 DOI 是 10.1186/1472-6947-13-9。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1186/1472-6947-13-9",
+        "suggestion": "10.1186/1472-6947-13-9"
+      }
+    },
+    {
+      "id": "f-70ec077c16",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "shi2023diffusion",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 400,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'shi2023diffusion' has no DOI; Crossref records 10.52202/075280-2717 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'shi2023diffusion' 没有 DOI；Crossref 记录的 DOI 是 10.52202/075280-2717。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/075280-2717",
+        "suggestion": "10.52202/075280-2717"
+      }
+    },
+    {
+      "id": "f-79770fae49",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "siegert1998analysis",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 407,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'siegert1998analysis' has no DOI; Crossref records 10.1016/s0375-9601(98)00283-7 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'siegert1998analysis' 没有 DOI；Crossref 记录的 DOI 是 10.1016/s0375-9601(98)00283-7。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/s0375-9601(98)00283-7",
+        "suggestion": "10.1016/s0375-9601(98)00283-7"
+      }
+    },
+    {
+      "id": "f-05c3ce5a06",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "szekely2013energy",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 438,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'szekely2013energy' has no DOI; Crossref records 10.1016/j.jspi.2013.03.018 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'szekely2013energy' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.jspi.2013.03.018。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.jspi.2013.03.018",
+        "suggestion": "10.1016/j.jspi.2013.03.018"
+      }
+    },
+    {
+      "id": "f-96fcefcf15",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "weinreb2018fundamental",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 454,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'weinreb2018fundamental' has no DOI; Crossref records 10.1073/pnas.1714723115 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'weinreb2018fundamental' 没有 DOI；Crossref 记录的 DOI 是 10.1073/pnas.1714723115。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1073/pnas.1714723115",
+        "suggestion": "10.1073/pnas.1714723115"
+      }
+    },
+    {
+      "id": "f-42f35ae9a4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "zhang2024trajectory",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 462,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'zhang2024trajectory' has no DOI; Crossref records 10.52202/079017-3404 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'zhang2024trajectory' 没有 DOI；Crossref 记录的 DOI 是 10.52202/079017-3404。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/079017-3404",
+        "suggestion": "10.52202/079017-3404"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 41,
+    "truncated": false
+  }
+}

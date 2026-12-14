@@ -1,0 +1,228 @@
+paper	form	rule	severity	kind	key	message
+astro-ph.SR_2612.17070	arxiv	CIT001	error	citation	ULLYSES_MAST_DOI	Citation key 'ULLYSES_MAST_DOI' is not defined in any bibliography file (1 use(s)).
+astro-ph.SR_2612.17070	pdf	REF002	error	check	ref1	The doi of 'ref1' (10.2458/azu) does not exist: doi.org has no record of it.
+astro-ph.SR_2612.17070	pdf	REF012	warning	check	ref3	The title of 'ref3' differs from arXiv: "Exploring the radial velocity variations of RY Lup with VLT/ESPRESSO: Binary versus spot hypotheses" ("2026" is not in the record).
+astro-ph.SR_2612.17070	pdf	REF013	warning	check	ref4	'ref4' gives the year 2013, but Crossref records 2018.
+astro-ph.SR_2612.17070	pdf	REF012	warning	check	ref8	The title of 'ref8' differs from Crossref: "LAMP: the long-term accretion monitoring programme of T Tauri stars in Chamaeleon I" (similarity 0.37).
+astro-ph.SR_2612.17070	pdf	REF013	warning	check	ref8	'ref8' gives the year 2014, but Crossref records 2012, 2013.
+astro-ph.SR_2612.17070	pdf	REF013	warning	check	ref13	'ref13' gives the year 2016, but Crossref records 2012.
+astro-ph.SR_2612.17070	pdf	REF014	warning	check	ref13	'ref13' names Astronomy & Astrophysics as the venue, but Crossref records The Astrophysical Journal.
+cs.CE_2612.16415	arxiv	CIT001	error	citation	arevalo2016high	Citation key 'arevalo2016high' is not defined in any bibliography file (2 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	chen2019investment	Citation key 'chen2019investment' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	lee2017cryptocurrency	Citation key 'lee2017cryptocurrency' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	virlics2013investment	Citation key 'virlics2013investment' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	almeida2023systematic	Citation key 'almeida2023systematic' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	chen2019application	Citation key 'chen2019application' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	qin2024earnhft	Citation key 'qin2024earnhft' is not defined in any bibliography file (4 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	zhang2023towards	Citation key 'zhang2023towards' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	zhang2025f	Citation key 'zhang2025f' is not defined in any bibliography file (2 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	fama1970efficient	Citation key 'fama1970efficient' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	du2024explainable	Citation key 'du2024explainable' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	zhou2021high	Citation key 'zhou2021high' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	li2024causalstock	Citation key 'li2024causalstock' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	qian2024mdgnn	Citation key 'qian2024mdgnn' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	duan2022optimal	Citation key 'duan2022optimal' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	yang2026dynamic	Citation key 'yang2026dynamic' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	mnih2015human	Citation key 'mnih2015human' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	pricope2021deep	Citation key 'pricope2021deep' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	schulman2017proximal	Citation key 'schulman2017proximal' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	zou2024novel	Citation key 'zou2024novel' is not defined in any bibliography file (3 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	jia2019quantitative	Citation key 'jia2019quantitative' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	niu2022metatrader	Citation key 'niu2022metatrader' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	zong2024macrohft	Citation key 'zong2024macrohft' is not defined in any bibliography file (3 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	killick2012optimal	Citation key 'killick2012optimal' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	li2024developing	Citation key 'li2024developing' is not defined in any bibliography file (2 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	tao2017k	Citation key 'tao2017k' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	cooley1965algorithm	Citation key 'cooley1965algorithm' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	piao2024fredformer	Citation key 'piao2024fredformer' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	wang2016dueling	Citation key 'wang2016dueling' is not defined in any bibliography file (2 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	kullback1951information	Citation key 'kullback1951information' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	xiong2018practical	Citation key 'xiong2018practical' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	zhang2025multi	Citation key 'zhang2025multi' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	arxiv	CIT001	error	citation	zhu2022quantitative	Citation key 'zhu2022quantitative' is not defined in any bibliography file (1 use(s)).
+cs.CE_2612.16415	pdf	REF015	warning	advice	ref14	'ref14' cites a preprint that has been published in AAMAS (2024). Cite the published version and keep the eprint field.
+cs.CE_2612.16415	pdf	REF015	warning	advice	ref27	'ref27' cites a preprint that has been published in IJCAI (2023), DOI 10.24963/ijcai.2023/553. Cite the published version and keep the eprint field.
+cs.CE_2612.16415	pdf	REF015	warning	advice	ref28	'ref28' cites a preprint that has been published in NeurIPS (2025). Cite the published version and keep the eprint field.
+cs.CG_2612.14520	arxiv	REF013	warning	check	Lee13	'Lee13' gives the year 2013, but Crossref records 2012.
+cs.CG_2612.14520	arxiv	REF012	warning	check	PA95	The title of 'PA95' differs from Crossref: "Combinatorial Geometry" (similarity 0.64).
+cs.CG_2612.14520	pdf	REF002	error	check	ref2	The doi of 'ref2' (10.61091/cn237-10.18) does not exist: doi.org has no record of it.
+cs.CG_2612.14520	pdf	REF017	warning	advice	ref1	The doi of 'ref1' not a DOI: '10.1007/'. Write it as: (remove or correct the field)
+cs.LG_2612.17260	arxiv	CIT007	error	citation	None	BibTeX syntax error; this entry is skipped: syntax error
+cs.LG_2612.17260	arxiv	REF011	warning	check	maranjyan2025mindflayer	The authors of 'maranjyan2025mindflayer' differ from dblp: other given names: Artavazd Maranjyan (recorded: Arto Maranjyan).
+cs.LG_2612.17260	arxiv	REF015	warning	advice	yang2019pipemare	'yang2019pipemare' cites a preprint that has been published in MLSys (2021). Cite the published version and keep the eprint field.
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	Lin_EC_SGD	Entries 'Lin_EC_SGD' and 'EC-SGD' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	induced	Entries 'induced' and 'A_better_alternative' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	richtarik2021ef21	Entries 'richtarik2021ef21' and 'EF21' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	gorbunov2021marina	Entries 'gorbunov2021marina' and 'MARINA' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	brown2020language	Entries 'brown2020language' and 'GPT3' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	konevcny2016federatedlearning	Entries 'konevcny2016federatedlearning' and 'konevcny2016federated' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	Cnat	Entries 'Cnat' and 'horvath2019natural' look like the same work (same arXiv ID).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	stich2018sparsified	Entries 'stich2018sparsified' and 'Stich-EF-NIPS2018' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	tang2019doublesqueeze	Entries 'tang2019doublesqueeze' and 'DoubleSqueeze2019' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	philippenko2020artemis	Entries 'philippenko2020artemis' and 'Artemis2020' look like the same work (same arXiv ID).
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	safaryan2021fednl	Entries 'safaryan2021fednl' and 'FedNL' look like the same work (same arXiv ID).
+cs.LG_2612.17260	arxiv	REF011	warning	check	recht2011hogwild	The authors of 'recht2011hogwild' differ from dblp: the first author is Feng Niu.
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	wu2022delay	Entries 'wu2022delay' and 'wu2022delayadaptive' look like the same work (same title and year).
+cs.LG_2612.17260	arxiv	REF011	warning	check	bst	The authors of 'bst' differ from dblp: other given names: Tony Silveti-Falls (recorded: Antonio Silveti-Falls).
+cs.LG_2612.17260	arxiv	REF011	warning	check	zhuang2021accumulated	The authors of 'zhuang2021accumulated' differ from dblp: not on the record: Toh Kar-Ann.
+cs.LG_2612.17260	arxiv	REF015	warning	advice	zyphra2025zaya1	'zyphra2025zaya1' cites a preprint that has been published in ISC High Performance (2026), DOI 10.23919/isc.2026.11520488. Cite the published version and keep the eprint field.
+cs.LG_2612.17260	arxiv	REF015	warning	advice	liu2024mobilellm	'liu2024mobilellm' cites a preprint that has been published in ICML (2024). Cite the published version and keep the eprint field.
+cs.LG_2612.17260	arxiv	CIT004	warning	citation	maranjyan2025dissertation	Entries 'maranjyan2025dissertation' and 'maranjyan2025thesis' look like the same work (same DOI).
+cs.LG_2612.17260	pdf	REF001	error	check	ref1	The eprint of 'ref1' (2608.28308) resolves to a different work in arXiv: "Deriving Scaling Laws for OpenEuroLLM Models: Learning Rate, Batch Size and Loss" (Ajroldi et al., 2026).
+cs.LG_2612.17260	pdf	REF001	error	check	ref4	The eprint of 'ref4' (1809.02839) resolves to a different work in arXiv: "Efficient and Robust Parallel DNN Training through Model Parallelism on Multi-GPU Platform" (Chen et al., 2018).
+cs.LG_2612.17260	pdf	REF001	error	check	ref40	The eprint of 'ref40' (2605.27605) resolves to a different work in arXiv: "Laguna M.1/XS.2 Technical Report" (Abadji et al., 2026).
+cs.LG_2612.17260	pdf	REF015	warning	advice	ref3	'ref3' cites a preprint that has been published in ISC High Performance (2026), DOI 10.23919/isc.2026.11520488. Cite the published version and keep the eprint field.
+cs.LG_2612.17260	pdf	REF013	warning	check	ref7	'ref7' gives the year 2016, but arXiv records 2026.
+cs.LG_2612.17260	pdf	REF011	warning	check	ref16	The authors of 'ref16' differ from dblp: other given names: Tony Silveti-Falls (recorded: Antonio Silveti-Falls).
+cs.LG_2612.17260	pdf	REF015	warning	advice	ref24	'ref24' cites a preprint that has been published in ICML (2024). Cite the published version and keep the eprint field.
+cs.LG_2612.17260	pdf	REF011	warning	check	ref29	The authors of 'ref29' differ from dblp: other given names: Artavazd Maranjyan (recorded: Arto Maranjyan).
+cs.LG_2612.17260	pdf	REF011	warning	check	ref43	The authors of 'ref43' differ from dblp: the first author is Feng Niu.
+cs.LG_2612.17260	pdf	REF015	warning	advice	ref51	'ref51' cites a preprint that has been published in MLSys (2021). Cite the published version and keep the eprint field.
+cs.LG_2612.17260	pdf	REF011	warning	check	ref55	The authors of 'ref55' differ from dblp: not on the record: Toh Kar-Ann.
+math.AG_2612.15717	arxiv	REF001	error	check	logSH	The eprint of 'logSH' (2303.02729) resolves to a different work in DataCite: "Logarithmic motivic homotopy theory" (Binda et al., 2023).
+math.AG_2612.15717	pdf	REF012	warning	check	ref3	The title of 'ref3' differs from arXiv: "Logarithmic motivic homotopy theory" ("preprint" is not in the record).
+math.AG_2612.15717	pdf	REF012	warning	check	ref4	The title of 'ref4' differs from arXiv: "Logarithmic Suslin Rigidity and Comparisons of logarithmic motives" ("preprint" is not in the record).
+math.AG_2612.15717	pdf	REF012	warning	check	ref5	The title of 'ref5' differs from arXiv: "Remarks on the motivic sphere without 𝔸^1-invariance" ("preprint" is not in the record).
+math.AG_2612.15717	pdf	REF012	warning	check	ref8	The title of 'ref8' differs from arXiv: "Construction of logarithmic cohomology theories I" ("preprint" is not in the record).
+cond-mat.quant-gas_2612.15457	arxiv	CIT004	warning	citation	Karr_2004	Entries 'Karr_2004' and 'Karr2004SqueezingPolaritons' look like the same work (same DOI).
+cond-mat.quant-gas_2612.15457	arxiv	CIT004	warning	citation	Luders2021	Entries 'Luders2021' and '2021BalancedHomodinePolaritons' look like the same work (same DOI).
+cond-mat.quant-gas_2612.15457	arxiv	CIT004	warning	citation	Luders2023	Entries 'Luders2023' and '2023TimeResolvedHomodyne' look like the same work (same DOI).
+cond-mat.quant-gas_2612.15457	pdf	REF001	error	check	ref65	The doi of 'ref65' (10.1038/s41598-020-79686-0) resolves to a different work in Crossref: "Distinguishing intrinsic photon correlations from external noise with frequency-resolved homodyne detection" (Lüders and Aßmann, 2020).
+cond-mat.quant-gas_2612.15457	pdf	REF001	error	check	ref126	The doi of 'ref126' (10.1103/physrevlett.84.5748) resolves to a different work in Crossref: "Quantum State Tomography with Array Detectors" (Beck, 2000).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref2	The authors of 'ref2' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref2	The title of 'ref2' differs from Crossref: "Entanglement of quantum fluctuations in the inflationary universe" (similarity 0.06).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref3	The authors of 'ref3' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref3	The title of 'ref3' differs from Crossref: "Entanglement of a coarse grained quantum field in the expanding universe" (similarity 0.08).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref8	The authors of 'ref8' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref8	The title of 'ref8' differs from Crossref: "Entanglement partners and monogamy in de Sitter universes" (similarity 0.10).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref10	The title of 'ref10' differs from Crossref: "Discord and decoherence" (similarity 0.30).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref12	The title of 'ref12' differs from Crossref: "Spatially overlapped partners in quantum field theory" (similarity 0.40).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref14	The authors of 'ref14' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref14	The title of 'ref14' differs from Crossref: "Entanglement Spheres and a UV-IR Connection in Effective Field Theories" (similarity 0.08).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref15	The authors of 'ref15' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref15	The title of 'ref15' differs from Crossref: "Geometric quantum information structure in quantum fields and their lattice simulation" (similarity 0.04).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref18	The authors of 'ref18' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref18	The title of 'ref18' differs from Crossref: "Partial-transpose-guided entanglement classes and minimum noise filtering in many-body Gaussian quantum systems" (similarity 0.04).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref42	The title of 'ref42' differs from Crossref: "Loop Quantum Gravity and Quantum Information" (similarity 0.77).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref58	The authors of 'ref58' differ from Crossref: not on the record: New Journal of Physics 26, 105001.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref58	The title of 'ref58' differs from Crossref: "Vacuum entanglement probes for ultra-cold atom systems" (similarity 0.09).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref62	The title of 'ref62' differs from Crossref: "Squeezing in semiconductor microcavities in the strong-coupling regime" (similarity 0.34).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref63	The authors of 'ref63' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref63	The title of 'ref63' differs from Crossref: "Four Wave Mixing Oscillation in a Semiconductor Microcavity: Generation of Two Correlated Polariton Populations" (similarity 0.05).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref64	The title of 'ref64' differs from Crossref: "Polariton-generated intensity squeezing in semiconductor micropillars" (similarity 0.30).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref66	The authors of 'ref66' differ from Crossref: not on the record: and M. Aß- mann, PRX Quantum 2, 030320.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref66	The title of 'ref66' differs from Crossref: "Quantifying Quantum Coherence in Polariton Condensates" (similarity 0.30).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref67	The authors of 'ref67' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref67	The title of 'ref67' differs from Crossref: "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography" (similarity 0.07).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref68	The title of 'ref68' differs from Crossref: "Quantum coherence of a long-lifetime exciton-polariton condensate" (similarity 0.25).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref71	The authors of 'ref71' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref71	The title of 'ref71' differs from Crossref: "Experimental Particle Production in Time-Dependent Spacetimes: A One-Dimensional Scattering Problem" (similarity 0.04).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref79	The authors of 'ref79' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref79	The title of 'ref79' differs from Crossref: "Spectrum of collective excitations of a quantum fluid of polaritons" (similarity 0.09).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref110	The title of 'ref110' differs from Crossref: "Quantum Theory of the Optical and Electronic Properties of Semiconductors" ("world scientific" is not in the record).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref111	The title of 'ref111' differs from Crossref: "Theory of the Contribution of Excitons to the Complex Dielectric Constant of Crystals" (similarity 0.05).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref112	The authors of 'ref112' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref112	The title of 'ref112' differs from Crossref: "Observation of the coupled exciton-photon mode splitting in a semiconductor quantum microcavity" (similarity 0.06).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref115	The authors of 'ref115' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref115	The title of 'ref115' differs from Crossref: "Optical bistability in semiconductor microcavities" (similarity 0.08).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref116	The authors of 'ref116' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref116	The title of 'ref116' differs from Crossref: "High-Resolution Coherent Probe Spectroscopy of a Polariton Quantum Fluid" (similarity 0.05).
+cond-mat.quant-gas_2612.15457	pdf	CIT004	warning	citation	ref118	Entries 'ref118' and 'ref62' look like the same work (same DOI).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref118	The title of 'ref118' differs from Crossref: "Squeezing in semiconductor microcavities in the strong-coupling regime" (similarity 0.34).
+cond-mat.quant-gas_2612.15457	pdf	CIT004	warning	citation	ref121	Entries 'ref121' and 'ref66' look like the same work (same DOI).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref121	The authors of 'ref121' differ from Crossref: not on the record: and M. Aß- mann, PRX Quantum 2, 030320.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref121	The title of 'ref121' differs from Crossref: "Quantifying Quantum Coherence in Polariton Condensates" (similarity 0.30).
+cond-mat.quant-gas_2612.15457	pdf	CIT004	warning	citation	ref122	Entries 'ref122' and 'ref67' look like the same work (same DOI).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref122	The authors of 'ref122' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref122	The title of 'ref122' differs from Crossref: "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography" (similarity 0.07).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref124	The authors of 'ref124' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref124	The title of 'ref124' differs from Crossref: "Tools for Multimode Quantum Information: Modulation, Detection, and Spatial Quantum Correlations" (similarity 0.04).
+cond-mat.quant-gas_2612.15457	pdf	REF011	warning	check	ref127	The authors of 'ref127' differ from Crossref: not on the record: Phys.
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref127	The title of 'ref127' differs from Crossref: "Mode optimization for quantum-state tomography with array detectors" (similarity 0.06).
+cond-mat.quant-gas_2612.15457	pdf	REF012	warning	check	ref129	The title of 'ref129' differs from Crossref: "Supersolid-like sound modes in a driven quantum gas" (similarity 0.21).
+physics.comp-ph_2612.17003	arxiv	REF001	error	check	Lowdin1950	The doi of 'Lowdin1950' (10.1063/1.1747632) resolves to a different work in Crossref: "On the Non-Orthogonality Problem Connected with the Use of Atomic Wave Functions in the Theory of Molecules and Crystals" (Löwdin, 1950).
+physics.comp-ph_2612.17003	arxiv	REF001	error	check	Czyzyk1994	The doi of 'Czyzyk1994' (10.1103/physrevb.49.14211) resolves to a different work in Crossref: "Local-density functional and on-site correlations: The electronic structure of La 2 CuO 4 and LaCuO 3" (Czyżyk and Sawatzky, 1994).
+physics.comp-ph_2612.17003	arxiv	REF003	error	check	McCalpin1995	'McCalpin1995' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Kresse1996	The title of 'Kresse1996' differs from Crossref: "Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set" ("j furthmuller" is not in the record).
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	DFTK2021	The title of 'DFTK2021' differs from Crossref: "DFTK: A Julian approach for simulating electrons in solids" ("e cances" is not in the record).
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Bosoni2024	The title of 'Bosoni2024' differs from Crossref: "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows" (similarity 0.35).
+physics.comp-ph_2612.17003	arxiv	REF011	warning	check	Risdiana2018	The authors of 'Risdiana2018' differ from Crossref: not on the record: Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu_2-xCe_xCuO_4, J. Phys.: Conf. Ser. 1013 (2018) 012180..
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Risdiana2018	The title of 'Risdiana2018' differs from Crossref: "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4" (similarity 0.15).
+physics.comp-ph_2612.17003	arxiv	REF011	warning	check	Risdiana2010	The authors of 'Risdiana2010' differ from Crossref: not on the record: Muon spin relaxation study of the Cu spin dynamics in electron-doped high-T_c superconductor Pr_0.86LaCe_0.14Cu_1-yZn_yO_4, Phys. Rev. B 82 (2010) 014506..
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Risdiana2010	The title of 'Risdiana2010' differs from Crossref: "Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4" (similarity 0.21).
+physics.comp-ph_2612.17003	arxiv	REF011	warning	check	Freysoldt2014	The authors of 'Freysoldt2014' differ from Crossref: not on the record: First-principles calculations for point defects in solids, Rev. Mod. Phys. 86 (2014) 253–305..
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Freysoldt2014	The title of 'Freysoldt2014' differs from Crossref: "First-principles calculations for point defects in solids" (similarity 0.23).
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Chupin2021	The title of 'Chupin2021' differs from Crossref: "Convergence analysis of adaptive DIIS algorithms with application to electronic ground state calculations" ("e sere" is not in the record).
+physics.comp-ph_2612.17003	arxiv	REF011	warning	check	Cances2022	The authors of 'Cances2022' differ from Crossref: not on the record: Practical error bounds for properties in plane-wave electronic structure calculations, SIAM J. Sci. Comput. 44 (2022) B1312–B1340..
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Cances2022	The title of 'Cances2022' differs from Crossref: "Practical Error Bounds for Properties in Plane-Wave Electronic Structure Calculations" (similarity 0.11).
+physics.comp-ph_2612.17003	arxiv	REF011	warning	check	Maryati2022	The authors of 'Maryati2022' differ from Crossref: not on the record: Structural properties, hopping conduction in the normal state of electron-doped superconductor cuprate Eu_2-xCe_xCuO_4+α-δ, ACS Omega 7 (2022) 12601–12609..
+physics.comp-ph_2612.17003	arxiv	REF012	warning	check	Maryati2022	The title of 'Maryati2022' differs from Crossref: "Structural Properties and Hopping Conduction in the Normal State of Electron-Doped Superconductor Cuprate Eu2–xCexCuO4+α–δ" (similarity 0.17).
+physics.comp-ph_2612.17003	pdf	REF001	error	check	ref29	The doi of 'ref29' (10.1103/physrevb.88.085117) resolves to a different work in Crossref: "Optimized norm-conserving Vanderbilt pseudopotentials" (Hamann, 2013).
+physics.comp-ph_2612.17003	pdf	REF002	error	check	ref48	The doi of 'ref48' (10.1016/0009-2614(80)) does not exist: doi.org has no record of it.
+physics.comp-ph_2612.17003	pdf	REF003	error	check	ref58	'ref58' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref1	The doi of 'ref1' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref3	The doi of 'ref3' not a DOI: '10'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref4	The authors of 'ref4' differ from Crossref: not on the record: Electron-energy-loss spectra, the structural stability of nickel oxide: An LSDA+U study, Phys.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref4	The title of 'ref4' differs from Crossref: "Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study" (similarity 0.04).
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref5	The doi of 'ref5' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref9	The authors of 'ref9' differ from Crossref: not on the record: PWDFT-SW: Extending the limit of planewave DFT calculations to 16K atoms on the new Sunway supercomputer, IEEE Trans.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref9	The title of 'ref9' differs from Crossref: "PWDFT-SW: Extending the Limit of Plane-Wave DFT Calculations to 16K Atoms on the New Sunway Supercomputer" (similarity 0.17).
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref10	The authors of 'ref10' differ from Crossref: not on the record: Theoretical analysis, optimization of peak memory usage in PyPWDFTforheterogeneousGPUhigh-performance computing, J. Chem.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref10	The title of 'ref10' differs from Crossref: "Theoretical Analysis and Optimization of Peak Memory Usage in PyPWDFT for Heterogeneous GPU High-Performance Computing" (similarity 0.20).
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref12	The doi of 'ref12' not a DOI: '10.1137/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref13	The authors of 'ref13' differ from Crossref: not on the record: How to verify the precision of density-functional-theory implementations via reproducible, universal workflows, Nat.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref13	The title of 'ref13' differs from Crossref: "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows" (similarity 0.05).
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref14	The doi of 'ref14' not a DOI: '10.1038/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref15	The doi of 'ref15' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref16	The doi of 'ref16' not a DOI: '10.1038/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref17	The authors of 'ref17' differ from Crossref: not on the record: Emergence of low-energy spin waves in superconducting electron-doped cuprates, Commun.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref17	The title of 'ref17' differs from Crossref: "Emergence of low-energy spin waves in superconducting electron-doped cuprates" (similarity 0.05).
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref19	The authors of 'ref19' differ from Crossref: not on the record: Correlations between magnetic, superconducting properties of Zn-substituted YBa2Cu3O6+x, Phys.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref19	The title of 'ref19' differs from Crossref: "Correlations between magnetic and superconducting properties of Zn-substituted YBa 2 Cu 3 O 6 + x" (similarity 0.04).
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref22	The doi of 'ref22' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref24	The title of 'ref24' differs from Crossref: "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4" ("watanabe" is not in the record; "j phys conf" is not in the record).
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref25	The title of 'ref25' differs from Crossref: "Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4" ("watanabe" is not in the record; "phys" is not in the record).
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref27	The doi of 'ref27' not a DOI: '10'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref31	The doi of 'ref31' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref32	The doi of 'ref32' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref40	The doi of 'ref40' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref41	The authors of 'ref41' differ from Crossref: not on the record: Special points for Brillouin-zone integrations, Phys. Rev. B 13.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref41	The title of 'ref41' differs from Crossref: "Special points for Brillouin-zone integrations" (similarity 0.04).
+physics.comp-ph_2612.17003	pdf	REF011	warning	check	ref55	The authors of 'ref55' differ from Crossref: not on the record: Itinerant metamagnetism in YCo2, J. Phys. F: Met. Phys. 14.
+physics.comp-ph_2612.17003	pdf	REF012	warning	check	ref55	The title of 'ref55' differs from Crossref: "Itinerant metamagnetism in YCO2" (similarity 0.06).
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref56	The doi of 'ref56' not a DOI: '10.1103/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref63	The doi of 'ref63' not a DOI: '10.1038/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref65	The doi of 'ref65' not a DOI: '10.1038/'. Write it as: (remove or correct the field)
+physics.comp-ph_2612.17003	pdf	REF017	warning	advice	ref71	The doi of 'ref71' not a DOI: '10.1021/'. Write it as: (remove or correct the field)
+stat.ML_2612.17252	arxiv	REF003	error	check	silva2012predicting	'silva2012predicting' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+stat.ML_2612.17252	arxiv	REF012	warning	check	bocchi2026triangular	The title of 'bocchi2026triangular' differs from arXiv: "Triangular-Reference Schrödinger Bridges for Time Series Generation" ("2026" is not in the record).
+stat.ML_2612.17252	arxiv	REF012	warning	check	chen2026variational	The title of 'chen2026variational' differs from arXiv: "Variational Optimality of Föllmer Processes in Generative Diffusions" ("2026" is not in the record).
+stat.ML_2612.17252	arxiv	REF012	warning	check	chen2024recurrent	The title of 'chen2024recurrent' differs from arXiv: "Recurrent Interpolants for Probabilistic Time Series Prediction" ("2024b" is not in the record).
+stat.ML_2612.17252	arxiv	REF012	warning	check	debortoli2023augmented	The title of 'debortoli2023augmented' differs from arXiv: "Augmented Bridge Matching" ("2023" is not in the record).
+stat.ML_2612.17252	arxiv	REF012	warning	check	demarco2026schrodinger	The title of 'demarco2026schrodinger' differs from arXiv: "Schrödinger bridges with jumps for time series generation" ("2026" is not in the record).
+stat.ML_2612.17252	arxiv	REF012	warning	check	lim2026flow	The title of 'lim2026flow' differs from arXiv: "Is Flow Matching Just Trajectory Replay for Sequential Data?" ("2026" is not in the record).
+stat.ML_2612.17252	arxiv	REF012	warning	check	pfohl2026jump	The title of 'pfohl2026jump' differs from arXiv: "A Jump-Diffusion Framework for Irregular Time Series Generation" ("2026" is not in the record).
+stat.ML_2612.17252	pdf	REF003	error	check	ref5	'ref5' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+stat.ML_2612.17252	pdf	REF010	error	check	ref20	None of the authors of 'ref20' appear on the matching record in DataCite (Kenneth et al.).
+stat.ML_2612.17252	pdf	REF003	error	check	ref56	'ref56' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+stat.ML_2612.17252	pdf	REF003	error	check	ref57	'ref57' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+stat.ML_2612.17252	pdf	REF003	error	check	ref60	'ref60' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+stat.ML_2612.17252	pdf	REF012	warning	check	ref20	The title of 'ref20' differs from DataCite: "International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4" ("4r01" where the record has "4").
+quant-ph_2612.17309	arxiv	REF010	error	check	google2025observation	None of the authors of 'google2025observation' appear on the matching record in Crossref (Google Quantum AI and Collaborators et al.).
+quant-ph_2612.17309	arxiv	REF011	warning	check	feynman2000theory	The authors of 'feynman2000theory' differ from Crossref: not on the record: F. L. Vernon Jr.
+quant-ph_2612.17309	arxiv	REF013	warning	check	feynman2000theory	'feynman2000theory' gives the year 2000, but Crossref records 1963.
+physics.chem-ph_2612.17340	arxiv	REF003	error	check	sun2020pyscf	'sun2020pyscf' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+physics.chem-ph_2612.17340	arxiv	REF013	warning	check	ideepdft	'ideepdft' gives the year 2057, but Crossref records 2022.
+physics.chem-ph_2612.17340	arxiv	REF013	warning	check	charge3net2024	'charge3net2024' gives the year 2057, but Crossref records 2024.
+physics.chem-ph_2612.17340	arxiv	REF013	warning	check	2508.19118	'2508.19118' gives the year 2025, but Crossref records 2026.
+physics.chem-ph_2612.17340	arxiv	REF013	warning	check	Zhang2026	'Zhang2026' gives the year 2057, but Crossref records 2026.
+physics.chem-ph_2612.17340	arxiv	CIT004	warning	citation	mardirossian2016wb97mv	Entries 'mardirossian2016wb97mv' and 'mardirossian2016omegab97m' look like the same work (same title and year).
+physics.chem-ph_2612.17340	arxiv	TEX001	warning	citation	None	Included file '#1-words.sum' was not found; citations in it are not checked.
+physics.chem-ph_2612.17340	pdf	REF003	error	check	ref110	'ref110' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.
+physics.chem-ph_2612.17340	pdf	REF002	error	check	ref120	The doi of 'ref120' (10.1016/j.cell.2024.12.008.9) does not exist: doi.org has no record of it.
+physics.chem-ph_2612.17340	pdf	REF013	warning	check	ref27	'ref27' gives the year 2025, but Crossref records 2026.
+plos_10_1371_journal_pone_0358962	pdf	REF011	warning	check	ref25	The authors of 'ref25' differ from Crossref: not on the record: Gyamfi J Okocha EC; the first author is Emmanuel Chide Okocha.
+plos_10_1371_journal_pone_0363281	pdf	REF001	error	check	ref6	The doi of 'ref6' (10.1371/journal.pone.0363281) resolves to a different work in Crossref: "Stigma, resilience, and psychological outcomes for different types of HIV caregivers in rural China: A cross-sectional study" (Shang et al., 2026).
+plos_10_1371_journal_pone_0363281	pdf	REF011	warning	check	ref17	The authors of 'ref17' differ from Crossref: not on the record: Li L Lee S-J, Rotheram-Borus MJ; the first author is Sung‐Jae Lee.
+plos_10_1371_journal_pone_0363281	pdf	REF012	warning	check	ref39	The title of 'ref39' differs from Crossref: "nderstanding the Association of Internalized HIV Stigma with Retention in HIV Care" ("understanding" where the record has "nderstanding").
+plos_10_1371_journal_pone_0363281	pdf	CIT004	warning	citation	ref50	Entries 'ref50' and 'ref22' look like the same work (same DOI).

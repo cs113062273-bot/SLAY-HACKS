@@ -1,0 +1,1602 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T01:54:20+00:00",
+    "finished_at": "2026-12-14T01:54:26+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from flaring_accepted.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-kv05puge/2612.15977v1",
+    "main": "flaring_accepted.tex",
+    "bib_files": [
+      "flaring_accepted.bbl"
+    ],
+    "entries": 41,
+    "cited_keys": 41
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 39,
+    "total_findings": 39
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 2,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 39
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "Bacchini2019",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-00d76fa4c0"
+      ]
+    },
+    {
+      "key": "Banerjee_2007_ApJ_662_335",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d2c262b24b"
+      ]
+    },
+    {
+      "key": "Bovy_2013_ApJ_779_115",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-79ac7b028c"
+      ]
+    },
+    {
+      "key": "Brand1993",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-760ed8a12d"
+      ]
+    },
+    {
+      "key": "Bron1988",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a9cffab857"
+      ]
+    },
+    {
+      "key": "dame2001",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3540b92f67"
+      ]
+    },
+    {
+      "key": "Heyer2015",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-23f22d6976"
+      ]
+    },
+    {
+      "key": "Jeffreson2022",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cdde18e6c0"
+      ]
+    },
+    {
+      "key": "Kalberla2007",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-298d5e4548"
+      ]
+    },
+    {
+      "key": "Kalberla2009",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0fc8ba4762"
+      ]
+    },
+    {
+      "key": "Khanna2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2c405edd3f"
+      ]
+    },
+    {
+      "key": "Krahm2026",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4e7fb8c0a6"
+      ]
+    },
+    {
+      "key": "Lian2022",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f3fb1afc11"
+      ]
+    },
+    {
+      "key": "liuxin2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2741dead9b"
+      ]
+    },
+    {
+      "key": "Malhotra1994",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-43bf51ddd2"
+      ]
+    },
+    {
+      "key": "Marasco2017",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-30bcd8901d"
+      ]
+    },
+    {
+      "key": "McMillan2017",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-027b3f5e49"
+      ]
+    },
+    {
+      "key": "Nakanishi2003",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-5949968ef2"
+      ]
+    },
+    {
+      "key": "nakanishi2006",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-81f4d4dc16"
+      ]
+    },
+    {
+      "key": "Nakanishi2016",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9cea09cf94"
+      ]
+    },
+    {
+      "key": "Narayan2005",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-fdd9ae0301"
+      ]
+    },
+    {
+      "key": "Patra2019",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ff96b738b3"
+      ]
+    },
+    {
+      "key": "Peek2022",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-fdf26f3847"
+      ]
+    },
+    {
+      "key": "Poggio2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2605.12603",
+        "title": "The flare and spiral structure of the Milky Way's disc as traced by young giant stars",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "Reid2019",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4cbefdcc59"
+      ]
+    },
+    {
+      "key": "Sakai2019",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3b542d7c3b"
+      ]
+    },
+    {
+      "key": "Sanders1984",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8c323f754b"
+      ]
+    },
+    {
+      "key": "Sofue2016",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ac0d666617"
+      ]
+    },
+    {
+      "key": "Su2021",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f75171c132"
+      ]
+    },
+    {
+      "key": "2021ApJS..256...32S",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b5fe328b08"
+      ]
+    },
+    {
+      "key": "2024ApJ...977L..35S",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-6e701f66c2"
+      ]
+    },
+    {
+      "key": "Sun_2024_ApJS_275_35",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b965acd027"
+      ]
+    },
+    {
+      "key": "Sun2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41550-026-02938-y",
+        "title": "Widespread corrugations superimposed on the Galactic warp in the outer CO disk",
+        "year": 2026,
+        "venue": "Nature Astronomy",
+        "doi": "10.1038/s41550-026-02938-y"
+      },
+      "findings": []
+    },
+    {
+      "key": "Urquhart2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4f68eed3ac"
+      ]
+    },
+    {
+      "key": "Yang2026",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-de96bcd7e0"
+      ]
+    },
+    {
+      "key": "Yim2011",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-548d72b556"
+      ]
+    },
+    {
+      "key": "Yim2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8f137dc2fa"
+      ]
+    },
+    {
+      "key": "Yim2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-099b3b7b49"
+      ]
+    },
+    {
+      "key": "Yuan2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-620e5c970e"
+      ]
+    },
+    {
+      "key": "Zhang2026",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c9f941a7b3"
+      ]
+    },
+    {
+      "key": "Zhou2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cd758a2da4"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-00d76fa4c0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Bacchini2019",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 5,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Bacchini2019' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Bacchini2019'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-d2c262b24b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Banerjee_2007_ApJ_662_335",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 10,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Banerjee_2007_ApJ_662_335' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Banerjee_2007_ApJ_662_335'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-79ac7b028c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Bovy_2013_ApJ_779_115",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 13,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Bovy_2013_ApJ_779_115' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Bovy_2013_ApJ_779_115'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-760ed8a12d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Brand1993",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 16,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Brand1993' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Brand1993'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-a9cffab857",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Bron1988",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 19,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Bron1988' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Bron1988'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-3540b92f67",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "dame2001",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 24,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'dame2001' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'dame2001'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-23f22d6976",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Heyer2015",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 27,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Heyer2015' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Heyer2015'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-cdde18e6c0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Jeffreson2022",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 30,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Jeffreson2022' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Jeffreson2022'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-298d5e4548",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Kalberla2007",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 34,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Kalberla2007' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Kalberla2007'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-0fc8ba4762",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Kalberla2009",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 39,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Kalberla2009' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Kalberla2009'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2c405edd3f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Khanna2025",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 42,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Khanna2025' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Khanna2025'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4e7fb8c0a6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Krahm2026",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 47,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Krahm2026' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'Krahm2026'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-f3fb1afc11",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Lian2022",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 52,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Lian2022' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Lian2022'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2741dead9b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "liuxin2025",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 57,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'liuxin2025' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'liuxin2025'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-43bf51ddd2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Malhotra1994",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 60,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Malhotra1994' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Malhotra1994'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-30bcd8901d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Marasco2017",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 63,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Marasco2017' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Marasco2017'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-027b3f5e49",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "McMillan2017",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 68,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'McMillan2017' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'McMillan2017'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-5949968ef2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Nakanishi2003",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 71,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Nakanishi2003' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Nakanishi2003'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-81f4d4dc16",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "nakanishi2006",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 74,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'nakanishi2006' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'nakanishi2006'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-9cea09cf94",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Nakanishi2016",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 77,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Nakanishi2016' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Nakanishi2016'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-fdd9ae0301",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Narayan2005",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 80,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Narayan2005' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Narayan2005'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-ff96b738b3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Patra2019",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 83,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Patra2019' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Patra2019'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-fdf26f3847",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Peek2022",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 86,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Peek2022' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Peek2022'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4cbefdcc59",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Reid2019",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 96,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Reid2019' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Reid2019'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-3b542d7c3b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Sakai2019",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 101,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Sakai2019' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Sakai2019'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-8c323f754b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Sanders1984",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 106,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Sanders1984' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Sanders1984'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-ac0d666617",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Sofue2016",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 110,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Sofue2016' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Sofue2016'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f75171c132",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Su2021",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 113,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Su2021' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Su2021'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-b5fe328b08",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "2021ApJS..256...32S",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 117,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'2021ApJS..256...32S' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 '2021ApJS..256...32S'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-6e701f66c2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "2024ApJ...977L..35S",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 121,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'2024ApJ...977L..35S' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 '2024ApJ...977L..35S'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-b965acd027",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Sun_2024_ApJS_275_35",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 127,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Sun_2024_ApJS_275_35' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Sun_2024_ApJS_275_35'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4f68eed3ac",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Urquhart2025",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 137,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Urquhart2025' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Urquhart2025'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-de96bcd7e0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Yang2026",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 144,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Yang2026' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'Yang2026'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-548d72b556",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Yim2011",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 151,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Yim2011' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Yim2011'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-8f137dc2fa",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Yim2020",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 156,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Yim2020' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Yim2020'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-099b3b7b49",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Yim2014",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 160,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Yim2014' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Yim2014'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-620e5c970e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Yuan2025",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 164,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Yuan2025' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Yuan2025'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-c9f941a7b3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Zhang2026",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 167,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Zhang2026' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'Zhang2026'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-cd758a2da4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Zhou2025",
+      "field": null,
+      "location": {
+        "file": "flaring_accepted.bbl",
+        "line": 171,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Zhou2025' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Zhou2025'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 39,
+    "truncated": false
+  }
+}

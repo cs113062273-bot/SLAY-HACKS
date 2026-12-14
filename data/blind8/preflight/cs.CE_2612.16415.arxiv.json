@@ -1,0 +1,773 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T01:57:29+00:00",
+    "finished_at": "2026-12-14T01:57:29+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from main.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-gwpo9cr3/2612.16415v1",
+    "main": "main.tex",
+    "bib_files": [
+      "main.bbl"
+    ],
+    "entries": 0,
+    "cited_keys": 33
+  },
+  "summary": {
+    "errors": 33,
+    "warnings": 0,
+    "infos": 0,
+    "total_findings": 33
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 0,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 0
+    },
+    "unverified_offline": 0,
+    "sources": {}
+  },
+  "references": [],
+  "findings": [
+    {
+      "id": "f-d1ee4d5745",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "arevalo2016high",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 150,
+        "column": 334
+      },
+      "related": [
+        {
+          "file": "main.tex",
+          "line": 151,
+          "column": 154
+        }
+      ],
+      "message": {
+        "en": "Citation key 'arevalo2016high' is not defined in any bibliography file (2 use(s)).",
+        "zh": "引用键 'arevalo2016high' 未在任何参考文献文件中定义（共被引用 2 次）。"
+      },
+      "data": {
+        "count": 2
+      }
+    },
+    {
+      "id": "f-b3b298f49f",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "chen2019investment",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 150,
+        "column": 351
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'chen2019investment' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'chen2019investment' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-2092d75fe3",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "lee2017cryptocurrency",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 150,
+        "column": 145
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'lee2017cryptocurrency' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'lee2017cryptocurrency' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-fe9116b0c1",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "virlics2013investment",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 150,
+        "column": 122
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'virlics2013investment' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'virlics2013investment' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-0fa3ec481c",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "almeida2023systematic",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 151,
+        "column": 131
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'almeida2023systematic' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'almeida2023systematic' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-e664554eb8",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "chen2019application",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 152,
+        "column": 199
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'chen2019application' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'chen2019application' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-ee12e0e046",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "qin2024earnhft",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 153,
+        "column": 149
+      },
+      "related": [
+        {
+          "file": "main.tex",
+          "line": 192,
+          "column": 55
+        },
+        {
+          "file": "main.tex",
+          "line": 356,
+          "column": 124
+        },
+        {
+          "file": "main.tex",
+          "line": 877,
+          "column": 380
+        }
+      ],
+      "message": {
+        "en": "Citation key 'qin2024earnhft' is not defined in any bibliography file (4 use(s)).",
+        "zh": "引用键 'qin2024earnhft' 未在任何参考文献文件中定义（共被引用 4 次）。"
+      },
+      "data": {
+        "count": 4
+      }
+    },
+    {
+      "id": "f-012e8a1d01",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "zhang2023towards",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 153,
+        "column": 301
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'zhang2023towards' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'zhang2023towards' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-d1af0f2251",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "zhang2025f",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 153,
+        "column": 485
+      },
+      "related": [
+        {
+          "file": "main.tex",
+          "line": 425,
+          "column": 122
+        }
+      ],
+      "message": {
+        "en": "Citation key 'zhang2025f' is not defined in any bibliography file (2 use(s)).",
+        "zh": "引用键 'zhang2025f' 未在任何参考文献文件中定义（共被引用 2 次）。"
+      },
+      "data": {
+        "count": 2
+      }
+    },
+    {
+      "id": "f-b7ffcf1882",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "fama1970efficient",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 184,
+        "column": 145
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'fama1970efficient' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'fama1970efficient' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-0c3e83c56d",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "du2024explainable",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 185,
+        "column": 134
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'du2024explainable' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'du2024explainable' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-7ddcdf6c64",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "zhou2021high",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 185,
+        "column": 120
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'zhou2021high' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'zhou2021high' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-4b4155a85b",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "li2024causalstock",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 186,
+        "column": 162
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'li2024causalstock' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'li2024causalstock' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-f0f2a1561e",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "qian2024mdgnn",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 186,
+        "column": 125
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'qian2024mdgnn' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'qian2024mdgnn' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-01303042b2",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "duan2022optimal",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 187,
+        "column": 152
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'duan2022optimal' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'duan2022optimal' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-7006aa55ae",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "yang2026dynamic",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 187,
+        "column": 169
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'yang2026dynamic' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'yang2026dynamic' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-de4ae4e863",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "mnih2015human",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 189,
+        "column": 162
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'mnih2015human' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'mnih2015human' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-f9ac93d58a",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "pricope2021deep",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 189,
+        "column": 104
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'pricope2021deep' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'pricope2021deep' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-2476d8e208",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "schulman2017proximal",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 189,
+        "column": 177
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'schulman2017proximal' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'schulman2017proximal' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-6bbe26d5fe",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "zou2024novel",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 189,
+        "column": 350
+      },
+      "related": [
+        {
+          "file": "main.tex",
+          "line": 355,
+          "column": 181
+        },
+        {
+          "file": "main.tex",
+          "line": 877,
+          "column": 222
+        }
+      ],
+      "message": {
+        "en": "Citation key 'zou2024novel' is not defined in any bibliography file (3 use(s)).",
+        "zh": "引用键 'zou2024novel' 未在任何参考文献文件中定义（共被引用 3 次）。"
+      },
+      "data": {
+        "count": 3
+      }
+    },
+    {
+      "id": "f-cedb0a0f59",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "jia2019quantitative",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 190,
+        "column": 220
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'jia2019quantitative' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'jia2019quantitative' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-8217fa8d5a",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "niu2022metatrader",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 192,
+        "column": 18
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'niu2022metatrader' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'niu2022metatrader' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-27a4ff95e9",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "zong2024macrohft",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 193,
+        "column": 16
+      },
+      "related": [
+        {
+          "file": "main.tex",
+          "line": 356,
+          "column": 258
+        },
+        {
+          "file": "main.tex",
+          "line": 877,
+          "column": 412
+        }
+      ],
+      "message": {
+        "en": "Citation key 'zong2024macrohft' is not defined in any bibliography file (3 use(s)).",
+        "zh": "引用键 'zong2024macrohft' 未在任何参考文献文件中定义（共被引用 3 次）。"
+      },
+      "data": {
+        "count": 3
+      }
+    },
+    {
+      "id": "f-f9659f8783",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "killick2012optimal",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 362,
+        "column": 52
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'killick2012optimal' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'killick2012optimal' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-627ea8b484",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "li2024developing",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 385,
+        "column": 157
+      },
+      "related": [
+        {
+          "file": "main.tex",
+          "line": 877,
+          "column": 321
+        }
+      ],
+      "message": {
+        "en": "Citation key 'li2024developing' is not defined in any bibliography file (2 use(s)).",
+        "zh": "引用键 'li2024developing' 未在任何参考文献文件中定义（共被引用 2 次）。"
+      },
+      "data": {
+        "count": 2
+      }
+    },
+    {
+      "id": "f-c0b31266c3",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "tao2017k",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 387,
+        "column": 195
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'tao2017k' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'tao2017k' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-d3684124e8",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "cooley1965algorithm",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 393,
+        "column": 123
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'cooley1965algorithm' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'cooley1965algorithm' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-e0b2a3b7a8",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "piao2024fredformer",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 404,
+        "column": 158
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'piao2024fredformer' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'piao2024fredformer' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-e35f3df575",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "wang2016dueling",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 486,
+        "column": 163
+      },
+      "related": [
+        {
+          "file": "main.tex",
+          "line": 877,
+          "column": 92
+        }
+      ],
+      "message": {
+        "en": "Citation key 'wang2016dueling' is not defined in any bibliography file (2 use(s)).",
+        "zh": "引用键 'wang2016dueling' 未在任何参考文献文件中定义（共被引用 2 次）。"
+      },
+      "data": {
+        "count": 2
+      }
+    },
+    {
+      "id": "f-748edfadcd",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "kullback1951information",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 547,
+        "column": 200
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'kullback1951information' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'kullback1951information' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-c4fa9d61d9",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "xiong2018practical",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 877,
+        "column": 185
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'xiong2018practical' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'xiong2018practical' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-48934a629d",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "zhang2025multi",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 877,
+        "column": 269
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'zhang2025multi' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'zhang2025multi' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-08eed1b33e",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "zhu2022quantitative",
+      "field": null,
+      "location": {
+        "file": "main.tex",
+        "line": 877,
+        "column": 123
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'zhu2022quantitative' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'zhu2022quantitative' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 33,
+    "truncated": false
+  }
+}

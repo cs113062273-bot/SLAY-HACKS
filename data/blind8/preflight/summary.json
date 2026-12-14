@@ -1,0 +1,58 @@
+{
+ "arxiv": {
+  "papers": 12,
+  "references_read": 667,
+  "verified": 389,
+  "cannot_determine": 244,
+  "papers_with_under_5_references_read": [
+   "cs.CE_2612.16415.arxiv.json"
+  ],
+  "flagged_references": 34,
+  "real_errors": 1,
+  "false_alarms": 33,
+  "false_alarms_per_100_references_read": 4.95,
+  "advice_findings": {
+   "REF015": 3
+  },
+  "latex_citation_findings": 53
+ },
+ "pdf": {
+  "papers": 14,
+  "references_read": 703,
+  "verified": 457,
+  "cannot_determine": 174,
+  "papers_with_under_5_references_read": [
+   "cond-mat.mtrl-sci_2612.16765.pdf.json",
+   "cs.CG_2612.14520.pdf.json"
+  ],
+  "flagged_references": 74,
+  "real_errors": 1,
+  "false_alarms": 73,
+  "false_alarms_per_100_references_read": 10.38,
+  "advice_findings": {
+   "REF015": 6,
+   "REF017": 17
+  },
+  "latex_citation_findings": 4
+ },
+ "known_real_errors": {
+  "Van Noorden 2025 title (physics.chem-ph, BibWarden flag 7)": {
+   "bibwarden": "flagged",
+   "preflight_arxiv": "cannot_determine",
+   "preflight_pdf": "cannot_determine"
+  },
+  "HOGWILD! author order (cs.LG)": {
+   "bibwarden": "verified (miss)",
+   "preflight_arxiv": "flagged",
+   "preflight_pdf": "flagged"
+  }
+ },
+ "bibwarden": {
+  "references_extracted": 772,
+  "verified": 716,
+  "flags": 36,
+  "real_errors": 1,
+  "false_alarms": 35,
+  "false_alarms_per_100_references": 4.53
+ }
+}

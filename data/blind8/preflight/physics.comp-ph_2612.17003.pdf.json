@@ -1,0 +1,2666 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:14:01+00:00",
+    "finished_at": "2026-12-14T02:15:11+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "physics.comp-ph_2612.17003.pdf"
+    ],
+    "entries": 71,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 3,
+    "warnings": 34,
+    "infos": 21,
+    "total_findings": 58
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 50,
+      "metadata_mismatch": 11,
+      "identifier_conflict": 1,
+      "not_found": 1,
+      "cannot_determine": 8
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {
+          "rate_limited": 1
+        }
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 14,
+        "cache_hits": 51,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 3,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 3,
+        "cache_hits": 12,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 2,
+        "cache_hits": 51,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 52,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-04007c53e8"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.140.a1133",
+        "title": "Self-Consistent Equations Including Exchange and Correlation Effects",
+        "year": 1965,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.140.a1133"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref3",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-5ab60752ee"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.57.1505",
+        "title": "Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study",
+        "year": 1998,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.57.1505"
+      },
+      "findings": [
+        "f-f7d82bda7b",
+        "f-5947e238bc"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.64.1045",
+        "title": "Iterative minimization techniques for ab initio total-energy calculations: molecular dynamics and conjugate gradients",
+        "year": 1992,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.64.1045"
+      },
+      "findings": [
+        "f-f2b5718c14"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.54.11169",
+        "title": "Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set",
+        "year": 1996,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.54.11169"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref7",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0953-8984/21/39/395502",
+        "title": "QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials",
+        "year": 2009,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/0953-8984/21/39/395502"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cpc.2019.107042",
+        "title": "The Abinitproject: Impact, environment and recent developments",
+        "year": 2020,
+        "venue": "Computer Physics Communications",
+        "doi": "10.1016/j.cpc.2019.107042"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref9",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/tpds.2025.3557621",
+        "title": "PWDFT-SW: Extending the Limit of Plane-Wave DFT Calculations to 16K Atoms on the New Sunway Supercomputer",
+        "year": 2025,
+        "venue": "IEEE Transactions on Parallel and Distributed Systems",
+        "doi": "10.1109/tpds.2025.3557621"
+      },
+      "findings": [
+        "f-a3c4e91d74",
+        "f-0a7210c316"
+      ]
+    },
+    {
+      "key": "ref10",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.6c01120",
+        "title": "Theoretical Analysis and Optimization of Peak Memory Usage in PyPWDFT for Heterogeneous GPU High-Performance Computing",
+        "year": 2026,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.6c01120"
+      },
+      "findings": [
+        "f-b93ebb4d64",
+        "f-aab0e19e09"
+      ]
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.21105/jcon.00069",
+        "title": "DFTK: A Julian approach for simulating electrons in solids",
+        "year": 2021,
+        "venue": "JuliaCon Proceedings",
+        "doi": "10.21105/jcon.00069"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/141000671",
+        "title": "Julia: A Fresh Approach to Numerical Computing",
+        "year": 2017,
+        "venue": "SIAM Review",
+        "doi": "10.1137/141000671"
+      },
+      "findings": [
+        "f-eac51ac315"
+      ]
+    },
+    {
+      "key": "ref13",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42254-023-00655-3",
+        "title": "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows",
+        "year": 2023,
+        "venue": "Nature Reviews Physics",
+        "doi": "10.1038/s42254-023-00655-3"
+      },
+      "findings": [
+        "f-277880a464",
+        "f-189a28e03b"
+      ]
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/337345a0",
+        "title": "A superconducting copper oxide compound with electrons as the charge carriers",
+        "year": 1989,
+        "venue": "Nature",
+        "doi": "10.1038/337345a0"
+      },
+      "findings": [
+        "f-68891db439"
+      ]
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.82.2421",
+        "title": "Progress and perspectives on electron-doped cuprates",
+        "year": 2010,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.82.2421"
+      },
+      "findings": [
+        "f-2e5e9df29f"
+      ]
+    },
+    {
+      "key": "ref16",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-bffe5fec85"
+      ]
+    },
+    {
+      "key": "ref17",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42005-026-02650-3",
+        "title": "Emergence of low-energy spin waves in superconducting electron-doped cuprates",
+        "year": 2026,
+        "venue": "Communications Physics",
+        "doi": "10.1038/s42005-026-02650-3"
+      },
+      "findings": [
+        "f-fd6ffdb414",
+        "f-c32a1aa6d2"
+      ]
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.76.684",
+        "title": "Universal Superconductor-Insulator Transition andTcDepression in Zn-Substituted High-TcCuprates in the Underdoped Regime",
+        "year": 1996,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.76.684"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref19",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.67.3140",
+        "title": "Correlations between magnetic and superconducting properties of Zn-substituted YBa 2 Cu 3 O 6 + x",
+        "year": 1991,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.67.3140"
+      },
+      "findings": [
+        "f-43efec181a",
+        "f-8436c0c5e1"
+      ]
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.72.3100",
+        "title": "Y89NMR probe of Zn induced local moments inYBa2(Cu1−yZny)3O6+x",
+        "year": 1994,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.72.3100"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/35001534",
+        "title": "Imaging the effects of individual zinc impurity atoms on superconductivity in Bi2Sr2CaCu2O8+δ",
+        "year": 2000,
+        "venue": "Nature",
+        "doi": "10.1038/35001534"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.81.45",
+        "title": "Defects in correlated metals and superconductors",
+        "year": 2009,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.81.45"
+      },
+      "findings": [
+        "f-9f3d0aef25"
+      ]
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.78.373",
+        "title": "Impurity-induced states in conventional and unconventional superconductors",
+        "year": 2006,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.78.373"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref24",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1742-6596/1013/1/012180",
+        "title": "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4",
+        "year": 2018,
+        "venue": "Journal of Physics: Conference Series",
+        "doi": "10.1088/1742-6596/1013/1/012180"
+      },
+      "findings": [
+        "f-1314cc4fbf",
+        "f-efebd10490"
+      ]
+    },
+    {
+      "key": "ref25",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.82.014506",
+        "title": "Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4",
+        "year": 2010,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.82.014506"
+      },
+      "findings": [
+        "f-d946c1dcf6",
+        "f-1bf9e239db"
+      ]
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3390/coatings12060789",
+        "title": "Changes in the Structural Parameters and Effective Magnetic Moment of Eu2−xCexCuO4+α−δ by Zn Substitution",
+        "year": 2022,
+        "venue": "Coatings",
+        "doi": "10.3390/coatings12060789"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref27",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-902127bcfd"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.137.a1441",
+        "title": "Thermal Properties of the Inhomogeneous Electron Gas",
+        "year": 1965,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.137.a1441"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref29",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-480dce43c2"
+      ]
+    },
+    {
+      "key": "ref30",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cpc.2018.01.012",
+        "title": "The PseudoDojo: Training and grading a 85 element optimized norm-conserving pseudopotential table",
+        "year": 2018,
+        "venue": "Computer Physics Communications",
+        "doi": "10.1016/j.cpc.2018.01.012"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref31",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.77.3865",
+        "title": "Generalized Gradient Approximation Made Simple",
+        "year": 1996,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.77.3865"
+      },
+      "findings": [
+        "f-b04102b090"
+      ]
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.52.r5467",
+        "title": "Density-functional theory and strong interactions: Orbital ordering in Mott-Hubbard insulators",
+        "year": 1995,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.52.r5467"
+      },
+      "findings": [
+        "f-0af9e45989"
+      ]
+    },
+    {
+      "key": "ref33",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0953-8984/9/4/002",
+        "title": "First-principles calculations of the electronic structure and spectra of strongly correlated systems: the LDA + U method",
+        "year": 1997,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/0953-8984/9/4/002"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref34",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.1747632",
+        "title": "On the Non-Orthogonality Problem Connected with the Use of Atomic Wave Functions in the Theory of Molecules and Crystals",
+        "year": 1950,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.1747632"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref35",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.49.14211",
+        "title": "Local-density functional and on-site correlations: The electronic structure of La 2 CuO 4 and LaCuO 3",
+        "year": 1994,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.49.14211"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref36",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-025-01685-4",
+        "title": "First-principles Hubbard parameters with automated and reproducible workflows",
+        "year": 2025,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-025-01685-4"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref37",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.61.7877",
+        "title": "Virtual crystal approximation revisited: Application to dielectric and piezoelectric properties of perovskites",
+        "year": 2000,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.61.7877"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref38",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.107.195122",
+        "title": "Fermi energy determination for advanced smearing techniques",
+        "year": 2023,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.107.195122"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref39",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.28.5480",
+        "title": "First-principles calculation of the equilibrium ground-state properties of transition metals: Applications to Nb and Mo",
+        "year": 1983,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.28.5480"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref40",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a57867187e"
+      ]
+    },
+    {
+      "key": "ref41",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.13.5188",
+        "title": "Special points for Brillouin-zone integrations",
+        "year": 1976,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.13.5188"
+      },
+      "findings": [
+        "f-6a465a75c5",
+        "f-2cd62c8126"
+      ]
+    },
+    {
+      "key": "ref42",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.8.5747",
+        "title": "Special Points in the Brillouin Zone",
+        "year": 1973,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.8.5747"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref43",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.58.2838",
+        "title": "Local moment formation in Zn-doped cuprates",
+        "year": 1998,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.58.2838"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref44",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1361-648x/abcbdb",
+        "title": "Black-box inhomogeneous preconditioning for self-consistent field iterations in density functional theory",
+        "year": 2020,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/1361-648x/abcbdb"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref45",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.23.3082",
+        "title": "Efficient iteration scheme for self-consistent pseudopotential calculations",
+        "year": 1981,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.23.3082"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref46",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/0907058",
+        "title": "GMRES: A Generalized Minimal Residual Algorithm for Solving Nonsymmetric Linear Systems",
+        "year": 1986,
+        "venue": "SIAM Journal on Scientific and Statistical Computing",
+        "doi": "10.1137/0907058"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref47",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/321296.321305",
+        "title": "Iterative Procedures for Nonlinear Integral Equations",
+        "year": 1965,
+        "venue": "Journal of the ACM",
+        "doi": "10.1145/321296.321305"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref48",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/0009-2614(80)80396-4",
+        "title": "Convergence acceleration of iterative sequences. the case of scf iteration",
+        "year": 1980,
+        "venue": "Chemical Physics Letters",
+        "doi": "10.1016/0009-2614(80)80396-4"
+      },
+      "findings": [
+        "f-f8bbe61fd5"
+      ]
+    },
+    {
+      "key": "ref49",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/10078356x",
+        "title": "Anderson Acceleration for Fixed-Point Iterations",
+        "year": 2011,
+        "venue": "SIAM Journal on Numerical Analysis",
+        "doi": "10.1137/10078356x"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref50",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/m2an/2021069",
+        "title": "Convergence analysis of adaptive DIIS algorithms with application to electronic ground state calculations",
+        "year": 2021,
+        "venue": "ESAIM: Mathematical Modelling and Numerical Analysis",
+        "doi": "10.1051/m2an/2021069"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref51",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.jcp.2022.111127",
+        "title": "A robust and efficient line search for self-consistent field iterations",
+        "year": 2022,
+        "venue": "Journal of Computational Physics",
+        "doi": "10.1016/j.jcp.2022.111127"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref52",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/s1064827500366124",
+        "title": "Toward the Optimal Preconditioned Eigensolver: Locally Optimal Block Preconditioned Conjugate Gradient Method",
+        "year": 2001,
+        "venue": "SIAM Journal on Scientific Computing",
+        "doi": "10.1137/s1064827500366124"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref53",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/21m1456224",
+        "title": "Practical Error Bounds for Properties in Plane-Wave Electronic Structure Calculations",
+        "year": 2022,
+        "venue": "SIAM Journal on Scientific Computing",
+        "doi": "10.1137/21m1456224"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref54",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2606.26693",
+        "title": "Preconditioning Magnetic Systems in Kohn-Sham Density Functional Theory",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2606.26693"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref55",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0305-4608/14/7/008",
+        "title": "Itinerant metamagnetism in YCO2",
+        "year": 1984,
+        "venue": "Journal of Physics F: Metal Physics",
+        "doi": "10.1088/0305-4608/14/7/008"
+      },
+      "findings": [
+        "f-fbb1f6637b",
+        "f-81a88bb1e9"
+      ]
+    },
+    {
+      "key": "ref56",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.34.1784",
+        "title": "Ferromagnetic phases of bcc and fcc Fe, Co, and Ni",
+        "year": 1986,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.34.1784"
+      },
+      "findings": [
+        "f-f833626102"
+      ]
+    },
+    {
+      "key": "ref57",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/1498765.1498785",
+        "title": "Roofline",
+        "year": 2009,
+        "venue": "Communications of the ACM",
+        "doi": "10.1145/1498765.1498785"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref58",
+      "verdict": "not_found",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-434ff1add3"
+      ]
+    },
+    {
+      "key": "ref59",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f0ad3b3496"
+      ]
+    },
+    {
+      "key": "ref60",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/jproc.2004.840301",
+        "title": "The Design and Implementation of FFTW3",
+        "year": 2005,
+        "venue": "Proceedings of the IEEE",
+        "doi": "10.1109/jproc.2004.840301"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref61",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.softx.2017.11.002",
+        "title": "Recent developments in libxc — A comprehensive library of functionals for density functional theory",
+        "year": 2018,
+        "venue": "SoftwareX",
+        "doi": "10.1016/j.softx.2017.11.002"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref62",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1808.01590",
+        "title": "Spglib: a software library for crystal symmetry search",
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1808.01590"
+      },
+      "findings": [
+        "f-438c4296a8"
+      ]
+    },
+    {
+      "key": "ref63",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-024-01388-2",
+        "title": "Automated optimization and uncertainty quantification of convergence parameters in plane wave density functional theory calculations",
+        "year": 2024,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-024-01388-2"
+      },
+      "findings": [
+        "f-f6b8e7cb15"
+      ]
+    },
+    {
+      "key": "ref64",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-026-02097-8",
+        "title": "Accurate and efficient protocols for high-throughput first-principles materials simulations",
+        "year": 2026,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-026-02097-8"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref65",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ef5207d538"
+      ]
+    },
+    {
+      "key": "ref66",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.82.195128",
+        "title": "Method for locating low-energy solutions within DFT + U",
+        "year": 2010,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.82.195128"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref67",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/c4cp01083c",
+        "title": "Occupation matrix control of d- and f-electron localisations using DFT + U",
+        "year": 2014,
+        "venue": "Phys. Chem. Chem. Phys.",
+        "doi": "10.1039/c4cp01083c"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref68",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-024-01310-w",
+        "title": "The energy landscape of magnetic materials",
+        "year": 2024,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-024-01310-w"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref69",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-022-00711-z",
+        "title": "Sensitivity of the electronic and magnetic structures of cuprate superconductors to density functional approximations",
+        "year": 2022,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-022-00711-z"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref70",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.71.035105",
+        "title": "Linear response approach to the calculation of the effective interaction parameters in the LDA + U method",
+        "year": 2005,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.71.035105"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref71",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-dc2e95b49e"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-480dce43c2",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "ref29",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2227,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref29' (10.1103/physrevb.88.085117) resolves to a different work in Crossref: \"Optimized norm-conserving Vanderbilt pseudopotentials\" (Hamann, 2013).",
+        "zh": "条目 'ref29' 的 doi（10.1103/physrevb.88.085117）在 Crossref 中指向另一篇作品：\"Optimized norm-conserving Vanderbilt pseudopotentials\"（Hamann，2013）。"
+      },
+      "data": {
+        "identifier": "10.1103/physrevb.88.085117",
+        "source": "Crossref",
+        "found_title": "Optimized norm-conserving Vanderbilt pseudopotentials",
+        "found_authors": "Hamann",
+        "found_year": 2013,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-f8bbe61fd5",
+      "rule": "REF002",
+      "severity": "error",
+      "key": "ref48",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2304,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref48' (10.1016/0009-2614(80)) does not exist: doi.org has no record of it.",
+        "zh": "条目 'ref48' 的 doi（10.1016/0009-2614(80)）不存在：doi.org 没有该标识符的记录。"
+      },
+      "data": {
+        "identifier": "10.1016/0009-2614(80)",
+        "authority": "doi.org"
+      }
+    },
+    {
+      "id": "f-434ff1add3",
+      "rule": "REF003",
+      "severity": "error",
+      "key": "ref58",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2344,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref58' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.",
+        "zh": "在 Crossref 和 dblp 中均未找到 'ref58'，且所有来源都已正常应答。请确认该作品确实存在、标题无误。"
+      },
+      "data": {
+        "sources": "Crossref and dblp",
+        "sources_zh": "Crossref 和 dblp",
+        "searched": [
+          "crossref",
+          "dblp"
+        ]
+      }
+    },
+    {
+      "id": "f-19d654d233",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2083,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref1' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref1' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-3354a153fc",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref3",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2090,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref3' not a DOI: '10'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref3' 的 doi 不是有效的 DOI：'10'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-5947e238bc",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref4",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2094,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref4' differ from Crossref: not on the record: Electron-energy-loss spectra, the structural stability of nickel oxide: An LSDA+U study, Phys.",
+        "zh": "条目 'ref4' 的作者与 Crossref 的记录不一致：记录中没有：Electron-energy-loss spectra、the structural stability of nickel oxide: An LSDA+U study、Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Electron-energy-loss spectra",
+          "the structural stability of nickel oxide: An LSDA+U study",
+          "Phys"
+        ],
+        "suggestion": "Dudarev, S. L. and Botton, G. A. and Savrasov, S. Y. and Humphreys, C. J. and Sutton, A. P.",
+        "detail": "not on the record: Electron-energy-loss spectra, the structural stability of nickel oxide: An LSDA+U study, Phys",
+        "detail_zh": "记录中没有：Electron-energy-loss spectra、the structural stability of nickel oxide: An LSDA+U study、Phys"
+      }
+    },
+    {
+      "id": "f-f7d82bda7b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref4",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2094,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref4' differs from Crossref: \"Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study\" (similarity 0.04).",
+        "zh": "条目 'ref4' 的标题与 Crossref 的记录不符：\"Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study\"（相似度 0.04）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study",
+        "score": "0.04",
+        "difference": "similarity 0.04",
+        "difference_zh": "相似度 0.04",
+        "suggestion": "Electron-energy-loss spectra and the structural stability of nickel oxide: An {LSDA+U} study"
+      }
+    },
+    {
+      "id": "f-8c9b9045e8",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref5",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2099,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref5' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref5' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-0a7210c316",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref9",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2118,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref9' differ from Crossref: not on the record: PWDFT-SW: Extending the limit of planewave DFT calculations to 16K atoms on the new Sunway supercomputer, IEEE Trans.",
+        "zh": "条目 'ref9' 的作者与 Crossref 的记录不一致：记录中没有：PWDFT-SW: Extending the limit of planewave DFT calculations to 16K atoms on the new Sunway supercomputer、IEEE Trans。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "PWDFT-SW: Extending the limit of planewave DFT calculations to 16K atoms on the new Sunway supercomputer",
+          "IEEE Trans"
+        ],
+        "suggestion": "Jiang, Qingcai and Cao, Zhenwei and Chen, Junshi and Qin, Xinming and Hu, Wei and An, Hong and Yang, Jinlong",
+        "detail": "not on the record: PWDFT-SW: Extending the limit of planewave DFT calculations to 16K atoms on the new Sunway supercomputer, IEEE Trans",
+        "detail_zh": "记录中没有：PWDFT-SW: Extending the limit of planewave DFT calculations to 16K atoms on the new Sunway supercomputer、IEEE Trans"
+      }
+    },
+    {
+      "id": "f-a3c4e91d74",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref9",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2118,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref9' differs from Crossref: \"PWDFT-SW: Extending the Limit of Plane-Wave DFT Calculations to 16K Atoms on the New Sunway Supercomputer\" (similarity 0.17).",
+        "zh": "条目 'ref9' 的标题与 Crossref 的记录不符：\"PWDFT-SW: Extending the Limit of Plane-Wave DFT Calculations to 16K Atoms on the New Sunway Supercomputer\"（相似度 0.17）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "PWDFT-SW: Extending the Limit of Plane-Wave DFT Calculations to 16K Atoms on the New Sunway Supercomputer",
+        "score": "0.17",
+        "difference": "similarity 0.17",
+        "difference_zh": "相似度 0.17",
+        "suggestion": "{PWDFT-SW:} Extending the Limit of {Plane-Wave} {DFT} Calculations to 16K Atoms on the New Sunway Supercomputer"
+      }
+    },
+    {
+      "id": "f-aab0e19e09",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref10",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2124,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref10' differ from Crossref: not on the record: Theoretical analysis, optimization of peak memory usage in PyPWDFTforheterogeneousGPUhigh-performance computing, J. Chem.",
+        "zh": "条目 'ref10' 的作者与 Crossref 的记录不一致：记录中没有：Theoretical analysis、optimization of peak memory usage in PyPWDFTforheterogeneousGPUhigh-performance computing、J. Chem。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Theoretical analysis",
+          "optimization of peak memory usage in PyPWDFTforheterogeneousGPUhigh-performance computing",
+          "J. Chem"
+        ],
+        "suggestion": "Gao, Jun and Peng, Wenxin and Hou, Bingkun and Yang, Jinlong and Hu, Wei",
+        "detail": "not on the record: Theoretical analysis, optimization of peak memory usage in PyPWDFTforheterogeneousGPUhigh-performance computing, J. Chem",
+        "detail_zh": "记录中没有：Theoretical analysis、optimization of peak memory usage in PyPWDFTforheterogeneousGPUhigh-performance computing、J. Chem"
+      }
+    },
+    {
+      "id": "f-b93ebb4d64",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref10",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2124,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref10' differs from Crossref: \"Theoretical Analysis and Optimization of Peak Memory Usage in PyPWDFT for Heterogeneous GPU High-Performance Computing\" (similarity 0.20).",
+        "zh": "条目 'ref10' 的标题与 Crossref 的记录不符：\"Theoretical Analysis and Optimization of Peak Memory Usage in PyPWDFT for Heterogeneous GPU High-Performance Computing\"（相似度 0.20）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Theoretical Analysis and Optimization of Peak Memory Usage in PyPWDFT for Heterogeneous GPU High-Performance Computing",
+        "score": "0.20",
+        "difference": "similarity 0.20",
+        "difference_zh": "相似度 0.20",
+        "suggestion": "Theoretical Analysis and Optimization of Peak Memory Usage in {PyPWDFT} for Heterogeneous {GPU} {High-Performance} Computing"
+      }
+    },
+    {
+      "id": "f-5670738a93",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref12",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2132,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref12' not a DOI: '10.1137/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref12' 的 doi 不是有效的 DOI：'10.1137/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1137/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-189a28e03b",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref13",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2136,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref13' differ from Crossref: not on the record: How to verify the precision of density-functional-theory implementations via reproducible, universal workflows, Nat.",
+        "zh": "条目 'ref13' 的作者与 Crossref 的记录不一致：记录中没有：How to verify the precision of density-functional-theory implementations via reproducible、universal workflows、Nat。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "How to verify the precision of density-functional-theory implementations via reproducible",
+          "universal workflows",
+          "Nat"
+        ],
+        "suggestion": "Bosoni, Emanuele and Beal, Louis and Bercx, Marnik and Blaha, Peter and Blügel, Stefan and Bröder, Jens and Callsen, Martin and Cottenier, Stefaan and Degomme, Augustin and Dikan, Vladimir and Eimre, Kristjan and Flage-Larsen, Espen and Fornari, Marco and Garcia, Alberto and Genovese, Luigi and Giantomassi, Matteo and Huber, Sebastiaan P. and Janssen, Henning and Kastlunger, Georg and Krack, Matthias and Kresse, Georg and Kühne, Thomas D. and Lejaeghere, Kurt and Madsen, Georg K. H. and Marsman, Martijn and Marzari, Nicola and Michalicek, Gregor and Mirhosseini, Hossein and Müller, Tiziano M. A. and Petretto, Guido and Pickard, Chris J. and Poncé, Samuel and Rignanese, Gian-Marco and Rubel, Oleg and Ruh, Thomas and Sluydts, Michael and Vanpoucke, Danny E. P. and Vijay, Sudarshan and Wolloch, Michael and Wortmann, Daniel and Yakutovich, Aliaksandr V. and Yu, Jusong and Zadoks, Austin and Zhu, Bonan and Pizzi, Giovanni",
+        "detail": "not on the record: How to verify the precision of density-functional-theory implementations via reproducible, universal workflows, Nat",
+        "detail_zh": "记录中没有：How to verify the precision of density-functional-theory implementations via reproducible、universal workflows、Nat"
+      }
+    },
+    {
+      "id": "f-277880a464",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref13",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2136,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref13' differs from Crossref: \"How to verify the precision of density-functional-theory implementations via reproducible and universal workflows\" (similarity 0.05).",
+        "zh": "条目 'ref13' 的标题与 Crossref 的记录不符：\"How to verify the precision of density-functional-theory implementations via reproducible and universal workflows\"（相似度 0.05）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows",
+        "score": "0.05",
+        "difference": "similarity 0.05",
+        "difference_zh": "相似度 0.05",
+        "suggestion": "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows"
+      }
+    },
+    {
+      "id": "f-b917a7c024",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref14",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2151,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref14' not a DOI: '10.1038/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref14' 的 doi 不是有效的 DOI：'10.1038/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1038/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-ba9fd75e6e",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref15",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2155,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref15' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref15' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-7bea29f587",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref16",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2159,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref16' not a DOI: '10.1038/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref16' 的 doi 不是有效的 DOI：'10.1038/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1038/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-c32a1aa6d2",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref17",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2165,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref17' differ from Crossref: not on the record: Emergence of low-energy spin waves in superconducting electron-doped cuprates, Commun.",
+        "zh": "条目 'ref17' 的作者与 Crossref 的记录不一致：记录中没有：Emergence of low-energy spin waves in superconducting electron-doped cuprates、Commun。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Emergence of low-energy spin waves in superconducting electron-doped cuprates",
+          "Commun"
+        ],
+        "suggestion": "Krighaar, Kristine M. L. and Cederholm, Jeppe J. and Schriver, Ellen M. S. and Jacobsen, Henrik and Lauritzen, Christine P. and Zaliznyak, Igor and Qvistgaard, Cédric H. and Hansen, Ursula B. and Alshemi, Ahmed and Stampfl, Anton P. J. and Grivel, Jean-Claude and Song, Dongjoon and Lefmann, Kim and Kamminga, Machteld E.",
+        "detail": "not on the record: Emergence of low-energy spin waves in superconducting electron-doped cuprates, Commun",
+        "detail_zh": "记录中没有：Emergence of low-energy spin waves in superconducting electron-doped cuprates、Commun"
+      }
+    },
+    {
+      "id": "f-fd6ffdb414",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref17",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2165,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref17' differs from Crossref: \"Emergence of low-energy spin waves in superconducting electron-doped cuprates\" (similarity 0.05).",
+        "zh": "条目 'ref17' 的标题与 Crossref 的记录不符：\"Emergence of low-energy spin waves in superconducting electron-doped cuprates\"（相似度 0.05）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Emergence of low-energy spin waves in superconducting electron-doped cuprates",
+        "score": "0.05",
+        "difference": "similarity 0.05",
+        "difference_zh": "相似度 0.05",
+        "suggestion": "Emergence of low-energy spin waves in superconducting electron-doped cuprates"
+      }
+    },
+    {
+      "id": "f-8436c0c5e1",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref19",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2178,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref19' differ from Crossref: not on the record: Correlations between magnetic, superconducting properties of Zn-substituted YBa2Cu3O6+x, Phys.",
+        "zh": "条目 'ref19' 的作者与 Crossref 的记录不一致：记录中没有：Correlations between magnetic、superconducting properties of Zn-substituted YBa2Cu3O6+x、Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Correlations between magnetic",
+          "superconducting properties of Zn-substituted YBa2Cu3O6+x",
+          "Phys"
+        ],
+        "suggestion": "Alloul, H. and Mendels, P. and Casalta, H. and Marucco, J. F. and Arabski, J.",
+        "detail": "not on the record: Correlations between magnetic, superconducting properties of Zn-substituted YBa2Cu3O6+x, Phys",
+        "detail_zh": "记录中没有：Correlations between magnetic、superconducting properties of Zn-substituted YBa2Cu3O6+x、Phys"
+      }
+    },
+    {
+      "id": "f-43efec181a",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref19",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2178,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref19' differs from Crossref: \"Correlations between magnetic and superconducting properties of Zn-substituted YBa 2 Cu 3 O 6 + x\" (similarity 0.04).",
+        "zh": "条目 'ref19' 的标题与 Crossref 的记录不符：\"Correlations between magnetic and superconducting properties of Zn-substituted YBa 2 Cu 3 O 6 + x\"（相似度 0.04）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Correlations between magnetic and superconducting properties of Zn-substituted YBa 2 Cu 3 O 6 + x",
+        "score": "0.04",
+        "difference": "similarity 0.04",
+        "difference_zh": "相似度 0.04",
+        "suggestion": "Correlations between magnetic and superconducting properties of Zn-substituted {YBa} 2 Cu 3 O 6 + x"
+      }
+    },
+    {
+      "id": "f-745b0ae9d9",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref22",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2192,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref22' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref22' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-1314cc4fbf",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref24",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2200,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref24' differs from Crossref: \"Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4\" (\"watanabe\" is not in the record; \"j phys conf\" is not in the record).",
+        "zh": "条目 'ref24' 的标题与 Crossref 的记录不符：\"Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4\"（多出“watanabe”；多出“j phys conf”）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4",
+        "score": "0.91",
+        "difference": "\"watanabe\" is not in the record; \"j phys conf\" is not in the record",
+        "difference_zh": "多出“watanabe”；多出“j phys conf”",
+        "suggestion": "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of {Eu2-xCexCuO4}"
+      }
+    },
+    {
+      "id": "f-d946c1dcf6",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref25",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2206,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref25' differs from Crossref: \"Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4\" (\"watanabe\" is not in the record; \"phys\" is not in the record).",
+        "zh": "条目 'ref25' 的标题与 Crossref 的记录不符：\"Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4\"（多出“watanabe”；多出“phys”）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4",
+        "score": "0.93",
+        "difference": "\"watanabe\" is not in the record; \"phys\" is not in the record",
+        "difference_zh": "多出“watanabe”；多出“phys”",
+        "suggestion": "Muon spin relaxation study of the Cu spin dynamics in electron-doped {high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4}"
+      }
+    },
+    {
+      "id": "f-7b61527322",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref27",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2217,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref27' not a DOI: '10'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref27' 的 doi 不是有效的 DOI：'10'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-89421b3496",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref31",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2236,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref31' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref31' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-ae02885953",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref32",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2240,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref32' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref32' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-7d84656d21",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref40",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2275,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref40' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref40' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-2cd62c8126",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref41",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2280,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref41' differ from Crossref: not on the record: Special points for Brillouin-zone integrations, Phys. Rev. B 13.",
+        "zh": "条目 'ref41' 的作者与 Crossref 的记录不一致：记录中没有：Special points for Brillouin-zone integrations、Phys. Rev. B 13。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Special points for Brillouin-zone integrations",
+          "Phys. Rev. B 13"
+        ],
+        "suggestion": "Monkhorst, Hendrik J. and Pack, James D.",
+        "detail": "not on the record: Special points for Brillouin-zone integrations, Phys. Rev. B 13",
+        "detail_zh": "记录中没有：Special points for Brillouin-zone integrations、Phys. Rev. B 13"
+      }
+    },
+    {
+      "id": "f-6a465a75c5",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref41",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2280,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref41' differs from Crossref: \"Special points for Brillouin-zone integrations\" (similarity 0.04).",
+        "zh": "条目 'ref41' 的标题与 Crossref 的记录不符：\"Special points for Brillouin-zone integrations\"（相似度 0.04）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Special points for Brillouin-zone integrations",
+        "score": "0.04",
+        "difference": "similarity 0.04",
+        "difference_zh": "相似度 0.04",
+        "suggestion": "Special points for Brillouin-zone integrations"
+      }
+    },
+    {
+      "id": "f-81a88bb1e9",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref55",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2333,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref55' differ from Crossref: not on the record: Itinerant metamagnetism in YCo2, J. Phys. F: Met. Phys. 14.",
+        "zh": "条目 'ref55' 的作者与 Crossref 的记录不一致：记录中没有：Itinerant metamagnetism in YCo2、J. Phys. F: Met. Phys. 14。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Itinerant metamagnetism in YCo2",
+          "J. Phys. F: Met. Phys. 14"
+        ],
+        "suggestion": "Schwarz, K and Mohn, P",
+        "detail": "not on the record: Itinerant metamagnetism in YCo2, J. Phys. F: Met. Phys. 14",
+        "detail_zh": "记录中没有：Itinerant metamagnetism in YCo2、J. Phys. F: Met. Phys. 14"
+      }
+    },
+    {
+      "id": "f-fbb1f6637b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref55",
+      "field": "title",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2333,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref55' differs from Crossref: \"Itinerant metamagnetism in YCO2\" (similarity 0.06).",
+        "zh": "条目 'ref55' 的标题与 Crossref 的记录不符：\"Itinerant metamagnetism in YCO2\"（相似度 0.06）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Itinerant metamagnetism in YCO2",
+        "score": "0.06",
+        "difference": "similarity 0.06",
+        "difference_zh": "相似度 0.06",
+        "suggestion": "Itinerant metamagnetism in {YCO2}"
+      }
+    },
+    {
+      "id": "f-c90e410938",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref56",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2336,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref56' not a DOI: '10.1103/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref56' 的 doi 不是有效的 DOI：'10.1103/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1103/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-69996b8470",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref63",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2362,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref63' not a DOI: '10.1038/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref63' 的 doi 不是有效的 DOI：'10.1038/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1038/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-330d51c96d",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref65",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2373,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref65' not a DOI: '10.1038/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref65' 的 doi 不是有效的 DOI：'10.1038/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1038/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-688940efb9",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref71",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2399,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref71' not a DOI: '10.1021/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref71' 的 doi 不是有效的 DOI：'10.1021/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1021/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-538a6c7885",
+      "rule": "RUN002",
+      "severity": "info",
+      "key": null,
+      "field": null,
+      "location": null,
+      "related": [],
+      "message": {
+        "en": "2 reference(s) were checked through DataCite because arXiv did not answer. What only arXiv knows (withdrawn papers, titles of earlier versions) was not checked; re-run later for a full check.",
+        "zh": "有 2 条文献因 arXiv 未应答，改用 DataCite 核查。只有 arXiv 掌握的信息（论文是否撤回、早期版本的标题）这次未能核查；稍后重新运行可完整核查。"
+      },
+      "data": {
+        "count": 2,
+        "sources": "arXiv",
+        "substitutes": "DataCite",
+        "substituted": [
+          "arxiv"
+        ]
+      }
+    },
+    {
+      "id": "f-04007c53e8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref1",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2083,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref1'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-5ab60752ee",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref3",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2090,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref3' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref3'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f2b5718c14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref5",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2099,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref5' has no DOI; Crossref records 10.1103/revmodphys.64.1045 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref5' 没有 DOI；Crossref 记录的 DOI 是 10.1103/revmodphys.64.1045。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/revmodphys.64.1045",
+        "suggestion": "10.1103/revmodphys.64.1045"
+      }
+    },
+    {
+      "id": "f-eac51ac315",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref12",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2132,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref12' has no DOI; Crossref records 10.1137/141000671 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref12' 没有 DOI；Crossref 记录的 DOI 是 10.1137/141000671。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1137/141000671",
+        "suggestion": "10.1137/141000671"
+      }
+    },
+    {
+      "id": "f-68891db439",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref14",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2151,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref14' has no DOI; Crossref records 10.1038/337345a0 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref14' 没有 DOI；Crossref 记录的 DOI 是 10.1038/337345a0。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/337345a0",
+        "suggestion": "10.1038/337345a0"
+      }
+    },
+    {
+      "id": "f-2e5e9df29f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref15",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2155,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref15' has no DOI; Crossref records 10.1103/revmodphys.82.2421 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref15' 没有 DOI；Crossref 记录的 DOI 是 10.1103/revmodphys.82.2421。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/revmodphys.82.2421",
+        "suggestion": "10.1103/revmodphys.82.2421"
+      }
+    },
+    {
+      "id": "f-bffe5fec85",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref16",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2159,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref16' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref16'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-9f3d0aef25",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref22",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2192,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref22' has no DOI; Crossref records 10.1103/revmodphys.81.45 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref22' 没有 DOI；Crossref 记录的 DOI 是 10.1103/revmodphys.81.45。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/revmodphys.81.45",
+        "suggestion": "10.1103/revmodphys.81.45"
+      }
+    },
+    {
+      "id": "f-efebd10490",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref24",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2200,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref24' differ from Crossref: the entry lists 7 of 8 authors without 'and others'.",
+        "zh": "条目 'ref24' 的作者与 Crossref 的记录不一致：条目只列出了 8 位作者中的 7 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Risdiana and Saragi, T and Somantri, W A and Pratiwi, S and Suhendar, D and Manawan, M and Suroto, B J and Watanabe, I",
+        "detail": "the entry lists 7 of 8 authors without 'and others'",
+        "detail_zh": "条目只列出了 8 位作者中的 7 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-1bf9e239db",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref25",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2206,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref25' differ from Crossref: the entry lists 5 of 6 authors without 'and others'.",
+        "zh": "条目 'ref25' 的作者与 Crossref 的记录不一致：条目只列出了 6 位作者中的 5 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Risdiana and Adachi, T. and Oki, N. and Koike, Y. and Suzuki, T. and Watanabe, I.",
+        "detail": "the entry lists 5 of 6 authors without 'and others'",
+        "detail_zh": "条目只列出了 6 位作者中的 5 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-902127bcfd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref27",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2217,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref27'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-b04102b090",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref31",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2236,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref31' has no DOI; Crossref records 10.1103/physrevlett.77.3865 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref31' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.77.3865。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.77.3865",
+        "suggestion": "10.1103/physrevlett.77.3865"
+      }
+    },
+    {
+      "id": "f-0af9e45989",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref32",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2240,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref32' has no DOI; Crossref records 10.1103/physrevb.52.r5467 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref32' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.52.r5467。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.52.r5467",
+        "suggestion": "10.1103/physrevb.52.r5467"
+      }
+    },
+    {
+      "id": "f-a57867187e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref40",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2275,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref40' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref40'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-f833626102",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref56",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2336,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref56' has no DOI; Crossref records 10.1103/physrevb.34.1784 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref56' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.34.1784。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.34.1784",
+        "suggestion": "10.1103/physrevb.34.1784"
+      }
+    },
+    {
+      "id": "f-f0ad3b3496",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref59",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2349,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref59' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref59'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-438c4296a8",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref62",
+      "field": "author",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2360,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref62' differ from DataCite: the entry lists 2 of 3 authors without 'and others'; it leaves out Kohei Shinohara from the middle of the list.",
+        "zh": "条目 'ref62' 的作者与 DataCite 的记录不一致：条目只列出了 3 位作者中的 2 位，且没有写 'and others'；漏掉了列表中间的 Kohei Shinohara。"
+      },
+      "data": {
+        "source": "DataCite",
+        "suggestion": "Togo, Atsushi and Shinohara, Kohei and Tanaka, Isao",
+        "detail": "the entry lists 2 of 3 authors without 'and others'; it leaves out Kohei Shinohara from the middle of the list",
+        "detail_zh": "条目只列出了 3 位作者中的 2 位，且没有写 'and others'；漏掉了列表中间的 Kohei Shinohara"
+      }
+    },
+    {
+      "id": "f-f6b8e7cb15",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref63",
+      "field": "doi",
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2362,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref63' has no DOI; Crossref records 10.1038/s41524-024-01388-2 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref63' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41524-024-01388-2。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41524-024-01388-2",
+        "suggestion": "10.1038/s41524-024-01388-2"
+      }
+    },
+    {
+      "id": "f-ef5207d538",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref65",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2373,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref65' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref65'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-dc2e95b49e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref71",
+      "field": null,
+      "location": {
+        "file": "physics.comp-ph_2612.17003.pdf",
+        "line": 2399,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref71' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref71'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 58,
+    "truncated": false
+  }
+}

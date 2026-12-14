@@ -1,0 +1,836 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:15:13+00:00",
+    "finished_at": "2026-12-14T02:16:48+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from main.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-3vlqyq4m/2612.16765v1",
+    "main": "main.tex",
+    "bib_files": [
+      "main.bbl"
+    ],
+    "entries": 18,
+    "cited_keys": 18
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 17,
+    "total_findings": 17
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 18,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 0
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 17,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 3,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "silverman2025durability",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41560-025-01786-w",
+        "title": "Durability research is pivotal for perovskite photovoltaics",
+        "year": 2025,
+        "venue": "Nature Energy",
+        "doi": "10.1038/s41560-025-01786-w"
+      },
+      "findings": [
+        "f-c0524e2080"
+      ]
+    },
+    {
+      "key": "thiesbrummel2026ion",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41570-025-00790-8",
+        "title": "Ion migration in perovskite solar cells",
+        "year": 2026,
+        "venue": "Nature Reviews Chemistry",
+        "doi": "10.1038/s41570-025-00790-8"
+      },
+      "findings": [
+        "f-b712164f5c"
+      ]
+    },
+    {
+      "key": "torre2025ionic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acsenergylett.5c02435",
+        "title": "Ionic Losses and Gains in Perovskite Solar Cells: Impact on Efficiency and Stability",
+        "year": 2025,
+        "venue": "ACS Energy Letters",
+        "doi": "10.1021/acsenergylett.5c02435"
+      },
+      "findings": [
+        "f-2e58cbca9b"
+      ]
+    },
+    {
+      "key": "le2022quantification",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/solr.202100772",
+        "title": "Quantification of Efficiency Losses Due to Mobile Ions in Perovskite Solar Cells via Fast Hysteresis Measurements",
+        "year": 2022,
+        "venue": "Solar RRL",
+        "doi": "10.1002/solr.202100772"
+      },
+      "findings": [
+        "f-f9eba391db"
+      ]
+    },
+    {
+      "key": "diekmann2023determination",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.3c00530",
+        "title": "Determination of Mobile Ion Densities in Halide Perovskites via Low-Frequency Capacitance and Charge Extraction Techniques",
+        "year": 2023,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.3c00530"
+      },
+      "findings": [
+        "f-fc99bdba8e"
+      ]
+    },
+    {
+      "key": "thiesbrummel2024ion",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41560-024-01487-w",
+        "title": "Ion-induced field screening as a dominant factor in perovskite solar cell operational stability",
+        "year": 2024,
+        "venue": "Nature Energy",
+        "doi": "10.1038/s41560-024-01487-w"
+      },
+      "findings": [
+        "f-c55bfc586d"
+      ]
+    },
+    {
+      "key": "seid2025mitigating",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/adma.202501588",
+        "title": "Mitigating Mobile‐Ion‐Induced Instabilities and Performance Losses in 2D Passivated Perovskite Solar Cells",
+        "year": 2025,
+        "venue": "Advanced Materials",
+        "doi": "10.1002/adma.202501588"
+      },
+      "findings": [
+        "f-68bb3b0aba"
+      ]
+    },
+    {
+      "key": "hart2024more",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/d4ee02669a",
+        "title": "More is different: mobile ions improve the design tolerances of perovskite solar cells",
+        "year": 2024,
+        "venue": "Energy &amp; Environmental Science",
+        "doi": "10.1039/d4ee02669a"
+      },
+      "findings": [
+        "f-4abc8db294"
+      ]
+    },
+    {
+      "key": "hill2023ionic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/adma.202302146",
+        "title": "Ionic Accumulation as a Diagnostic Tool in Perovskite Solar Cells: Characterizing Band Alignment with Rapid Voltage Pulses",
+        "year": 2023,
+        "venue": "Advanced Materials",
+        "doi": "10.1002/adma.202302146"
+      },
+      "findings": [
+        "f-7c4ae88363"
+      ]
+    },
+    {
+      "key": "jiao2026overcoming",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2609.10438",
+        "title": "Overcoming Transport Layer Bottlenecks to Quantify Ionic Parameters from Transient Ion Current Measurements of Perovskite Solar Cells",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "schmidt2025many",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acsenergylett.5c00887",
+        "title": "How Many Mobile Ions Can Electrical Measurements Detect in Perovskite Solar Cells?",
+        "year": 2025,
+        "venue": "ACS Energy Letters",
+        "doi": "10.1021/acsenergylett.5c00887"
+      },
+      "findings": [
+        "f-77a5e16d2f"
+      ]
+    },
+    {
+      "key": "diethelm2025probing",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/d4ee02494j",
+        "title": "Probing ionic conductivity and electric field screening in perovskite solar cells: a novel exploration through ion drift currents",
+        "year": 2025,
+        "venue": "Energy &amp; Environmental Science",
+        "doi": "10.1039/d4ee02494j"
+      },
+      "findings": [
+        "f-ce792bd55d"
+      ]
+    },
+    {
+      "key": "alvarez2024ion",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/aelm.202400241",
+        "title": "Ion Migration and Space‐Charge Zones in Metal Halide Perovskites Through Short‐Circuit Transient Current and Numerical Simulations",
+        "year": 2024,
+        "venue": "Advanced Electronic Materials",
+        "doi": "10.1002/aelm.202400241"
+      },
+      "findings": [
+        "f-58c66cb9e5"
+      ]
+    },
+    {
+      "key": "zheng2023co",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41560-023-01227-6",
+        "title": "Co-deposition of hole-selective contact and absorber for improving the processability of perovskite solar cells",
+        "year": 2023,
+        "venue": "Nature Energy",
+        "doi": "10.1038/s41560-023-01227-6"
+      },
+      "findings": [
+        "f-8ffef56af1"
+      ]
+    },
+    {
+      "key": "yuan2025conjugated",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jacs.5c05801",
+        "title": "Conjugated Bisphosphonic Acid Self-Assembled Monolayers for Efficient and Stable Inverted Perovskite Solar Cells",
+        "year": 2025,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/jacs.5c05801"
+      },
+      "findings": [
+        "f-f844aafed1"
+      ]
+    },
+    {
+      "key": "guo2025self",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acsenergylett.5c02024",
+        "title": "Self-Assembled Monolayer: Revolutionizing p-i-n Perovskite Solar Cells",
+        "year": 2025,
+        "venue": "ACS Energy Letters",
+        "doi": "10.1021/acsenergylett.5c02024"
+      },
+      "findings": [
+        "f-1716ad5ac0"
+      ]
+    },
+    {
+      "key": "nguyen2025tailor",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/aenm.202403633",
+        "title": "Tailor‐Made Buffer Materials: Advancing Uniformity and Stability in Perovskite Solar Cells",
+        "year": 2024,
+        "venue": "Advanced Energy Materials",
+        "doi": "10.1002/aenm.202403633"
+      },
+      "findings": [
+        "f-89dd108ae6"
+      ]
+    },
+    {
+      "key": "angus2024understanding",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.4c02345",
+        "title": "Understanding the Impact of SAM Fermi Levels on High Efficiency p-i-n Perovskite Solar Cells",
+        "year": 2024,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.4c02345"
+      },
+      "findings": [
+        "f-9e03c9118a"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-c0524e2080",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "silverman2025durability",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 3,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'silverman2025durability' has no DOI; Crossref records 10.1038/s41560-025-01786-w for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'silverman2025durability' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41560-025-01786-w。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41560-025-01786-w",
+        "suggestion": "10.1038/s41560-025-01786-w"
+      }
+    },
+    {
+      "id": "f-b712164f5c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "thiesbrummel2026ion",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 8,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'thiesbrummel2026ion' has no DOI; Crossref records 10.1038/s41570-025-00790-8 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'thiesbrummel2026ion' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41570-025-00790-8。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41570-025-00790-8",
+        "suggestion": "10.1038/s41570-025-00790-8"
+      }
+    },
+    {
+      "id": "f-2e58cbca9b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "torre2025ionic",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 13,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'torre2025ionic' has no DOI; Crossref records 10.1021/acsenergylett.5c02435 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'torre2025ionic' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acsenergylett.5c02435。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acsenergylett.5c02435",
+        "suggestion": "10.1021/acsenergylett.5c02435"
+      }
+    },
+    {
+      "id": "f-f9eba391db",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "le2022quantification",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 18,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'le2022quantification' has no DOI; Crossref records 10.1002/solr.202100772 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'le2022quantification' 没有 DOI；Crossref 记录的 DOI 是 10.1002/solr.202100772。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/solr.202100772",
+        "suggestion": "10.1002/solr.202100772"
+      }
+    },
+    {
+      "id": "f-fc99bdba8e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "diekmann2023determination",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 23,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'diekmann2023determination' has no DOI; Crossref records 10.1021/acs.jpclett.3c00530 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'diekmann2023determination' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpclett.3c00530。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpclett.3c00530",
+        "suggestion": "10.1021/acs.jpclett.3c00530"
+      }
+    },
+    {
+      "id": "f-c55bfc586d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "thiesbrummel2024ion",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 28,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'thiesbrummel2024ion' has no DOI; Crossref records 10.1038/s41560-024-01487-w for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'thiesbrummel2024ion' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41560-024-01487-w。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41560-024-01487-w",
+        "suggestion": "10.1038/s41560-024-01487-w"
+      }
+    },
+    {
+      "id": "f-68bb3b0aba",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "seid2025mitigating",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 33,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'seid2025mitigating' has no DOI; Crossref records 10.1002/adma.202501588 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'seid2025mitigating' 没有 DOI；Crossref 记录的 DOI 是 10.1002/adma.202501588。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/adma.202501588",
+        "suggestion": "10.1002/adma.202501588"
+      }
+    },
+    {
+      "id": "f-4abc8db294",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hart2024more",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 38,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hart2024more' has no DOI; Crossref records 10.1039/d4ee02669a for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hart2024more' 没有 DOI；Crossref 记录的 DOI 是 10.1039/d4ee02669a。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/d4ee02669a",
+        "suggestion": "10.1039/d4ee02669a"
+      }
+    },
+    {
+      "id": "f-7c4ae88363",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hill2023ionic",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 43,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hill2023ionic' has no DOI; Crossref records 10.1002/adma.202302146 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hill2023ionic' 没有 DOI；Crossref 记录的 DOI 是 10.1002/adma.202302146。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/adma.202302146",
+        "suggestion": "10.1002/adma.202302146"
+      }
+    },
+    {
+      "id": "f-77a5e16d2f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "schmidt2025many",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 53,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'schmidt2025many' has no DOI; Crossref records 10.1021/acsenergylett.5c00887 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'schmidt2025many' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acsenergylett.5c00887。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acsenergylett.5c00887",
+        "suggestion": "10.1021/acsenergylett.5c00887"
+      }
+    },
+    {
+      "id": "f-ce792bd55d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "diethelm2025probing",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 58,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'diethelm2025probing' has no DOI; Crossref records 10.1039/d4ee02494j for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'diethelm2025probing' 没有 DOI；Crossref 记录的 DOI 是 10.1039/d4ee02494j。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/d4ee02494j",
+        "suggestion": "10.1039/d4ee02494j"
+      }
+    },
+    {
+      "id": "f-58c66cb9e5",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "alvarez2024ion",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 63,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'alvarez2024ion' has no DOI; Crossref records 10.1002/aelm.202400241 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'alvarez2024ion' 没有 DOI；Crossref 记录的 DOI 是 10.1002/aelm.202400241。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/aelm.202400241",
+        "suggestion": "10.1002/aelm.202400241"
+      }
+    },
+    {
+      "id": "f-8ffef56af1",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "zheng2023co",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 68,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'zheng2023co' has no DOI; Crossref records 10.1038/s41560-023-01227-6 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'zheng2023co' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41560-023-01227-6。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41560-023-01227-6",
+        "suggestion": "10.1038/s41560-023-01227-6"
+      }
+    },
+    {
+      "id": "f-f844aafed1",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "yuan2025conjugated",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 73,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'yuan2025conjugated' has no DOI; Crossref records 10.1021/jacs.5c05801 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'yuan2025conjugated' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jacs.5c05801。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jacs.5c05801",
+        "suggestion": "10.1021/jacs.5c05801"
+      }
+    },
+    {
+      "id": "f-1716ad5ac0",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "guo2025self",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 78,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'guo2025self' has no DOI; Crossref records 10.1021/acsenergylett.5c02024 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'guo2025self' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acsenergylett.5c02024。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acsenergylett.5c02024",
+        "suggestion": "10.1021/acsenergylett.5c02024"
+      }
+    },
+    {
+      "id": "f-89dd108ae6",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "nguyen2025tailor",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 83,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'nguyen2025tailor' has no DOI; Crossref records 10.1002/aenm.202403633 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'nguyen2025tailor' 没有 DOI；Crossref 记录的 DOI 是 10.1002/aenm.202403633。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/aenm.202403633",
+        "suggestion": "10.1002/aenm.202403633"
+      }
+    },
+    {
+      "id": "f-9e03c9118a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "angus2024understanding",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 88,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'angus2024understanding' has no DOI; Crossref records 10.1021/acs.jpclett.4c02345 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'angus2024understanding' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpclett.4c02345。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpclett.4c02345",
+        "suggestion": "10.1021/acs.jpclett.4c02345"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 17,
+    "truncated": false
+  }
+}

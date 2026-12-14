@@ -1,0 +1,2476 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T01:54:26+00:00",
+    "finished_at": "2026-12-14T01:57:24+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "astro-ph.GA_2612.15977.pdf"
+    ],
+    "entries": 38,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 75,
+    "total_findings": 75
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 35,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 3
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 0,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 37,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 0,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 0,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201936559",
+        "title": "The volumetric star formation law in the Milky Way",
+        "year": 2019,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201936559"
+      },
+      "findings": [
+        "f-ffb5a72b7e"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/517605",
+        "title": "The Origin of Steep Vertical Stellar Distribution in the Galactic Disk",
+        "year": 2007,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/517605"
+      },
+      "findings": [
+        "f-009c1ccac7"
+      ]
+    },
+    {
+      "key": "ref3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/779/2/115",
+        "title": "A DIRECT DYNAMICAL MEASUREMENT OF THE MILKY WAY'S DISK SURFACE DENSITY PROFILE, DISK SCALE LENGTH, AND DARK MATTER PROFILE AT 4 kpc ≲ R ≲ 9 kpc",
+        "year": 2013,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/779/2/115"
+      },
+      "findings": [
+        "f-2d6468648d"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-e3ed819aa2"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/165892",
+        "title": "A CO survey of the southern Milky Way - The mean radial distribution of molecular clouds within the solar circle",
+        "year": 1988,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/165892"
+      },
+      "findings": [
+        "f-f2b5718c14"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/318388",
+        "title": "The Milky Way in Molecular Clouds: A New Complete CO Survey",
+        "year": 2001,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/318388"
+      },
+      "findings": [
+        "f-e6573a2a24"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1146/annurev-astro-082214-122324",
+        "title": "Molecular Clouds in the Milky Way",
+        "year": 2015,
+        "venue": "Annual Review of Astronomy and Astrophysics",
+        "doi": "10.1146/annurev-astro-082214-122324"
+      },
+      "findings": [
+        "f-723e2daa8e"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/stac1874",
+        "title": "On the scale height of the molecular gas disc in Milky Way-like galaxies",
+        "year": 2022,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/stac1874"
+      },
+      "findings": [
+        "f-270b5307f3"
+      ]
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361:20066362",
+        "title": "Dark matter in the Milky Way",
+        "year": 2007,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361:20066362"
+      },
+      "findings": [
+        "f-bc77f2c97d"
+      ]
+    },
+    {
+      "key": "ref10",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1146/annurev-astro-082708-101823",
+        "title": "The HiDistribution of the Milky Way",
+        "year": 2009,
+        "venue": "Annual Review of Astronomy and Astrophysics",
+        "doi": "10.1146/annurev-astro-082708-101823"
+      },
+      "findings": [
+        "f-880c7dd84e"
+      ]
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/202452798",
+        "title": "GaiaUnlimited: The old stellar disc of the Milky Way as traced by the red clump",
+        "year": 2025,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/202452798"
+      },
+      "findings": [
+        "f-7cace2dcd2"
+      ]
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/ae710b",
+        "title": "The Radial and Vertical Structure of Molecular Gas in the Edge-on Galaxy NGC 4565",
+        "year": 2026,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/ae710b"
+      },
+      "findings": [
+        "f-eac51ac315"
+      ]
+    },
+    {
+      "key": "ref13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/stac1151",
+        "title": "The Milky Way tomography with APOGEE: intrinsic density distribution and structure of mono-abundance populations",
+        "year": 2022,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/stac1151"
+      },
+      "findings": [
+        "f-2ec2af5efa"
+      ]
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ae0b5f",
+        "title": "Atomic and Molecular Gas in the Milky Way. I. Structure Decomposition",
+        "year": 2025,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ae0b5f"
+      },
+      "findings": [
+        "f-68891db439"
+      ]
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/174677",
+        "title": "The vertical equilibrium of molecular gas in the Galactic disk",
+        "year": 1994,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/174677"
+      },
+      "findings": [
+        "f-2e5e9df29f"
+      ]
+    },
+    {
+      "key": "ref16",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201731054",
+        "title": "Distribution and kinematics of atomic and molecular gas inside the solar circle",
+        "year": 2017,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201731054"
+      },
+      "findings": [
+        "f-677c4d1826"
+      ]
+    },
+    {
+      "key": "ref17",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/stw2759",
+        "title": "The mass distribution and gravitational potential of the Milky Way",
+        "year": 2016,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/stw2759"
+      },
+      "findings": [
+        "f-88e1cf5af4"
+      ]
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/pasj/55.1.191",
+        "title": "Three-Dimensional Distribution of the ISM in the Milky Way Galaxy: I. The H i Disk",
+        "year": 2003,
+        "venue": "Publications of the Astronomical Society of Japan",
+        "doi": "10.1093/pasj/55.1.191"
+      },
+      "findings": [
+        "f-72af16b1c8"
+      ]
+    },
+    {
+      "key": "ref19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361:20041055",
+        "title": "Constraints on the halo density profile using HI flaring in the outer Galaxy",
+        "year": 2005,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361:20041055"
+      },
+      "findings": [
+        "f-30004ff423"
+      ]
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/sty3493",
+        "title": "Molecular scale height in spiral galaxies",
+        "year": 2018,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/sty3493"
+      },
+      "findings": [
+        "f-4acfecd9d2"
+      ]
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ac3f34",
+        "title": "Burton’s Curse: The Impact of Bulk Flows on the Galactic Longitude–Velocity Diagram and the Illusion of a Continuous Perseus Arm",
+        "year": 2022,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ac3f34"
+      },
+      "findings": [
+        "f-acdd3e216c"
+      ]
+    },
+    {
+      "key": "ref22",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7293ce4d55"
+      ]
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ab4a11",
+        "title": "Trigonometric Parallaxes of High-mass Star-forming Regions: Our View of the Milky Way",
+        "year": 2019,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ab4a11"
+      },
+      "findings": [
+        "f-89ea6809f9"
+      ]
+    },
+    {
+      "key": "ref24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ab12e0",
+        "title": "Noncircular Motions in the Outer Perseus Spiral Arm",
+        "year": 2019,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ab12e0"
+      },
+      "findings": [
+        "f-b44d512f8e"
+      ]
+    },
+    {
+      "key": "ref25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/161602",
+        "title": "Giant molecular clouds in the Galaxy. I - The axisymmetric distribution of H2",
+        "year": 1984,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/161602"
+      },
+      "findings": [
+        "f-e1551c303a"
+      ]
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/pasj/psw062",
+        "title": "Three-dimensional distribution of the ISM in the Milky Way Galaxy. IV. 3D molecular fraction and Galactic-scale H i-to-H2 transition",
+        "year": 2016,
+        "venue": "Publications of the Astronomical Society of Japan",
+        "doi": "10.1093/pasj/psw062"
+      },
+      "findings": [
+        "f-1d32ee0061"
+      ]
+    },
+    {
+      "key": "ref27",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/abe5ab",
+        "title": "Molecular Gas Distribution Perpendicular to the Galactic Plane",
+        "year": 2021,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/abe5ab"
+      },
+      "findings": [
+        "f-3d9d84a09a"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4365/ac11fe",
+        "title": "Examinations of CO Completeness Based on Three Independent CO Surveys",
+        "year": 2021,
+        "venue": "The Astrophysical Journal Supplement Series",
+        "doi": "10.3847/1538-4365/ac11fe"
+      },
+      "findings": [
+        "f-f854590000"
+      ]
+    },
+    {
+      "key": "ref29",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/2041-8213/ad9605",
+        "title": "A New View of the Spiral Structure of the Northern Outer Milky Way in Carbon Monoxide",
+        "year": 2024,
+        "venue": "The Astrophysical Journal Letters",
+        "doi": "10.3847/2041-8213/ad9605"
+      },
+      "findings": [
+        "f-1166c9a271"
+      ]
+    },
+    {
+      "key": "ref30",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4365/ad8237",
+        "title": "Molecular Clouds in the Outer Milky Way Disk: Sample, Integrated Properties, and Radial Trends with Galactocentric Radius",
+        "year": 2024,
+        "venue": "The Astrophysical Journal Supplement Series",
+        "doi": "10.3847/1538-4365/ad8237"
+      },
+      "findings": [
+        "f-c214f3597f"
+      ]
+    },
+    {
+      "key": "ref31",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8e285d6ba8"
+      ]
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4365/ae29e7",
+        "title": "The Milky Way Imaging Scroll Painting Survey: Data Release 1",
+        "year": 2026,
+        "venue": "The Astrophysical Journal Supplement Series",
+        "doi": "10.3847/1538-4365/ae29e7"
+      },
+      "findings": [
+        "f-0af9e45989"
+      ]
+    },
+    {
+      "key": "ref33",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-6256/141/2/48",
+        "title": "THE INTERSTELLAR MEDIUM AND STAR FORMATION IN EDGE-ON GALAXIES. I. NGC 891",
+        "year": 2011,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1088/0004-6256/141/2/48"
+      },
+      "findings": [
+        "f-a868bb6b55"
+      ]
+    },
+    {
+      "key": "ref34",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/staa1020",
+        "title": "Volumetric star formation prescriptions in vertically resolved edge-on galaxies",
+        "year": 2020,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/staa1020"
+      },
+      "findings": [
+        "f-5f5b4d5882"
+      ]
+    },
+    {
+      "key": "ref35",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-6256/148/6/127",
+        "title": "THE INTERSTELLAR MEDIUM AND STAR FORMATION IN EDGE-ON GALAXIES. II. NGC 4157, 4565, AND 5907",
+        "year": 2014,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1088/0004-6256/148/6/127"
+      },
+      "findings": [
+        "f-c2f6d6dd97"
+      ]
+    },
+    {
+      "key": "ref36",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ade98f",
+        "title": "Cloud-to-cloud Velocity Dispersions Across a Local Arm Segment",
+        "year": 2025,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ade98f"
+      },
+      "findings": [
+        "f-26efb7adaa"
+      ]
+    },
+    {
+      "key": "ref37",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ae381d",
+        "title": "A Tale of Two Dust Disks in Our Milky Way",
+        "year": 2026,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ae381d"
+      },
+      "findings": [
+        "f-14c83c3b86"
+      ]
+    },
+    {
+      "key": "ref38",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/adfe68",
+        "title": "Molecular Gas Distribution Toward the Inner and Outer Galaxy Revealed by MWISP—The Galactic Longitude 45°–60° and 120°–130°",
+        "year": 2025,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/adfe68"
+      },
+      "findings": [
+        "f-88beaed15c"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-cb63addeef",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref1",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 683,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref1' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref1'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ffb5a72b7e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 683,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' has no DOI; Crossref records 10.1051/0004-6361/201936559 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref1' 没有 DOI；Crossref 记录的 DOI 是 10.1051/0004-6361/201936559。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1051/0004-6361/201936559",
+        "suggestion": "10.1051/0004-6361/201936559"
+      }
+    },
+    {
+      "id": "f-f8fc89ed0d",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref2",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 685,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref2' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref2'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-009c1ccac7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref2",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 685,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref2' has no DOI; Crossref records 10.1086/517605 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref2' 没有 DOI；Crossref 记录的 DOI 是 10.1086/517605。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1086/517605",
+        "suggestion": "10.1086/517605"
+      }
+    },
+    {
+      "id": "f-248e012ef8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref3",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 686,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref3' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref3'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-2d6468648d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref3",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 686,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref3' has no DOI; Crossref records 10.1088/0004-637x/779/2/115 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref3' 没有 DOI；Crossref 记录的 DOI 是 10.1088/0004-637x/779/2/115。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/0004-637x/779/2/115",
+        "suggestion": "10.1088/0004-637x/779/2/115"
+      }
+    },
+    {
+      "id": "f-a72cae16c8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref4",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 687,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref4' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref4'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-e3ed819aa2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref4",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 687,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref4' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref4'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-324c57fc5f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref5",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 688,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref5' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref5'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f2b5718c14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref5",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 688,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref5' has no DOI; Crossref records 10.1086/165892 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref5' 没有 DOI；Crossref 记录的 DOI 是 10.1086/165892。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1086/165892",
+        "suggestion": "10.1086/165892"
+      }
+    },
+    {
+      "id": "f-7d172914bd",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref6",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 690,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref6' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref6'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-e6573a2a24",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref6",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 690,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref6' has no DOI; Crossref records 10.1086/318388 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref6' 没有 DOI；Crossref 记录的 DOI 是 10.1086/318388。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1086/318388",
+        "suggestion": "10.1086/318388"
+      }
+    },
+    {
+      "id": "f-f24a0836a6",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref7",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 692,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref7' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref7'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-723e2daa8e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref7",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 692,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' has no DOI; Crossref records 10.1146/annurev-astro-082214-122324 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref7' 没有 DOI；Crossref 记录的 DOI 是 10.1146/annurev-astro-082214-122324。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1146/annurev-astro-082214-122324",
+        "suggestion": "10.1146/annurev-astro-082214-122324"
+      }
+    },
+    {
+      "id": "f-2239a3cf61",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref8",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 693,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref8' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref8'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-270b5307f3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref8",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 693,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref8' has no DOI; Crossref records 10.1093/mnras/stac1874 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref8' 没有 DOI；Crossref 记录的 DOI 是 10.1093/mnras/stac1874。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/mnras/stac1874",
+        "suggestion": "10.1093/mnras/stac1874"
+      }
+    },
+    {
+      "id": "f-e906b44066",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref9",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 695,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref9' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref9'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-bc77f2c97d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref9",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 695,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref9' has no DOI; Crossref records 10.1051/0004-6361:20066362 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref9' 没有 DOI；Crossref 记录的 DOI 是 10.1051/0004-6361:20066362。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1051/0004-6361:20066362",
+        "suggestion": "10.1051/0004-6361:20066362"
+      }
+    },
+    {
+      "id": "f-04f099f353",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref10",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 697,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref10' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref10'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-880c7dd84e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref10",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 697,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref10' has no DOI; Crossref records 10.1146/annurev-astro-082708-101823 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref10' 没有 DOI；Crossref 记录的 DOI 是 10.1146/annurev-astro-082708-101823。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1146/annurev-astro-082708-101823",
+        "suggestion": "10.1146/annurev-astro-082708-101823"
+      }
+    },
+    {
+      "id": "f-3c6a88e538",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref11",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 698,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref11' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref11'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-7cace2dcd2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref11",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 698,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref11' has no DOI; Crossref records 10.1051/0004-6361/202452798 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref11' 没有 DOI；Crossref 记录的 DOI 是 10.1051/0004-6361/202452798。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1051/0004-6361/202452798",
+        "suggestion": "10.1051/0004-6361/202452798"
+      }
+    },
+    {
+      "id": "f-8d387105c8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref12",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 700,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref12' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref12'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-eac51ac315",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref12",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 700,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref12' has no DOI; Crossref records 10.3847/1538-3881/ae710b for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref12' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-3881/ae710b。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-3881/ae710b",
+        "suggestion": "10.3847/1538-3881/ae710b"
+      }
+    },
+    {
+      "id": "f-1dbeeadfb0",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref13",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 701,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref13' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref13'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-2ec2af5efa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref13",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 701,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref13' has no DOI; Crossref records 10.1093/mnras/stac1151 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref13' 没有 DOI；Crossref 记录的 DOI 是 10.1093/mnras/stac1151。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/mnras/stac1151",
+        "suggestion": "10.1093/mnras/stac1151"
+      }
+    },
+    {
+      "id": "f-9cc816fee8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref14",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 703,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref14' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref14'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-68891db439",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref14",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 703,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref14' has no DOI; Crossref records 10.3847/1538-4357/ae0b5f for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref14' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4357/ae0b5f。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4357/ae0b5f",
+        "suggestion": "10.3847/1538-4357/ae0b5f"
+      }
+    },
+    {
+      "id": "f-ac6c6fb4d3",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref15",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 704,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref15' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref15'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-2e5e9df29f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref15",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 704,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref15' has no DOI; Crossref records 10.1086/174677 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref15' 没有 DOI；Crossref 记录的 DOI 是 10.1086/174677。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1086/174677",
+        "suggestion": "10.1086/174677"
+      }
+    },
+    {
+      "id": "f-3ab24c7668",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref16",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 705,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref16' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref16'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-677c4d1826",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref16",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 705,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref16' has no DOI; Crossref records 10.1051/0004-6361/201731054 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref16' 没有 DOI；Crossref 记录的 DOI 是 10.1051/0004-6361/201731054。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1051/0004-6361/201731054",
+        "suggestion": "10.1051/0004-6361/201731054"
+      }
+    },
+    {
+      "id": "f-5c5b677000",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref17",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 707,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref17' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref17'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-88e1cf5af4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref17",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 707,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref17' has no DOI; Crossref records 10.1093/mnras/stw2759 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref17' 没有 DOI；Crossref 记录的 DOI 是 10.1093/mnras/stw2759。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/mnras/stw2759",
+        "suggestion": "10.1093/mnras/stw2759"
+      }
+    },
+    {
+      "id": "f-ac66e30914",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref18",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 708,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref18' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref18'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-72af16b1c8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref18",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 708,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref18' has no DOI; Crossref records 10.1093/pasj/55.1.191 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref18' 没有 DOI；Crossref 记录的 DOI 是 10.1093/pasj/55.1.191。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/pasj/55.1.191",
+        "suggestion": "10.1093/pasj/55.1.191"
+      }
+    },
+    {
+      "id": "f-d41cb68bf2",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref19",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 711,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref19' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref19'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-30004ff423",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref19",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 711,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref19' has no DOI; Crossref records 10.1051/0004-6361:20041055 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref19' 没有 DOI；Crossref 记录的 DOI 是 10.1051/0004-6361:20041055。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1051/0004-6361:20041055",
+        "suggestion": "10.1051/0004-6361:20041055"
+      }
+    },
+    {
+      "id": "f-a4f85be269",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref20",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 712,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref20' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref20'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-4acfecd9d2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref20",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 712,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref20' has no DOI; Crossref records 10.1093/mnras/sty3493 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref20' 没有 DOI；Crossref 记录的 DOI 是 10.1093/mnras/sty3493。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/mnras/sty3493",
+        "suggestion": "10.1093/mnras/sty3493"
+      }
+    },
+    {
+      "id": "f-4bbb8c9bf1",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref21",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 713,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref21' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref21'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-acdd3e216c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref21",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 713,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref21' has no DOI; Crossref records 10.3847/1538-4357/ac3f34 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref21' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4357/ac3f34。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4357/ac3f34",
+        "suggestion": "10.3847/1538-4357/ac3f34"
+      }
+    },
+    {
+      "id": "f-7293ce4d55",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref22",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 715,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref22' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'ref22'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-25201f7ebf",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref23",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 717,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref23' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref23'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-89ea6809f9",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref23",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 717,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref23' has no DOI; Crossref records 10.3847/1538-4357/ab4a11 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref23' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4357/ab4a11。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4357/ab4a11",
+        "suggestion": "10.3847/1538-4357/ab4a11"
+      }
+    },
+    {
+      "id": "f-038c14ad4c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref24",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 719,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref24' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref24'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-b44d512f8e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref24",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 719,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref24' has no DOI; Crossref records 10.3847/1538-4357/ab12e0 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref24' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4357/ab12e0。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4357/ab12e0",
+        "suggestion": "10.3847/1538-4357/ab12e0"
+      }
+    },
+    {
+      "id": "f-a361977da7",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref25",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 721,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref25' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref25'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-e1551c303a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref25",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 721,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref25' has no DOI; Crossref records 10.1086/161602 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref25' 没有 DOI；Crossref 记录的 DOI 是 10.1086/161602。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1086/161602",
+        "suggestion": "10.1086/161602"
+      }
+    },
+    {
+      "id": "f-2231d72e0d",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref26",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 723,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref26' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref26'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1d32ee0061",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref26",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 723,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref26' has no DOI; Crossref records 10.1093/pasj/psw062 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref26' 没有 DOI；Crossref 记录的 DOI 是 10.1093/pasj/psw062。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/pasj/psw062",
+        "suggestion": "10.1093/pasj/psw062"
+      }
+    },
+    {
+      "id": "f-39fbbaeb30",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref27",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 724,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref27' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref27'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-3d9d84a09a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref27",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 724,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' has no DOI; Crossref records 10.3847/1538-4357/abe5ab for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref27' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4357/abe5ab。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4357/abe5ab",
+        "suggestion": "10.3847/1538-4357/abe5ab"
+      }
+    },
+    {
+      "id": "f-ccb3048a3e",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref28",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 725,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref28' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref28'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f854590000",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref28",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 725,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref28' has no DOI; Crossref records 10.3847/1538-4365/ac11fe for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref28' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4365/ac11fe。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4365/ac11fe",
+        "suggestion": "10.3847/1538-4365/ac11fe"
+      }
+    },
+    {
+      "id": "f-2c041b9c6d",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref29",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 726,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref29' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref29'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1166c9a271",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref29",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 726,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref29' has no DOI; Crossref records 10.3847/2041-8213/ad9605 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref29' 没有 DOI；Crossref 记录的 DOI 是 10.3847/2041-8213/ad9605。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/2041-8213/ad9605",
+        "suggestion": "10.3847/2041-8213/ad9605"
+      }
+    },
+    {
+      "id": "f-b4d3159eeb",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref30",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 727,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref30' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref30'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-c214f3597f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref30",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 727,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref30' has no DOI; Crossref records 10.3847/1538-4365/ad8237 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref30' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4365/ad8237。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4365/ad8237",
+        "suggestion": "10.3847/1538-4365/ad8237"
+      }
+    },
+    {
+      "id": "f-14331b50f7",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref31",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 728,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref31' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref31'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-8e285d6ba8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref31",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 728,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref31' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref31'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-9c965bc427",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref32",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 732,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref32' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref32'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-0af9e45989",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref32",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 732,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref32' has no DOI; Crossref records 10.3847/1538-4365/ae29e7 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref32' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4365/ae29e7。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4365/ae29e7",
+        "suggestion": "10.3847/1538-4365/ae29e7"
+      }
+    },
+    {
+      "id": "f-f4584b28d7",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref33",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 733,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref33' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref33'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-a868bb6b55",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref33",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 733,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref33' has no DOI; Crossref records 10.1088/0004-6256/141/2/48 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref33' 没有 DOI；Crossref 记录的 DOI 是 10.1088/0004-6256/141/2/48。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/0004-6256/141/2/48",
+        "suggestion": "10.1088/0004-6256/141/2/48"
+      }
+    },
+    {
+      "id": "f-11873fac3f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref34",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 735,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref34' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref34'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-5f5b4d5882",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref34",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 735,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref34' has no DOI; Crossref records 10.1093/mnras/staa1020 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref34' 没有 DOI；Crossref 记录的 DOI 是 10.1093/mnras/staa1020。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/mnras/staa1020",
+        "suggestion": "10.1093/mnras/staa1020"
+      }
+    },
+    {
+      "id": "f-dd984840de",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref35",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 737,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref35' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref35'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-c2f6d6dd97",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref35",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 737,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref35' has no DOI; Crossref records 10.1088/0004-6256/148/6/127 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref35' 没有 DOI；Crossref 记录的 DOI 是 10.1088/0004-6256/148/6/127。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/0004-6256/148/6/127",
+        "suggestion": "10.1088/0004-6256/148/6/127"
+      }
+    },
+    {
+      "id": "f-3378ff2c70",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref36",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 738,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref36' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref36'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-26efb7adaa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref36",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 738,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref36' has no DOI; Crossref records 10.3847/1538-4357/ade98f for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref36' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4357/ade98f。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4357/ade98f",
+        "suggestion": "10.3847/1538-4357/ade98f"
+      }
+    },
+    {
+      "id": "f-9c42d5931f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref37",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 739,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref37' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref37'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-14c83c3b86",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref37",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 739,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref37' has no DOI; Crossref records 10.3847/1538-4357/ae381d for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref37' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-4357/ae381d。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-4357/ae381d",
+        "suggestion": "10.3847/1538-4357/ae381d"
+      }
+    },
+    {
+      "id": "f-40d8b8340f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref38",
+      "field": null,
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 740,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref38' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref38'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-88beaed15c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref38",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.GA_2612.15977.pdf",
+        "line": 740,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref38' has no DOI; Crossref records 10.3847/1538-3881/adfe68 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref38' 没有 DOI；Crossref 记录的 DOI 是 10.3847/1538-3881/adfe68。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3847/1538-3881/adfe68",
+        "suggestion": "10.3847/1538-3881/adfe68"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 75,
+    "truncated": false
+  }
+}

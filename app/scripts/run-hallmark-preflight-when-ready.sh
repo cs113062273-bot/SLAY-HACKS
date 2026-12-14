@@ -35,7 +35,7 @@ if [ ! -e "$PF/run.lock" ]; then
   mkdir -p "$PF"; date -u +%FT%TZ > "$PF/run.lock"
   say "paper-preflight 1.0.0 starting"
   python -X utf8 -c "
-import json; r=json.load(open(r'$ROOT/data/blind8/results.json',encoding='utf-8'))
+import json; r=json.load(open(r'C:/Users/c9408/Desktop/SLAY HACKS/data/blind8/results.json',encoding='utf-8'))
 for p in r['papers']: print(p['file'], p['id'] if p['source']=='arXiv' else '-')" | while read -r file id; do
     base="${file%.pdf}"
     if [ "$id" != "-" ]; then

@@ -1,0 +1,3488 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T01:53:02+00:00",
+    "finished_at": "2026-12-14T01:53:56+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from ms.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-gg7v46cw/2612.17070v1",
+    "main": "ms.tex",
+    "bib_files": [
+      "ms.bbl"
+    ],
+    "entries": 78,
+    "cited_keys": 79
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 0,
+    "infos": 78,
+    "total_findings": 79
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 2,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 76
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 8,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 2,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 12,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "alcala_x-shooter_2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201322254",
+        "title": "X-shooter spectroscopy of young stellar objects",
+        "year": 2013,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201322254"
+      },
+      "findings": [
+        "f-1785650417"
+      ]
+    },
+    {
+      "key": "Alexander2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2458/azu_uapress_9780816531240-ch021",
+        "title": "The Dispersal of Protoplanetary Disks",
+        "year": 2014,
+        "venue": "Protostars and Planets VI",
+        "doi": "10.2458/azu_uapress_9780816531240-ch021"
+      },
+      "findings": [
+        "f-9b92377190"
+      ]
+    },
+    {
+      "key": "allard2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1017/s1743921313008545",
+        "title": "The BT-Settl Model Atmospheres for Stars, Brown Dwarfs and Planets",
+        "year": 2013,
+        "venue": "Proceedings of the International Astronomical Union",
+        "doi": "10.1017/s1743921313008545"
+      },
+      "findings": [
+        "f-9cc9ef5230"
+      ]
+    },
+    {
+      "key": "Alqubelat2026",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1d9d4eb8c2"
+      ]
+    },
+    {
+      "key": "AstropyI",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201322068",
+        "title": "Astropy: A community Python package for astronomy",
+        "year": 2013,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201322068"
+      },
+      "findings": [
+        "f-f2d2b93524"
+      ]
+    },
+    {
+      "key": "AstropyII",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/aabc4f",
+        "title": "The Astropy Project: Building an Open-science Project and Status of the v2.0 Core Package *",
+        "year": 2018,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/aabc4f"
+      },
+      "findings": [
+        "f-a7f59a5924"
+      ]
+    },
+    {
+      "key": "AstropyIII",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ac7c74",
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*",
+        "year": 2022,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ac7c74"
+      },
+      "findings": [
+        "f-e94bd1e551"
+      ]
+    },
+    {
+      "key": "Calvet1998",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/306527",
+        "title": "The Structure and Emission of the Accretion Shock in T Tauri Stars",
+        "year": 1998,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/306527"
+      },
+      "findings": [
+        "f-50d7a2e74d"
+      ]
+    },
+    {
+      "key": "ccm89",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-e67ef43858"
+      ]
+    },
+    {
+      "key": "2017arXiv170505165C",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1705.05165",
+        "title": "SpectRes: A Fast Spectral Resampling Tool in Python",
+        "year": 2017,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1705.05165"
+      },
+      "findings": [
+        "f-e99705e16d"
+      ]
+    },
+    {
+      "key": "Claes2024",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/202450885",
+        "title": "FitteR for Accretion ProPErties of T Tauri stars (FRAPPE): A new approach to use class III spectra to derive stellar and accretion properties",
+        "year": 2024,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/202450885"
+      },
+      "findings": [
+        "f-083200fc91"
+      ]
+    },
+    {
+      "key": "Connelley2026",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/2041-8213/ae31d5",
+        "title": "Using Gravity as an Age Indicator for Young Stars",
+        "year": 2026,
+        "venue": "The Astrophysical Journal Letters",
+        "doi": "10.3847/2041-8213/ae31d5"
+      },
+      "findings": [
+        "f-3d4f6826fd"
+      ]
+    },
+    {
+      "key": "costigan_lamp_2012",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1365-2966.2012.22008.x",
+        "title": "LAMP: the long-term accretion monitoring programme of T Tauri stars in Chamaeleon I",
+        "year": 2012,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1111/j.1365-2966.2012.22008.x"
+      },
+      "findings": [
+        "f-cee0544d7b"
+      ]
+    },
+    {
+      "key": "costigan_temperaments_2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/stu529",
+        "title": "Temperaments of young stars: rapid mass accretion rate changes in T Tauri and Herbig Ae stars",
+        "year": 2014,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/stu529"
+      },
+      "findings": [
+        "f-68dbae8601"
+      ]
+    },
+    {
+      "key": "cushing2004",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/382907",
+        "title": "Spextool: A Spectral Extraction Package for SpeX, a 0.8–5.5 Micron Cross‐Dispersed Spectrograph",
+        "year": 2004,
+        "venue": "Publications of the Astronomical Society of the Pacific",
+        "doi": "10.1086/382907"
+      },
+      "findings": [
+        "f-b0ddf5c954"
+      ]
+    },
+    {
+      "key": "DAlessio1998",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/305702",
+        "title": "Accretion Disks around Young Objects. I. The Detailed Vertical Structure",
+        "year": 1998,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/305702"
+      },
+      "findings": [
+        "f-ff627b1144"
+      ]
+    },
+    {
+      "key": "Donati2012",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1365-2966.2012.21482.x",
+        "title": "Magnetometry of the classical T Tauri star GQ Lup: non-stationary dynamos and spin evolution of young Suns",
+        "year": 2012,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1111/j.1365-2966.2012.21482.x"
+      },
+      "findings": [
+        "f-39acc02cd6"
+      ]
+    },
+    {
+      "key": "Edwards1994",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/117134",
+        "title": "Spectroscopic evidence for magnetospheric accretion in classical T Tauri stars",
+        "year": 1994,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1086/117134"
+      },
+      "findings": [
+        "f-a797d91059"
+      ]
+    },
+    {
+      "key": "Fedele2010",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/200912810",
+        "title": "Timescale of mass accretion in pre-main-sequence stars",
+        "year": 2010,
+        "venue": "Astronomy and Astrophysics",
+        "doi": "10.1051/0004-6361/200912810"
+      },
+      "findings": [
+        "f-5e66e2524f"
+      ]
+    },
+    {
+      "key": "Feiden2016",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201527613",
+        "title": "Magnetic inhibition of convection and the fundamental properties of low-mass stars",
+        "year": 2016,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201527613"
+      },
+      "findings": [
+        "f-f28e13ad9b"
+      ]
+    },
+    {
+      "key": "Feiden2012",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/757/1/42",
+        "title": "REEVALUATING THE MASS-RADIUS RELATION FOR LOW-MASS, MAIN-SEQUENCE STARS",
+        "year": 2012,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/757/1/42"
+      },
+      "findings": [
+        "f-8353d770c8"
+      ]
+    },
+    {
+      "key": "Fischer2011",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/730/2/73",
+        "title": "CHARACTERIZING THEIYJEXCESS CONTINUUM EMISSION IN T TAURI STARS",
+        "year": 2011,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/730/2/73"
+      },
+      "findings": [
+        "f-68a7c210df"
+      ]
+    },
+    {
+      "key": "flores_ishell_2024",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ad58b1",
+        "title": "iSHELL K-band Survey of Class I and Flat Spectrum Sources: Magnetic Field Measurements in the Protostellar Phase",
+        "year": 2024,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ad58b1"
+      },
+      "findings": [
+        "f-b6c350229b"
+      ]
+    },
+    {
+      "key": "Foreman-Mackey2013",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/670067",
+        "title": "emcee : The MCMC Hammer",
+        "year": 2013,
+        "venue": "Publications of the Astronomical Society of the Pacific",
+        "doi": "10.1086/670067"
+      },
+      "findings": [
+        "f-4dca34e5a9"
+      ]
+    },
+    {
+      "key": "Gangi",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/202244042",
+        "title": "GIARPS High-resolution Observations of T Tauri stars (GHOsT)",
+        "year": 2022,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/202244042"
+      },
+      "findings": [
+        "f-8a93ffd2d6"
+      ]
+    },
+    {
+      "key": "gravity_collaboration_measure_2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41586-020-2613-1",
+        "title": "A measure of the size of the magnetospheric accretion region in TW Hydrae",
+        "year": 2020,
+        "venue": "Nature",
+        "doi": "10.1038/s41586-020-2613-1"
+      },
+      "findings": [
+        "f-7b8e8aa5ea"
+      ]
+    },
+    {
+      "key": "GHBC1998",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/305032",
+        "title": "Disk Accretion Rates for T Tauri Stars",
+        "year": 1998,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/305032"
+      },
+      "findings": [
+        "f-277b5db37e"
+      ]
+    },
+    {
+      "key": "Gullbring1998",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-fdb1bb9c22"
+      ]
+    },
+    {
+      "key": "Gully2017",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/836/2/200",
+        "title": "Placing the Spotted T Tauri Star LkCa 4 on an HR Diagram",
+        "year": 2017,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/836/2/200"
+      },
+      "findings": [
+        "f-9f67a7d0c8"
+      ]
+    },
+    {
+      "key": "Gunther2010",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201014386",
+        "title": "The disk-bearing young star IM Lupi",
+        "year": 2010,
+        "venue": "Astronomy and Astrophysics",
+        "doi": "10.1051/0004-6361/201014386"
+      },
+      "findings": [
+        "f-e45f45725b"
+      ]
+    },
+    {
+      "key": "Hartigan1995",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/176344",
+        "title": "Disk Accretion and Mass Loss from Young Stars",
+        "year": 1995,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/176344"
+      },
+      "findings": [
+        "f-1f65d73770"
+      ]
+    },
+    {
+      "key": "Hartigan1991",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/170749",
+        "title": "Optical excess emission in T Tauri stars",
+        "year": 1991,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/170749"
+      },
+      "findings": [
+        "f-bb7513047f"
+      ]
+    },
+    {
+      "key": "Hartmann2016",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1146/annurev-astro-081915-023347",
+        "title": "Accretion onto Pre-Main-Sequence Stars",
+        "year": 2016,
+        "venue": "Annual Review of Astronomy and Astrophysics",
+        "doi": "10.1146/annurev-astro-081915-023347"
+      },
+      "findings": [
+        "f-ebd073bffe"
+      ]
+    },
+    {
+      "key": "Hartmann1994",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/174104",
+        "title": "Magnetospheric accretion models for T Tauri stars. 1: Balmer line profiles without rotation",
+        "year": 1994,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/174104"
+      },
+      "findings": [
+        "f-ef4c98f68b"
+      ]
+    },
+    {
+      "key": "Hartmann90_optical_veiling",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/168305",
+        "title": "Optical veiling, disk accretion, and the evolution of T Tauri stars",
+        "year": 1990,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/168305"
+      },
+      "findings": [
+        "f-623616bcd5"
+      ]
+    },
+    {
+      "key": "Herbst2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/abcc04",
+        "title": "From Starspots to Stellar Coronal Mass Ejections—Revisiting Empirical Stellar Relations",
+        "year": 2021,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/abcc04"
+      },
+      "findings": [
+        "f-a729ad80b5",
+        "f-3ec25f0ddd"
+      ]
+    },
+    {
+      "key": "Herczeg2008",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/586728",
+        "title": "UV Excess Measures of Accretion onto Young Very Low Mass Stars and Brown Dwarfs",
+        "year": 2008,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/586728"
+      },
+      "findings": [
+        "f-432366edd3"
+      ]
+    },
+    {
+      "key": "Hunter2007",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/mcse.2007.55",
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "year": 2007,
+        "venue": "Computing in Science &amp; Engineering",
+        "doi": "10.1109/mcse.2007.55"
+      },
+      "findings": [
+        "f-088e1359d3"
+      ]
+    },
+    {
+      "key": "Ingleby2013",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/767/2/112",
+        "title": "ACCRETION RATES FOR T TAURI STARS USING NEARLY SIMULTANEOUS ULTRAVIOLET AND OPTICAL SPECTRA",
+        "year": 2013,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/767/2/112"
+      },
+      "findings": [
+        "f-3b948b910d"
+      ]
+    },
+    {
+      "key": "Jayawardhana2006",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/506171",
+        "title": "Accretion Disks around Young Stars: Lifetimes, Disk Locking, and Variability",
+        "year": 2006,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/506171"
+      },
+      "findings": [
+        "f-6cb93c8f40"
+      ]
+    },
+    {
+      "key": "John1988",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8d96893688"
+      ]
+    },
+    {
+      "key": "jones2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-264c0fcdb3"
+      ]
+    },
+    {
+      "key": "DynestyZenodo",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.5281/zenodo.17268284",
+        "title": "dynesty",
+        "year": null,
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.17268284"
+      },
+      "findings": [
+        "f-a578222612"
+      ]
+    },
+    {
+      "key": "Kounkel2022",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/ac866d",
+        "title": "Untangling the Galaxy. IV. Empirical Constraints on Angular Momentum Evolution and Gyrochronology for Young Stars in the Field",
+        "year": 2022,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/ac866d"
+      },
+      "findings": [
+        "f-e1e52defd5"
+      ]
+    },
+    {
+      "key": "Kulkarni2013",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/stt945",
+        "title": "Analytical hotspot shapes and magnetospheric radius from 3D simulations of magnetospheric accretion",
+        "year": 2013,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/stt945"
+      },
+      "findings": [
+        "f-db7e323eb0"
+      ]
+    },
+    {
+      "key": "ManaraThesis",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1c6ceb3d46"
+      ]
+    },
+    {
+      "key": "PENELLOPE_ESO_DOI",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.18727/archive/88",
+        "title": "PENELLOPE: THE ESO DATA LEGACY PROGRAM TO COMPLETE THE HUBBLE UV LEGACY LIBRARY OF YOUNG STARS (ULLYSES)",
+        "year": 2023,
+        "venue": "European Southern Observatory (ESO)",
+        "doi": "10.18727/archive/88"
+      },
+      "findings": []
+    },
+    {
+      "key": "Manara2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201323318",
+        "title": "Gas content of transitional disks: a VLT/X-Shooter study of accretion and winds",
+        "year": 2014,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201323318"
+      },
+      "findings": [
+        "f-4606c8519d"
+      ]
+    },
+    {
+      "key": "Manara2021",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/202140639",
+        "title": "PENELLOPE: The ESO data legacy program to complement the Hubble UV Legacy Library of Young Stars (ULLYSES)",
+        "year": 2021,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/202140639"
+      },
+      "findings": [
+        "f-8455ea2b96"
+      ]
+    },
+    {
+      "key": "McClure2013",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/769/1/73",
+        "title": "CHARACTERIZING THE STELLAR PHOTOSPHERES AND NEAR-INFRARED EXCESSES IN ACCRETING T TAURI SYSTEMS",
+        "year": 2013,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/769/1/73"
+      },
+      "findings": [
+        "f-8a760d2715"
+      ]
+    },
+    {
+      "key": "Natta01_reconsideration_disk",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361:20010334",
+        "title": "A reconsideration of disk properties in Herbig Ae stars",
+        "year": 2001,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361:20010334"
+      },
+      "findings": [
+        "f-0cc5dd58df"
+      ]
+    },
+    {
+      "key": "Natta2006",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361:20054706",
+        "title": "Accretion in the ρ-Ophiuchi pre-main sequence stars",
+        "year": 2006,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361:20054706"
+      },
+      "findings": [
+        "f-f4b71564ff"
+      ]
+    },
+    {
+      "key": "Nguyen2012",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/745/2/119",
+        "title": "CLOSE COMPANIONS TO YOUNG STARS. I. A LARGE SPECTROSCOPIC SURVEY IN CHAMAELEON I AND TAURUS-AURIGA",
+        "year": 2012,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/745/2/119"
+      },
+      "findings": [
+        "f-d0e9bc0240"
+      ]
+    },
+    {
+      "key": "PerezPaolino2025b",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/adf6ad",
+        "title": "Spectral Biases, Starspot Morphology, and Dynamo Transitions on the Pre-main Sequence: Insights from the X-Shooter WTTS Library",
+        "year": 2025,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/adf6ad"
+      },
+      "findings": [
+        "f-491c2267ca"
+      ]
+    },
+    {
+      "key": "PerezPaolino2024",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ad393b",
+        "title": "The Effect of Starspots on Spectroscopic Age and Mass Estimates of Nonaccreting T Tauri Stars in the Taurus–Auriga Star-forming Region",
+        "year": 2024,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ad393b"
+      },
+      "findings": [
+        "f-2952ba4a57"
+      ]
+    },
+    {
+      "key": "PerezPaolino2025separating",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/2041-8213/ae0cb1",
+        "title": "Separating Photospheric and Starspot Magnetic Fields in Pre-main-sequence Stars Using IGRINS Spectroscopy",
+        "year": 2025,
+        "venue": "The Astrophysical Journal Letters",
+        "doi": "10.3847/2041-8213/ae0cb1"
+      },
+      "findings": [
+        "f-fd2333221e"
+      ]
+    },
+    {
+      "key": "Pittman2025rot",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ae03b3",
+        "title": "The ODYSSEUS Survey. Using Accretion and Stellar Rotation to Reveal the Star–Disk Connection in T Tauri Stars",
+        "year": 2025,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ae03b3"
+      },
+      "findings": [
+        "f-873ef89636"
+      ]
+    },
+    {
+      "key": "pittman_towards_2022",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/ac898d",
+        "title": "Towards a Comprehensive View of Accretion, Inner Disks, and Extinction in Classical T Tauri Stars: An ODYSSEUS Study of the Orion OB1b Association",
+        "year": 2022,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/ac898d"
+      },
+      "findings": [
+        "f-e483749a13"
+      ]
+    },
+    {
+      "key": "pittman_odysseus_2025",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2507.01162",
+        "title": "The ODYSSEUS Survey. Characterizing magnetospheric geometries and hotspot structures in T Tauri stars",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2507.01162"
+      },
+      "findings": []
+    },
+    {
+      "key": "perez_paolino_starspots_2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ad93c6",
+        "title": "Starspots as an Explanation for the Mysterious IYJ Continuum Excess Emission in Classical T Tauri Stars",
+        "year": 2024,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ad93c6"
+      },
+      "findings": [
+        "f-b32ba2ae5f"
+      ]
+    },
+    {
+      "key": "rayner2009",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0067-0049/185/2/289",
+        "title": "THE INFRARED TELESCOPE FACILITY (IRTF) SPECTRAL LIBRARY: COOL STARS",
+        "year": 2009,
+        "venue": "The Astrophysical Journal Supplement Series",
+        "doi": "10.1088/0067-0049/185/2/289"
+      },
+      "findings": [
+        "f-a020c188f1"
+      ]
+    },
+    {
+      "key": "Rhode2001",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/324448",
+        "title": "Rotational Velocities and Radii of Pre–Main-Sequence Stars in the Orion Nebula Cluster",
+        "year": 2001,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1086/324448"
+      },
+      "findings": [
+        "f-7192705d49"
+      ]
+    },
+    {
+      "key": "Robinson2019",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ab0d8d",
+        "title": "Multiepoch Ultraviolet HST Observations of Accreting Low-mass Stars",
+        "year": 2019,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ab0d8d"
+      },
+      "findings": [
+        "f-a728b1f5e9",
+        "f-d591f91618"
+      ]
+    },
+    {
+      "key": "Roman-Duval2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/2515-5172/abca2f",
+        "title": "Ultraviolet Legacy Library of Young Stars as Essential Standards (ULLYSES): Data Release I",
+        "year": 2020,
+        "venue": "Research Notes of the AAS",
+        "doi": "10.3847/2515-5172/abca2f"
+      },
+      "findings": [
+        "f-246eca274b"
+      ]
+    },
+    {
+      "key": "Saad2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/ade43b",
+        "title": "ABYSS. III. Observing Accretion Activity in Young Stars Through Empirical Veiling Measurements",
+        "year": 2025,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/ade43b"
+      },
+      "findings": [
+        "f-196e8ae4a8"
+      ]
+    },
+    {
+      "key": "Skilling2004",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.1835238",
+        "title": "Nested Sampling",
+        "year": 2004,
+        "venue": "AIP Conference Proceedings",
+        "doi": "10.1063/1.1835238"
+      },
+      "findings": [
+        "f-4a2d2c4f74"
+      ]
+    },
+    {
+      "key": "Skilling2006",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1214/06-ba127",
+        "title": "Nested sampling for general Bayesian computation",
+        "year": 2006,
+        "venue": "Bayesian Analysis",
+        "doi": "10.1214/06-ba127"
+      },
+      "findings": [
+        "f-1a20f6507c"
+      ]
+    },
+    {
+      "key": "Somers2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ab722e",
+        "title": "The SPOTS Models: A Grid of Theoretical Stellar Evolution Tracks and Isochrones for Testing the Effects of Starspots on Structure and Colors",
+        "year": 2020,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ab722e"
+      },
+      "findings": [
+        "f-e185848b86"
+      ]
+    },
+    {
+      "key": "Somers2015",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/807/2/174",
+        "title": "OLDER AND COLDER: THE IMPACT OF STARSPOTS ON PRE-MAIN-SEQUENCE STELLAR EVOLUTION",
+        "year": 2015,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/807/2/174"
+      },
+      "findings": [
+        "f-c3959d3ba2"
+      ]
+    },
+    {
+      "key": "Speagle2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/staa278",
+        "title": "dynesty: a dynamic nested sampling package for estimating Bayesian posteriors and evidences",
+        "year": 2020,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/staa278"
+      },
+      "findings": [
+        "f-a8ea8c86d2"
+      ]
+    },
+    {
+      "key": "Torres2006",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361:20065602",
+        "title": "Search for associations containing young stars (SACY)",
+        "year": 2006,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361:20065602"
+      },
+      "findings": [
+        "f-f6188b3ba5"
+      ]
+    },
+    {
+      "key": "Towner2025",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2509.23001",
+        "title": "Dynamical Masses for 23 Pre-Main Sequence Stars in Upper Scorpius: A Critical Test of Stellar Evolutionary Models",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2509.23001"
+      },
+      "findings": [
+        "f-1c24599e71"
+      ]
+    },
+    {
+      "key": "Valenti1993",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/116783",
+        "title": "T Tauri stars in blue",
+        "year": 1993,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1086/116783"
+      },
+      "findings": [
+        "f-24f88c1801"
+      ]
+    },
+    {
+      "key": "VanderWalt2011",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/mcse.2011.37",
+        "title": "The NumPy Array: A Structure for Efficient Numerical Computation",
+        "year": 2011,
+        "venue": "Computing in Science &amp; Engineering",
+        "doi": "10.1109/mcse.2011.37"
+      },
+      "findings": [
+        "f-35d6472a0f"
+      ]
+    },
+    {
+      "key": "venuti_mapping_2014",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201423776",
+        "title": "Mapping accretion and its variability in the young open cluster NGC 2264: a study based onu-band photometry",
+        "year": 2014,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201423776"
+      },
+      "findings": [
+        "f-20aeaf9302"
+      ]
+    },
+    {
+      "key": "White2007",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/514336",
+        "title": "High-Dispersion Optical Spectra of Nearby Stars Younger Than the Sun",
+        "year": 2007,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1086/514336"
+      },
+      "findings": [
+        "f-1e20e5083e"
+      ]
+    },
+    {
+      "key": "Whittet2004",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/380837",
+        "title": "The Ultraviolet Extinction Curve of Intraclump Dust in Taurus (TMC‐1): Constraints on the 2175 A Bump Absorber",
+        "year": 2004,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/380837"
+      },
+      "findings": [
+        "f-cc83300e6f"
+      ]
+    },
+    {
+      "key": "ZunigaFernandez2021",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/202037830",
+        "title": "Search for associations containing young stars (SACY)",
+        "year": 2020,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/202037830"
+      },
+      "findings": [
+        "f-e526433082"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-9b84570b94",
+      "rule": "CIT001",
+      "severity": "error",
+      "key": "ULLYSES_MAST_DOI",
+      "field": null,
+      "location": {
+        "file": "ms.tex",
+        "line": 334,
+        "column": 315
+      },
+      "related": [],
+      "message": {
+        "en": "Citation key 'ULLYSES_MAST_DOI' is not defined in any bibliography file (1 use(s)).",
+        "zh": "引用键 'ULLYSES_MAST_DOI' 未在任何参考文献文件中定义（共被引用 1 次）。"
+      },
+      "data": {
+        "count": 1
+      }
+    },
+    {
+      "id": "f-1785650417",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "alcala_x-shooter_2014",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 9,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'alcala_x-shooter_2014' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'alcala_x-shooter_2014'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-9b92377190",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Alexander2014",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 18,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Alexander2014' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Alexander2014'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-9cc9ef5230",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "allard2014",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 26,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'allard2014' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'allard2014'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-1d9d4eb8c2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Alqubelat2026",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 33,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Alqubelat2026' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'Alqubelat2026'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-f2d2b93524",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "AstropyI",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 40,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'AstropyI' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'AstropyI'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a7f59a5924",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "AstropyII",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 53,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'AstropyII' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'AstropyII'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e94bd1e551",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "AstropyIII",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 82,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'AstropyIII' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'AstropyIII'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-50d7a2e74d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Calvet1998",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 111,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Calvet1998' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Calvet1998'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e67ef43858",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ccm89",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 118,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ccm89' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ccm89'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-e99705e16d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "2017arXiv170505165C",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 126,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'2017arXiv170505165C' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 '2017arXiv170505165C'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-083200fc91",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Claes2024",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 132,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Claes2024' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Claes2024'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-3d4f6826fd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Connelley2026",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 141,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Connelley2026' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Connelley2026'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-cee0544d7b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "costigan_lamp_2012",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 148,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'costigan_lamp_2012' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'costigan_lamp_2012'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-68dbae8601",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "costigan_temperaments_2014",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 157,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'costigan_temperaments_2014' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'costigan_temperaments_2014'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-b0ddf5c954",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "cushing2004",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 165,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'cushing2004' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'cushing2004'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-ff627b1144",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "DAlessio1998",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 173,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'DAlessio1998' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'DAlessio1998'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-39acc02cd6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Donati2012",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 180,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Donati2012' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Donati2012'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a797d91059",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Edwards1994",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 189,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Edwards1994' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Edwards1994'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-5e66e2524f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Fedele2010",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 196,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Fedele2010' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Fedele2010'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-f28e13ad9b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Feiden2016",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 204,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Feiden2016' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Feiden2016'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8353d770c8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Feiden2012",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 211,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Feiden2012' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Feiden2012'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-68a7c210df",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Fischer2011",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 218,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Fischer2011' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Fischer2011'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-b6c350229b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "flores_ishell_2024",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 225,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'flores_ishell_2024' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'flores_ishell_2024'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-4dca34e5a9",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Foreman-Mackey2013",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 234,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Foreman-Mackey2013' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Foreman-Mackey2013'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8a93ffd2d6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Gangi",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 241,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Gangi' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Gangi'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-7b8e8aa5ea",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "gravity_collaboration_measure_2020",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 250,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'gravity_collaboration_measure_2020' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'gravity_collaboration_measure_2020'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-277b5db37e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "GHBC1998",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 266,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'GHBC1998' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'GHBC1998'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-fdb1bb9c22",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Gullbring1998",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 273,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Gullbring1998' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Gullbring1998'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-9f67a7d0c8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Gully2017",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 281,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Gully2017' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Gully2017'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e45f45725b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Gunther2010",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 289,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Gunther2010' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Gunther2010'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-1f65d73770",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hartigan1995",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 297,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hartigan1995' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hartigan1995'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-bb7513047f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hartigan1991",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 304,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hartigan1991' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hartigan1991'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-ebd073bffe",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hartmann2016",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 311,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hartmann2016' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hartmann2016'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-ef4c98f68b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hartmann1994",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 318,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hartmann1994' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hartmann1994'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-623616bcd5",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hartmann90_optical_veiling",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 325,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hartmann90_optical_veiling' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hartmann90_optical_veiling'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a729ad80b5",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "Herbst2020",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 332,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Herbst2020' has a published correction (reported by Crossref).",
+        "zh": "'Herbst2020' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-3ec25f0ddd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Herbst2020",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 332,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Herbst2020' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Herbst2020'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-432366edd3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Herczeg2008",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 340,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Herczeg2008' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Herczeg2008'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-088e1359d3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hunter2007",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 347,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hunter2007' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hunter2007'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-3b948b910d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Ingleby2013",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 352,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Ingleby2013' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Ingleby2013'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-6cb93c8f40",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Jayawardhana2006",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 361,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Jayawardhana2006' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Jayawardhana2006'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8d96893688",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "John1988",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 369,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'John1988' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'John1988'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-264c0fcdb3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "jones2014",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 374,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'jones2014' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'jones2014'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-a578222612",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "DynestyZenodo",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 379,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'DynestyZenodo' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'DynestyZenodo'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e1e52defd5",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Kounkel2022",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 388,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Kounkel2022' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Kounkel2022'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-db7e323eb0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Kulkarni2013",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 396,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Kulkarni2013' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Kulkarni2013'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-1c6ceb3d46",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ManaraThesis",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 403,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ManaraThesis' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ManaraThesis'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4606c8519d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Manara2014",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 415,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Manara2014' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Manara2014'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8455ea2b96",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Manara2021",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 422,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Manara2021' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Manara2021'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8a760d2715",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "McClure2013",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 442,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'McClure2013' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'McClure2013'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-0cc5dd58df",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Natta01_reconsideration_disk",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 451,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Natta01_reconsideration_disk' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Natta01_reconsideration_disk'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-f4b71564ff",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Natta2006",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 458,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Natta2006' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Natta2006'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-d0e9bc0240",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Nguyen2012",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 464,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Nguyen2012' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Nguyen2012'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-491c2267ca",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "PerezPaolino2025b",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 472,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'PerezPaolino2025b' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'PerezPaolino2025b'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-2952ba4a57",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "PerezPaolino2024",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 481,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'PerezPaolino2024' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'PerezPaolino2024'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-fd2333221e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "PerezPaolino2025separating",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 489,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'PerezPaolino2025separating' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'PerezPaolino2025separating'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-873ef89636",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Pittman2025rot",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 497,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Pittman2025rot' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Pittman2025rot'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e483749a13",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "pittman_towards_2022",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 505,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'pittman_towards_2022' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'pittman_towards_2022'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-b32ba2ae5f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "perez_paolino_starspots_2025",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 527,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'perez_paolino_starspots_2025' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'perez_paolino_starspots_2025'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a020c188f1",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "rayner2009",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 535,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'rayner2009' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'rayner2009'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-7192705d49",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Rhode2001",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 542,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Rhode2001' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Rhode2001'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a728b1f5e9",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "Robinson2019",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 549,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Robinson2019' has a published correction (reported by Crossref).",
+        "zh": "'Robinson2019' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-d591f91618",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Robinson2019",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 549,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Robinson2019' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Robinson2019'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-246eca274b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Roman-Duval2020",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 561,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Roman-Duval2020' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Roman-Duval2020'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-196e8ae4a8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Saad2025",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 572,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Saad2025' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Saad2025'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-4a2d2c4f74",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Skilling2004",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 580,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Skilling2004' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Skilling2004'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-1a20f6507c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Skilling2006",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 589,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Skilling2006' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Skilling2006'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e185848b86",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Somers2020",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 594,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Somers2020' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Somers2020'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-c3959d3ba2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Somers2015",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 601,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Somers2015' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Somers2015'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a8ea8c86d2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Speagle2020",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 608,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Speagle2020' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Speagle2020'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-f6188b3ba5",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Torres2006",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 614,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Torres2006' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Torres2006'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-1c24599e71",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Towner2025",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 622,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Towner2025' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Towner2025'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-24f88c1801",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Valenti1993",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 630,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Valenti1993' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Valenti1993'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-35d6472a0f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "VanderWalt2011",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 636,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'VanderWalt2011' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'VanderWalt2011'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-20aeaf9302",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "venuti_mapping_2014",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 644,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'venuti_mapping_2014' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'venuti_mapping_2014'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-1e20e5083e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "White2007",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 653,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'White2007' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'White2007'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-cc83300e6f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Whittet2004",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 659,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Whittet2004' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Whittet2004'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e526433082",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ZunigaFernandez2021",
+      "field": null,
+      "location": {
+        "file": "ms.bbl",
+        "line": 667,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ZunigaFernandez2021' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'ZunigaFernandez2021'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 79,
+    "truncated": false
+  }
+}

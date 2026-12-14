@@ -73,9 +73,9 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden:
 
 | Benchmark | BibWarden | Best comparison |
 |---|---|---|
-| 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | Hallucinator F1 .644 (28 of 71 flagged) |
-| HALLMARK v1.2 test, 825 citations, historical held-out run | **F1 .959**, no LLM | Claude Sonnet 4.6 alone .916; paid agent cascade .986 |
-| Eighth frozen PDF audit, 14 previously unseen papers | 772/778 bibliography entries recovered, 716/772 verified, 1 real error and 35 false alarms (4.5% of extracted references); 0/42 sampled misses | Prospective run at a frozen commit, every flag reviewed by hand with its evidence tier hidden |
+| 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | paper-preflight F1 .806 (7 of 71 flagged), run by us; best of the five checkers in the benchmark paper .644 |
+| HALLMARK v1.2.3 test, 831 citations, held-out run at the eighth freeze | F1 .937, no LLM (earlier v1.2 run .959) | paper-preflight, run the same day on the same entries: .949, with fewer false alarms (1.9% vs 4.2%) |
+| Eighth frozen PDF audit, 14 previously unseen papers | 772/778 bibliography entries recovered, 716/772 verified, 1 real error and 35 false alarms (4.5% of extracted references); 0/42 sampled misses, one more real error found afterwards by paper-preflight | paper-preflight on the same papers: 58–65% verified, 4.9–10.4 false alarms per 100 references read, 1 real error |
 | Claim effect direction, 2,020 held-out assertions | Supported precision 76.8%; 331 of 335 Supported entailments kept | 69.5% from the same model and passages before the direction probe |
 | Manuscript review with 50 references | Same publisher-confirmed correction, all 50 entries preserved, 8 actions | 52 actions checking record by record |
 
@@ -116,6 +116,7 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 
 - Claim support is weakest on subtle misrepresentation ("not substantiated"), a class where GPT-4 also fails. That is why the interface never states that verdict.
 - The eighth frozen audit recorded 4.5% false alarms (35 of 772 extracted references), above the 2% target, and only 1 of its 36 flags was a real error. Half the false alarms were works no index held or could be reached for (mostly bare arXiv numbers in one physics paper); the rest were PDF reading errors and 2026 papers accepted but not yet indexed as published. Both flags in the *confirmed* tier were false alarms, so that tier is not yet a reliable signal on unseen papers. Fixes made after an audit are measured only on development data until a new frozen audit runs.
+- On HALLMARK v1.2.3, run side by side with paper-preflight (an open checker, also without a paid model), BibWarden scored lower: F1 .937 against .949, with 4.2% false positives against 1.9%. Thirty of its misses were entries left *unchecked* while Semantic Scholar and OpenAlex did not answer. On the eighth audit's papers BibWarden read and verified more references with fewer false alarms, and each tool found one real error the other missed. BibWarden's miss was an author list with the first author moved to last place: it flags a wrong first author only when a cited name is missing from the record.
 - Separately numbered supplementary bibliographies are not included in the main-bibliography audit.
 - Superscript citations are read only when the paper uses no other citation style and the numbers form a citation sequence. On development PDFs this added claim checks for 5 papers without changing others. It has not yet been tested on independent papers.
 - Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable* and is reported that way. Free-tier rate limits slow long bibliographies.

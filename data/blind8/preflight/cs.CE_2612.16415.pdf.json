@@ -1,0 +1,1402 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T01:57:30+00:00",
+    "finished_at": "2026-12-14T01:59:49+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "cs.CE_2612.16415.pdf"
+    ],
+    "entries": 33,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 3,
+    "infos": 26,
+    "total_findings": 29
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 31,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 2
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 26,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 7,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.jbef.2022.100785",
+        "title": "A systematic literature review of investor behavior in the cryptocurrency markets",
+        "year": 2023,
+        "venue": "Journal of Behavioral and Experimental Finance",
+        "doi": "10.1016/j.jbef.2022.100785"
+      },
+      "findings": [
+        "f-ffb5a72b7e"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/978-3-319-42297-8_40",
+        "title": "High-Frequency Trading Strategy Based on Deep Neural Networks",
+        "year": 2016,
+        "venue": "Lecture Notes in Computer Science",
+        "doi": "10.1007/978-3-319-42297-8_40"
+      },
+      "findings": [
+        "f-009c1ccac7"
+      ]
+    },
+    {
+      "key": "ref3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/kdd/ChenZBXL19",
+        "title": "Investment Behaviors Can Tell What Inside: Exploring Stock Intrinsic Properties for Stock Trend Prediction",
+        "year": 2019,
+        "venue": "KDD",
+        "doi": "10.1145/3292500.3330663"
+      },
+      "findings": [
+        "f-2d6468648d"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/icsess47205.2019.9040728",
+        "title": "Application of Deep Reinforcement Learning on Automated Stock Trading",
+        "year": 2019,
+        "venue": "2019 IEEE 10th International Conference on Software Engineering and Service Science (ICSESS)",
+        "doi": "10.1109/icsess47205.2019.9040728"
+      },
+      "findings": [
+        "f-9a5d399e34"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1090/s0025-5718-1965-0178586-1",
+        "title": "An algorithm for the machine calculation of complex Fourier series",
+        "year": 1965,
+        "venue": "Mathematics of Computation",
+        "doi": "10.1090/s0025-5718-1965-0178586-1"
+      },
+      "findings": [
+        "f-f2b5718c14"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/3627673.3679544",
+        "title": "Explainable Stock Price Movement Prediction using Contrastive Learning",
+        "year": 2024,
+        "venue": "Proceedings of the 33rd ACM International Conference on Information and Knowledge Management",
+        "doi": "10.1145/3627673.3679544"
+      },
+      "findings": [
+        "f-e6573a2a24"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/cikm/DuanCCLQ22",
+        "title": "Optimal Action Space Search: An Effective Deep Reinforcement Learning Method for Algorithmic Trading",
+        "year": 2022,
+        "venue": "CIKM",
+        "doi": "10.1145/3511808.3557412"
+      },
+      "findings": [
+        "f-723e2daa8e"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2307/2325486",
+        "title": "Efficient Capital Markets: A Review of Theory and Empirical Work",
+        "year": 1970,
+        "venue": "The Journal of Finance",
+        "doi": "10.2307/2325486"
+      },
+      "findings": [
+        "f-270b5307f3"
+      ]
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/ijcnn.2019.8851831",
+        "title": "Quantitative Trading on Stock Market Based on Deep Reinforcement Learning",
+        "year": 2019,
+        "venue": "2019 International Joint Conference on Neural Networks (IJCNN)",
+        "doi": "10.1109/ijcnn.2019.8851831"
+      },
+      "findings": [
+        "f-bc77f2c97d"
+      ]
+    },
+    {
+      "key": "ref10",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/01621459.2012.737745",
+        "title": "Optimal Detection of Changepoints With a Linear Computational Cost",
+        "year": 2012,
+        "venue": "Journal of the American Statistical Association",
+        "doi": "10.1080/01621459.2012.737745"
+      },
+      "findings": [
+        "f-880c7dd84e"
+      ]
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1214/aoms/1177729694",
+        "title": "On Information and Sufficiency",
+        "year": 1951,
+        "venue": "The Annals of Mathematical Statistics",
+        "doi": "10.1214/aoms/1177729694"
+      },
+      "findings": [
+        "f-7cace2dcd2"
+      ]
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2139/ssrn.2994097",
+        "title": "Cryptocurrency: A New Investment Opportunity?",
+        "year": 2017,
+        "venue": "SSRN Electronic Journal",
+        "doi": "10.2139/ssrn.2994097"
+      },
+      "findings": [
+        "f-eac51ac315"
+      ]
+    },
+    {
+      "key": "ref13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/079017-1504",
+        "title": "CausalStock: Deep End-to-end Causal Discovery for News-driven Multi-stock Movement Prediction",
+        "year": 2024,
+        "venue": "Advances in Neural Information Processing Systems 37",
+        "doi": "10.52202/079017-1504"
+      },
+      "findings": [
+        "f-2ec2af5efa"
+      ]
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "arxiv",
+        "id": "2402.00515",
+        "title": "Developing A Multi-Agent and Self-Adaptive Framework with Deep Reinforcement Learning for Dynamic Portfolio Risk Management",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-0ffe20eb03"
+      ]
+    },
+    {
+      "key": "ref15",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-db31abe32f"
+      ]
+    },
+    {
+      "key": "ref16",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/cikm/NiuLL22",
+        "title": "MetaTrader: An Reinforcement Learning Approach Integrating Diverse Policies for Portfolio Optimization",
+        "year": 2022,
+        "venue": "CIKM",
+        "doi": "10.1145/3511808.3557363"
+      },
+      "findings": [
+        "f-677c4d1826"
+      ]
+    },
+    {
+      "key": "ref17",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/3637528.3671928",
+        "title": "Fredformer: Frequency Debiased Transformer for Time Series Forecasting",
+        "year": 2024,
+        "venue": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+        "doi": "10.1145/3637528.3671928"
+      },
+      "findings": [
+        "f-88e1cf5af4"
+      ]
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2106.00123",
+        "title": "Deep Reinforcement Learning in Quantitative Algorithmic Trading: A Review",
+        "year": 2021,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1609/aaai.v38i13.29381",
+        "title": "MDGNN: Multi-Relational Dynamic Graph Neural Network for Comprehensive and Dynamic Stock Investment Prediction",
+        "year": 2024,
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "doi": "10.1609/aaai.v38i13.29381"
+      },
+      "findings": [
+        "f-30004ff423"
+      ]
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1609/aaai.v38i13.29384",
+        "title": "EarnHFT: Efficient Hierarchical Reinforcement Learning for High Frequency Trading",
+        "year": 2024,
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "doi": "10.1609/aaai.v38i13.29384"
+      },
+      "findings": [
+        "f-4acfecd9d2"
+      ]
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "1707.06347",
+        "title": "Proximal Policy Optimization Algorithms",
+        "year": 2017,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref22",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7293ce4d55"
+      ]
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/s2212-5671(13)00129-9",
+        "title": "Investment Decision Making and Risk",
+        "year": 2013,
+        "venue": "Procedia Economics and Finance",
+        "doi": "10.1016/s2212-5671(13)00129-9"
+      },
+      "findings": [
+        "f-89ea6809f9"
+      ]
+    },
+    {
+      "key": "ref24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/WangSHHLF16",
+        "title": "Dueling Network Architectures for Deep Reinforcement Learning",
+        "year": 2016,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "1811.07522",
+        "title": "Practical Deep Reinforcement Learning Approach for Stock Trading",
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/s10618-026-01201-2",
+        "title": "Dynamic asymmetric relational learning for stock price movement prediction",
+        "year": 2026,
+        "venue": "Data Mining and Knowledge Discovery",
+        "doi": "10.1007/s10618-026-01201-2"
+      },
+      "findings": [
+        "f-1d32ee0061"
+      ]
+    },
+    {
+      "key": "ref27",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "arxiv",
+        "id": "2307.11685",
+        "title": "Towards Generalizable Reinforcement Learning for Trade Execution",
+        "year": 2023,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-975c18afe0"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "arxiv",
+        "id": "2509.23173",
+        "title": "F-Adapter: Frequency-Adaptive Parameter-Efficient Fine-Tuning in Scientific Machine Learning",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-552086baa2"
+      ]
+    },
+    {
+      "key": "ref29",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/3690624.3709422",
+        "title": "Multi-period Learning for Financial Time Series Forecasting",
+        "year": 2025,
+        "venue": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1",
+        "doi": "10.1145/3690624.3709422"
+      },
+      "findings": [
+        "f-1166c9a271"
+      ]
+    },
+    {
+      "key": "ref30",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/sp40001.2021.00027",
+        "title": "High-Frequency Trading on Decentralized On-Chain Exchanges",
+        "year": 2021,
+        "venue": "2021 IEEE Symposium on Security and Privacy (SP)",
+        "doi": "10.1109/sp40001.2021.00027"
+      },
+      "findings": [
+        "f-c214f3597f"
+      ]
+    },
+    {
+      "key": "ref31",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3390/stats5020033",
+        "title": "Quantitative Trading through Random Perturbation Q-Network with Nonlinear Transaction Costs",
+        "year": 2022,
+        "venue": "Stats",
+        "doi": "10.3390/stats5020033"
+      },
+      "findings": [
+        "f-b04102b090"
+      ]
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/3637528.3672064",
+        "title": "MacroHFT: Memory Augmented Context-aware Reinforcement Learning On High Frequency Trading",
+        "year": 2024,
+        "venue": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+        "doi": "10.1145/3637528.3672064"
+      },
+      "findings": [
+        "f-0af9e45989"
+      ]
+    },
+    {
+      "key": "ref33",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.eswa.2023.122801",
+        "title": "A novel Deep Reinforcement Learning based automated stock trading system using cascaded LSTM networks",
+        "year": 2024,
+        "venue": "Expert Systems with Applications",
+        "doi": "10.1016/j.eswa.2023.122801"
+      },
+      "findings": [
+        "f-a868bb6b55"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-0ffe20eb03",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "ref14",
+      "field": "eprint",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1230,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref14' cites a preprint that has been published in AAMAS (2024). Cite the published version and keep the eprint field.",
+        "zh": "'ref14' 引用的预印本已正式发表于 AAMAS（2024）。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "AAMAS",
+        "found_year": 2024,
+        "published_id": "conf/atal/LiTY24",
+        "doi": "",
+        "doi_note": "",
+        "doi_note_zh": "",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "AAMAS"
+          ],
+          [
+            "year",
+            "2024"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-975c18afe0",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "ref27",
+      "field": "eprint",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1273,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' cites a preprint that has been published in IJCAI (2023), DOI 10.24963/ijcai.2023/553. Cite the published version and keep the eprint field.",
+        "zh": "'ref27' 引用的预印本已正式发表于 IJCAI（2023），DOI 10.24963/ijcai.2023/553。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "IJCAI",
+        "found_year": 2023,
+        "published_id": "conf/ijcai/ZhangDCCLZ23",
+        "doi": "10.24963/ijcai.2023/553",
+        "doi_note": ", DOI 10.24963/ijcai.2023/553",
+        "doi_note_zh": "，DOI 10.24963/ijcai.2023/553",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "IJCAI"
+          ],
+          [
+            "year",
+            "2023"
+          ],
+          [
+            "doi",
+            "10.24963/ijcai.2023/553"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-552086baa2",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "ref28",
+      "field": "eprint",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1276,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref28' cites a preprint that has been published in NeurIPS (2025). Cite the published version and keep the eprint field.",
+        "zh": "'ref28' 引用的预印本已正式发表于 NeurIPS（2025）。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "NeurIPS",
+        "found_year": 2025,
+        "published_id": "conf/nips/ZhangKWZ25",
+        "doi": "",
+        "doi_note": "",
+        "doi_note_zh": "",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "NeurIPS"
+          ],
+          [
+            "year",
+            "2025"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-ffb5a72b7e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1191,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' has no DOI; Crossref records 10.1016/j.jbef.2022.100785 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref1' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.jbef.2022.100785。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.jbef.2022.100785",
+        "suggestion": "10.1016/j.jbef.2022.100785"
+      }
+    },
+    {
+      "id": "f-009c1ccac7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref2",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1194,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref2' has no DOI; Crossref records 10.1007/978-3-319-42297-8_40 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref2' 没有 DOI；Crossref 记录的 DOI 是 10.1007/978-3-319-42297-8_40。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/978-3-319-42297-8_40",
+        "suggestion": "10.1007/978-3-319-42297-8_40"
+      }
+    },
+    {
+      "id": "f-2d6468648d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref3",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1197,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref3' has no DOI; dblp records 10.1145/3292500.3330663 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref3' 没有 DOI；dblp 记录的 DOI 是 10.1145/3292500.3330663。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "dblp",
+        "doi": "10.1145/3292500.3330663",
+        "suggestion": "10.1145/3292500.3330663"
+      }
+    },
+    {
+      "id": "f-9a5d399e34",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref4",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1201,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref4' has no DOI; Crossref records 10.1109/icsess47205.2019.9040728 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref4' 没有 DOI；Crossref 记录的 DOI 是 10.1109/icsess47205.2019.9040728。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1109/icsess47205.2019.9040728",
+        "suggestion": "10.1109/icsess47205.2019.9040728"
+      }
+    },
+    {
+      "id": "f-f2b5718c14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref5",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1204,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref5' has no DOI; Crossref records 10.1090/s0025-5718-1965-0178586-1 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref5' 没有 DOI；Crossref 记录的 DOI 是 10.1090/s0025-5718-1965-0178586-1。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1090/s0025-5718-1965-0178586-1",
+        "suggestion": "10.1090/s0025-5718-1965-0178586-1"
+      }
+    },
+    {
+      "id": "f-e6573a2a24",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref6",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1207,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref6' has no DOI; Crossref records 10.1145/3627673.3679544 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref6' 没有 DOI；Crossref 记录的 DOI 是 10.1145/3627673.3679544。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1145/3627673.3679544",
+        "suggestion": "10.1145/3627673.3679544"
+      }
+    },
+    {
+      "id": "f-723e2daa8e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref7",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1210,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' has no DOI; dblp records 10.1145/3511808.3557412 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref7' 没有 DOI；dblp 记录的 DOI 是 10.1145/3511808.3557412。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "dblp",
+        "doi": "10.1145/3511808.3557412",
+        "suggestion": "10.1145/3511808.3557412"
+      }
+    },
+    {
+      "id": "f-270b5307f3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref8",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1214,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref8' has no DOI; Crossref records 10.2307/2325486 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref8' 没有 DOI；Crossref 记录的 DOI 是 10.2307/2325486。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.2307/2325486",
+        "suggestion": "10.2307/2325486"
+      }
+    },
+    {
+      "id": "f-bc77f2c97d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref9",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1216,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref9' has no DOI; Crossref records 10.1109/ijcnn.2019.8851831 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref9' 没有 DOI；Crossref 记录的 DOI 是 10.1109/ijcnn.2019.8851831。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1109/ijcnn.2019.8851831",
+        "suggestion": "10.1109/ijcnn.2019.8851831"
+      }
+    },
+    {
+      "id": "f-880c7dd84e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref10",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1219,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref10' has no DOI; Crossref records 10.1080/01621459.2012.737745 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref10' 没有 DOI；Crossref 记录的 DOI 是 10.1080/01621459.2012.737745。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1080/01621459.2012.737745",
+        "suggestion": "10.1080/01621459.2012.737745"
+      }
+    },
+    {
+      "id": "f-7cace2dcd2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref11",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1222,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref11' has no DOI; Crossref records 10.1214/aoms/1177729694 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref11' 没有 DOI；Crossref 记录的 DOI 是 10.1214/aoms/1177729694。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1214/aoms/1177729694",
+        "suggestion": "10.1214/aoms/1177729694"
+      }
+    },
+    {
+      "id": "f-eac51ac315",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref12",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1224,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref12' has no DOI; Crossref records 10.2139/ssrn.2994097 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref12' 没有 DOI；Crossref 记录的 DOI 是 10.2139/ssrn.2994097。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.2139/ssrn.2994097",
+        "suggestion": "10.2139/ssrn.2994097"
+      }
+    },
+    {
+      "id": "f-2ec2af5efa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref13",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1226,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref13' has no DOI; Crossref records 10.52202/079017-1504 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref13' 没有 DOI；Crossref 记录的 DOI 是 10.52202/079017-1504。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/079017-1504",
+        "suggestion": "10.52202/079017-1504"
+      }
+    },
+    {
+      "id": "f-db31abe32f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref15",
+      "field": null,
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1233,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref15' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref15'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-677c4d1826",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref16",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1237,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref16' has no DOI; dblp records 10.1145/3511808.3557363 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref16' 没有 DOI；dblp 记录的 DOI 是 10.1145/3511808.3557363。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "dblp",
+        "doi": "10.1145/3511808.3557363",
+        "suggestion": "10.1145/3511808.3557363"
+      }
+    },
+    {
+      "id": "f-88e1cf5af4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref17",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1241,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref17' has no DOI; Crossref records 10.1145/3637528.3671928 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref17' 没有 DOI；Crossref 记录的 DOI 是 10.1145/3637528.3671928。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1145/3637528.3671928",
+        "suggestion": "10.1145/3637528.3671928"
+      }
+    },
+    {
+      "id": "f-30004ff423",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref19",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1247,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref19' has no DOI; Crossref records 10.1609/aaai.v38i13.29381 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref19' 没有 DOI；Crossref 记录的 DOI 是 10.1609/aaai.v38i13.29381。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1609/aaai.v38i13.29381",
+        "suggestion": "10.1609/aaai.v38i13.29381"
+      }
+    },
+    {
+      "id": "f-4acfecd9d2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref20",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1252,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref20' has no DOI; Crossref records 10.1609/aaai.v38i13.29384 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref20' 没有 DOI；Crossref 记录的 DOI 是 10.1609/aaai.v38i13.29384。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1609/aaai.v38i13.29384",
+        "suggestion": "10.1609/aaai.v38i13.29384"
+      }
+    },
+    {
+      "id": "f-7293ce4d55",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref22",
+      "field": null,
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1259,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref22' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref22'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-89ea6809f9",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref23",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1262,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref23' has no DOI; Crossref records 10.1016/s2212-5671(13)00129-9 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref23' 没有 DOI；Crossref 记录的 DOI 是 10.1016/s2212-5671(13)00129-9。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/s2212-5671(13)00129-9",
+        "suggestion": "10.1016/s2212-5671(13)00129-9"
+      }
+    },
+    {
+      "id": "f-1d32ee0061",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref26",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1270,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref26' has no DOI; Crossref records 10.1007/s10618-026-01201-2 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref26' 没有 DOI；Crossref 记录的 DOI 是 10.1007/s10618-026-01201-2。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/s10618-026-01201-2",
+        "suggestion": "10.1007/s10618-026-01201-2"
+      }
+    },
+    {
+      "id": "f-1166c9a271",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref29",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1279,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref29' has no DOI; Crossref records 10.1145/3690624.3709422 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref29' 没有 DOI；Crossref 记录的 DOI 是 10.1145/3690624.3709422。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1145/3690624.3709422",
+        "suggestion": "10.1145/3690624.3709422"
+      }
+    },
+    {
+      "id": "f-c214f3597f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref30",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1283,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref30' has no DOI; Crossref records 10.1109/sp40001.2021.00027 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref30' 没有 DOI；Crossref 记录的 DOI 是 10.1109/sp40001.2021.00027。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1109/sp40001.2021.00027",
+        "suggestion": "10.1109/sp40001.2021.00027"
+      }
+    },
+    {
+      "id": "f-b04102b090",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref31",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1286,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref31' has no DOI; Crossref records 10.3390/stats5020033 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref31' 没有 DOI；Crossref 记录的 DOI 是 10.3390/stats5020033。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3390/stats5020033",
+        "suggestion": "10.3390/stats5020033"
+      }
+    },
+    {
+      "id": "f-0af9e45989",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref32",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1288,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref32' has no DOI; Crossref records 10.1145/3637528.3672064 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref32' 没有 DOI；Crossref 记录的 DOI 是 10.1145/3637528.3672064。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1145/3637528.3672064",
+        "suggestion": "10.1145/3637528.3672064"
+      }
+    },
+    {
+      "id": "f-a868bb6b55",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref33",
+      "field": "doi",
+      "location": {
+        "file": "cs.CE_2612.16415.pdf",
+        "line": 1292,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref33' has no DOI; Crossref records 10.1016/j.eswa.2023.122801 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref33' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.eswa.2023.122801。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.eswa.2023.122801",
+        "suggestion": "10.1016/j.eswa.2023.122801"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 29,
+    "truncated": false
+  }
+}

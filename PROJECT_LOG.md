@@ -2,6 +2,15 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 14: HALLMARK v1.2.3 one-shot and paper-preflight on the same data
+
+- HALLMARK v1.2.3 `test_public` ran once from frozen `6b9e7b2` (waiter, 00:10–01:28 UTC, gate 0.0999 USD, no keys): n=831, DR .904, FPR .042, P .973, F1 .937 (`data/hallmark-v1.2.3/test_public_run.txt`, per-entry `data/hallmark_test_public_hallmark-v1.2.3_veracite.jsonl`). 30 hallucinated entries *unchecked* (Semantic Scholar + OpenAlex did not answer even after the 60 s retry pass; 373 entries were retried, 430 in November). On judged entries: 20 misses and 13 false alarms vs 27 and 16 in the November v1.2 run (.959).
+- paper-preflight 1.0.0 on the same 831 entries (`app/scripts/preflight-hallmark.py`, empty cache, no email/keys, 01:29–01:51 UTC): DR .913, FPR .019, F1 .949; its own scorer: P .984 R .911 F1 .946 (BibWarden .966/.889/.926). arXiv refused its first request; 25 undetermined. It made 14 OpenAlex requests, so the waiter's allowance gate was not needed for its blind8 run: the waiter (bcxkf3mhw) was stopped by hand. Its preflight step would have failed anyway (Windows python could not open a Git Bash path); fixed in the script.
+- paper-preflight on the 14 eighth-audit papers (arXiv source + PDF), all 108 flagged references judged with the blind8 rubric (`data/blind8/preflight/adjudication.json`, `summary.json`, `app/scripts/preflight-blind8-findings.py`): source 667 read, 389 verified, 1 real + 33 false (4.95/100); PDF 703 read, 457 verified, 1 real + 73 false (10.38/100). BibWarden: 772, 716, 1 + 35 (4.53/100).
+- New real error found by the comparator, missed by BibWarden: cs.LG 2612.17260 cites HOGWILD! as "Recht, Re, Wright, and Niu"; Feng Niu is first (arXiv 1106.5730). `verify.ts` flags a wrong first author only when a cited name is missing from the record (`authorMajor` needs um ≥ 1 or matched = 0). Not fixed: features are frozen; disclosed in EVALUATION, README, DEVPOST limitations. paper-preflight abstained on BibWarden's Van Noorden error.
+- paper-preflight on Zenodo 104 (`app/scripts/preflight-zenodo.py`, one reference per file): P .794 R .818 F1 .806, 7 of 71 genuine flagged (its README: .795). BibWarden .971, 2 of 71.
+- Docs: README at-a-glance, Results and HALLMARK section (new v1.2.3 table; the November table keeps its "highest without a paid LLM in that paper's table" wording, now qualified), COMPARISON (measured head-to-head replaces "planned"), EVALUATION (comparator and one-shot subsections), DEVPOST evidence rows and limitations, DEMO_SCRIPT note, CHECKLIST. Landing metric text .959/825 → .937/831 (text only; checked in Chrome on 4180).
+
 ## December 13 (afternoon): market scan, citation trail, bare arXiv numbers
 
 - Owner direction: creativity is judged by comparison, so do a wide market scan and build what nobody has. Scan in `research/MARKET_SCAN_DEC13.md`. White space found: no author-facing tool follows a claim past the cited paper to the work that paper credits (expert "INDIRECT" citations, Greenberg's distortions, the ACL 2025 telephone effect are research or manual practice only).

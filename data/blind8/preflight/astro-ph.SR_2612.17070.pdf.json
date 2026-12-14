@@ -1,0 +1,2231 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T01:53:56+00:00",
+    "finished_at": "2026-12-14T01:54:18+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "astro-ph.SR_2612.17070.pdf"
+    ],
+    "entries": 46,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 6,
+    "infos": 57,
+    "total_findings": 64
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 27,
+      "metadata_mismatch": 4,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 15
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 2,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 5,
+        "cache_hits": 37,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 4,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 1,
+        "cache_hits": 2,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 2,
+        "cache_hits": 41,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 37,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-5f67407575",
+        "f-04007c53e8"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-85d3f67d68"
+      ]
+    },
+    {
+      "key": "ref3",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2607.26803",
+        "title": "Exploring the radial velocity variations of RY Lup with VLT/ESPRESSO: Binary versus spot hypotheses",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-1c79169c40"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/aabc4f",
+        "title": "The Astropy Project: Building an Open-science Project and Status of the v2.0 Core Package *",
+        "year": 2018,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/aabc4f"
+      },
+      "findings": [
+        "f-3685ca0843"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "coordinates"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/306527",
+        "title": "The Structure and Emission of the Accretion Shock in T Tauri Stars",
+        "year": 1998,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/306527"
+      },
+      "findings": [
+        "f-f2b5718c14"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-31531f5d6f"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1320d85856"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1365-2966.2012.22008.x",
+        "title": "LAMP: the long-term accretion monitoring programme of T Tauri stars in Chamaeleon I",
+        "year": 2012,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1111/j.1365-2966.2012.22008.x"
+      },
+      "findings": [
+        "f-320e763054",
+        "f-bdc3eba130"
+      ]
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/382907",
+        "title": "Spextool: A Spectral Extraction Package for SpeX, a 0.8–5.5 Micron Cross‐Dispersed Spectrograph",
+        "year": 2004,
+        "venue": "Publications of the Astronomical Society of the Pacific",
+        "doi": "10.1086/382907"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref10",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/305702",
+        "title": "Accretion Disks around Young Objects. I. The Detailed Vertical Structure",
+        "year": 1998,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/305702"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref11",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2fdbab3e71"
+      ]
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/200912810",
+        "title": "Timescale of mass accretion in pre-main-sequence stars",
+        "year": 2010,
+        "venue": "Astronomy and Astrophysics",
+        "doi": "10.1051/0004-6361/200912810"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref13",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/757/1/42",
+        "title": "REEVALUATING THE MASS-RADIUS RELATION FOR LOW-MASS, MAIN-SEQUENCE STARS",
+        "year": 2012,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/757/1/42"
+      },
+      "findings": [
+        "f-ad6c5c4e90",
+        "f-e5f06d4562",
+        "f-17bd6fc34b"
+      ]
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/730/2/73",
+        "title": "CHARACTERIZING THEIYJEXCESS CONTINUUM EMISSION IN T TAURI STARS",
+        "year": 2011,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/730/2/73"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ad58b1",
+        "title": "iSHELL K-band Survey of Class I and Flat Spectrum Sources: Magnetic Field Measurements in the Protostellar Phase",
+        "year": 2024,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ad58b1"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref16",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/670067",
+        "title": "emcee : The MCMC Hammer",
+        "year": 2013,
+        "venue": "Publications of the Astronomical Society of the Pacific",
+        "doi": "10.1086/670067"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref17",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/202244042",
+        "title": "GIARPS High-resolution Observations of T Tauri stars (GHOsT)",
+        "year": 2022,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/202244042"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/305032",
+        "title": "Disk Accretion Rates for T Tauri Stars",
+        "year": 1998,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/305032"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref19",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9146ae7f9a"
+      ]
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/170749",
+        "title": "Optical excess emission in T Tauri stars",
+        "year": 1991,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/170749"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1146/annurev-astro-081915-023347",
+        "title": "Accretion onto Pre-Main-Sequence Stars",
+        "year": 2016,
+        "venue": "Annual Review of Astronomy and Astrophysics",
+        "doi": "10.1146/annurev-astro-081915-023347"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/174104",
+        "title": "Magnetospheric accretion models for T Tauri stars. 1: Balmer line profiles without rotation",
+        "year": 1994,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/174104"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref23",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-6ca75858f4"
+      ]
+    },
+    {
+      "key": "ref24",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f5ce4b8e22"
+      ]
+    },
+    {
+      "key": "ref25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/767/2/112",
+        "title": "ACCRETION RATES FOR T TAURI STARS USING NEARLY SIMULTANEOUS ULTRAVIOLET AND OPTICAL SPECTRA",
+        "year": 2013,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/767/2/112"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/506171",
+        "title": "Accretion Disks around Young Stars: Lifetimes, Disk Locking, and Variability",
+        "year": 2006,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1086/506171"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref27",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-902127bcfd"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d4a9459aa0"
+      ]
+    },
+    {
+      "key": "ref29",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f143cc98a9"
+      ]
+    },
+    {
+      "key": "ref30",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/ac866d",
+        "title": "Untangling the Galaxy. IV. Empirical Constraints on Angular Momentum Evolution and Gyrochronology for Young Stars in the Field",
+        "year": 2022,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/ac866d"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref31",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8e285d6ba8"
+      ]
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/201323318",
+        "title": "Gas content of transitional disks: a VLT/X-Shooter study of accretion and winds",
+        "year": 2014,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/201323318"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref33",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/0004-6361/202140639",
+        "title": "PENELLOPE: The ESO data legacy program to complement the Hubble UV Legacy Library of Young Stars (ULLYSES)",
+        "year": 2021,
+        "venue": "Astronomy &amp; Astrophysics",
+        "doi": "10.1051/0004-6361/202140639"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref34",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0004-637x/769/1/73",
+        "title": "CHARACTERIZING THE STELLAR PHOTOSPHERES AND NEAR-INFRARED EXCESSES IN ACCRETING T TAURI SYSTEMS",
+        "year": 2013,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.1088/0004-637x/769/1/73"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref35",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-836065bb2e"
+      ]
+    },
+    {
+      "key": "ref36",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ae03b3",
+        "title": "The ODYSSEUS Survey. Using Accretion and Stellar Rotation to Reveal the Star–Disk Connection in T Tauri Stars",
+        "year": 2025,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ae03b3"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref37",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-3881/ac898d",
+        "title": "Towards a Comprehensive View of Accretion, Inner Disks, and Extinction in Classical T Tauri Stars: An ODYSSEUS Study of the Orion OB1b Association",
+        "year": 2022,
+        "venue": "The Astronomical Journal",
+        "doi": "10.3847/1538-3881/ac898d"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref38",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0067-0049/185/2/289",
+        "title": "THE INFRARED TELESCOPE FACILITY (IRTF) SPECTRAL LIBRARY: COOL STARS",
+        "year": 2009,
+        "venue": "The Astrophysical Journal Supplement Series",
+        "doi": "10.1088/0067-0049/185/2/289"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref39",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/324448",
+        "title": "Rotational Velocities and Radii of Pre–Main-Sequence Stars in the Orion Nebula Cluster",
+        "year": 2001,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1086/324448"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref40",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ab0d8d",
+        "title": "Multiepoch Ultraviolet HST Observations of Accreting Low-mass Stars",
+        "year": 2019,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ab0d8d"
+      },
+      "findings": [
+        "f-afc3032b6c"
+      ]
+    },
+    {
+      "key": "ref41",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f463039be8"
+      ]
+    },
+    {
+      "key": "ref42",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1214/06-ba127",
+        "title": "Nested sampling for general Bayesian computation",
+        "year": 2006,
+        "venue": "Bayesian Analysis",
+        "doi": "10.1214/06-ba127"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref43",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3847/1538-4357/ab722e",
+        "title": "The SPOTS Models: A Grid of Theoretical Stellar Evolution Tracks and Isochrones for Testing the Effects of Starspots on Structure and Colors",
+        "year": 2020,
+        "venue": "The Astrophysical Journal",
+        "doi": "10.3847/1538-4357/ab722e"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref44",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/mnras/staa278",
+        "title": "dynesty: a dynamic nested sampling package for estimating Bayesian posteriors and evidences",
+        "year": 2020,
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "doi": "10.1093/mnras/staa278"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref45",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-89cfa621f8"
+      ]
+    },
+    {
+      "key": "ref46",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1086/116783",
+        "title": "T Tauri stars in blue",
+        "year": 1993,
+        "venue": "The Astronomical Journal",
+        "doi": "10.1086/116783"
+      },
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-5f67407575",
+      "rule": "REF002",
+      "severity": "error",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1357,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref1' (10.2458/azu) does not exist: doi.org has no record of it.",
+        "zh": "条目 'ref1' 的 doi（10.2458/azu）不存在：doi.org 没有该标识符的记录。"
+      },
+      "data": {
+        "identifier": "10.2458/azu",
+        "authority": "doi.org"
+      }
+    },
+    {
+      "id": "f-1c79169c40",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref3",
+      "field": "title",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1368,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref3' differs from arXiv: \"Exploring the radial velocity variations of RY Lup with VLT/ESPRESSO: Binary versus spot hypotheses\" (\"2026\" is not in the record).",
+        "zh": "条目 'ref3' 的标题与 arXiv 的记录不符：\"Exploring the radial velocity variations of RY Lup with VLT/ESPRESSO: Binary versus spot hypotheses\"（多出“2026”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Exploring the radial velocity variations of RY Lup with VLT/ESPRESSO: Binary versus spot hypotheses",
+        "score": "0.98",
+        "difference": "\"2026\" is not in the record",
+        "difference_zh": "多出“2026”",
+        "suggestion": "Exploring the radial velocity variations of {RY} Lup with {VLT/ESPRESSO:} Binary versus spot hypotheses"
+      }
+    },
+    {
+      "id": "f-3685ca0843",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "ref4",
+      "field": "year",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1372,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref4' gives the year 2013, but Crossref records 2018.",
+        "zh": "条目 'ref4' 的年份是 2013，但 Crossref 记录为 2018。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2013,
+        "found_years": "2018",
+        "suggestion": "2018"
+      }
+    },
+    {
+      "id": "f-320e763054",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref8",
+      "field": "title",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1388,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref8' differs from Crossref: \"LAMP: the long-term accretion monitoring programme of T Tauri stars in Chamaeleon I\" (similarity 0.37).",
+        "zh": "条目 'ref8' 的标题与 Crossref 的记录不符：\"LAMP: the long-term accretion monitoring programme of T Tauri stars in Chamaeleon I\"（相似度 0.37）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "LAMP: the long-term accretion monitoring programme of T Tauri stars in Chamaeleon I",
+        "score": "0.37",
+        "difference": "similarity 0.37",
+        "difference_zh": "相似度 0.37",
+        "suggestion": "{LAMP:} the long-term accretion monitoring programme of T Tauri stars in Chamaeleon I"
+      }
+    },
+    {
+      "id": "f-bdc3eba130",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "ref8",
+      "field": "year",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1388,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref8' gives the year 2014, but Crossref records 2012, 2013.",
+        "zh": "条目 'ref8' 的年份是 2014，但 Crossref 记录为 2012, 2013。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2014,
+        "found_years": "2012, 2013",
+        "suggestion": "2012"
+      }
+    },
+    {
+      "id": "f-e5f06d4562",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "ref13",
+      "field": "year",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1406,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref13' gives the year 2016, but Crossref records 2012.",
+        "zh": "条目 'ref13' 的年份是 2016，但 Crossref 记录为 2012。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2016,
+        "found_years": "2012",
+        "suggestion": "2012"
+      }
+    },
+    {
+      "id": "f-17bd6fc34b",
+      "rule": "REF014",
+      "severity": "warning",
+      "key": "ref13",
+      "field": "journal",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1406,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref13' names Astronomy & Astrophysics as the venue, but Crossref records The Astrophysical Journal.",
+        "zh": "条目 'ref13' 写的发表场所是 Astronomy & Astrophysics，但 Crossref 记录为 The Astrophysical Journal。"
+      },
+      "data": {
+        "source": "Crossref",
+        "venue": "Astronomy & Astrophysics",
+        "found_venue": "The Astrophysical Journal",
+        "suggestion": "The Astrophysical Journal"
+      }
+    },
+    {
+      "id": "f-cb63addeef",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref1",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1357,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref1' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref1'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-04007c53e8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref1",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1357,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'ref1'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-85d3f67d68",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref2",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1364,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref2' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref2'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-a72cae16c8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref4",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1372,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref4' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref4'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-324c57fc5f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref5",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1378,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref5' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref5'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f2b5718c14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref5",
+      "field": "doi",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1378,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref5' has no DOI; Crossref records 10.1086/306527 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref5' 没有 DOI；Crossref 记录的 DOI 是 10.1086/306527。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1086/306527",
+        "suggestion": "10.1086/306527"
+      }
+    },
+    {
+      "id": "f-31531f5d6f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref6",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1382,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref6' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref6'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-f24a0836a6",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref7",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1384,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref7' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref7'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1320d85856",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref7",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1384,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref7'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-e906b44066",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref9",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1394,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref9' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref9'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-04f099f353",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref10",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1396,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref10' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref10'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-3c6a88e538",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref11",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1398,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref11' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref11'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-2fdbab3e71",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref11",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1398,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref11' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref11'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-8d387105c8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref12",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1403,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref12' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref12'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1dbeeadfb0",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref13",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1406,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref13' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref13'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ad6c5c4e90",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref13",
+      "field": "author",
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1406,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref13' differ from Crossref: the entry lists 1 of 2 authors without 'and others'.",
+        "zh": "条目 'ref13' 的作者与 Crossref 的记录不一致：条目只列出了 2 位作者中的 1 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Feiden, Gregory A. and Chaboyer, Brian",
+        "detail": "the entry lists 1 of 2 authors without 'and others'",
+        "detail_zh": "条目只列出了 2 位作者中的 1 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-9cc816fee8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref14",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1409,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref14' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref14'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ac6c6fb4d3",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref15",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1411,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref15' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref15'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-3ab24c7668",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref16",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1414,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref16' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref16'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-5c5b677000",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref17",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1416,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref17' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref17'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ac66e30914",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref18",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1421,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref18' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref18'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-d41cb68bf2",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref19",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1423,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref19' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref19'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9146ae7f9a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref19",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1423,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref19' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref19'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-a4f85be269",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref20",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1434,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref20' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref20'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-4bbb8c9bf1",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref21",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1436,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref21' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref21'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-fdf51ac8f3",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref22",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1438,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref22' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref22'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-25201f7ebf",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref23",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1440,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref23' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref23'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-6ca75858f4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref23",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1440,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref23' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref23'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-038c14ad4c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref24",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1443,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref24' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref24'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f5ce4b8e22",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref24",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1443,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref24' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref24'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-a361977da7",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref25",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1446,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref25' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref25'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-2231d72e0d",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref26",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1448,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref26' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref26'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-39fbbaeb30",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref27",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1451,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref27' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref27'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-902127bcfd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref27",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1451,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref27'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-d4a9459aa0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref28",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1452,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref28' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref28'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f143cc98a9",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref29",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1454,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref29' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref29'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-b4d3159eeb",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref30",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1457,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref30' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref30'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-8e285d6ba8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref31",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1461,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref31' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref31'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-9c965bc427",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref32",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1467,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref32' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref32'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f4584b28d7",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref33",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1469,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref33' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref33'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-11873fac3f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref34",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1471,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref34' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref34'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-dd984840de",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref35",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1473,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref35' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref35'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-836065bb2e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref35",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1473,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref35' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref35'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-3378ff2c70",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref36",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1486,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref36' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref36'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9c42d5931f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref37",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1489,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref37' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref37'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-40d8b8340f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref38",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1499,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref38' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref38'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-0dc1a4da65",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref39",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1501,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref39' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref39'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-6132114f1a",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref40",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1503,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref40' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref40'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-afc3032b6c",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "ref40",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1503,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref40' has a published correction (reported by Crossref).",
+        "zh": "'ref40' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-e513f9817b",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref41",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1508,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref41' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref41'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f463039be8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref41",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1508,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref41' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref41'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-2fd54d8cc3",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref42",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1520,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref42' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref42'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-156d141d89",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref43",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1522,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref43' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref43'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-bdc233379f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref44",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1527,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref44' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref44'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-50fba9b2b1",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref45",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1529,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref45' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref45'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-89cfa621f8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref45",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1529,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref45' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref45'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-994c453e1a",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref46",
+      "field": null,
+      "location": {
+        "file": "astro-ph.SR_2612.17070.pdf",
+        "line": 1534,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref46' (@article) lacks required field(s): title.",
+        "zh": "条目 'ref46'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 64,
+    "truncated": false
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:00:17+00:00",
+    "finished_at": "2026-12-14T02:00:29+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "cs.CG_2612.14520.pdf"
+    ],
+    "entries": 2,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 1,
+    "infos": 2,
+    "total_findings": 4
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 0,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 2
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 5,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 0,
+        "cache_hits": 2,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-04007c53e8"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-323e4e1b3b",
+        "f-85d3f67d68"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-323e4e1b3b",
+      "rule": "REF002",
+      "severity": "error",
+      "key": "ref2",
+      "field": "doi",
+      "location": {
+        "file": "cs.CG_2612.14520.pdf",
+        "line": 663,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref2' (10.61091/cn237-10.18) does not exist: doi.org has no record of it.",
+        "zh": "条目 'ref2' 的 doi（10.61091/cn237-10.18）不存在：doi.org 没有该标识符的记录。"
+      },
+      "data": {
+        "identifier": "10.61091/cn237-10.18",
+        "authority": "doi.org"
+      }
+    },
+    {
+      "id": "f-19d654d233",
+      "rule": "REF017",
+      "severity": "warning",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "cs.CG_2612.14520.pdf",
+        "line": 620,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref1' not a DOI: '10.1007/'. Write it as: (remove or correct the field)",
+        "zh": "条目 'ref1' 的 doi 不是有效的 DOI：'10.1007/'。应写为：(remove or correct the field)"
+      },
+      "data": {
+        "problem": "not a DOI",
+        "problem_zh": "不是有效的 DOI",
+        "value": "10.1007/",
+        "suggestion": "(remove or correct the field)",
+        "detail": "invalid",
+        "manual": true
+      }
+    },
+    {
+      "id": "f-04007c53e8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref1",
+      "field": null,
+      "location": {
+        "file": "cs.CG_2612.14520.pdf",
+        "line": 620,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'ref1'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-85d3f67d68",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref2",
+      "field": null,
+      "location": {
+        "file": "cs.CG_2612.14520.pdf",
+        "line": 663,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref2' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'ref2'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 4,
+    "truncated": false
+  }
+}

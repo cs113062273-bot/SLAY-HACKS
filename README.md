@@ -10,8 +10,8 @@ Built for SLAY HACKS 2026.
 
 | At a glance | |
 |---|---|
-| Reference benchmark (104 hand-verified references, 5 published checkers) | **F1 .971** vs best published .644 |
-| HALLMARK v1.2 held-out test (825 citations) | **F1 .959** with no LLM; best paid-LLM cascade .986 |
+| Reference benchmark (104 hand-verified references) | **F1 .971**; five checkers in the benchmark paper: best .644; paper-preflight, run by us: .806 |
+| HALLMARK v1.2.3 held-out test (831 citations, one run at the eighth freeze) | **F1 .937** with no LLM (earlier v1.2 run: .959). paper-preflight, run the same day on the same entries: .949 |
 | Eighth frozen PDF audit (14 previously unseen papers) | **772/778** main-bibliography entries recovered, **716/772** verified, **35/772** false alarms (target 2%: failed) |
 | Claim support | Check an individual claim or run the batch. Compare study effects and open the cited PDF passages the on-device model read. |
 | Citation trail | Reads the works the cited paper credits for the passage a claim rests on, and offers the original when it states the same finding ([method and results](docs/CITATION_TRAIL.md)). |
@@ -48,9 +48,9 @@ Existing checkers test whether a title exists. On a public benchmark of 104 manu
 
 ## Results
 
-- The **Zenodo reference benchmark** was used during development. The **HALLMARK test** is the historical one-shot held-out result on its recorded commit.
+- The **Zenodo reference benchmark** was used during development. The **HALLMARK test** split was never used for development; it has been scored twice, once per frozen commit (v1.2 in November, v1.2.3 on December 14).
 - Eight frozen audits of previously unseen PDFs, each selected by a rule committed before the papers were opened, track live performance. The share of extracted references wrongly flagged fell from 13.7% in the first round to between 3.3% and 5.4% in the four latest completed rounds. No round has met the registered 2% target.
-- In the **eighth audit** (December 13), 14 PDFs yielded 772 of 778 bibliography entries and 716 were verified, passing the recall and 90% coverage targets. Flags were judged with their evidence tier hidden. Of 36 flags, 1 was a real error and 35 were false alarms (4.5%): half were works the indexes did not hold or could not be reached for, mostly bare arXiv numbers in one physics paper; the rest were PDF reading errors and accepted 2026 papers not yet indexed as published. Both *confirmed* flags were false alarms, so the confirmed tier failed its 80% precision target on unseen papers (its false-alarm rate, 0.26%, met the 1% ceiling).
+- In the **eighth audit** (December 13), 14 PDFs yielded 772 of 778 bibliography entries and 716 were verified, passing the recall and 90% coverage targets. Flags were judged with their evidence tier hidden. Of 36 flags, 1 was a real error and 35 were false alarms (4.5%): half were works the indexes did not hold or could not be reached for, mostly bare arXiv numbers in one physics paper; the rest were PDF reading errors and accepted 2026 papers not yet indexed as published. Both *confirmed* flags were false alarms, so the confirmed tier failed its 80% precision target on unseen papers (its false-alarm rate, 0.26%, met the 1% ceiling). Running paper-preflight on the same papers afterwards exposed one real error BibWarden had verified: a HOGWILD! citation that moves the first author, Feng Niu, to last place. paper-preflight in turn abstained on the error BibWarden caught. On these papers it read fewer references (667 from arXiv sources, 703 from the PDFs) and verified fewer (58% and 65%), with 4.9 and 10.4 false alarms per 100 references read ([comparison](submission/COMPARISON.md#the-two-strongest-current-competitors)).
 - In the **seventh audit** (December 12), 14 PDFs yielded 717 of 727 bibliography entries and 626 were verified. Manual review found five real errors, 39 false alarms and one unresolved flag. The false alarms came mostly from PDF layout and identifier extraction, author boundaries and publication-version dates. On the same, now spent, papers the corrected version raises 12 flags instead of 45, keeping all five real errors; this is a development result, not an independent estimate. [PDF audit protocols, results and reviews](docs/EVALUATION.md)
 
 ### Reference verification: same 104 references the five leading tools were evaluated on
@@ -64,13 +64,29 @@ Badalova & Mayr (2026), Zenodo [10.5281/zenodo.21457492](https://doi.org/10.5281
 | Hallucinator | .879 | .606 | .509 | .644 |
 | HalRef | .727 | .254 | .312 | .436 |
 | RefChecker | .970 | .493 | .471 | .634 |
+| paper-preflight 1.0.0 (run by us, December 14) | .818 | .901 | .794 | .806 |
 | **BibWarden** | **1.000** | **.972** | **.943** | **.971** |
 
-Reproduce: `cd app && npx tsx scripts/bench-refs.ts`. The two remaining false positives are a workshop poster that no index covers and one entry whose cited co-authors do not match the paper. This set was used during development, so the held-out result below is the fairer test.
+Reproduce: `cd app && npx tsx scripts/bench-refs.ts`; paper-preflight: `app/scripts/preflight-zenodo.py` (outputs in `data/zenodo/preflight/`). The two remaining false positives are a workshop poster that no index covers and one entry whose cited co-authors do not match the paper. This set was used during development, so the held-out result below is the fairer test.
 
-### Historical held-out result: HALLMARK v1.2 `test_public` (scored once)
+### Held-out result: HALLMARK v1.2.3 `test_public`, side by side with paper-preflight (December 14)
 
-HALLMARK (Reizinger et al., arXiv:2607.18360) has 825 test citations: 526 hallucinated across 14 types, and 299 valid. BibWarden was developed on a stratified sample of `dev_public` and run on `test_public` once. Published results on the same split:
+HALLMARK (Reizinger et al., arXiv:2607.18360) v1.2.3 has 831 test citations: 519 hallucinated across 14 types, and 312 valid. BibWarden was developed on a stratified sample of `dev_public` only. On December 14 the eighth-audit freeze (`6b9e7b2`) ran on `test_public` once, from an empty cache with no API keys. paper-preflight 1.0.0, the strongest open checker we know of, then ran on the same 831 entries from the same machine within the hour, with an empty cache and no email or keys. Both tools are scored two ways: by HALLMARK's own rule (every type, anything not flagged is a miss) and by paper-preflight's own scorer (three stress types reported apart, "could not check" counted as a miss).
+
+| | Detection rate | False-positive rate | Precision | F1 | paper-preflight scorer: P / R / F1 / FPR |
+|---|---|---|---|---|---|
+| paper-preflight 1.0.0 | .913 (474/519) | **.019** (6/312) | .988 | **.949** | .984 / .911 / **.946** / .019 |
+| **BibWarden** `6b9e7b2` | .904 (469/519) | .042 (13/312) | .973 | .937 | .966 / .889 / .926 / .042 |
+
+paper-preflight is ahead, chiefly on false alarms and on invented venues (36 vs 29 of 37) and plausible fabrications (61 vs 46 of 68). BibWarden is ahead on swapped authors (62 vs 56 of 63), wrong venues (33 vs 30 of 34), near-miss titles (33 vs 31 of 40), placeholder authors (33 vs 31 of 33) and the merged-citation and partial-author stress types (60 vs 55 of 60). Neither has a paid model. The two catch different entries: one or the other flags 510 of the 519 hallucinated entries, and 15 of the 312 valid ones.
+
+Most of BibWarden's drop from the November run is coverage, not wrong judgements. For 30 hallucinated entries, mostly plausible fabrications, Semantic Scholar and OpenAlex did not answer even after the delayed retry pass. Since the late-November change `3e6fa6e`, BibWarden then says *unchecked, retry later* instead of calling a reference fabricated on the evidence of the remaining indexes; both scorers count that as a miss. On the entries it judged, it made fewer errors than in November: 20 missed hallucinations and 13 false alarms, against 27 and 16. paper-preflight's run was not clean either: arXiv refused its first request and it left 25 entries undetermined. Its own published run on this split reports F1 .959.
+
+Outputs: `data/hallmark-v1.2.3/test_public_run.txt` and `data/hallmark_test_public_hallmark-v1.2.3_veracite.jsonl` (BibWarden); `data/hallmark-v1.2.3/preflight/` (paper-preflight outcomes, JSON report and both tools' scores under its scorer, `app/scripts/preflight-hallmark.py`).
+
+### Earlier held-out result: HALLMARK v1.2 `test_public` (November, scored once)
+
+The v1.2 release has 825 test citations: 526 hallucinated and 299 valid. The November freeze ran on it once. Published results on the same split:
 
 | System | Paid LLM | Detection rate | FPR | F1 |
 |---|---|---|---|---|
@@ -81,9 +97,9 @@ HALLMARK (Reizinger et al., arXiv:2607.18360) has 825 test citations: 526 halluc
 | bibtex-updater | no | .835 | .074 | .890 |
 | GPT-5.4 | yes | .774 | .221 | .815 |
 
-Among these evaluated systems, the historical BibWarden run has the highest F1 without a paid LLM and exceeds each standalone LLM result. One paid agentic cascade scores higher. During this run, OpenAlex's free daily allowance was exhausted, so BibWarden ran with one index fewer than usual.
+In that paper's table, the November run had the highest F1 without a paid LLM and exceeded each standalone LLM result; one paid agentic cascade scored higher. paper-preflight, released later and not in that table, scores higher on v1.2.3 (above). During the November run, OpenAlex's free daily allowance was exhausted, so BibWarden ran with one index fewer than usual.
 
-Per type: perfect on fabricated DOIs, future dates, hybrid fabrications, merged citations, placeholder authors, plausible fabrications and preprint-as-published. Weakest on nonexistent venues (26/37) and near-miss titles (34/40). Historical output: `data/hm_test.txt`. Later commits change the core, so running the test on the latest source would be a new experiment. Current regression uses `cd app && npx tsx scripts/bench-hallmark.ts --split dev_public --per-type 15 --valid 100`.
+Per type: perfect on fabricated DOIs, future dates, hybrid fabrications, merged citations, placeholder authors, plausible fabrications and preprint-as-published. Weakest on nonexistent venues (26/37) and near-miss titles (34/40). Output: `data/hm_test.txt`. Current regression uses `cd app && npx tsx scripts/bench-hallmark.ts --split dev_public --per-type 15 --valid 100`.
 
 ### The first three frozen PDF audits
 

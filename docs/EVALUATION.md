@@ -89,6 +89,23 @@ Where the 35 false alarms came from:
 
 The field audit measured 70/70 segmentation, 50/56 title, 67/70 authors, 70/70 year, 62/68 venue and 35/37 identifiers among applicable samples. The six missing entries are two papers in an astronomy ditto block, three numbered entries merged into a neighbour in a computational-geometry paper, and one entry absent from a numbered physics list. Median processing time was 113 seconds per PDF (range 10–229). Crossref, Semantic Scholar and OpenAlex returned 1,007, 262 and 67 HTTP 429 responses, including retries.
 
+### Comparator run on the same papers (December 14)
+
+As registered, paper-preflight 1.0.0 then checked the 14 papers, from each arXiv paper's LaTeX source and from all 14 PDFs, with an empty cache and no email or keys. Its 108 flagged references were judged with the same rubric; advice that the rubric does not count as an error (published preprints, identifiers written so that links break) and LaTeX citation-command findings are counted apart. Judgements: `data/blind8/preflight/adjudication.json`; counts: `data/blind8/preflight/summary.json`.
+
+| | BibWarden (PDF) | paper-preflight (arXiv source) | paper-preflight (PDF) |
+|---|---:|---:|---:|
+| References read | 772 | 667 (12 papers) | 703 |
+| Verified | 716 (92.7%) | 389 (58.3%) | 457 (65.0%) |
+| Real errors flagged | 1 | 1 | 1 |
+| False alarms | 35 (4.53%) | 33 (4.95%) | 73 (10.38%) |
+
+The comparator found a real error this audit had missed: cs.LG 2612.17260 cites HOGWILD! as "Benjamin Recht, Christopher Re, Stephen Wright, and Feng Niu"; the paper's first author is Feng Niu ([arXiv:1106.5730](https://arxiv.org/abs/1106.5730)). BibWarden verified the entry: it treats a different first author as an error only when a cited name is missing from the record, and here all four names are on it. The entry was not among the 42 sampled verified references. paper-preflight abstained on the Van Noorden entry that BibWarden flagged. The round therefore has two known real errors, one found by each tool. The registered results above are unchanged; the miss is reported here.
+
+### HALLMARK v1.2.3 one-shot at the same freeze (December 14)
+
+The same commit ran once on HALLMARK v1.2.3 `test_public` (831 entries): detection .904, false-positive rate .042, F1 .937. paper-preflight 1.0.0 ran on the same entries within the hour: .913, .019, .949. Thirty hallucinated entries were *unchecked* because Semantic Scholar and OpenAlex did not answer; both scorers count them as misses. Details and per-type counts are in the [README](../README.md#held-out-result-hallmark-v123-test_public-side-by-side-with-paper-preflight-december-14).
+
 ## Seventh independent PDF audit (December 12, 2026 Taiwan time)
 
 The one-shot run at `054ec1df163cb01a425aa8f7a4ba6d9da17874df` processed all 14 newly selected PDFs in 33 minutes 21 seconds with an empty starting cache. The launch gate saw 797 anonymous OpenAlex credits and zero prepaid balance, under the [threshold amendment](../data/blind7/START_GATE_AMENDMENT.md) recorded before the run. All 45 alerts, 70 parsed references and 42 sampled verified references were reviewed against the citing PDFs and primary records. [Protocol](../data/blind7/PROTOCOL.md) · [Selection](../data/blind7/manifest.json) · [Allowance log](../data/blind7/allowance.jsonl) · [Raw run](../data/blind7/results.json) · [Summary](../data/blind7/summary.json) · [Adjudications](../data/blind7/reviews.json)

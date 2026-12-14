@@ -1,0 +1,1808 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:12:52+00:00",
+    "finished_at": "2026-12-14T02:14:01+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from main.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-v6p9pcyx/2612.17003v1",
+    "main": "main.tex",
+    "bib_files": [
+      "main.bbl"
+    ],
+    "entries": 71,
+    "cited_keys": 71
+  },
+  "summary": {
+    "errors": 3,
+    "warnings": 14,
+    "infos": 6,
+    "total_findings": 23
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 58,
+      "metadata_mismatch": 9,
+      "identifier_conflict": 2,
+      "not_found": 1,
+      "cannot_determine": 1
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {
+          "rate_limited": 1
+        }
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 5,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 2,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 2,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 12,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "Hohenberg1964",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.136.b864",
+        "title": "Inhomogeneous Electron Gas",
+        "year": 1964,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.136.b864"
+      },
+      "findings": []
+    },
+    {
+      "key": "Kohn1965",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.140.a1133",
+        "title": "Self-Consistent Equations Including Exchange and Correlation Effects",
+        "year": 1965,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.140.a1133"
+      },
+      "findings": []
+    },
+    {
+      "key": "Anisimov1991",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.44.943",
+        "title": "Band theory and Mott insulators: Hubbard U instead of Stoner I",
+        "year": 1991,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.44.943"
+      },
+      "findings": []
+    },
+    {
+      "key": "Dudarev1998",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.57.1505",
+        "title": "Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study",
+        "year": 1998,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.57.1505"
+      },
+      "findings": []
+    },
+    {
+      "key": "Payne1992",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.64.1045",
+        "title": "Iterative minimization techniques for ab initio total-energy calculations: molecular dynamics and conjugate gradients",
+        "year": 1992,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.64.1045"
+      },
+      "findings": []
+    },
+    {
+      "key": "Kresse1996",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.54.11169",
+        "title": "Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set",
+        "year": 1996,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.54.11169"
+      },
+      "findings": [
+        "f-69e732f8d6",
+        "f-81e4392d8e"
+      ]
+    },
+    {
+      "key": "Giannozzi2009",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0953-8984/21/39/395502",
+        "title": "QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials",
+        "year": 2009,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/0953-8984/21/39/395502"
+      },
+      "findings": []
+    },
+    {
+      "key": "Gonze2020",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cpc.2019.107042",
+        "title": "The Abinitproject: Impact, environment and recent developments",
+        "year": 2020,
+        "venue": "Computer Physics Communications",
+        "doi": "10.1016/j.cpc.2019.107042"
+      },
+      "findings": []
+    },
+    {
+      "key": "Jiang2025",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/tpds.2025.3557621",
+        "title": "PWDFT-SW: Extending the Limit of Plane-Wave DFT Calculations to 16K Atoms on the New Sunway Supercomputer",
+        "year": 2025,
+        "venue": "IEEE Transactions on Parallel and Distributed Systems",
+        "doi": "10.1109/tpds.2025.3557621"
+      },
+      "findings": []
+    },
+    {
+      "key": "Gao2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.6c01120",
+        "title": "Theoretical Analysis and Optimization of Peak Memory Usage in PyPWDFT for Heterogeneous GPU High-Performance Computing",
+        "year": 2026,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.6c01120"
+      },
+      "findings": []
+    },
+    {
+      "key": "DFTK2021",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.21105/jcon.00069",
+        "title": "DFTK: A Julian approach for simulating electrons in solids",
+        "year": 2021,
+        "venue": "JuliaCon Proceedings",
+        "doi": "10.21105/jcon.00069"
+      },
+      "findings": [
+        "f-4e0b134256"
+      ]
+    },
+    {
+      "key": "Bezanson2017",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/141000671",
+        "title": "Julia: A Fresh Approach to Numerical Computing",
+        "year": 2017,
+        "venue": "SIAM Review",
+        "doi": "10.1137/141000671"
+      },
+      "findings": []
+    },
+    {
+      "key": "Bosoni2024",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42254-023-00655-3",
+        "title": "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows",
+        "year": 2023,
+        "venue": "Nature Reviews Physics",
+        "doi": "10.1038/s42254-023-00655-3"
+      },
+      "findings": [
+        "f-03057533fe",
+        "f-c1418771b3"
+      ]
+    },
+    {
+      "key": "Tokura1989",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/337345a0",
+        "title": "A superconducting copper oxide compound with electrons as the charge carriers",
+        "year": 1989,
+        "venue": "Nature",
+        "doi": "10.1038/337345a0"
+      },
+      "findings": []
+    },
+    {
+      "key": "Armitage2010",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.82.2421",
+        "title": "Progress and perspectives on electron-doped cuprates",
+        "year": 2010,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.82.2421"
+      },
+      "findings": []
+    },
+    {
+      "key": "Duffy2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41567-026-03454-6",
+        "title": "Evidence for spin-fluctuation-mediated superconductivity in electron-doped cuprates",
+        "year": 2026,
+        "venue": "Nature Physics",
+        "doi": "10.1038/s41567-026-03454-6"
+      },
+      "findings": []
+    },
+    {
+      "key": "Krighaar2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42005-026-02650-3",
+        "title": "Emergence of low-energy spin waves in superconducting electron-doped cuprates",
+        "year": 2026,
+        "venue": "Communications Physics",
+        "doi": "10.1038/s42005-026-02650-3"
+      },
+      "findings": []
+    },
+    {
+      "key": "Fukuzumi1996",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.76.684",
+        "title": "Universal Superconductor-Insulator Transition andTcDepression in Zn-Substituted High-TcCuprates in the Underdoped Regime",
+        "year": 1996,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.76.684"
+      },
+      "findings": []
+    },
+    {
+      "key": "Alloul1991",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.67.3140",
+        "title": "Correlations between magnetic and superconducting properties of Zn-substituted YBa 2 Cu 3 O 6 + x",
+        "year": 1991,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.67.3140"
+      },
+      "findings": []
+    },
+    {
+      "key": "Mahajan1994",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.72.3100",
+        "title": "Y89NMR probe of Zn induced local moments inYBa2(Cu1−yZny)3O6+x",
+        "year": 1994,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.72.3100"
+      },
+      "findings": []
+    },
+    {
+      "key": "Pan2000",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/35001534",
+        "title": "Imaging the effects of individual zinc impurity atoms on superconductivity in Bi2Sr2CaCu2O8+δ",
+        "year": 2000,
+        "venue": "Nature",
+        "doi": "10.1038/35001534"
+      },
+      "findings": []
+    },
+    {
+      "key": "Alloul2009",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.81.45",
+        "title": "Defects in correlated metals and superconductors",
+        "year": 2009,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.81.45"
+      },
+      "findings": []
+    },
+    {
+      "key": "Balatsky2006",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.78.373",
+        "title": "Impurity-induced states in conventional and unconventional superconductors",
+        "year": 2006,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.78.373"
+      },
+      "findings": []
+    },
+    {
+      "key": "Risdiana2018",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1742-6596/1013/1/012180",
+        "title": "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4",
+        "year": 2018,
+        "venue": "Journal of Physics: Conference Series",
+        "doi": "10.1088/1742-6596/1013/1/012180"
+      },
+      "findings": [
+        "f-c6a2851500",
+        "f-04eb153073"
+      ]
+    },
+    {
+      "key": "Risdiana2010",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.82.014506",
+        "title": "Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4",
+        "year": 2010,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.82.014506"
+      },
+      "findings": [
+        "f-06ff49eee1",
+        "f-71e6fb7223"
+      ]
+    },
+    {
+      "key": "Pratama2022",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3390/coatings12060789",
+        "title": "Changes in the Structural Parameters and Effective Magnetic Moment of Eu2−xCexCuO4+α−δ by Zn Substitution",
+        "year": 2022,
+        "venue": "Coatings",
+        "doi": "10.3390/coatings12060789"
+      },
+      "findings": []
+    },
+    {
+      "key": "Pratama2025",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.4028/p-sgds1u",
+        "title": "The Suppression of Superconductivity in Heavily Overdoped Regime of Eu1.81Ce0.19CuO4+α-δ by Nonmagnetic Zn Impurities",
+        "year": 2025,
+        "venue": "Key Engineering Materials",
+        "doi": "10.4028/p-sgds1u"
+      },
+      "findings": []
+    },
+    {
+      "key": "Mermin1965",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.137.a1441",
+        "title": "Thermal Properties of the Inhomogeneous Electron Gas",
+        "year": 1965,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.137.a1441"
+      },
+      "findings": []
+    },
+    {
+      "key": "Hamann2013",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.88.085117",
+        "title": "Optimized norm-conserving Vanderbilt pseudopotentials",
+        "year": 2013,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.88.085117"
+      },
+      "findings": []
+    },
+    {
+      "key": "vanSetten2018",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cpc.2018.01.012",
+        "title": "The PseudoDojo: Training and grading a 85 element optimized norm-conserving pseudopotential table",
+        "year": 2018,
+        "venue": "Computer Physics Communications",
+        "doi": "10.1016/j.cpc.2018.01.012"
+      },
+      "findings": []
+    },
+    {
+      "key": "Perdew1996",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.77.3865",
+        "title": "Generalized Gradient Approximation Made Simple",
+        "year": 1996,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.77.3865"
+      },
+      "findings": []
+    },
+    {
+      "key": "Liechtenstein1995",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.52.r5467",
+        "title": "Density-functional theory and strong interactions: Orbital ordering in Mott-Hubbard insulators",
+        "year": 1995,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.52.r5467"
+      },
+      "findings": []
+    },
+    {
+      "key": "Anisimov1997",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0953-8984/9/4/002",
+        "title": "First-principles calculations of the electronic structure and spectra of strongly correlated systems: the LDA + U method",
+        "year": 1997,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/0953-8984/9/4/002"
+      },
+      "findings": []
+    },
+    {
+      "key": "Lowdin1950",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c1a2c2e526"
+      ]
+    },
+    {
+      "key": "Czyzyk1994",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3ecee359c5"
+      ]
+    },
+    {
+      "key": "Bastonero2025",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-025-01685-4",
+        "title": "First-principles Hubbard parameters with automated and reproducible workflows",
+        "year": 2025,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-025-01685-4"
+      },
+      "findings": []
+    },
+    {
+      "key": "Bellaiche2000",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.61.7877",
+        "title": "Virtual crystal approximation revisited: Application to dielectric and piezoelectric properties of perovskites",
+        "year": 2000,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.61.7877"
+      },
+      "findings": []
+    },
+    {
+      "key": "DosSantosMarzari2023",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.107.195122",
+        "title": "Fermi energy determination for advanced smearing techniques",
+        "year": 2023,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.107.195122"
+      },
+      "findings": []
+    },
+    {
+      "key": "FuHo1983",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.28.5480",
+        "title": "First-principles calculation of the equilibrium ground-state properties of transition metals: Applications to Nb and Mo",
+        "year": 1983,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.28.5480"
+      },
+      "findings": []
+    },
+    {
+      "key": "Freysoldt2014",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.86.253",
+        "title": "First-principles calculations for point defects in solids",
+        "year": 2014,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.86.253"
+      },
+      "findings": [
+        "f-a3f2f414ac",
+        "f-9113fd38d2"
+      ]
+    },
+    {
+      "key": "Monkhorst1976",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.13.5188",
+        "title": "Special points for Brillouin-zone integrations",
+        "year": 1976,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.13.5188"
+      },
+      "findings": []
+    },
+    {
+      "key": "Chadi1973",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.8.5747",
+        "title": "Special Points in the Brillouin Zone",
+        "year": 1973,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.8.5747"
+      },
+      "findings": []
+    },
+    {
+      "key": "denHertog1998",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.58.2838",
+        "title": "Local moment formation in Zn-doped cuprates",
+        "year": 1998,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.58.2838"
+      },
+      "findings": []
+    },
+    {
+      "key": "HerbstLevitt2021",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1361-648x/abcbdb",
+        "title": "Black-box inhomogeneous preconditioning for self-consistent field iterations in density functional theory",
+        "year": 2020,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/1361-648x/abcbdb"
+      },
+      "findings": []
+    },
+    {
+      "key": "Kerker1981",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.23.3082",
+        "title": "Efficient iteration scheme for self-consistent pseudopotential calculations",
+        "year": 1981,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.23.3082"
+      },
+      "findings": []
+    },
+    {
+      "key": "SaadSchultz1986",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/0907058",
+        "title": "GMRES: A Generalized Minimal Residual Algorithm for Solving Nonsymmetric Linear Systems",
+        "year": 1986,
+        "venue": "SIAM Journal on Scientific and Statistical Computing",
+        "doi": "10.1137/0907058"
+      },
+      "findings": []
+    },
+    {
+      "key": "Anderson1965",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/321296.321305",
+        "title": "Iterative Procedures for Nonlinear Integral Equations",
+        "year": 1965,
+        "venue": "Journal of the ACM",
+        "doi": "10.1145/321296.321305"
+      },
+      "findings": []
+    },
+    {
+      "key": "Pulay1980",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/0009-2614(80)80396-4",
+        "title": "Convergence acceleration of iterative sequences. the case of scf iteration",
+        "year": 1980,
+        "venue": "Chemical Physics Letters",
+        "doi": "10.1016/0009-2614(80)80396-4"
+      },
+      "findings": []
+    },
+    {
+      "key": "WalkerNi2011",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/10078356x",
+        "title": "Anderson Acceleration for Fixed-Point Iterations",
+        "year": 2011,
+        "venue": "SIAM Journal on Numerical Analysis",
+        "doi": "10.1137/10078356x"
+      },
+      "findings": []
+    },
+    {
+      "key": "Chupin2021",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1051/m2an/2021069",
+        "title": "Convergence analysis of adaptive DIIS algorithms with application to electronic ground state calculations",
+        "year": 2021,
+        "venue": "ESAIM: Mathematical Modelling and Numerical Analysis",
+        "doi": "10.1051/m2an/2021069"
+      },
+      "findings": [
+        "f-4ebf8e68b3",
+        "f-2580ee3301"
+      ]
+    },
+    {
+      "key": "HerbstLevitt2022",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.jcp.2022.111127",
+        "title": "A robust and efficient line search for self-consistent field iterations",
+        "year": 2022,
+        "venue": "Journal of Computational Physics",
+        "doi": "10.1016/j.jcp.2022.111127"
+      },
+      "findings": []
+    },
+    {
+      "key": "Knyazev2001",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/s1064827500366124",
+        "title": "Toward the Optimal Preconditioned Eigensolver: Locally Optimal Block Preconditioned Conjugate Gradient Method",
+        "year": 2001,
+        "venue": "SIAM Journal on Scientific Computing",
+        "doi": "10.1137/s1064827500366124"
+      },
+      "findings": []
+    },
+    {
+      "key": "Cances2022",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/21m1456224",
+        "title": "Practical Error Bounds for Properties in Plane-Wave Electronic Structure Calculations",
+        "year": 2022,
+        "venue": "SIAM Journal on Scientific Computing",
+        "doi": "10.1137/21m1456224"
+      },
+      "findings": [
+        "f-3519f86625",
+        "f-4bf48ef83b"
+      ]
+    },
+    {
+      "key": "Barat2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2606.26693",
+        "title": "Preconditioning Magnetic Systems in Kohn-Sham Density Functional Theory",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2606.26693"
+      },
+      "findings": []
+    },
+    {
+      "key": "SchwarzMohn1984",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0305-4608/14/7/008",
+        "title": "Itinerant metamagnetism in YCO2",
+        "year": 1984,
+        "venue": "Journal of Physics F: Metal Physics",
+        "doi": "10.1088/0305-4608/14/7/008"
+      },
+      "findings": []
+    },
+    {
+      "key": "Moruzzi1986",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.34.1784",
+        "title": "Ferromagnetic phases of bcc and fcc Fe, Co, and Ni",
+        "year": 1986,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.34.1784"
+      },
+      "findings": []
+    },
+    {
+      "key": "Williams2009",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/1498765.1498785",
+        "title": "Roofline",
+        "year": 2009,
+        "venue": "Communications of the ACM",
+        "doi": "10.1145/1498765.1498785"
+      },
+      "findings": []
+    },
+    {
+      "key": "McCalpin1995",
+      "verdict": "not_found",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3e81856c9d"
+      ]
+    },
+    {
+      "key": "JEDEC2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-01cf354036"
+      ]
+    },
+    {
+      "key": "FrigoJohnson2005",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/jproc.2004.840301",
+        "title": "The Design and Implementation of FFTW3",
+        "year": 2005,
+        "venue": "Proceedings of the IEEE",
+        "doi": "10.1109/jproc.2004.840301"
+      },
+      "findings": []
+    },
+    {
+      "key": "Lehtola2018",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.softx.2017.11.002",
+        "title": "Recent developments in libxc — A comprehensive library of functionals for density functional theory",
+        "year": 2018,
+        "venue": "SoftwareX",
+        "doi": "10.1016/j.softx.2017.11.002"
+      },
+      "findings": []
+    },
+    {
+      "key": "Togo2018",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1808.01590",
+        "title": "Spglib: a software library for crystal symmetry search",
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1808.01590"
+      },
+      "findings": [
+        "f-daa1311f78"
+      ]
+    },
+    {
+      "key": "Janssen2024",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-024-01388-2",
+        "title": "Automated optimization and uncertainty quantification of convergence parameters in plane wave density functional theory calculations",
+        "year": 2024,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-024-01388-2"
+      },
+      "findings": []
+    },
+    {
+      "key": "Nascimento2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-026-02097-8",
+        "title": "Accurate and efficient protocols for high-throughput first-principles materials simulations",
+        "year": 2026,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-026-02097-8"
+      },
+      "findings": []
+    },
+    {
+      "key": "Walsh2018",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41563-018-0165-7",
+        "title": "Oxidation states and ionicity",
+        "year": 2018,
+        "venue": "Nature Materials",
+        "doi": "10.1038/s41563-018-0165-7"
+      },
+      "findings": []
+    },
+    {
+      "key": "Meredig2010",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.82.195128",
+        "title": "Method for locating low-energy solutions within DFT + U",
+        "year": 2010,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.82.195128"
+      },
+      "findings": []
+    },
+    {
+      "key": "AllenWatson2014",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/c4cp01083c",
+        "title": "Occupation matrix control of d- and f-electron localisations using DFT + U",
+        "year": 2014,
+        "venue": "Phys. Chem. Chem. Phys.",
+        "doi": "10.1039/c4cp01083c"
+      },
+      "findings": []
+    },
+    {
+      "key": "Ponet2024",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-024-01310-w",
+        "title": "The energy landscape of magnetic materials",
+        "year": 2024,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-024-01310-w"
+      },
+      "findings": []
+    },
+    {
+      "key": "Pokharel2022",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-022-00711-z",
+        "title": "Sensitivity of the electronic and magnetic structures of cuprate superconductors to density functional approximations",
+        "year": 2022,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-022-00711-z"
+      },
+      "findings": []
+    },
+    {
+      "key": "Cococcioni2005",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.71.035105",
+        "title": "Linear response approach to the calculation of the effective interaction parameters in the LDA + U method",
+        "year": 2005,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.71.035105"
+      },
+      "findings": []
+    },
+    {
+      "key": "Maryati2022",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acsomega.1c06161",
+        "title": "Structural Properties and Hopping Conduction in the Normal State of Electron-Doped Superconductor Cuprate Eu2–xCexCuO4+α–δ",
+        "year": 2022,
+        "venue": "ACS Omega",
+        "doi": "10.1021/acsomega.1c06161"
+      },
+      "findings": [
+        "f-e7b913ffdc",
+        "f-f3583900e0"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-c1a2c2e526",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "Lowdin1950",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 245,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'Lowdin1950' (10.1063/1.1747632) resolves to a different work in Crossref: \"On the Non-Orthogonality Problem Connected with the Use of Atomic Wave Functions in the Theory of Molecules and Crystals\" (Löwdin, 1950).",
+        "zh": "条目 'Lowdin1950' 的 doi（10.1063/1.1747632）在 Crossref 中指向另一篇作品：\"On the Non-Orthogonality Problem Connected with the Use of Atomic Wave Functions in the Theory of Molecules and Crystals\"（Löwdin，1950）。"
+      },
+      "data": {
+        "identifier": "10.1063/1.1747632",
+        "source": "Crossref",
+        "found_title": "On the Non-Orthogonality Problem Connected with the Use of Atomic Wave Functions in the Theory of Molecules and Crystals",
+        "found_authors": "Löwdin",
+        "found_year": 1950,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-3ecee359c5",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "Czyzyk1994",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 252,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'Czyzyk1994' (10.1103/physrevb.49.14211) resolves to a different work in Crossref: \"Local-density functional and on-site correlations: The electronic structure of La 2 CuO 4 and LaCuO 3\" (Czyżyk and Sawatzky, 1994).",
+        "zh": "条目 'Czyzyk1994' 的 doi（10.1103/physrevb.49.14211）在 Crossref 中指向另一篇作品：\"Local-density functional and on-site correlations: The electronic structure of La 2 CuO 4 and LaCuO 3\"（Czyżyk and Sawatzky，1994）。"
+      },
+      "data": {
+        "identifier": "10.1103/physrevb.49.14211",
+        "source": "Crossref",
+        "found_title": "Local-density functional and on-site correlations: The electronic structure of La 2 CuO 4 and LaCuO 3",
+        "found_authors": "Czyżyk and Sawatzky",
+        "found_year": 1994,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-3e81856c9d",
+      "rule": "REF003",
+      "severity": "error",
+      "key": "McCalpin1995",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 402,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'McCalpin1995' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.",
+        "zh": "在 Crossref 和 dblp 中均未找到 'McCalpin1995'，且所有来源都已正常应答。请确认该作品确实存在、标题无误。"
+      },
+      "data": {
+        "sources": "Crossref and dblp",
+        "sources_zh": "Crossref 和 dblp",
+        "searched": [
+          "crossref",
+          "dblp"
+        ]
+      }
+    },
+    {
+      "id": "f-69e732f8d6",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Kresse1996",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 41,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Kresse1996' differs from Crossref: \"Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set\" (\"j furthmuller\" is not in the record).",
+        "zh": "条目 'Kresse1996' 的标题与 Crossref 的记录不符：\"Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set\"（多出“j furthmuller”）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set",
+        "score": "0.93",
+        "difference": "\"j furthmuller\" is not in the record",
+        "difference_zh": "多出“j furthmuller”",
+        "suggestion": "Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set"
+      }
+    },
+    {
+      "id": "f-4e0b134256",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "DFTK2021",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 75,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'DFTK2021' differs from Crossref: \"DFTK: A Julian approach for simulating electrons in solids\" (\"e cances\" is not in the record).",
+        "zh": "条目 'DFTK2021' 的标题与 Crossref 的记录不符：\"DFTK: A Julian approach for simulating electrons in solids\"（多出“e cances”）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "DFTK: A Julian approach for simulating electrons in solids",
+        "score": "0.93",
+        "difference": "\"e cances\" is not in the record",
+        "difference_zh": "多出“e cances”",
+        "suggestion": "{DFTK:} A Julian approach for simulating electrons in solids"
+      }
+    },
+    {
+      "id": "f-03057533fe",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Bosoni2024",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 87,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Bosoni2024' differs from Crossref: \"How to verify the precision of density-functional-theory implementations via reproducible and universal workflows\" (similarity 0.35).",
+        "zh": "条目 'Bosoni2024' 的标题与 Crossref 的记录不符：\"How to verify the precision of density-functional-theory implementations via reproducible and universal workflows\"（相似度 0.35）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows",
+        "score": "0.35",
+        "difference": "similarity 0.35",
+        "difference_zh": "相似度 0.35",
+        "suggestion": "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows"
+      }
+    },
+    {
+      "id": "f-04eb153073",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "Risdiana2018",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 171,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Risdiana2018' differ from Crossref: not on the record: Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu_2-xCe_xCuO_4, J. Phys.: Conf. Ser. 1013 (2018) 012180..",
+        "zh": "条目 'Risdiana2018' 的作者与 Crossref 的记录不一致：记录中没有：Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu_2-xCe_xCuO_4、J. Phys.: Conf. Ser. 1013 (2018) 012180.。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu_2-xCe_xCuO_4",
+          "J. Phys.: Conf. Ser. 1013 (2018) 012180."
+        ],
+        "suggestion": "Risdiana and Saragi, T and Somantri, W A and Pratiwi, S and Suhendar, D and Manawan, M and Suroto, B J and Watanabe, I",
+        "detail": "not on the record: Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu_2-xCe_xCuO_4, J. Phys.: Conf. Ser. 1013 (2018) 012180.",
+        "detail_zh": "记录中没有：Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu_2-xCe_xCuO_4、J. Phys.: Conf. Ser. 1013 (2018) 012180."
+      }
+    },
+    {
+      "id": "f-c6a2851500",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Risdiana2018",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 171,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Risdiana2018' differs from Crossref: \"Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4\" (similarity 0.15).",
+        "zh": "条目 'Risdiana2018' 的标题与 Crossref 的记录不符：\"Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4\"（相似度 0.15）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of Eu2-xCexCuO4",
+        "score": "0.15",
+        "difference": "similarity 0.15",
+        "difference_zh": "相似度 0.15",
+        "suggestion": "Zn-induced development of the Cu-spin correlation in electron-doped superconducting cuprates of {Eu2-xCexCuO4}"
+      }
+    },
+    {
+      "id": "f-71e6fb7223",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "Risdiana2010",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 179,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Risdiana2010' differ from Crossref: not on the record: Muon spin relaxation study of the Cu spin dynamics in electron-doped high-T_c superconductor Pr_0.86LaCe_0.14Cu_1-yZn_yO_4, Phys. Rev. B 82 (2010) 014506..",
+        "zh": "条目 'Risdiana2010' 的作者与 Crossref 的记录不一致：记录中没有：Muon spin relaxation study of the Cu spin dynamics in electron-doped high-T_c superconductor Pr_0.86LaCe_0.14Cu_1-yZn_yO_4、Phys. Rev. B 82 (2010) 014506.。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Muon spin relaxation study of the Cu spin dynamics in electron-doped high-T_c superconductor Pr_0.86LaCe_0.14Cu_1-yZn_yO_4",
+          "Phys. Rev. B 82 (2010) 014506."
+        ],
+        "suggestion": "Risdiana and Adachi, T. and Oki, N. and Koike, Y. and Suzuki, T. and Watanabe, I.",
+        "detail": "not on the record: Muon spin relaxation study of the Cu spin dynamics in electron-doped high-T_c superconductor Pr_0.86LaCe_0.14Cu_1-yZn_yO_4, Phys. Rev. B 82 (2010) 014506.",
+        "detail_zh": "记录中没有：Muon spin relaxation study of the Cu spin dynamics in electron-doped high-T_c superconductor Pr_0.86LaCe_0.14Cu_1-yZn_yO_4、Phys. Rev. B 82 (2010) 014506."
+      }
+    },
+    {
+      "id": "f-06ff49eee1",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Risdiana2010",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 179,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Risdiana2010' differs from Crossref: \"Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4\" (similarity 0.21).",
+        "zh": "条目 'Risdiana2010' 的标题与 Crossref 的记录不符：\"Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4\"（相似度 0.21）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Muon spin relaxation study of the Cu spin dynamics in electron-doped high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4",
+        "score": "0.21",
+        "difference": "similarity 0.21",
+        "difference_zh": "相似度 0.21",
+        "suggestion": "Muon spin relaxation study of the Cu spin dynamics in electron-doped {high-TcsuperconductorPr0.86LaCe0.14Cu1−yZnyO4}"
+      }
+    },
+    {
+      "id": "f-9113fd38d2",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "Freysoldt2014",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 286,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Freysoldt2014' differ from Crossref: not on the record: First-principles calculations for point defects in solids, Rev. Mod. Phys. 86 (2014) 253–305..",
+        "zh": "条目 'Freysoldt2014' 的作者与 Crossref 的记录不一致：记录中没有：First-principles calculations for point defects in solids、Rev. Mod. Phys. 86 (2014) 253–305.。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "First-principles calculations for point defects in solids",
+          "Rev. Mod. Phys. 86 (2014) 253–305."
+        ],
+        "suggestion": "Freysoldt, Christoph and Grabowski, Blazej and Hickel, Tilmann and Neugebauer, Jörg and Kresse, Georg and Janotti, Anderson and Van de Walle, Chris G.",
+        "detail": "not on the record: First-principles calculations for point defects in solids, Rev. Mod. Phys. 86 (2014) 253–305.",
+        "detail_zh": "记录中没有：First-principles calculations for point defects in solids、Rev. Mod. Phys. 86 (2014) 253–305."
+      }
+    },
+    {
+      "id": "f-a3f2f414ac",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Freysoldt2014",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 286,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Freysoldt2014' differs from Crossref: \"First-principles calculations for point defects in solids\" (similarity 0.23).",
+        "zh": "条目 'Freysoldt2014' 的标题与 Crossref 的记录不符：\"First-principles calculations for point defects in solids\"（相似度 0.23）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "First-principles calculations for point defects in solids",
+        "score": "0.23",
+        "difference": "similarity 0.23",
+        "difference_zh": "相似度 0.23",
+        "suggestion": "First-principles calculations for point defects in solids"
+      }
+    },
+    {
+      "id": "f-4ebf8e68b3",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Chupin2021",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 347,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Chupin2021' differs from Crossref: \"Convergence analysis of adaptive DIIS algorithms with application to electronic ground state calculations\" (\"e sere\" is not in the record).",
+        "zh": "条目 'Chupin2021' 的标题与 Crossref 的记录不符：\"Convergence analysis of adaptive DIIS algorithms with application to electronic ground state calculations\"（多出“e sere”）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Convergence analysis of adaptive DIIS algorithms with application to electronic ground state calculations",
+        "score": "0.97",
+        "difference": "\"e sere\" is not in the record",
+        "difference_zh": "多出“e sere”",
+        "suggestion": "Convergence analysis of adaptive {DIIS} algorithms with application to electronic ground state calculations"
+      }
+    },
+    {
+      "id": "f-4bf48ef83b",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "Cances2022",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 367,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Cances2022' differ from Crossref: not on the record: Practical error bounds for properties in plane-wave electronic structure calculations, SIAM J. Sci. Comput. 44 (2022) B1312–B1340..",
+        "zh": "条目 'Cances2022' 的作者与 Crossref 的记录不一致：记录中没有：Practical error bounds for properties in plane-wave electronic structure calculations、SIAM J. Sci. Comput. 44 (2022) B1312–B1340.。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Practical error bounds for properties in plane-wave electronic structure calculations",
+          "SIAM J. Sci. Comput. 44 (2022) B1312–B1340."
+        ],
+        "suggestion": "Cancès, Eric and Dusson, Geneviève and Kemlin, Gaspard and Levitt, Antoine",
+        "detail": "not on the record: Practical error bounds for properties in plane-wave electronic structure calculations, SIAM J. Sci. Comput. 44 (2022) B1312–B1340.",
+        "detail_zh": "记录中没有：Practical error bounds for properties in plane-wave electronic structure calculations、SIAM J. Sci. Comput. 44 (2022) B1312–B1340."
+      }
+    },
+    {
+      "id": "f-3519f86625",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Cances2022",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 367,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Cances2022' differs from Crossref: \"Practical Error Bounds for Properties in Plane-Wave Electronic Structure Calculations\" (similarity 0.11).",
+        "zh": "条目 'Cances2022' 的标题与 Crossref 的记录不符：\"Practical Error Bounds for Properties in Plane-Wave Electronic Structure Calculations\"（相似度 0.11）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Practical Error Bounds for Properties in Plane-Wave Electronic Structure Calculations",
+        "score": "0.11",
+        "difference": "similarity 0.11",
+        "difference_zh": "相似度 0.11",
+        "suggestion": "Practical Error Bounds for Properties in {Plane-Wave} Electronic Structure Calculations"
+      }
+    },
+    {
+      "id": "f-f3583900e0",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "Maryati2022",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 483,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Maryati2022' differ from Crossref: not on the record: Structural properties, hopping conduction in the normal state of electron-doped superconductor cuprate Eu_2-xCe_xCuO_4+α-δ, ACS Omega 7 (2022) 12601–12609..",
+        "zh": "条目 'Maryati2022' 的作者与 Crossref 的记录不一致：记录中没有：Structural properties、hopping conduction in the normal state of electron-doped superconductor cuprate Eu_2-xCe_xCuO_4+α-δ、ACS Omega 7 (2022) 12601–12609.。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Structural properties",
+          "hopping conduction in the normal state of electron-doped superconductor cuprate Eu_2-xCe_xCuO_4+α-δ",
+          "ACS Omega 7 (2022) 12601–12609."
+        ],
+        "suggestion": "Maryati, Yati and Winarsih, Suci and Syakuur, Muhammad Abdan and Manawan, Maykel and Saragi, Togar and Risdiana",
+        "detail": "not on the record: Structural properties, hopping conduction in the normal state of electron-doped superconductor cuprate Eu_2-xCe_xCuO_4+α-δ, ACS Omega 7 (2022) 12601–12609.",
+        "detail_zh": "记录中没有：Structural properties、hopping conduction in the normal state of electron-doped superconductor cuprate Eu_2-xCe_xCuO_4+α-δ、ACS Omega 7 (2022) 12601–12609."
+      }
+    },
+    {
+      "id": "f-e7b913ffdc",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "Maryati2022",
+      "field": "title",
+      "location": {
+        "file": "main.bbl",
+        "line": 483,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'Maryati2022' differs from Crossref: \"Structural Properties and Hopping Conduction in the Normal State of Electron-Doped Superconductor Cuprate Eu2–xCexCuO4+α–δ\" (similarity 0.17).",
+        "zh": "条目 'Maryati2022' 的标题与 Crossref 的记录不符：\"Structural Properties and Hopping Conduction in the Normal State of Electron-Doped Superconductor Cuprate Eu2–xCexCuO4+α–δ\"（相似度 0.17）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Structural Properties and Hopping Conduction in the Normal State of Electron-Doped Superconductor Cuprate Eu2–xCexCuO4+α–δ",
+        "score": "0.17",
+        "difference": "similarity 0.17",
+        "difference_zh": "相似度 0.17",
+        "suggestion": "Structural Properties and Hopping Conduction in the Normal State of {Electron-Doped} Superconductor Cuprate {Eu2–xCexCuO4+α–δ}"
+      }
+    },
+    {
+      "id": "f-538a6c7885",
+      "rule": "RUN002",
+      "severity": "info",
+      "key": null,
+      "field": null,
+      "location": null,
+      "related": [],
+      "message": {
+        "en": "2 reference(s) were checked through DataCite because arXiv did not answer. What only arXiv knows (withdrawn papers, titles of earlier versions) was not checked; re-run later for a full check.",
+        "zh": "有 2 条文献因 arXiv 未应答，改用 DataCite 核查。只有 arXiv 掌握的信息（论文是否撤回、早期版本的标题）这次未能核查；稍后重新运行可完整核查。"
+      },
+      "data": {
+        "count": 2,
+        "sources": "arXiv",
+        "substitutes": "DataCite",
+        "substituted": [
+          "arxiv"
+        ]
+      }
+    },
+    {
+      "id": "f-81e4392d8e",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "Kresse1996",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 41,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Kresse1996' differ from Crossref: the entry lists 1 of 2 authors without 'and others'.",
+        "zh": "条目 'Kresse1996' 的作者与 Crossref 的记录不一致：条目只列出了 2 位作者中的 1 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Kresse, G. and Furthmüller, J.",
+        "detail": "the entry lists 1 of 2 authors without 'and others'",
+        "detail_zh": "条目只列出了 2 位作者中的 1 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-c1418771b3",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "Bosoni2024",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 87,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Bosoni2024' differ from Crossref: the entry lists 4 of 45 authors without 'and others'.",
+        "zh": "条目 'Bosoni2024' 的作者与 Crossref 的记录不一致：条目只列出了 45 位作者中的 4 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Bosoni, Emanuele and Beal, Louis and Bercx, Marnik and Blaha, Peter and Blügel, Stefan and Bröder, Jens and Callsen, Martin and Cottenier, Stefaan and Degomme, Augustin and Dikan, Vladimir and Eimre, Kristjan and Flage-Larsen, Espen and Fornari, Marco and Garcia, Alberto and Genovese, Luigi and Giantomassi, Matteo and Huber, Sebastiaan P. and Janssen, Henning and Kastlunger, Georg and Krack, Matthias and Kresse, Georg and Kühne, Thomas D. and Lejaeghere, Kurt and Madsen, Georg K. H. and Marsman, Martijn and Marzari, Nicola and Michalicek, Gregor and Mirhosseini, Hossein and Müller, Tiziano M. A. and Petretto, Guido and Pickard, Chris J. and Poncé, Samuel and Rignanese, Gian-Marco and Rubel, Oleg and Ruh, Thomas and Sluydts, Michael and Vanpoucke, Danny E. P. and Vijay, Sudarshan and Wolloch, Michael and Wortmann, Daniel and Yakutovich, Aliaksandr V. and Yu, Jusong and Zadoks, Austin and Zhu, Bonan and Pizzi, Giovanni",
+        "detail": "the entry lists 4 of 45 authors without 'and others'",
+        "detail_zh": "条目只列出了 45 位作者中的 4 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-2580ee3301",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "Chupin2021",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 347,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Chupin2021' differ from Crossref: the entry lists 3 of 4 authors without 'and others'.",
+        "zh": "条目 'Chupin2021' 的作者与 Crossref 的记录不一致：条目只列出了 4 位作者中的 3 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Chupin, Maxime and Dupuy, Mi-Song and Legendre, Guillaume and Séré, Éric",
+        "detail": "the entry lists 3 of 4 authors without 'and others'",
+        "detail_zh": "条目只列出了 4 位作者中的 3 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-01cf354036",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "JEDEC2020",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 407,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'JEDEC2020' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'JEDEC2020'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-daa1311f78",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "Togo2018",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 424,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Togo2018' differ from DataCite: the entry lists 2 of 3 authors without 'and others'; it leaves out Kohei Shinohara from the middle of the list.",
+        "zh": "条目 'Togo2018' 的作者与 DataCite 的记录不一致：条目只列出了 3 位作者中的 2 位，且没有写 'and others'；漏掉了列表中间的 Kohei Shinohara。"
+      },
+      "data": {
+        "source": "DataCite",
+        "suggestion": "Togo, Atsushi and Shinohara, Kohei and Tanaka, Isao",
+        "detail": "the entry lists 2 of 3 authors without 'and others'; it leaves out Kohei Shinohara from the middle of the list",
+        "detail_zh": "条目只列出了 3 位作者中的 2 位，且没有写 'and others'；漏掉了列表中间的 Kohei Shinohara"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 23,
+    "truncated": false
+  }
+}

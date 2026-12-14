@@ -1,0 +1,1009 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:23:22+00:00",
+    "finished_at": "2026-12-14T02:24:27+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from main.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-wkuquqa5/2612.17309v1",
+    "main": "main.tex",
+    "bib_files": [
+      "main.bbl"
+    ],
+    "entries": 47,
+    "cited_keys": 47
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 2,
+    "infos": 3,
+    "total_findings": 6
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 44,
+      "metadata_mismatch": 2,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 1
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {
+          "rate_limited": 1
+        }
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 4,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 1,
+        "cache_hits": 7,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 2,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 8,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "white1992density",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.69.2863",
+        "title": "Density matrix formulation for quantum renormalization groups",
+        "year": 1992,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.69.2863"
+      },
+      "findings": []
+    },
+    {
+      "key": "Vidal2003Efficient",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.91.147902",
+        "title": "Efficient Classical Simulation of Slightly Entangled Quantum Computations",
+        "year": 2003,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.91.147902"
+      },
+      "findings": []
+    },
+    {
+      "key": "schollwock2011density",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.aop.2010.09.012",
+        "title": "The density-matrix renormalization group in the age of matrix product states",
+        "year": 2011,
+        "venue": "Annals of Physics",
+        "doi": "10.1016/j.aop.2010.09.012"
+      },
+      "findings": []
+    },
+    {
+      "key": "orus2014practical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.aop.2014.06.013",
+        "title": "A practical introduction to tensor networks: Matrix product states and projected entangled pair states",
+        "year": 2014,
+        "venue": "Annals of Physics",
+        "doi": "10.1016/j.aop.2014.06.013"
+      },
+      "findings": []
+    },
+    {
+      "key": "cirac2020matrix",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.93.045003",
+        "title": "Matrix product states and projected entangled pair states: Concepts, symmetries, theorems",
+        "year": 2021,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.93.045003"
+      },
+      "findings": []
+    },
+    {
+      "key": "markov2008simulating",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.quant-ph/0511069",
+        "title": "Simulating quantum computation by contracting tensor networks",
+        "year": 2005,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.quant-ph/0511069"
+      },
+      "findings": []
+    },
+    {
+      "key": "white2018quantum",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.97.035127",
+        "title": "Quantum dynamics of thermalizing systems",
+        "year": 2018,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.97.035127"
+      },
+      "findings": []
+    },
+    {
+      "key": "rakovszky2022dissipation",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2004.05177",
+        "title": "Dissipation-assisted operator evolution method for capturing hydrodynamic transport",
+        "year": 2020,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2004.05177"
+      },
+      "findings": []
+    },
+    {
+      "key": "rall2019simulation",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.99.062337",
+        "title": "Simulation of qubit quantum circuits via Pauli propagation",
+        "year": 2019,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.99.062337"
+      },
+      "findings": []
+    },
+    {
+      "key": "angrisani2024classically",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/lh6x-7rc3",
+        "title": "Classically Estimating Observables of Noiseless Quantum Circuits",
+        "year": 2025,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/lh6x-7rc3"
+      },
+      "findings": []
+    },
+    {
+      "key": "rudolph2023classical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2308.09109",
+        "title": "Classical surrogate simulation of quantum systems with LOWESA",
+        "year": 2023,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2308.09109"
+      },
+      "findings": []
+    },
+    {
+      "key": "rudolph2025pauli",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/6vd7-l9bn",
+        "title": "Pauli Propagation: A Computational Framework for Simulating Quantum Systems",
+        "year": 2026,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/6vd7-l9bn"
+      },
+      "findings": []
+    },
+    {
+      "key": "perez2026state",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2609.12840",
+        "title": "State-adapted generalized mean-field projections for Pauli propagation of Heisenberg dynamics",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2609.12840"
+      },
+      "findings": []
+    },
+    {
+      "key": "somma2006efficient",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.97.190501",
+        "title": "Efficient Solvability of Hamiltonians and Limits on the Power of Some Quantum Computational Models",
+        "year": 2006,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.97.190501"
+      },
+      "findings": []
+    },
+    {
+      "key": "goh2023lie",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/3y65-f5w6",
+        "title": "Lie-algebraic classical simulations for quantum computing",
+        "year": 2025,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/3y65-f5w6"
+      },
+      "findings": []
+    },
+    {
+      "key": "barligea2026enabling",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2604.16701",
+        "title": "Enabling Lie-Algebraic Classical Simulation beyond Free Fermions",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2604.16701"
+      },
+      "findings": []
+    },
+    {
+      "key": "chang2026practical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2603.13072",
+        "title": "Practical framework for simulating permutation-equivariant quantum circuits",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2603.13072"
+      },
+      "findings": []
+    },
+    {
+      "key": "anschuetz2022efficient",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.22331/q-2023-11-28-1189",
+        "title": "Efficient classical algorithms for simulating symmetric quantum systems",
+        "year": 2023,
+        "venue": "Quantum",
+        "doi": "10.22331/q-2023-11-28-1189"
+      },
+      "findings": []
+    },
+    {
+      "key": "feynman2000theory",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/0003-4916(63)90068-x",
+        "title": "The theory of a general quantum system interacting with a linear dissipative system",
+        "year": 1963,
+        "venue": "Annals of Physics",
+        "doi": "10.1016/0003-4916(63)90068-x"
+      },
+      "findings": [
+        "f-e9e5d0bc77",
+        "f-b8ab341371"
+      ]
+    },
+    {
+      "key": "banuls2009matrix",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.102.240603",
+        "title": "Matrix Product States for Dynamical Simulation of Infinite Chains",
+        "year": 2009,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.102.240603"
+      },
+      "findings": []
+    },
+    {
+      "key": "strathearn2018efficient",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-018-05617-3",
+        "title": "Efficient non-Markovian quantum dynamics using time-evolving matrix product operators",
+        "year": 2018,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-018-05617-3"
+      },
+      "findings": []
+    },
+    {
+      "key": "jorgensen2019exploiting",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.123.240602",
+        "title": "Exploiting the Causal Tensor Network Structure of Quantum Processes to Efficiently Simulate Non-Markovian Path Integrals",
+        "year": 2019,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.123.240602"
+      },
+      "findings": []
+    },
+    {
+      "key": "lerose2021influence",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevx.11.021040",
+        "title": "Influence Matrix Approach to Many-Body Floquet Dynamics",
+        "year": 2021,
+        "venue": "Physical Review X",
+        "doi": "10.1103/physrevx.11.021040"
+      },
+      "findings": []
+    },
+    {
+      "key": "carignano2024temporal",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevresearch.6.033021",
+        "title": "Temporal entropy and the complexity of computing the expectation value of local operators after a quench",
+        "year": 2024,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/physrevresearch.6.033021"
+      },
+      "findings": [
+        "f-540288b893"
+      ]
+    },
+    {
+      "key": "vilkoviskiy2026temporal",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/s39j-czpf",
+        "title": "Temporal Entanglement Transition in Chaotic Quantum Many-Body Dynamics",
+        "year": 2026,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/s39j-czpf"
+      },
+      "findings": []
+    },
+    {
+      "key": "georges1996dynamical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.68.13",
+        "title": "Dynamical mean-field theory of strongly correlated fermion systems and the limit of infinite dimensions",
+        "year": 1996,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.68.13"
+      },
+      "findings": []
+    },
+    {
+      "key": "kotliar2001cellular",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.87.186401",
+        "title": "Cellular Dynamical Mean Field Approach to Strongly Correlated Systems",
+        "year": 2001,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.87.186401"
+      },
+      "findings": []
+    },
+    {
+      "key": "knizia2012density",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.109.186404",
+        "title": "Density Matrix Embedding: A Simple Alternative to Dynamical Mean-Field Theory",
+        "year": 2012,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.109.186404"
+      },
+      "findings": []
+    },
+    {
+      "key": "kretchmer2018real",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.5012766",
+        "title": "A real-time extension of density matrix embedding theory for non-equilibrium electron dynamics",
+        "year": 2018,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.5012766"
+      },
+      "findings": []
+    },
+    {
+      "key": "starkov2018hybrid",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.98.214421",
+        "title": "Hybrid quantum-classical method for simulating high-temperature dynamics of nuclear spins in solids",
+        "year": 2018,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.98.214421"
+      },
+      "findings": []
+    },
+    {
+      "key": "starkov2020free",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.101.024428",
+        "title": "Free induction decays in nuclear spin- 12 lattices with a small number of interacting neighbors: The cases of silicon and fluorapatite",
+        "year": 2020,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.101.024428"
+      },
+      "findings": []
+    },
+    {
+      "key": "wurtz2018cluster",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.aop.2018.06.001",
+        "title": "Cluster truncated Wigner approximation in strongly interacting systems",
+        "year": 2018,
+        "venue": "Annals of Physics",
+        "doi": "10.1016/j.aop.2018.06.001"
+      },
+      "findings": []
+    },
+    {
+      "key": "braemer2024cluster",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.110.054204",
+        "title": "Cluster truncated Wigner approximation for bond-disordered Heisenberg spin models",
+        "year": 2024,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.110.054204"
+      },
+      "findings": []
+    },
+    {
+      "key": "nagao2025two",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.111.023315",
+        "title": "Two-dimensional correlation propagation dynamics with a cluster discrete phase-space method",
+        "year": 2025,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.111.023315"
+      },
+      "findings": []
+    },
+    {
+      "key": "bermejo2026otoc",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3913a37e28"
+      ]
+    },
+    {
+      "key": "grasser2021dynamic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevresearch.3.043168",
+        "title": "Dynamic mean-field theory for dense spin systems at infinite temperature",
+        "year": 2021,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/physrevresearch.3.043168"
+      },
+      "findings": []
+    },
+    {
+      "key": "grasser2023understanding",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevresearch.5.043191",
+        "title": "Understanding the dynamics of randomly positioned dipolar spin ensembles",
+        "year": 2023,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/physrevresearch.5.043191"
+      },
+      "findings": []
+    },
+    {
+      "key": "griffiths1984consistent",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf01015734",
+        "title": "Consistent histories and the interpretation of quantum mechanics",
+        "year": 1984,
+        "venue": "Journal of Statistical Physics",
+        "doi": "10.1007/bf01015734"
+      },
+      "findings": []
+    },
+    {
+      "key": "rigol2006numerical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.97.187202",
+        "title": "Numerical Linked-Cluster Approach to Quantum Lattice Models",
+        "year": 2006,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.97.187202"
+      },
+      "findings": []
+    },
+    {
+      "key": "mallayya2018quantum",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.120.070603",
+        "title": "Quantum Quenches and Relaxation Dynamics in the Thermodynamic Limit",
+        "year": 2018,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.120.070603"
+      },
+      "findings": []
+    },
+    {
+      "key": "wild2023classical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/prxquantum.4.020340",
+        "title": "Classical Simulation of Short-Time Quantum Dynamics",
+        "year": 2023,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/prxquantum.4.020340"
+      },
+      "findings": []
+    },
+    {
+      "key": "yang2008publisher",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.78.129901",
+        "title": "Publisher's Note: Quantum many-body theory of qubit decoherence in a finite-size spin bath [Phys. Rev. B78, 085315 (2008)]",
+        "year": 2008,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.78.129901"
+      },
+      "findings": []
+    },
+    {
+      "key": "yang2009quantum",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.79.115320",
+        "title": "Quantum many-body theory of qubit decoherence in a finite-size spin bath. II. Ensemble dynamics",
+        "year": 2009,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.79.115320"
+      },
+      "findings": []
+    },
+    {
+      "key": "suchsland2026local",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2611.23207",
+        "title": "Local interference algorithms for observables in large random circuits",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2611.23207"
+      },
+      "findings": []
+    },
+    {
+      "key": "svensson1996oniom",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jp962071j",
+        "title": "ONIOM: A Multilayered Integrated MO + MM Method for Geometry Optimizations and Single Point Energy Predictions. A Test for Diels−Alder Reactions and Pt(P(t-Bu)3)2 + H2 Oxidative Addition",
+        "year": 1996,
+        "venue": "The Journal of Physical Chemistry",
+        "doi": "10.1021/jp962071j"
+      },
+      "findings": []
+    },
+    {
+      "key": "google2025observation",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41586-025-09526-6",
+        "title": "Observation of constructive interference at the edge of quantum ergodicity",
+        "year": 2025,
+        "venue": "Nature",
+        "doi": "10.1038/s41586-025-09526-6"
+      },
+      "findings": [
+        "f-d851d6c855"
+      ]
+    },
+    {
+      "key": "witzel2014converting",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.90.115431",
+        "title": "Converting a real quantum spin bath to an effective classical noise acting on a central spin",
+        "year": 2014,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.90.115431"
+      },
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-d851d6c855",
+      "rule": "REF010",
+      "severity": "error",
+      "key": "google2025observation",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 590,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "None of the authors of 'google2025observation' appear on the matching record in Crossref (Google Quantum AI and Collaborators et al.).",
+        "zh": "条目 'google2025observation' 的作者无一出现在 Crossref 的匹配记录中（记录作者：Google Quantum AI and Collaborators et al.）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_authors": "Google Quantum AI and Collaborators et al.",
+        "suggestion": "{Google Quantum AI and Collaborators} and Abanin, Dmitry A. and Acharya, Rajeev and Aghababaie-Beni, Laleh and Aigeldinger, Georg and Ajoy, Ashok and Alcaraz, Ross and Aleiner, Igor and Andersen, Trond I. and Ansmann, Markus and Arute, Frank and Arya, Kunal and Asfaw, Abraham and Astrakhantsev, Nikita and Atalaya, Juan and Babbush, Ryan and Bacon, Dave and Ballard, Brian and Bardin, Joseph C. and Bengs, Christian and Bengtsson, Andreas and Bilmes, Alexander and Boixo, Sergio and Bortoli, Gina and Bourassa, Alexandre and Bovaird, Jenna and Bowers, Dylan and Brill, Leon and Broughton, Michael and Browne, David A. and Buchea, Brett and Buckley, Bob B. and Buell, David A. and Burger, Tim and Burkett, Brian and Bushnell, Nicholas and Cabrera, Anthony and Campero, Juan and Chang, Hung-Shen and Chen, Yu and Chen, Zijun and Chiaro, Ben and Chih, Liang-Ying and Chik, Desmond and Chou, Charina and Claes, Jahan and Cleland, Agnetta Y. and Cogan, Josh and Cohen, Saul and Collins, Roberto and Conner, Paul and Courtney, William and Crook, Alexander L. and Curtin, Ben and Das, Sayan and De Lorenzo, Laura and Debroy, Dripto M. and Demura, Sean and Devoret, Michel and Di Paolo, Agustin and Donohoe, Paul and Drozdov, Ilya and Dunsworth, Andrew and Earle, Clint and Eickbusch, Alec and Elbag, Aviv Moshe and Elzouka, Mahmoud and Erickson, Catherine and Faoro, Lara and Farhi, Edward and Ferreira, Vinicius S. and Burgos, Leslie Flores and Forati, Ebrahim and Fowler, Austin G. and Foxen, Brooks and Ganjam, Suhas and Garcia, Gonzalo and Gasca, Robert and Genois, Élie and Giang, William and Gidney, Craig and Gilboa, Dar and Gosula, Raja and Dau, Alejandro Grajales and Graumann, Dietrich and Greene, Alex and Gross, Jonathan A. and Gu, Hanfeng and Habegger, Steve and Hall, John and Hamamura, Ikko and Hamilton, Michael C. and Hansen, Monica and Harrigan, Matthew P. and Harrington, Sean D. and Heslin, Stephen and Heu, Paula and Higgott, Oscar and Hill, Gordon and Hilton, Jeremy and Hong, Sabrina and Huang, Hsin-Yuan and Huff, Ashley and Huggins, William J. and Ioffe, Lev B. and Isakov, Sergei V. and Iveland, Justin and Jeffrey, Evan and Jiang, Zhang and Jin, Xiaoxuan and Jones, Cody and Jordan, Stephen and Joshi, Chaitali and Juhas, Pavol and Kabel, Andreas and Kafri, Dvir and Kang, Hui and Karamlou, Amir H. and Kechedzhi, Kostyantyn and Kelly, Julian and Khaire, Trupti and Khattar, Tanuj and Khezri, Mostafa and Kim, Seon and King, Robbie and Klimov, Paul V. and Klots, Andrey R. and Kobrin, Bryce and Korotkov, Alexander N. and Kostritsa, Fedor and Kothari, Robin and Kreikebaum, John Mark and Kurilovich, Vladislav D. and Kyoseva, Elica and Landhuis, David and Lange-Dei, Tiano and Langley, Brandon W. and Laptev, Pavel and Lau, Kim-Ming and Le Guevel, Loïck and Ledford, Justin and Lee, Joonho and Lee, Kenny and Lensky, Yuri D. and Leon, Shannon and Lester, Brian J. and Li, Wing Yan and Lill, Alexander T. and Liu, Wayne and Livingston, William P. and Locharla, Aditya and Lucero, Erik and Lundahl, Daniel and Lunt, Aaron and Madhuk, Sid and Malone, Fionn D. and Maloney, Ashley and Mandrà, Salvatore and Manyika, James M. and Martin, Leigh S. and Martin, Orion and Martin, Steven and Matias, Yossi and Maxfield, Cameron and McClean, Jarrod R. and McEwen, Matt and Meeks, Seneca and Megrant, Anthony and Mi, Xiao and Miao, Kevin C. and Mieszala, Amanda and Minev, Zlatko and Molavi, Reza and Molina, Sebastian and Montazeri, Shirin and Morvan, Alexis and Movassagh, Ramis and Mruczkiewicz, Wojciech and Naaman, Ofer and Neeley, Matthew and Neill, Charles and Nersisyan, Ani and Neven, Hartmut and Newman, Michael and Ng, Jiun How and Nguyen, Anthony and Nguyen, Murray and Ni, Chia-Hung and Niu, Murphy Yuezhen and Oas, Logan and O’Brien, Thomas E. and Oliver, William D. and Opremcak, Alex and Ottosson, Kristoffer and Petukhov, Andre and Pizzuto, Alex and Platt, John and Potter, Rebecca and Pritchard, Orion and Pryadko, Leonid P. and Quintana, Chris and Ramachandran, Ganesh and Ramanathan, Chandrasekhar and Reagor, Matthew J. and Redding, John and Rhodes, David M. and Roberts, Gabrielle and Rosenberg, Eliott and Rosenfeld, Emma and Roushan, Pedram and Rubin, Nicholas C. and Saei, Negar and Sank, Daniel and Sankaragomathi, Kannan and Satzinger, Kevin J. and Schmidhuber, Alexander and Schurkus, Henry F. and Schuster, Christopher and Schuster, Thomas and Shearn, Michael J. and Shorter, Aaron and Shutty, Noah and Shvarts, Vladimir and Sivak, Volodymyr and Skruzny, Jindra and Small, Spencer and Smelyanskiy, Vadim and Smith, W. Clarke and Somma, Rolando D. and Springer, Sofia and Sterling, George and Strain, Doug and Suchard, Jordan and Suchsland, Philippe and Szasz, Aaron and Sztein, Alex and Thor, Douglas and Tomita, Eifu and Torres, Alfredo and Torunbalci, M. Mert and Vaishnav, Abeer and Vargas, Justin and Vdovichev, Sergey and Vidal, Guifre and Villalonga, Benjamin and Heidweiller, Catherine Vollgraff and Waltman, Steven and Wang, Shannon X. and Ware, Brayden and Weber, Kate and Weidel, Travis and Westerhout, Tom and White, Theodore and Wong, Kristi and Woo, Bryan W. K. and Xing, Cheng and Yao, Z. Jamie and Yeh, Ping and Ying, Bicheng and Yoo, Juhwan and Yosri, Noureldin and Young, Grayson and Zalcman, Adam and Zhang, Chongwei and Zhang, Yaxing and Zhu, Ningfeng and Zobrist, Nicholas"
+      }
+    },
+    {
+      "id": "f-e9e5d0bc77",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "feynman2000theory",
+      "field": "author",
+      "location": {
+        "file": "main.bbl",
+        "line": 263,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'feynman2000theory' differ from Crossref: not on the record: F. L. Vernon Jr.",
+        "zh": "条目 'feynman2000theory' 的作者与 Crossref 的记录不一致：记录中没有：F. L. Vernon Jr。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "F. L. Vernon Jr"
+        ],
+        "suggestion": "Feynman, R.P and Vernon, F.L",
+        "detail": "not on the record: F. L. Vernon Jr",
+        "detail_zh": "记录中没有：F. L. Vernon Jr"
+      }
+    },
+    {
+      "id": "f-b8ab341371",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "feynman2000theory",
+      "field": "year",
+      "location": {
+        "file": "main.bbl",
+        "line": 263,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'feynman2000theory' gives the year 2000, but Crossref records 1963.",
+        "zh": "条目 'feynman2000theory' 的年份是 2000，但 Crossref 记录为 1963。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2000,
+        "found_years": "1963",
+        "suggestion": "1963"
+      }
+    },
+    {
+      "id": "f-538a6c7885",
+      "rule": "RUN002",
+      "severity": "info",
+      "key": null,
+      "field": null,
+      "location": null,
+      "related": [],
+      "message": {
+        "en": "7 reference(s) were checked through DataCite because arXiv did not answer. What only arXiv knows (withdrawn papers, titles of earlier versions) was not checked; re-run later for a full check.",
+        "zh": "有 7 条文献因 arXiv 未应答，改用 DataCite 核查。只有 arXiv 掌握的信息（论文是否撤回、早期版本的标题）这次未能核查；稍后重新运行可完整核查。"
+      },
+      "data": {
+        "count": 7,
+        "sources": "arXiv",
+        "substitutes": "DataCite",
+        "substituted": [
+          "arxiv"
+        ]
+      }
+    },
+    {
+      "id": "f-540288b893",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "carignano2024temporal",
+      "field": "doi",
+      "location": {
+        "file": "main.bbl",
+        "line": 325,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'carignano2024temporal' has no DOI; Crossref records 10.1103/physrevresearch.6.033021 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'carignano2024temporal' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevresearch.6.033021。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevresearch.6.033021",
+        "suggestion": "10.1103/physrevresearch.6.033021"
+      }
+    },
+    {
+      "id": "f-3913a37e28",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "bermejo2026otoc",
+      "field": null,
+      "location": {
+        "file": "main.bbl",
+        "line": 457,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bermejo2026otoc' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'bermejo2026otoc'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 6,
+    "truncated": false
+  }
+}

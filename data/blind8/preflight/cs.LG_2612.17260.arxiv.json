@@ -1,0 +1,7325 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:00:32+00:00",
+    "finished_at": "2026-12-14T02:04:22+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-ytuzlxdi/2612.17260v1",
+    "main": "draft.tex",
+    "bib_files": [
+      "references.bib",
+      "references_to_add.bib"
+    ],
+    "entries": 343,
+    "cited_keys": 63
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 20,
+    "infos": 305,
+    "total_findings": 326
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 54,
+      "metadata_mismatch": 4,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 5
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {
+          "timeout": 1
+        }
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 35,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 8,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "maranjyan2026ringleader",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/MaranjyanR26",
+        "title": "Ringleader ASGD: The First Asynchronous SGD with Optimal Time Complexity under Data Heterogeneity",
+        "year": 2026,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "maranjyan2025ringmaster",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/MaranjyanTR25",
+        "title": "Ringmaster ASGD: The First Asynchronous SGD with Optimal Time Complexity",
+        "year": 2025,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "maranjyan2025ata",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/MaranjyanSRO25",
+        "title": "ATA: Adaptive Task Allocation for Efficient Resource Management in Distributed Machine Learning",
+        "year": 2025,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "maranjyan2025mindflayer",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/uai/MaranjyanOR25",
+        "title": "MindFlayer SGD: Efficient Parallel SGD in the Presence of Heterogeneous and Random Worker Compute Times",
+        "year": 2025,
+        "venue": "UAI",
+        "doi": null
+      },
+      "findings": [
+        "f-3b318e7245"
+      ]
+    },
+    {
+      "key": "jordan2024muon",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-289d8df280"
+      ]
+    },
+    {
+      "key": "ajanthan2025nesterov",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/AjanthanRZAL25",
+        "title": "Nesterov Method for Asynchronous Pipeline Parallel Optimization",
+        "year": 2025,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "yang2019pipemare",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1910.05124",
+        "title": "PipeMare: Asynchronous Pipeline Parallel DNN Training",
+        "year": 2019,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1910.05124"
+      },
+      "findings": [
+        "f-12456b0ba1"
+      ]
+    },
+    {
+      "key": "narayanan2021efficient",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/3458817.3476209",
+        "title": "Efficient large-scale language model training on GPU clusters using megatron-LM",
+        "year": 2021,
+        "venue": "Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+        "doi": "10.1145/3458817.3476209"
+      },
+      "findings": [
+        "f-87754d7490"
+      ]
+    },
+    {
+      "key": "rajbhandari2020zero",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/sc41405.2020.00024",
+        "title": "ZeRO: Memory optimizations Toward Training Trillion Parameter Models",
+        "year": 2020,
+        "venue": "SC20: International Conference for High Performance Computing, Networking, Storage and Analysis",
+        "doi": "10.1109/sc41405.2020.00024"
+      },
+      "findings": [
+        "f-9f444cac5a"
+      ]
+    },
+    {
+      "key": "mania2017perturbed",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/16m1057000",
+        "title": "Perturbed Iterate Analysis for Asynchronous Stochastic Optimization",
+        "year": 2017,
+        "venue": "SIAM Journal on Optimization",
+        "doi": "10.1137/16m1057000"
+      },
+      "findings": [
+        "f-40d339ac26"
+      ]
+    },
+    {
+      "key": "Stich2019TheEF",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1909.05350",
+        "title": "The Error-Feedback Framework: Better Rates for SGD with Delayed Gradients and Compressed Communication",
+        "year": 2019,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1909.05350"
+      },
+      "findings": []
+    },
+    {
+      "key": "narayanan2019pipedream",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/sosp/NarayananHPSDGG19",
+        "title": "PipeDream: generalized pipeline parallelism for DNN training",
+        "year": 2019,
+        "venue": "SOSP",
+        "doi": "10.1145/3341301.3359646"
+      },
+      "findings": [
+        "f-608e722cba"
+      ]
+    },
+    {
+      "key": "loshchilov2017decoupled",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/LoshchilovH19",
+        "title": "Decoupled Weight Decay Regularization",
+        "year": 2019,
+        "venue": "ICLR (Poster)",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "recht2011hogwild",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-1106-5730",
+        "title": "HOGWILD!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent",
+        "year": 2011,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": [
+        "f-7838b66690"
+      ]
+    },
+    {
+      "key": "koloskova2022sharper",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-1251",
+        "title": "Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-1251"
+      },
+      "findings": [
+        "f-98975266bd"
+      ]
+    },
+    {
+      "key": "mishchenko2022asynchronous",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-0031",
+        "title": "Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-0031"
+      },
+      "findings": [
+        "f-2d153f2516"
+      ]
+    },
+    {
+      "key": "tovmasyan2026rennala_mvr",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2605.08871",
+        "title": "Rennala MVR: Improved Time Complexity for Parallel Stochastic Optimization via Momentum-Based Variance Reduction",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2605.08871"
+      },
+      "findings": []
+    },
+    {
+      "key": "bst",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2603-21191",
+        "title": "On the Role of Batch Size in Stochastic Conditional Gradient Methods",
+        "year": 2026,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": [
+        "f-a1a00a3745"
+      ]
+    },
+    {
+      "key": "scion",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/PethickXAZSC25",
+        "title": "Training Deep Learning Models with Norm-Constrained LMOs",
+        "year": 2025,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "zmushko2026onestep",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2606-30634",
+        "title": "One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining",
+        "year": 2026,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ilin2026pp",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2606.03498",
+        "title": "Demystifying Pipeline Parallelism: First Theory for PipeDream",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2606.03498"
+      },
+      "findings": []
+    },
+    {
+      "key": "elam2026breakingbubble",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2606.07881",
+        "title": "Breaking the Bubble: Asynchronous Pipeline Parallel Training with Bounded Weight Inconsistency",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2606.07881"
+      },
+      "findings": []
+    },
+    {
+      "key": "narayanan2021memory",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/NarayananPSCZ21",
+        "title": "Memory-Efficient Pipeline-Parallel DNN Training",
+        "year": 2021,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "zhuang2021accumulated",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/ZhuangWLT0L21",
+        "title": "Accumulated Decoupled Learning with Gradient Staleness Mitigation for Convolutional Neural Networks",
+        "year": 2021,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": [
+        "f-2e1d06f8ae"
+      ]
+    },
+    {
+      "key": "yang2022wpipe",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/YangZZYW22",
+        "title": "Group-based Interleaved Pipeline Parallelism for Large-scale DNN Training",
+        "year": 2022,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "sadiev2026ringmasterlmo",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2605.18174",
+        "title": "Ringmaster LMO: Asynchronous Linear Minimization Oracle Momentum Method",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2605.18174"
+      },
+      "findings": []
+    },
+    {
+      "key": "mccandlish2018empirical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1812.06162",
+        "title": "An Empirical Model of Large-Batch Training",
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1812.06162"
+      },
+      "findings": []
+    },
+    {
+      "key": "zhang2025criticalbatch",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/ZhangM0WZGFK25",
+        "title": "How Does Critical Batch Size Scale in Pre-training?",
+        "year": 2025,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "qi2024zerobubble",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/QiWHL24",
+        "title": "Zero Bubble (Almost) Pipeline Parallelism",
+        "year": 2024,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "chen2026amdp",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2605-29664",
+        "title": "AMDP: Asynchronous Multi-Directional Pipeline Parallelism for Large-Scale Models Training",
+        "year": 2026,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "mahran2026rescaled",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d8c6450a60"
+      ]
+    },
+    {
+      "key": "maziane2026loscar",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2605-20866",
+        "title": "LOSCAR-SGD: Local SGD with Communication-Computation Overlap and Delay-Corrected Sparse Model Averaging",
+        "year": 2026,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "deepseekai2025deepseekv3technicalreport",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2412.19437",
+        "title": "DeepSeek-V3 Technical Report",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2412.19437"
+      },
+      "findings": []
+    },
+    {
+      "key": "fournier2024cyclic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2403.08837",
+        "title": "Cyclic Data Parallelism for Efficient Parallelism of Deep Neural Networks",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2403.08837"
+      },
+      "findings": []
+    },
+    {
+      "key": "ultrascale_playbook",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-04bf4db14b"
+      ]
+    },
+    {
+      "key": "jung2026mitigating",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2602.03515",
+        "title": "Mitigating Staleness in Asynchronous Pipeline Parallelism via Basis Rotation",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2602.03515"
+      },
+      "findings": []
+    },
+    {
+      "key": "bergsma2025powerlines",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/085713-4171",
+        "title": "Power Lines: Scaling laws for weight decay and batch size in LLM pre-training",
+        "year": 2025,
+        "venue": "Advances in Neural Information Processing Systems 38",
+        "doi": "10.52202/085713-4171"
+      },
+      "findings": [
+        "f-541aca6b48"
+      ]
+    },
+    {
+      "key": "li2025steplaw",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2503.04715",
+        "title": "Predictable Scale: Part I, Step Law -- Optimal Hyperparameter Scaling Law in Large Language Model Pretraining",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2503.04715"
+      },
+      "findings": []
+    },
+    {
+      "key": "falcon2025h1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2507.22448",
+        "title": "Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2507.22448"
+      },
+      "findings": []
+    },
+    {
+      "key": "zyphra2025zaya1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2511.17127",
+        "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2511.17127"
+      },
+      "findings": [
+        "f-e96acbb0c2"
+      ]
+    },
+    {
+      "key": "muon2025practical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2505.02222",
+        "title": "Practical Efficiency of Muon for Pretraining",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2505.02222"
+      },
+      "findings": []
+    },
+    {
+      "key": "merrill2025critical-cbs2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/085713-3898",
+        "title": "Critical Batch Size Revisited: A Simple Empirical Approach to Large-Batch Language Model Training",
+        "year": 2025,
+        "venue": "Advances in Neural Information Processing Systems 38",
+        "doi": "10.52202/085713-3898"
+      },
+      "findings": [
+        "f-7ef9c3f061"
+      ]
+    },
+    {
+      "key": "you2017lars",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1708.03888",
+        "title": "Large Batch Training of Convolutional Networks",
+        "year": 2017,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1708.03888"
+      },
+      "findings": []
+    },
+    {
+      "key": "you2020lamb",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/YouLRHKBSDKH20",
+        "title": "Large Batch Optimization for Deep Learning: Training BERT in 76 minutes",
+        "year": 2020,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "kimiteam2025kimiK2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2507.20534",
+        "title": "Kimi K2: Open Agentic Intelligence",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2507.20534"
+      },
+      "findings": []
+    },
+    {
+      "key": "chen2022sapipe",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-1307",
+        "title": "SAPipe: Staleness-Aware Pipeline for Data Parallel DNN Training",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-1307"
+      },
+      "findings": []
+    },
+    {
+      "key": "cheon2026axk1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2601.09200",
+        "title": "A.X K1 Technical Report",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2601.09200"
+      },
+      "findings": []
+    },
+    {
+      "key": "ajroldi2026openeurollm",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2608.28308",
+        "title": "Deriving Scaling Laws for OpenEuroLLM Models: Learning Rate, Batch Size and Loss",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2608.28308"
+      },
+      "findings": []
+    },
+    {
+      "key": "guan2019xpipe",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1911.04610",
+        "title": "XPipe: Efficient Pipeline Model Parallelism for Multi-GPU DNN Training",
+        "year": 2019,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1911.04610"
+      },
+      "findings": []
+    },
+    {
+      "key": "dozat2016incorporating-nadam",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-dbe1084170"
+      ]
+    },
+    {
+      "key": "spectrain",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.1809.02839",
+        "title": "Efficient and Robust Parallel DNN Training through Model Parallelism on Multi-GPU Platform",
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1809.02839"
+      },
+      "findings": []
+    },
+    {
+      "key": "penedo2024fineweb",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/079017-0970",
+        "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+        "year": 2024,
+        "venue": "Advances in Neural Information Processing Systems 37",
+        "doi": "10.52202/079017-0970"
+      },
+      "findings": [
+        "f-17127568d6"
+      ]
+    },
+    {
+      "key": "allal2025smollm2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2502.02737",
+        "title": "SmolLM2: When Smol Goes Big -- Data-Centric Training of a Small Language Model",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2502.02737"
+      },
+      "findings": []
+    },
+    {
+      "key": "hoffmann2022training-chinchilla",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-2176",
+        "title": "Training Compute-Optimal Large Language Models",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-2176"
+      },
+      "findings": [
+        "f-cbc800df61"
+      ]
+    },
+    {
+      "key": "guan2025pipeoptim",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/tkde.2025.3543225",
+        "title": "PipeOptim: Ensuring Effective 1F1B Schedule With Optimizer-Dependent Weight Prediction",
+        "year": 2025,
+        "venue": "IEEE Transactions on Knowledge and Data Engineering",
+        "doi": "10.1109/tkde.2025.3543225"
+      },
+      "findings": []
+    },
+    {
+      "key": "liu2025muonscalable",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2502.16982",
+        "title": "Muon is Scalable for LLM Training",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2502.16982"
+      },
+      "findings": []
+    },
+    {
+      "key": "poolside2026laguna",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2605.27605",
+        "title": "Laguna M.1/XS.2 Technical Report",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2605.27605"
+      },
+      "findings": []
+    },
+    {
+      "key": "vyas2024soap",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d537e6ad60"
+      ]
+    },
+    {
+      "key": "xie2024adan",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/tpami.2024.3423382",
+        "title": "Adan: Adaptive Nesterov Momentum Algorithm for Faster Optimizing Deep Models",
+        "year": 2024,
+        "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "doi": "10.1109/tpami.2024.3423382"
+      },
+      "findings": [
+        "f-1b62882681"
+      ]
+    },
+    {
+      "key": "ren2021zerooffload",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2101.06840",
+        "title": "ZeRO-Offload: Democratizing Billion-Scale Model Training",
+        "year": 2021,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2101.06840"
+      },
+      "findings": []
+    },
+    {
+      "key": "hagele2024scaling",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/nips/HageleBKAWJ24",
+        "title": "Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations",
+        "year": 2024,
+        "venue": "NeurIPS",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "liu2024mobilellm",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2402.14905",
+        "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2402.14905"
+      },
+      "findings": [
+        "f-d40a83322c"
+      ]
+    },
+    {
+      "key": "maranjyan2025dissertation",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.25781/kaust-wh234",
+        "title": "First Provably Optimal Asynchronous SGD for Homogeneous and Heterogeneous Data",
+        "year": 2025,
+        "venue": "KAUST Research Repository",
+        "doi": "10.25781/kaust-wh234"
+      },
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-c9a268ed94",
+      "rule": "CIT007",
+      "severity": "error",
+      "key": null,
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1423,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "BibTeX syntax error; this entry is skipped: syntax error",
+        "zh": "BibTeX 语法错误，该条目会被跳过：syntax error"
+      },
+      "data": {
+        "detail": "syntax error"
+      }
+    },
+    {
+      "id": "f-3b318e7245",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "maranjyan2025mindflayer",
+      "field": "author",
+      "location": {
+        "file": "references.bib",
+        "line": 32,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'maranjyan2025mindflayer' differ from dblp: other given names: Artavazd Maranjyan (recorded: Arto Maranjyan).",
+        "zh": "条目 'maranjyan2025mindflayer' 的作者与 dblp 的记录不一致：名字不同：Artavazd Maranjyan（记录为 Arto Maranjyan）。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [],
+        "suggestion": "Maranjyan, Arto and Omar, Omar Shaikh and Richtárik, Peter",
+        "detail": "other given names: Artavazd Maranjyan (recorded: Arto Maranjyan)",
+        "detail_zh": "名字不同：Artavazd Maranjyan（记录为 Arto Maranjyan）"
+      }
+    },
+    {
+      "id": "f-12456b0ba1",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "yang2019pipemare",
+      "field": "eprint",
+      "location": {
+        "file": "references.bib",
+        "line": 155,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'yang2019pipemare' cites a preprint that has been published in MLSys (2021). Cite the published version and keep the eprint field.",
+        "zh": "'yang2019pipemare' 引用的预印本已正式发表于 MLSys（2021）。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "MLSys",
+        "found_year": 2021,
+        "published_id": "conf/mlsys/Yang00RAS21",
+        "doi": "",
+        "doi_note": "",
+        "doi_note_zh": "",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "MLSys"
+          ],
+          [
+            "year",
+            "2021"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-ae5b5bead7",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "Lin_EC_SGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 957,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 766,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'Lin_EC_SGD' and 'EC-SGD' look like the same work (same title and year).",
+        "zh": "条目 'Lin_EC_SGD' 与 'EC-SGD' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "EC-SGD",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-9c28ff8891",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "induced",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 996,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 925,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'induced' and 'A_better_alternative' look like the same work (same title and year).",
+        "zh": "条目 'induced' 与 'A_better_alternative' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "A_better_alternative",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-05b680439c",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "richtarik2021ef21",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1114,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 710,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'richtarik2021ef21' and 'EF21' look like the same work (same title and year).",
+        "zh": "条目 'richtarik2021ef21' 与 'EF21' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "EF21",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-e71a9c0f8e",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "gorbunov2021marina",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1145,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 759,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'gorbunov2021marina' and 'MARINA' look like the same work (same title and year).",
+        "zh": "条目 'gorbunov2021marina' 与 'MARINA' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "MARINA",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-c9133709b1",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "brown2020language",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1152,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 671,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'brown2020language' and 'GPT3' look like the same work (same title and year).",
+        "zh": "条目 'brown2020language' 与 'GPT3' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "GPT3",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-0514b681cc",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "konevcny2016federatedlearning",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1194,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 1187,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'konevcny2016federatedlearning' and 'konevcny2016federated' look like the same work (same title and year).",
+        "zh": "条目 'konevcny2016federatedlearning' 与 'konevcny2016federated' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "konevcny2016federated",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-5d73711d9f",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "Cnat",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1300,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 1292,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'Cnat' and 'horvath2019natural' look like the same work (same arXiv ID).",
+        "zh": "条目 'Cnat' 与 'horvath2019natural' 疑似同一篇文献（arXiv 编号相同）。"
+      },
+      "data": {
+        "other": "horvath2019natural",
+        "reason": "arXiv ID",
+        "reason_zh": "arXiv 编号"
+      }
+    },
+    {
+      "id": "f-36ec1caa64",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "stich2018sparsified",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1308,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 940,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'stich2018sparsified' and 'Stich-EF-NIPS2018' look like the same work (same title and year).",
+        "zh": "条目 'stich2018sparsified' 与 'Stich-EF-NIPS2018' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "Stich-EF-NIPS2018",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-2883b48bbe",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "tang2019doublesqueeze",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1463,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 803,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'tang2019doublesqueeze' and 'DoubleSqueeze2019' look like the same work (same title and year).",
+        "zh": "条目 'tang2019doublesqueeze' 与 'DoubleSqueeze2019' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "DoubleSqueeze2019",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-7219f3dcf0",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "philippenko2020artemis",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1577,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 832,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'philippenko2020artemis' and 'Artemis2020' look like the same work (same arXiv ID).",
+        "zh": "条目 'philippenko2020artemis' 与 'Artemis2020' 疑似同一篇文献（arXiv 编号相同）。"
+      },
+      "data": {
+        "other": "Artemis2020",
+        "reason": "arXiv ID",
+        "reason_zh": "arXiv 编号"
+      }
+    },
+    {
+      "id": "f-847879a2e9",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "safaryan2021fednl",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1584,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 717,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'safaryan2021fednl' and 'FedNL' look like the same work (same arXiv ID).",
+        "zh": "条目 'safaryan2021fednl' 与 'FedNL' 疑似同一篇文献（arXiv 编号相同）。"
+      },
+      "data": {
+        "other": "FedNL",
+        "reason": "arXiv ID",
+        "reason_zh": "arXiv 编号"
+      }
+    },
+    {
+      "id": "f-7838b66690",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "recht2011hogwild",
+      "field": "author",
+      "location": {
+        "file": "references.bib",
+        "line": 1618,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'recht2011hogwild' differ from dblp: the first author is Feng Niu.",
+        "zh": "条目 'recht2011hogwild' 的作者与 dblp 的记录不一致：第一作者应为 Feng Niu。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [],
+        "suggestion": "Niu, Feng and Recht, Benjamin and Ré, Christopher and Wright, Stephen J.",
+        "detail": "the first author is Feng Niu",
+        "detail_zh": "第一作者应为 Feng Niu"
+      }
+    },
+    {
+      "id": "f-2e7f551e07",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "wu2022delay",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1877,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 364,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'wu2022delay' and 'wu2022delayadaptive' look like the same work (same title and year).",
+        "zh": "条目 'wu2022delay' 与 'wu2022delayadaptive' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "wu2022delayadaptive",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-a1a00a3745",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "bst",
+      "field": "author",
+      "location": {
+        "file": "references.bib",
+        "line": 2423,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'bst' differ from dblp: other given names: Tony Silveti-Falls (recorded: Antonio Silveti-Falls).",
+        "zh": "条目 'bst' 的作者与 dblp 的记录不一致：名字不同：Tony Silveti-Falls（记录为 Antonio Silveti-Falls）。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [],
+        "suggestion": "Islamov, Rustem and Machacek, Roman and Lucchi, Aurélien and Silveti-Falls, Antonio and Gorbunov, Eduard and Cevher, Volkan",
+        "detail": "other given names: Tony Silveti-Falls (recorded: Antonio Silveti-Falls)",
+        "detail_zh": "名字不同：Tony Silveti-Falls（记录为 Antonio Silveti-Falls）"
+      }
+    },
+    {
+      "id": "f-2e1d06f8ae",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "zhuang2021accumulated",
+      "field": "author",
+      "location": {
+        "file": "references.bib",
+        "line": 2513,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'zhuang2021accumulated' differ from dblp: not on the record: Toh Kar-Ann.",
+        "zh": "条目 'zhuang2021accumulated' 的作者与 dblp 的记录不一致：记录中没有：Toh Kar-Ann。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [
+          "Toh Kar-Ann"
+        ],
+        "suggestion": "Zhuang, Huiping and Weng, Zhenyu and Luo, Fulin and Toj, Kar-Ann and Li, Haizhou and Lin, Zhiping",
+        "detail": "not on the record: Toh Kar-Ann",
+        "detail_zh": "记录中没有：Toh Kar-Ann"
+      }
+    },
+    {
+      "id": "f-e96acbb0c2",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "zyphra2025zaya1",
+      "field": "eprint",
+      "location": {
+        "file": "references.bib",
+        "line": 2785,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'zyphra2025zaya1' cites a preprint that has been published in ISC High Performance (2026), DOI 10.23919/isc.2026.11520488. Cite the published version and keep the eprint field.",
+        "zh": "'zyphra2025zaya1' 引用的预印本已正式发表于 ISC High Performance（2026），DOI 10.23919/isc.2026.11520488。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "ISC High Performance",
+        "found_year": 2026,
+        "published_id": "conf/supercomputer/AnthonyTSRMGSWI26",
+        "doi": "10.23919/isc.2026.11520488",
+        "doi_note": ", DOI 10.23919/isc.2026.11520488",
+        "doi_note_zh": "，DOI 10.23919/isc.2026.11520488",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "ISC High Performance"
+          ],
+          [
+            "year",
+            "2026"
+          ],
+          [
+            "doi",
+            "10.23919/isc.2026.11520488"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-d40a83322c",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "liu2024mobilellm",
+      "field": "eprint",
+      "location": {
+        "file": "references.bib",
+        "line": 2983,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'liu2024mobilellm' cites a preprint that has been published in ICML (2024). Cite the published version and keep the eprint field.",
+        "zh": "'liu2024mobilellm' 引用的预印本已正式发表于 ICML（2024）。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "ICML",
+        "found_year": 2024,
+        "published_id": "conf/icml/Liu0ILTFXCSKLC24",
+        "doi": "",
+        "doi_note": "",
+        "doi_note_zh": "",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "ICML"
+          ],
+          [
+            "year",
+            "2024"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-848870f371",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "maranjyan2025dissertation",
+      "field": null,
+      "location": {
+        "file": "references_to_add.bib",
+        "line": 1,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "references.bib",
+          "line": 1,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'maranjyan2025dissertation' and 'maranjyan2025thesis' look like the same work (same DOI).",
+        "zh": "条目 'maranjyan2025dissertation' 与 'maranjyan2025thesis' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "maranjyan2025thesis",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-538a6c7885",
+      "rule": "RUN002",
+      "severity": "info",
+      "key": null,
+      "field": null,
+      "location": null,
+      "related": [],
+      "message": {
+        "en": "26 reference(s) were checked through DataCite because arXiv did not answer. What only arXiv knows (withdrawn papers, titles of earlier versions) was not checked; re-run later for a full check.",
+        "zh": "有 26 条文献因 arXiv 未应答，改用 DataCite 核查。只有 arXiv 掌握的信息（论文是否撤回、早期版本的标题）这次未能核查；稍后重新运行可完整核查。"
+      },
+      "data": {
+        "count": 26,
+        "sources": "arXiv",
+        "substitutes": "DataCite",
+        "substituted": [
+          "arxiv"
+        ]
+      }
+    },
+    {
+      "id": "f-433742d049",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "maranjyan2025thesis",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'maranjyan2025thesis' is never cited.",
+        "zh": "条目 'maranjyan2025thesis' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a9307367d6",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "maranjyan2025thesis",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'maranjyan2025thesis' (@phdthesis) lacks required field(s): school.",
+        "zh": "条目 'maranjyan2025thesis'（@phdthesis）缺少必填字段：school。"
+      },
+      "data": {
+        "entry_type": "phdthesis",
+        "fields": "school"
+      }
+    },
+    {
+      "id": "f-cc339ee002",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "maranjyan2025gradskip",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 37,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'maranjyan2025gradskip' is never cited.",
+        "zh": "条目 'maranjyan2025gradskip' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b4b9e1c3bc",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "maranjyan2024differentially",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 45,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'maranjyan2024differentially' is never cited.",
+        "zh": "条目 'maranjyan2024differentially' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-18c199016b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "condat2025locodl",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 52,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'condat2025locodl' is never cited.",
+        "zh": "条目 'condat2025locodl' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0d862684a4",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "grigoryan2023menshov",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 59,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'grigoryan2023menshov' is never cited.",
+        "zh": "条目 'grigoryan2023menshov' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6d33b87e93",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "grigoryan2021divergence",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 70,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'grigoryan2021divergence' is never cited.",
+        "zh": "条目 'grigoryan2021divergence' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-dbd29eaa96",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "grigoryan2021unconditional",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 80,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'grigoryan2021unconditional' is never cited.",
+        "zh": "条目 'grigoryan2021unconditional' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-cd9285499e",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "defazio2019ineffectiveness",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 90,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'defazio2019ineffectiveness' is never cited.",
+        "zh": "条目 'defazio2019ineffectiveness' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d30c243e86",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "odonnell2025energy",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 99,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'odonnell2025energy' is never cited.",
+        "zh": "条目 'odonnell2025energy' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-308197360b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "de2023growing",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 109,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'de2023growing' is never cited.",
+        "zh": "条目 'de2023growing' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5d409d70f3",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "elsworth2025measuring",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 120,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'elsworth2025measuring' is never cited.",
+        "zh": "条目 'elsworth2025measuring' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-88cf4f1f90",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "cottier2024rising",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 127,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'cottier2024rising' is never cited.",
+        "zh": "条目 'cottier2024rising' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a570b867b4",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "fradin2025local",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 134,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'fradin2025local' is never cited.",
+        "zh": "条目 'fradin2025local' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-289d8df280",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "jordan2024muon",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 141,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'jordan2024muon' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'jordan2024muon'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-870bbeaa18",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "kong2025clapping",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 162,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'kong2025clapping' is never cited.",
+        "zh": "条目 'kong2025clapping' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-20b4f52b80",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gupta2018shampoo",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 169,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gupta2018shampoo' is never cited.",
+        "zh": "条目 'gupta2018shampoo' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8ce47ebfcc",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "joulani2013online",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 178,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'joulani2013online' is never cited.",
+        "zh": "条目 'joulani2013online' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8942179ee1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "bistritz2019online",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 194,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'bistritz2019online' is never cited.",
+        "zh": "条目 'bistritz2019online' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b45f6e7573",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gyorgy2021adapting",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 205,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gyorgy2021adapting' is never cited.",
+        "zh": "条目 'gyorgy2021adapting' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2d1ab19204",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "li2019bandit",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 214,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'li2019bandit' is never cited.",
+        "zh": "条目 'li2019bandit' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a41147ff75",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "auer2002nonstochastic",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 228,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'auer2002nonstochastic' is never cited.",
+        "zh": "条目 'auer2002nonstochastic' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9d89386ca9",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "xie2019asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 240,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'xie2019asynchronous' is never cited.",
+        "zh": "条目 'xie2019asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-bea3faa0e7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "fraboni2023general",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 247,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'fraboni2023general' is never cited.",
+        "zh": "条目 'fraboni2023general' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-50edf47665",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lian2015asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 257,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lian2015asynchronous' is never cited.",
+        "zh": "条目 'lian2015asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-84883ef15c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2024tighttimecomplexitiesparallel",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 265,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2024tighttimecomplexitiesparallel' is never cited.",
+        "zh": "条目 'tyurin2024tighttimecomplexitiesparallel' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-7fb374032d",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2022asyncfeded",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 272,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2022asyncfeded' is never cited.",
+        "zh": "条目 'wang2022asyncfeded' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-50b7ce83e3",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2022asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 279,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2022asynchronous' is never cited.",
+        "zh": "条目 'wang2022asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-35ef67a597",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tsitsiklis1986distributed",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 290,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tsitsiklis1986distributed' is never cited.",
+        "zh": "条目 'tsitsiklis1986distributed' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-e5f39899ba",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "feyzmahdavian2023asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 301,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'feyzmahdavian2023asynchronous' is never cited.",
+        "zh": "条目 'feyzmahdavian2023asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-bea7119e0b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "shoeybi2019megatron",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 311,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'shoeybi2019megatron' is never cited.",
+        "zh": "条目 'shoeybi2019megatron' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-87754d7490",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "narayanan2021efficient",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 318,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'narayanan2021efficient' has no DOI; Crossref records 10.1145/3458817.3476209 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'narayanan2021efficient' 没有 DOI；Crossref 记录的 DOI 是 10.1145/3458817.3476209。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1145/3458817.3476209",
+        "suggestion": "10.1145/3458817.3476209"
+      }
+    },
+    {
+      "id": "f-06561abb8a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "jouppi2017datacenter",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 326,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'jouppi2017datacenter' is never cited.",
+        "zh": "条目 'jouppi2017datacenter' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-30565359c1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "iea2025energy",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 335,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'iea2025energy' is never cited.",
+        "zh": "条目 'iea2025energy' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-378296c500",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "iea2025energy",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 335,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'iea2025energy' (@report) lacks required field(s): institution.",
+        "zh": "条目 'iea2025energy'（@report）缺少必填字段：institution。"
+      },
+      "data": {
+        "entry_type": "report",
+        "fields": "institution"
+      }
+    },
+    {
+      "id": "f-f4ca747b52",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "strubell2020energy",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 344,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'strubell2020energy' is never cited.",
+        "zh": "条目 'strubell2020energy' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0748af311b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "pan2016cyclades",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 354,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'pan2016cyclades' is never cited.",
+        "zh": "条目 'pan2016cyclades' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-625374f03b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wu2022delayadaptive",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 364,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wu2022delayadaptive' is never cited.",
+        "zh": "条目 'wu2022delayadaptive' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-7827a865c1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zheng2017asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 379,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zheng2017asynchronous' is never cited.",
+        "zh": "条目 'zheng2017asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9f444cac5a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "rajbhandari2020zero",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 393,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'rajbhandari2020zero' has no DOI; Crossref records 10.1109/sc41405.2020.00024 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'rajbhandari2020zero' 没有 DOI；Crossref 记录的 DOI 是 10.1109/sc41405.2020.00024。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1109/sc41405.2020.00024",
+        "suggestion": "10.1109/sc41405.2020.00024"
+      }
+    },
+    {
+      "id": "f-4c20a5242a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "hu2022lora",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 402,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'hu2022lora' is never cited.",
+        "zh": "条目 'hu2022lora' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0e17291d82",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "hu2022lora",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 402,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'hu2022lora' (@article) lacks required field(s): journal.",
+        "zh": "条目 'hu2022lora'（@article）缺少必填字段：journal。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "journal"
+      }
+    },
+    {
+      "id": "f-d759a76946",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wan2024efficient",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 409,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wan2024efficient' is never cited.",
+        "zh": "条目 'wan2024efficient' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-e8036c21da",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "goyal2017accurate",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 418,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'goyal2017accurate' is never cited.",
+        "zh": "条目 'goyal2017accurate' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1547db8846",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "douillard2024diloco",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 425,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'douillard2024diloco' is never cited.",
+        "zh": "条目 'douillard2024diloco' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8e50091658",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "ananthanarayanan2013effectivestraggler",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 434,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ananthanarayanan2013effectivestraggler' is never cited.",
+        "zh": "条目 'ananthanarayanan2013effectivestraggler' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-334930dcb8",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "robbins1951stochastic",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 448,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'robbins1951stochastic' is never cited.",
+        "zh": "条目 'robbins1951stochastic' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-685bc77d97",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "bottou2018optimization",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 458,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'bottou2018optimization' is never cited.",
+        "zh": "条目 'bottou2018optimization' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5b713bcecc",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "grattafiori2024llama",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 469,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'grattafiori2024llama' is never cited.",
+        "zh": "条目 'grattafiori2024llama' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-69b2ca5668",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "covington2016deep",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 476,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'covington2016deep' is never cited.",
+        "zh": "条目 'covington2016deep' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-fa1f6ea38b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "bojarski2016end",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 484,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'bojarski2016end' is never cited.",
+        "zh": "条目 'bojarski2016end' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8cd4243007",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "dean2012large",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 491,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'dean2012large' is never cited.",
+        "zh": "条目 'dean2012large' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-60a748d960",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "li2020pytorch",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 502,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'li2020pytorch' is never cited.",
+        "zh": "条目 'li2020pytorch' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1acad7bc77",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "li2014communication",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 509,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'li2014communication' is never cited.",
+        "zh": "条目 'li2014communication' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9c225a715a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhao2018federated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 517,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhao2018federated' is never cited.",
+        "zh": "条目 'zhao2018federated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-52139cd7ea",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tan2022towards",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 524,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tan2022towards' is never cited.",
+        "zh": "条目 'tan2022towards' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2e5af3182c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "blatt2007convergent",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 535,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'blatt2007convergent' is never cited.",
+        "zh": "条目 'blatt2007convergent' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2f69e8167a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "SAGA",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 546,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'SAGA' is never cited.",
+        "zh": "条目 'SAGA' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4d046277b8",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gurbuzbalaban2017convergence",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 554,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gurbuzbalaban2017convergence' is never cited.",
+        "zh": "条目 'gurbuzbalaban2017convergence' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-da33ad4852",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "roux2012stochastic",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 565,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'roux2012stochastic' is never cited.",
+        "zh": "条目 'roux2012stochastic' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f6f8a56d01",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "schmidt2017minimizing",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 573,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'schmidt2017minimizing' is never cited.",
+        "zh": "条目 'schmidt2017minimizing' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9ea88d14dd",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhang2023no",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 583,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhang2023no' is never cited.",
+        "zh": "条目 'zhang2023no' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-27f32c13a1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2024achieving",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 592,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2024achieving' is never cited.",
+        "zh": "条目 'wang2024achieving' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3440d1dd1f",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "glasgow2022asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 600,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'glasgow2022asynchronous' is never cited.",
+        "zh": "条目 'glasgow2022asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1768871808",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2025incremental",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 609,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2025incremental' is never cited.",
+        "zh": "条目 'wang2025incremental' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1f2602f184",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "vanli2018global",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 615,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'vanli2018global' is never cited.",
+        "zh": "条目 'vanli2018global' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-40d339ac26",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "mania2017perturbed",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 626,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'mania2017perturbed' has no DOI; Crossref records 10.1137/16m1057000 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'mania2017perturbed' 没有 DOI；Crossref 记录的 DOI 是 10.1137/16m1057000。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1137/16m1057000",
+        "suggestion": "10.1137/16m1057000"
+      }
+    },
+    {
+      "id": "f-2537f55908",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "agarwal2011distributed",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 637,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'agarwal2011distributed' is never cited.",
+        "zh": "条目 'agarwal2011distributed' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1d25968b5b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "alahyane2025optimizing",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 645,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'alahyane2025optimizing' is never cited.",
+        "zh": "条目 'alahyane2025optimizing' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d2c46cd436",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Transformer2017",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 652,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Transformer2017' is never cited.",
+        "zh": "条目 'Transformer2017' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-dca39dccfb",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Koloskova2019-DecentralizedEC-2019",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 663,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Koloskova2019-DecentralizedEC-2019' is never cited.",
+        "zh": "条目 'Koloskova2019-DecentralizedEC-2019' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-070db80ee2",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "GPT3",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 671,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'GPT3' is never cited.",
+        "zh": "条目 'GPT3' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9b4194a0f5",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "GPT4",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 682,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'GPT4' is never cited.",
+        "zh": "条目 'GPT4' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-50cf130cb8",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Gemini",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 689,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Gemini' is never cited.",
+        "zh": "条目 'Gemini' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1cf86403f7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "SPIDER",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 696,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'SPIDER' is never cited.",
+        "zh": "条目 'SPIDER' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d0b904c0af",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "SARAH",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 703,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'SARAH' is never cited.",
+        "zh": "条目 'SARAH' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f4e7527e51",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "EF21",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 710,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'EF21' is never cited.",
+        "zh": "条目 'EF21' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-99650bc81e",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "FedNL",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 717,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'FedNL' is never cited.",
+        "zh": "条目 'FedNL' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-cbcfe7a29f",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "ADIANA",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 724,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ADIANA' is never cited.",
+        "zh": "条目 'ADIANA' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-17f4c4d465",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "DCGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 731,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'DCGD' is never cited.",
+        "zh": "条目 'DCGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6df65518be",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Alistarh-EF-NIPS2018",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 738,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Alistarh-EF-NIPS2018' is never cited.",
+        "zh": "条目 'Alistarh-EF-NIPS2018' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-14e13523cd",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Seide2014",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 745,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Seide2014' is never cited.",
+        "zh": "条目 'Seide2014' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-7bf8c14ac1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "PowerSGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 752,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'PowerSGD' is never cited.",
+        "zh": "条目 'PowerSGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d1731ad853",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "MARINA",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 759,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'MARINA' is never cited.",
+        "zh": "条目 'MARINA' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-aa8671f9cb",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "EC-SGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 766,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'EC-SGD' is never cited.",
+        "zh": "条目 'EC-SGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-166ecbb001",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "johnson2013accelerating",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 773,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'johnson2013accelerating' is never cited.",
+        "zh": "条目 'johnson2013accelerating' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-695082596c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zeyuan2016improvedSVRG",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 781,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zeyuan2016improvedSVRG' is never cited.",
+        "zh": "条目 'zeyuan2016improvedSVRG' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d2a2e78e5f",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "EC-LSVRG",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 796,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'EC-LSVRG' is never cited.",
+        "zh": "条目 'EC-LSVRG' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d0aed3e93a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "DoubleSqueeze2019",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 803,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'DoubleSqueeze2019' is never cited.",
+        "zh": "条目 'DoubleSqueeze2019' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1774a46f9a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "errorSGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 818,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'errorSGD' is never cited.",
+        "zh": "条目 'errorSGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6da3a12725",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Artemis2020",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 832,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Artemis2020' is never cited.",
+        "zh": "条目 'Artemis2020' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-684359ae96",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "DIANA",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 839,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'DIANA' is never cited.",
+        "zh": "条目 'DIANA' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-930aa157ef",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Bengio+chapter2007",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 846,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Bengio+chapter2007' is never cited.",
+        "zh": "条目 'Bengio+chapter2007' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a466542d6b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Hinton06",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 854,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Hinton06' is never cited.",
+        "zh": "条目 'Hinton06' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-bbbd76205a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "goodfellow2016deep",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 863,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'goodfellow2016deep' is never cited.",
+        "zh": "条目 'goodfellow2016deep' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2eea568fb5",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "khaled2020better",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 871,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'khaled2020better' is never cited.",
+        "zh": "条目 'khaled2020better' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f4ad8d7106",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "stich2020biased",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 878,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'stich2020biased' is never cited.",
+        "zh": "条目 'stich2020biased' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-55ce72f941",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "beznosikov2020biased",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 886,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'beznosikov2020biased' is never cited.",
+        "zh": "条目 'beznosikov2020biased' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9f8e5f4ec5",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "UP2021",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 893,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'UP2021' is never cited.",
+        "zh": "条目 'UP2021' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5df7851f57",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "PAGE",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 900,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'PAGE' is never cited.",
+        "zh": "条目 'PAGE' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-86d635289c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Karimireddy_SignSGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 918,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Karimireddy_SignSGD' is never cited.",
+        "zh": "条目 'Karimireddy_SignSGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5974554128",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "A_better_alternative",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 925,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'A_better_alternative' is never cited.",
+        "zh": "条目 'A_better_alternative' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d6ab6d8e48",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "DoubleSqueeze",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 932,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'DoubleSqueeze' is never cited.",
+        "zh": "条目 'DoubleSqueeze' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2f11ffeb1e",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Stich-EF-NIPS2018",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 940,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Stich-EF-NIPS2018' is never cited.",
+        "zh": "条目 'Stich-EF-NIPS2018' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5f1ce7930d",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "mcmahan2017communication",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 947,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'mcmahan2017communication' is never cited.",
+        "zh": "条目 'mcmahan2017communication' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2211f0d8ff",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Lin_EC_SGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 957,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Lin_EC_SGD' is never cited.",
+        "zh": "条目 'Lin_EC_SGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-04dcc3fe33",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Koloskova2019DecentralizedDL",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 964,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Koloskova2019DecentralizedDL' is never cited.",
+        "zh": "条目 'Koloskova2019DecentralizedDL' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-861bc944c5",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "alistarh2017qsgd",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 971,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'alistarh2017qsgd' is never cited.",
+        "zh": "条目 'alistarh2017qsgd' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-67be9ad937",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Qsparse_local_SGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 979,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Qsparse_local_SGD' is never cited.",
+        "zh": "条目 'Qsparse_local_SGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-803a5ae305",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "CSER",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 987,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'CSER' is never cited.",
+        "zh": "条目 'CSER' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-166464681c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "induced",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 996,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'induced' is never cited.",
+        "zh": "条目 'induced' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b203878164",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chang2011libsvm",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1004,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chang2011libsvm' is never cited.",
+        "zh": "条目 'chang2011libsvm' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8fa22cbc21",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tran2019hybrid",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1014,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tran2019hybrid' is never cited.",
+        "zh": "条目 'tran2019hybrid' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-cb54da4374",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "nesterov2018lectures",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1021,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'nesterov2018lectures' is never cited.",
+        "zh": "条目 'nesterov2018lectures' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-e47017efbc",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "he2016deep",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1029,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'he2016deep' is never cited.",
+        "zh": "条目 'he2016deep' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b0e5934711",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "krizhevsky2009learning",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1037,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'krizhevsky2009learning' is never cited.",
+        "zh": "条目 'krizhevsky2009learning' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-870097b086",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "paszke2019pytorch",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1045,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'paszke2019pytorch' is never cited.",
+        "zh": "条目 'paszke2019pytorch' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1afbcb82de",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lecun2010mnist",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1052,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lecun2010mnist' is never cited.",
+        "zh": "条目 'lecun2010mnist' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-acee1e9f07",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "knuth1997Art",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1060,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'knuth1997Art' is never cited.",
+        "zh": "条目 'knuth1997Art' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9c5305a43b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "fisher1938statistical",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1069,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'fisher1938statistical' is never cited.",
+        "zh": "条目 'fisher1938statistical' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-aad894c4d4",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "fisher1938statistical",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1069,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'fisher1938statistical' (@article) lacks required field(s): journal.",
+        "zh": "条目 'fisher1938statistical'（@article）缺少必填字段：journal。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "journal"
+      }
+    },
+    {
+      "id": "f-8da96a71bf",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "khanduri2020distributed",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1076,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'khanduri2020distributed' is never cited.",
+        "zh": "条目 'khanduri2020distributed' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8f785616cf",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "sharma2019parallel",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1083,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'sharma2019parallel' is never cited.",
+        "zh": "条目 'sharma2019parallel' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-dd4287d247",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "STORM",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1090,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'STORM' is never cited.",
+        "zh": "条目 'STORM' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0ac6c223a8",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhou2020stochastic",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1098,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhou2020stochastic' is never cited.",
+        "zh": "条目 'zhou2020stochastic' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-18bc1bee93",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "xu2020compressed",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1108,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'xu2020compressed' is never cited.",
+        "zh": "条目 'xu2020compressed' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5838484b65",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "xu2020compressed",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1108,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'xu2020compressed' (@techreport) lacks required field(s): institution.",
+        "zh": "条目 'xu2020compressed'（@techreport）缺少必填字段：institution。"
+      },
+      "data": {
+        "entry_type": "techreport",
+        "fields": "institution"
+      }
+    },
+    {
+      "id": "f-1cdb3d74b0",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "richtarik2021ef21",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1114,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'richtarik2021ef21' is never cited.",
+        "zh": "条目 'richtarik2021ef21' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d00b64ce5d",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "horvath2019stochastic",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1121,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'horvath2019stochastic' is never cited.",
+        "zh": "条目 'horvath2019stochastic' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-69c5a680ca",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "haddadpour2021federated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1128,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'haddadpour2021federated' is never cited.",
+        "zh": "条目 'haddadpour2021federated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3aef992a12",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "das2020improved",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1137,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'das2020improved' is never cited.",
+        "zh": "条目 'das2020improved' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1bdab1928f",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gorbunov2021marina",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1145,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gorbunov2021marina' is never cited.",
+        "zh": "条目 'gorbunov2021marina' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6f6d3f4fc1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "brown2020language",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1152,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'brown2020language' is never cited.",
+        "zh": "条目 'brown2020language' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-564d04a7e3",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "bubeck2021universal",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1159,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'bubeck2021universal' is never cited.",
+        "zh": "条目 'bubeck2021universal' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-81438080e6",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "danilova2020recent",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1166,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'danilova2020recent' is never cited.",
+        "zh": "条目 'danilova2020recent' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-7d1135288a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "hestness2017deep",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1173,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'hestness2017deep' is never cited.",
+        "zh": "条目 'hestness2017deep' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b584d91ae9",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "ramesh2021zero",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1180,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ramesh2021zero' is never cited.",
+        "zh": "条目 'ramesh2021zero' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2a32969c86",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "konevcny2016federated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1187,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'konevcny2016federated' is never cited.",
+        "zh": "条目 'konevcny2016federated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-35db8ccd48",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "konevcny2016federatedlearning",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1194,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'konevcny2016federatedlearning' is never cited.",
+        "zh": "条目 'konevcny2016federatedlearning' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f8f6e7ccf0",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "konevcny2016federatedoptimization",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1201,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'konevcny2016federatedoptimization' is never cited.",
+        "zh": "条目 'konevcny2016federatedoptimization' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-7e5ecde1ce",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2021field",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1208,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2021field' is never cited.",
+        "zh": "条目 'wang2021field' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2be7a2d028",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "bonawitz2019towards",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1215,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'bonawitz2019towards' is never cited.",
+        "zh": "条目 'bonawitz2019towards' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3191ec3573",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "li2020federated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1222,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'li2020federated' is never cited.",
+        "zh": "条目 'li2020federated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-e9fd10bfc7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "vogels2021relaysum",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1231,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'vogels2021relaysum' is never cited.",
+        "zh": "条目 'vogels2021relaysum' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6b7e972af4",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "nedic2014distributed",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1239,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'nedic2014distributed' is never cited.",
+        "zh": "条目 'nedic2014distributed' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4c60e1d911",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tran2021hybrid",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1250,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tran2021hybrid' is never cited.",
+        "zh": "条目 'tran2021hybrid' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9d280ff69b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "liu2020optimal",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1259,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'liu2020optimal' is never cited.",
+        "zh": "条目 'liu2020optimal' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3ca1ac9269",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "kairouz2021advances",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1266,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'kairouz2021advances' is never cited.",
+        "zh": "条目 'kairouz2021advances' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d7abf0e71b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2022dasha",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1277,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2022dasha' is never cited.",
+        "zh": "条目 'tyurin2022dasha' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f711031393",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wangni2018gradient",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1284,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wangni2018gradient' is never cited.",
+        "zh": "条目 'wangni2018gradient' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8a18977b34",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "horvath2019natural",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1292,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'horvath2019natural' is never cited.",
+        "zh": "条目 'horvath2019natural' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4adc94d39d",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "Cnat",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1300,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Cnat' is never cited.",
+        "zh": "条目 'Cnat' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0d6339cd0a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "stich2018sparsified",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1308,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'stich2018sparsified' is never cited.",
+        "zh": "条目 'stich2018sparsified' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f0d639bfab",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "szlendak2021permutation",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1316,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'szlendak2021permutation' is never cited.",
+        "zh": "条目 'szlendak2021permutation' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4694993dc1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "suresh2022correlated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1323,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'suresh2022correlated' is never cited.",
+        "zh": "条目 'suresh2022correlated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2bfa6ec824",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "fatkhullin2021ef21",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1330,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'fatkhullin2021ef21' is never cited.",
+        "zh": "条目 'fatkhullin2021ef21' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-397278507c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "reddi2020adaptive",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1337,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'reddi2020adaptive' is never cited.",
+        "zh": "条目 'reddi2020adaptive' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b50fc65eb7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "ramaswamy2019federated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1344,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ramaswamy2019federated' is never cited.",
+        "zh": "条目 'ramaswamy2019federated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a89b1b5749",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lin2017deep",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1351,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lin2017deep' is never cited.",
+        "zh": "条目 'lin2017deep' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-c2ee5d009b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "carmon2020lower",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1358,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'carmon2020lower' is never cited.",
+        "zh": "条目 'carmon2020lower' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-871709f616",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "ioffe2015batch",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1369,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ioffe2015batch' is never cited.",
+        "zh": "条目 'ioffe2015batch' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d4b694feac",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhao2021faster",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1378,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhao2021faster' is never cited.",
+        "zh": "条目 'zhao2021faster' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0336c03dea",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhao2021fedpage",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1385,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhao2021fedpage' is never cited.",
+        "zh": "条目 'zhao2021fedpage' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b0ea5bb765",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "li2021zerosarah",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1392,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'li2021zerosarah' is never cited.",
+        "zh": "条目 'li2021zerosarah' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-608e722cba",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "narayanan2019pipedream",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 1399,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'narayanan2019pipedream' has no DOI; dblp records 10.1145/3341301.3359646 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'narayanan2019pipedream' 没有 DOI；dblp 记录的 DOI 是 10.1145/3341301.3359646。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "dblp",
+        "doi": "10.1145/3341301.3359646",
+        "suggestion": "10.1145/3341301.3359646"
+      }
+    },
+    {
+      "id": "f-87fdf41ffb",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "sapio2019scaling",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1407,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'sapio2019scaling' is never cited.",
+        "zh": "条目 'sapio2019scaling' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-78ad4edbf3",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "xu2021grace",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1414,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'xu2021grace' is never cited.",
+        "zh": "条目 'xu2021grace' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-886b4e90f4",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2022computation",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1431,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2022computation' is never cited.",
+        "zh": "条目 'tyurin2022computation' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0d924f59a9",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "huang2022lower",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1438,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'huang2022lower' is never cited.",
+        "zh": "条目 'huang2022lower' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-ddf844f3eb",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "philippenko2021preserved",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1445,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'philippenko2021preserved' is never cited.",
+        "zh": "条目 'philippenko2021preserved' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-17dc45fd5a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2022communication",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1454,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2022communication' is never cited.",
+        "zh": "条目 'wang2022communication' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-31b8642443",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tang2019doublesqueeze",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1463,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tang2019doublesqueeze' is never cited.",
+        "zh": "条目 'tang2019doublesqueeze' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4f3f6f58ce",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "condat2022ef",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1472,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'condat2022ef' is never cited.",
+        "zh": "条目 'condat2022ef' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4a2bf6f610",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "sahu2021rethinking",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1479,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'sahu2021rethinking' is never cited.",
+        "zh": "条目 'sahu2021rethinking' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-601a1e47b2",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "li2021canita",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1488,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'li2021canita' is never cited.",
+        "zh": "条目 'li2021canita' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-ff8fbc2619",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "khaled2020unified",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1497,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'khaled2020unified' is never cited.",
+        "zh": "条目 'khaled2020unified' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a0e7ce33f8",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "malinovsky2022variance",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1511,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'malinovsky2022variance' is never cited.",
+        "zh": "条目 'malinovsky2022variance' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-baa9430e1b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "mishchenko2022proxskip",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1520,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'mishchenko2022proxskip' is never cited.",
+        "zh": "条目 'mishchenko2022proxskip' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-837d367553",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2025birch",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1534,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2025birch' is never cited.",
+        "zh": "条目 'tyurin2025birch' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-147e4311dd",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "PSGD",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1541,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'PSGD' is never cited.",
+        "zh": "条目 'PSGD' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b473ec6a91",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "duchi2012randomized",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1550,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'duchi2012randomized' is never cited.",
+        "zh": "条目 'duchi2012randomized' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-432dce2a3b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "orvieto2022anticorrelated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1561,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'orvieto2022anticorrelated' is never cited.",
+        "zh": "条目 'orvieto2022anticorrelated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-14a6246c11",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "liu2020double",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1568,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'liu2020double' is never cited.",
+        "zh": "条目 'liu2020double' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a0b1177d50",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "philippenko2020artemis",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1577,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'philippenko2020artemis' is never cited.",
+        "zh": "条目 'philippenko2020artemis' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-051548de19",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "safaryan2021fednl",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1584,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'safaryan2021fednl' is never cited.",
+        "zh": "条目 'safaryan2021fednl' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f3f76d5eb2",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "schmidt2013fast",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1591,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'schmidt2013fast' is never cited.",
+        "zh": "条目 'schmidt2013fast' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a6c3bd4ec7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "vaswani2019fast",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1598,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'vaswani2019fast' is never cited.",
+        "zh": "条目 'vaswani2019fast' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-e5b580cff7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "meng2020fast",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1607,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'meng2020fast' is never cited.",
+        "zh": "条目 'meng2020fast' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5c58dcf789",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "murata2021bias",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1624,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'murata2021bias' is never cited.",
+        "zh": "条目 'murata2021bias' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-98975266bd",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "koloskova2022sharper",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 1631,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'koloskova2022sharper' has no DOI; Crossref records 10.52202/068431-1251 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'koloskova2022sharper' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-1251。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-1251",
+        "suggestion": "10.52202/068431-1251"
+      }
+    },
+    {
+      "id": "f-ff20f31d04",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wu2026optimalasynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1640,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wu2026optimalasynchronous' is never cited.",
+        "zh": "条目 'wu2026optimalasynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-bd02e8a77d",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "xu2021deepreduce",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1649,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'xu2021deepreduce' is never cited.",
+        "zh": "条目 'xu2021deepreduce' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-291fca8ca2",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gorbunov2020unified",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1658,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gorbunov2020unified' is never cited.",
+        "zh": "条目 'gorbunov2020unified' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-96ab56e628",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "nesterov2003introductory",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1667,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'nesterov2003introductory' is never cited.",
+        "zh": "条目 'nesterov2003introductory' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f415f6276b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lu2021optimal",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1675,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lu2021optimal' is never cited.",
+        "zh": "条目 'lu2021optimal' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3b14f74975",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lan2020first",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1684,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lan2020first' is never cited.",
+        "zh": "条目 'lan2020first' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-74c43b5f8b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "arjevani2022lower",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1691,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'arjevani2022lower' is never cited.",
+        "zh": "条目 'arjevani2022lower' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d4b42d0255",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "krizhevsky2012imagenet",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1700,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'krizhevsky2012imagenet' is never cited.",
+        "zh": "条目 'krizhevsky2012imagenet' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8284a37b2a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "esteva2017dermatologist",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1708,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'esteva2017dermatologist' is never cited.",
+        "zh": "条目 'esteva2017dermatologist' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-76815f2c11",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "kaplan2020scaling",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1719,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'kaplan2020scaling' is never cited.",
+        "zh": "条目 'kaplan2020scaling' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2ca15bb55e",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "rajpoot2024integrated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1726,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'rajpoot2024integrated' is never cited.",
+        "zh": "条目 'rajpoot2024integrated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4d3cfae900",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "mauricio2023comparing",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1737,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'mauricio2023comparing' is never cited.",
+        "zh": "条目 'mauricio2023comparing' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-7ee2cacc75",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chib2023recent",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1748,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chib2023recent' is never cited.",
+        "zh": "条目 'chib2023recent' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d643eea03b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhang2019deep",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1759,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhang2019deep' is never cited.",
+        "zh": "条目 'zhang2019deep' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1099e920a7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "ghadimi2013stochastic",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1770,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ghadimi2013stochastic' is never cited.",
+        "zh": "条目 'ghadimi2013stochastic' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-32499325ad",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "woodworth2021even",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1781,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'woodworth2021even' is never cited.",
+        "zh": "条目 'woodworth2021even' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-e19bc20e58",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "nemirovskij1983problem",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1790,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'nemirovskij1983problem' is never cited.",
+        "zh": "条目 'nemirovskij1983problem' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2181a1a493",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "nemirovskij1983problem",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1790,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'nemirovskij1983problem' (@article) lacks required field(s): journal.",
+        "zh": "条目 'nemirovskij1983problem'（@article）缺少必填字段：journal。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "journal"
+      }
+    },
+    {
+      "id": "f-a38b1c63ee",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "cotter2011better",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1797,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'cotter2011better' is never cited.",
+        "zh": "条目 'cotter2011better' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-dea4ca77bc",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gower2019sgd",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1805,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gower2019sgd' is never cited.",
+        "zh": "条目 'gower2019sgd' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-cc5803fcbb",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "dutta2018slow",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1814,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'dutta2018slow' is never cited.",
+        "zh": "条目 'dutta2018slow' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-17733c31af",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chen2016revisiting",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1823,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chen2016revisiting' is never cited.",
+        "zh": "条目 'chen2016revisiting' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-c17f449a3b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "nguyen2018sgd",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1830,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'nguyen2018sgd' is never cited.",
+        "zh": "条目 'nguyen2018sgd' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a4afa90da9",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "arjevani2020tight",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1839,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'arjevani2020tight' is never cited.",
+        "zh": "条目 'arjevani2020tight' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-174b35ed1b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "feyzmahdavian2016asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1848,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'feyzmahdavian2016asynchronous' is never cited.",
+        "zh": "条目 'feyzmahdavian2016asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2d153f2516",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "mishchenko2022asynchronous",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 1859,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'mishchenko2022asynchronous' has no DOI; Crossref records 10.52202/068431-0031 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'mishchenko2022asynchronous' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-0031。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-0031",
+        "suggestion": "10.52202/068431-0031"
+      }
+    },
+    {
+      "id": "f-3e14279c5b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "woodworth2020local",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1868,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'woodworth2020local' is never cited.",
+        "zh": "条目 'woodworth2020local' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-28e8cf2d29",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wu2022delay",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1877,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wu2022delay' is never cited.",
+        "zh": "条目 'wu2022delay' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3395d60471",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "woodworth2018graph",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1884,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'woodworth2018graph' is never cited.",
+        "zh": "条目 'woodworth2018graph' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8f511bed2a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "kingma2014adam",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1892,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'kingma2014adam' is never cited.",
+        "zh": "条目 'kingma2014adam' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d9e9ff61ce",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "cohen2021asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1899,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'cohen2021asynchronous' is never cited.",
+        "zh": "条目 'cohen2021asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-dce7fabd53",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "peng2016arock",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1908,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'peng2016arock' is never cited.",
+        "zh": "条目 'peng2016arock' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-c813c47eed",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "mishchenko2018delay",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1919,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'mishchenko2018delay' is never cited.",
+        "zh": "条目 'mishchenko2018delay' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5d48f0badf",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "aytekin2016analysis",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1928,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'aytekin2016analysis' is never cited.",
+        "zh": "条目 'aytekin2016analysis' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-52f0ff3e66",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "cannelli2016asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1935,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'cannelli2016asynchronous' is never cited.",
+        "zh": "条目 'cannelli2016asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-df9214aab7",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "nguyen2022federated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1942,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'nguyen2022federated' is never cited.",
+        "zh": "条目 'nguyen2022federated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-fe77fb9109",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "sergeev2018horovod",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1951,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'sergeev2018horovod' is never cited.",
+        "zh": "条目 'sergeev2018horovod' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0b3f1327a8",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "bauschke2011convex",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1958,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'bauschke2011convex' is never cited.",
+        "zh": "条目 'bauschke2011convex' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a832458b63",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "parikh2014proximal",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1966,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'parikh2014proximal' is never cited.",
+        "zh": "条目 'parikh2014proximal' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-67b82a5ae0",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "carmon2022making",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1977,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'carmon2022making' is never cited.",
+        "zh": "条目 'carmon2022making' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-853f4ab691",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2023optimal",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1986,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2023optimal' is never cited.",
+        "zh": "条目 'tyurin2023optimal' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-997ac4e119",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "mcmahan2016federated",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 1995,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'mcmahan2016federated' is never cited.",
+        "zh": "条目 'mcmahan2016federated' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-59b1cf6465",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "hanna2022adaptive",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2004,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'hanna2022adaptive' is never cited.",
+        "zh": "条目 'hanna2022adaptive' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-21eb4b46ad",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "hanna2020strag",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2013,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'hanna2020strag' is never cited.",
+        "zh": "条目 'hanna2020strag' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f728e8335a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "islamov2024asgrad",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2025,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'islamov2024asgrad' is never cited.",
+        "zh": "条目 'islamov2024asgrad' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0edafa0d0c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lecun1998gradient",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2034,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lecun1998gradient' is never cited.",
+        "zh": "条目 'lecun1998gradient' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d08c633627",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhu1997algorithm",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2045,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhu1997algorithm' is never cited.",
+        "zh": "条目 'zhu1997algorithm' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-c1ab07cee1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gross2011fundamentals",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2057,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gross2011fundamentals' is never cited.",
+        "zh": "条目 'gross2011fundamentals' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-4de6e344eb",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "hadjis2016omnivore",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2065,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'hadjis2016omnivore' is never cited.",
+        "zh": "条目 'hadjis2016omnivore' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-befe5970b9",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "mitliagkas2016asynchrony",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2072,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'mitliagkas2016asynchrony' is never cited.",
+        "zh": "条目 'mitliagkas2016asynchrony' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f25b5f723b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "maurer2021concentration",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2081,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'maurer2021concentration' is never cited.",
+        "zh": "条目 'maurer2021concentration' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-12cdaf914e",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "auer2002finite",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2090,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'auer2002finite' is never cited.",
+        "zh": "条目 'auer2002finite' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3f76cc5822",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "dean2013tail",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2097,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'dean2013tail' is never cited.",
+        "zh": "条目 'dean2013tail' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-5af839e76e",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gelenbe2010analysis",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2108,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gelenbe2010analysis' is never cited.",
+        "zh": "条目 'gelenbe2010analysis' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-3196011d0c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "cesa2012combinatorial",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2116,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'cesa2012combinatorial' is never cited.",
+        "zh": "条目 'cesa2012combinatorial' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f7ec2f1b42",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "combes2015combinatorial",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2127,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'combes2015combinatorial' is never cited.",
+        "zh": "条目 'combes2015combinatorial' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-339bcc80ea",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chen2013combinatorial",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2135,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chen2013combinatorial' is never cited.",
+        "zh": "条目 'chen2013combinatorial' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-76447056d6",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lin2015stochastic",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2144,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lin2015stochastic' is never cited.",
+        "zh": "条目 'lin2015stochastic' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2a01186723",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chen2016combinatorial",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2152,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chen2016combinatorial' is never cited.",
+        "zh": "条目 'chen2016combinatorial' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-50b002d865",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2018thompson",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2160,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2018thompson' is never cited.",
+        "zh": "条目 'wang2018thompson' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-fe99a9ee26",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "gai2012combinatorial",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2169,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'gai2012combinatorial' is never cited.",
+        "zh": "条目 'gai2012combinatorial' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f0ecd192ab",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "kveton2015tight",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2180,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'kveton2015tight' is never cited.",
+        "zh": "条目 'kveton2015tight' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d12482a250",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lattimore2020bandit",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2189,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lattimore2020bandit' is never cited.",
+        "zh": "条目 'lattimore2020bandit' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a5125b8118",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "mnih2008empirical",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2196,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'mnih2008empirical' is never cited.",
+        "zh": "条目 'mnih2008empirical' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-30a93c39d1",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhang2014asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2204,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhang2014asynchronous' is never cited.",
+        "zh": "条目 'zhang2014asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-682112175d",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "li2013distributed",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2213,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'li2013distributed' is never cited.",
+        "zh": "条目 'li2013distributed' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-855f65afd5",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "LattimoreS18",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2222,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'LattimoreS18' is never cited.",
+        "zh": "条目 'LattimoreS18' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-183da2f9fd",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2024shadowheart",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2229,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2024shadowheart' is never cited.",
+        "zh": "条目 'tyurin2024shadowheart' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-58d6866e71",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2024freya",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2237,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2024freya' is never cited.",
+        "zh": "条目 'tyurin2024freya' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-7dfb8258ca",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "tyurin2024optimalgraph",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2245,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'tyurin2024optimalgraph' is never cited.",
+        "zh": "条目 'tyurin2024optimalgraph' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-aabe862ad5",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "stich2020error",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2253,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'stich2020error' is never cited.",
+        "zh": "条目 'stich2020error' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-231cc75bce",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "lian2018asynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2263,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'lian2018asynchronous' is never cited.",
+        "zh": "条目 'lian2018asynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-f449f72c50",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "scaman2017optimal",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2272,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'scaman2017optimal' is never cited.",
+        "zh": "条目 'scaman2017optimal' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-48e94a4f6c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "boucheron2005moment",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2281,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'boucheron2005moment' is never cited.",
+        "zh": "条目 'boucheron2005moment' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-647a098d2a",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "boucheron2005moment",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2281,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'boucheron2005moment' (@article) lacks required field(s): journal.",
+        "zh": "条目 'boucheron2005moment'（@article）缺少必填字段：journal。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "journal"
+      }
+    },
+    {
+      "id": "f-ea97de7a48",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "yurochkin2019bayesian",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2287,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'yurochkin2019bayesian' is never cited.",
+        "zh": "条目 'yurochkin2019bayesian' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-aec3ff2a34",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "xiao2017fashion",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2301,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'xiao2017fashion' is never cited.",
+        "zh": "条目 'xiao2017fashion' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-b51a5ef35e",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "leblond2017asaga",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2308,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'leblond2017asaga' is never cited.",
+        "zh": "条目 'leblond2017asaga' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-1e7638c9b4",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "leblond2018improvedAsynchronous",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2322,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'leblond2018improvedAsynchronous' is never cited.",
+        "zh": "条目 'leblond2018improvedAsynchronous' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6c18bf95ea",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "assran2020advances",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2332,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'assran2020advances' is never cited.",
+        "zh": "条目 'assran2020advances' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6ec083dddc",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhao2016fast",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2343,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhao2016fast' is never cited.",
+        "zh": "条目 'zhao2016fast' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2111535283",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "zhao2016fast",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2343,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhao2016fast' (@inproceedings) lacks required field(s): booktitle.",
+        "zh": "条目 'zhao2016fast'（@inproceedings）缺少必填字段：booktitle。"
+      },
+      "data": {
+        "entry_type": "inproceedings",
+        "fields": "booktitle"
+      }
+    },
+    {
+      "id": "f-9d3750f97b",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "reddi2015variance",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2352,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'reddi2015variance' is never cited.",
+        "zh": "条目 'reddi2015variance' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6dc9ded23a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "zhou2018simple",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2360,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'zhou2018simple' is never cited.",
+        "zh": "条目 'zhou2018simple' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-34708bc637",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chen2025data",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2369,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chen2025data' is never cited.",
+        "zh": "条目 'chen2025data' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-95301b68d4",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chowdhery2023palm",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2376,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chowdhery2023palm' is never cited.",
+        "zh": "条目 'chowdhery2023palm' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8a8025ceae",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "yuan2025mars",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2386,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'yuan2025mars' is never cited.",
+        "zh": "条目 'yuan2025mars' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-13244fc732",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "chen2023generalized",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2395,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'chen2023generalized' is never cited.",
+        "zh": "条目 'chen2023generalized' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0c31187252",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "khirirat2025better",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2404,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'khirirat2025better' is never cited.",
+        "zh": "条目 'khirirat2025better' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0c505ec000",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "trajectorylgi",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2442,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'trajectorylgi' is never cited.",
+        "zh": "条目 'trajectorylgi' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-bc915f7cc4",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "huang2019gpipe",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2477,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'huang2019gpipe' is never cited.",
+        "zh": "条目 'huang2019gpipe' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-8f1c14fb6a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "xu2020staleness",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2502,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'xu2020staleness' is never cited.",
+        "zh": "条目 'xu2020staleness' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-cfc93972d8",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "huo2018decoupled",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2525,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'huo2018decoupled' is never cited.",
+        "zh": "条目 'huo2018decoupled' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-2c9f2ecf2d",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "kovalev2025trustregion",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2546,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'kovalev2025trustregion' is never cited.",
+        "zh": "条目 'kovalev2025trustregion' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d9cfafd7ef",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "wang2016parallelfrankwolfe",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2555,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'wang2016parallelfrankwolfe' is never cited.",
+        "zh": "条目 'wang2016parallelfrankwolfe' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-616abceb42",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "park2020hetpipe",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2580,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'park2020hetpipe' is never cited.",
+        "zh": "条目 'park2020hetpipe' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-19f4d18745",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "colin2019theoretical",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2591,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'colin2019theoretical' is never cited.",
+        "zh": "条目 'colin2019theoretical' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-0895f56067",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "busbridge2023ema",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2599,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'busbridge2023ema' is never cited.",
+        "zh": "条目 'busbridge2023ema' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-72b87d72d6",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "shallue2019measuring",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2613,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'shallue2019measuring' is never cited.",
+        "zh": "条目 'shallue2019measuring' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-a77dbd0d27",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "riabinin2025gluon",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2630,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'riabinin2025gluon' is never cited.",
+        "zh": "条目 'riabinin2025gluon' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-12f896dc9c",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "cutkosky2020momentum",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2651,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'cutkosky2020momentum' is never cited.",
+        "zh": "条目 'cutkosky2020momentum' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-722e0fba01",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "shulgin2026inexactmuon",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2665,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'shulgin2026inexactmuon' is never cited.",
+        "zh": "条目 'shulgin2026inexactmuon' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-9105fac734",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "karimi2016linear",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2672,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'karimi2016linear' is never cited.",
+        "zh": "条目 'karimi2016linear' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-dd2664727a",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "bolte2007lojasiewicz",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2685,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'bolte2007lojasiewicz' is never cited.",
+        "zh": "条目 'bolte2007lojasiewicz' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-6a1d985491",
+      "rule": "CIT003",
+      "severity": "info",
+      "key": "fatkhullin2022sharp",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2697,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'fatkhullin2022sharp' is never cited.",
+        "zh": "条目 'fatkhullin2022sharp' 从未被引用。"
+      },
+      "data": {}
+    },
+    {
+      "id": "f-d8c6450a60",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "mahran2026rescaled",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2706,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'mahran2026rescaled' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'mahran2026rescaled'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-04bf4db14b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ultrascale_playbook",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2739,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ultrascale_playbook' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ultrascale_playbook'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-541aca6b48",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "bergsma2025powerlines",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 2753,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bergsma2025powerlines' has no DOI; Crossref records 10.52202/085713-4171 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'bergsma2025powerlines' 没有 DOI；Crossref 记录的 DOI 是 10.52202/085713-4171。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/085713-4171",
+        "suggestion": "10.52202/085713-4171"
+      }
+    },
+    {
+      "id": "f-7ef9c3f061",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "merrill2025critical-cbs2",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 2800,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'merrill2025critical-cbs2' has no DOI; Crossref records 10.52202/085713-3898 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'merrill2025critical-cbs2' 没有 DOI；Crossref 记录的 DOI 是 10.52202/085713-3898。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/085713-3898",
+        "suggestion": "10.52202/085713-3898"
+      }
+    },
+    {
+      "id": "f-dbe1084170",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "dozat2016incorporating-nadam",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2870,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'dozat2016incorporating-nadam' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'dozat2016incorporating-nadam'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-17127568d6",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "penedo2024fineweb",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 2887,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'penedo2024fineweb' has no DOI; Crossref records 10.52202/079017-0970 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'penedo2024fineweb' 没有 DOI；Crossref 记录的 DOI 是 10.52202/079017-0970。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/079017-0970",
+        "suggestion": "10.52202/079017-0970"
+      }
+    },
+    {
+      "id": "f-cbc800df61",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hoffmann2022training-chinchilla",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 2903,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hoffmann2022training-chinchilla' has no DOI; Crossref records 10.52202/068431-2176 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hoffmann2022training-chinchilla' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-2176。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-2176",
+        "suggestion": "10.52202/068431-2176"
+      }
+    },
+    {
+      "id": "f-d537e6ad60",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "vyas2024soap",
+      "field": null,
+      "location": {
+        "file": "references.bib",
+        "line": 2948,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'vyas2024soap' could not be verified: similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'vyas2024soap'：存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "similar works exist but none matches unambiguously",
+        "reasons_text_zh": "存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-1b62882681",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "xie2024adan",
+      "field": "doi",
+      "location": {
+        "file": "references.bib",
+        "line": 2955,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'xie2024adan' has no DOI; Crossref records 10.1109/tpami.2024.3423382 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'xie2024adan' 没有 DOI；Crossref 记录的 DOI 是 10.1109/tpami.2024.3423382。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1109/tpami.2024.3423382",
+        "suggestion": "10.1109/tpami.2024.3423382"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 326,
+    "truncated": false
+  }
+}

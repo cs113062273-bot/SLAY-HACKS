@@ -45,7 +45,7 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 
 ## Owner decisions still open (December 12)
 
-- [x] Run paper-preflight 1.0.0 on the same data (HALLMARK v1.2.3, Zenodo 104, the eighth-audit papers) for a same-scorer comparison, at zero cost with no email or keys set. Approved December 12; scheduled after the eighth audit so it cannot spend that run's OpenAlex allowance.
+- [x] Run paper-preflight 1.0.0 on the same data (HALLMARK v1.2.3, Zenodo 104, the eighth-audit papers) for a same-scorer comparison, at zero cost with no email or keys set. Approved December 12; run December 14 after the eighth audit and the HALLMARK v1.2.3 one-shot. Results in COMPARISON.md: HALLMARK F1 .949 vs BibWarden .937; Zenodo .806 vs .971; eighth-audit papers 58–65% vs 93% verified, 4.9–10.4 vs 4.5 false alarms per 100 references, one real error each.
 - [x] Name: renamed from Veracite to BibWarden (owner approved December 12; Veracite collided with veracite.ch and the VeraCite CLI). Internal identifiers (model folder, cache keys) keep the old working name.
 - [ ] Preliminary usability study (BibWarden vs manual vs a free general LLM; time to first actionable error, new errors re-adjudicated blind to condition): protocol in docs/HUMAN_STUDY.md; needs 8-12 participants recruited by the owner.
 - [ ] Demo video recording: owner says not yet (December 12); the core still has open work.

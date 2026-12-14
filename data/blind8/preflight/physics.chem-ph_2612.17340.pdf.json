@@ -1,0 +1,4522 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:38:48+00:00",
+    "finished_at": "2026-12-14T02:39:47+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "physics.chem-ph_2612.17340.pdf"
+    ],
+    "entries": 120,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 2,
+    "warnings": 1,
+    "infos": 105,
+    "total_findings": 108
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 106,
+      "metadata_mismatch": 2,
+      "identifier_conflict": 0,
+      "not_found": 1,
+      "cannot_determine": 11
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 7,
+        "cache_hits": 111,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 3,
+        "cache_hits": 119,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 2,
+        "cache_hits": 9,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 2,
+        "cache_hits": 10,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0953-8984/28/39/393001",
+        "title": "Applications of large-scale density functional theory in biology",
+        "year": 2016,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/0953-8984/28/39/393001"
+      },
+      "findings": [
+        "f-ffb5a72b7e"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/oxfordhb/9780198844495.001.0001",
+        "title": "The Oxford Handbook of the History of Quantum Interpretations",
+        "year": 2022,
+        "venue": null,
+        "doi": "10.1093/oxfordhb/9780198844495.001.0001"
+      },
+      "findings": [
+        "f-009c1ccac7"
+      ]
+    },
+    {
+      "key": "ref3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.71.1253",
+        "title": "Nobel Lecture: Electronic structure of matter—wave functions and density functionals",
+        "year": 1999,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.71.1253"
+      },
+      "findings": [
+        "f-2d6468648d"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.chemrev.4c00297",
+        "title": "The Analysis of Electron Densities: From Basics to Emergent Applications",
+        "year": 2024,
+        "venue": "Chemical Reviews",
+        "doi": "10.1021/acs.chemrev.4c00297"
+      },
+      "findings": [
+        "f-9a5d399e34"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.136.b864",
+        "title": "Inhomogeneous Electron Gas",
+        "year": 1964,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.136.b864"
+      },
+      "findings": [
+        "f-f2b5718c14"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/514550a",
+        "title": "The top 100 papers",
+        "year": 2014,
+        "venue": "Nature",
+        "doi": "10.1038/514550a"
+      },
+      "findings": [
+        "f-e6573a2a24"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1320d85856"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.4704546",
+        "title": "Perspective on density functional theory",
+        "year": 2012,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.4704546"
+      },
+      "findings": [
+        "f-270b5307f3"
+      ]
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2509.09882",
+        "title": "Quantum Computing Technology Roadmaps and Capability Assessment for Scientific Computing -- An analysis of use cases from the NERSC workload",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref10",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-49a360d57f"
+      ]
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-019-12875-2",
+        "title": "Unifying machine learning and quantum chemistry with a deep neural network for molecular wavefunctions",
+        "year": 2019,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-019-12875-2"
+      },
+      "findings": [
+        "f-7cace2dcd2"
+      ]
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42256-022-00461-z",
+        "title": "Autoregressive neural-network wavefunctions for ab initio quantum chemistry",
+        "year": 2022,
+        "venue": "Nature Machine Intelligence",
+        "doi": "10.1038/s42256-022-00461-z"
+      },
+      "findings": [
+        "f-eac51ac315"
+      ]
+    },
+    {
+      "key": "ref13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0157512",
+        "title": "DeepQMC: An open-source software suite for variational optimization of deep-learning molecular wave functions",
+        "year": 2023,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0157512"
+      },
+      "findings": [
+        "f-2ec2af5efa"
+      ]
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41570-023-00516-8",
+        "title": "Ab initio quantum chemistry with neural-network wavefunctions",
+        "year": 2023,
+        "venue": "Nature Reviews Chemistry",
+        "doi": "10.1038/s41570-023-00516-8"
+      },
+      "findings": [
+        "f-68891db439"
+      ]
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-017-00839-3",
+        "title": "Bypassing the Kohn-Sham equations with machine learning",
+        "year": 2017,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-017-00839-3"
+      },
+      "findings": [
+        "f-2e5e9df29f"
+      ]
+    },
+    {
+      "key": "ref16",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/KimA24",
+        "title": "Gaussian Plane-Wave Neural Operator for Electron Density Estimation",
+        "year": 2024,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref17",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.6c01494",
+        "title": "DeepHartree: A Poisson-Coupled Neural Field for One-Shot Density Functional Theory",
+        "year": 2026,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.6c01494"
+      },
+      "findings": [
+        "f-88e1cf5af4"
+      ]
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-022-00863-y",
+        "title": "Equivariant graph neural networks for fast electron density estimation of molecules, liquids, and solids",
+        "year": 2022,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-022-00863-y"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-024-01343-1",
+        "title": "Higher-order equivariant neural networks for charge density prediction in materials",
+        "year": 2024,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-024-01343-1"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/nips/0005RBWMKSJ24",
+        "title": "A Recipe for Charge Density Prediction",
+        "year": 2024,
+        "venue": "NeurIPS",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2503.08305",
+        "title": "ELECTRA: A Cartesian Network for 3D Charge Density Prediction with Floating Orbitals",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0236919",
+        "title": "Highly accurate real-space electron densities with neural networks",
+        "year": 2025,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0236919"
+      },
+      "findings": [
+        "f-9f3d0aef25"
+      ]
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/KlockowILH26",
+        "title": "A Function-Centric Graph Neural Network Approach for Predicting Electron Densities",
+        "year": 2026,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.125.076402",
+        "title": "Deep Learning the Hohenberg-Kohn Maps of Density Functional Theory",
+        "year": 2020,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.125.076402"
+      },
+      "findings": [
+        "f-b44d512f8e"
+      ]
+    },
+    {
+      "key": "ref25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0175689",
+        "title": "Machine learning of kinetic energy densities with target and feature smoothing: Better results with fewer training data",
+        "year": 2023,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0175689"
+      },
+      "findings": [
+        "f-4d129eb5f6",
+        "f-e1551c303a"
+      ]
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-0830",
+        "title": "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-0830"
+      },
+      "findings": [
+        "f-1d32ee0061"
+      ]
+    },
+    {
+      "key": "ref27",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/advs.78542",
+        "title": "MACE4IRmol: An Uncertainty‐Aware Foundation Model for Molecular Infrared Spectroscopy",
+        "year": 2026,
+        "venue": "Advanced Science",
+        "doi": "10.1002/advs.78542"
+      },
+      "findings": [
+        "f-d0ff133150",
+        "f-3d9d84a09a"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d4a9459aa0"
+      ]
+    },
+    {
+      "key": "ref29",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-026-02023-y",
+        "title": "Constructing machine learning interatomic potentials with minimum amount of ab initio data",
+        "year": 2026,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-026-02023-y"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref30",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f1b8c5a265"
+      ]
+    },
+    {
+      "key": "ref31",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.125.166001",
+        "title": "Incompleteness of Atomic Structure Representations",
+        "year": 2020,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.125.166001"
+      },
+      "findings": [
+        "f-b04102b090"
+      ]
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.77.3865",
+        "title": "Generalized Gradient Approximation Made Simple",
+        "year": 1996,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.77.3865"
+      },
+      "findings": [
+        "f-0af9e45989"
+      ]
+    },
+    {
+      "key": "ref33",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.454033",
+        "title": "A multicenter numerical integration scheme for polyatomic molecules",
+        "year": 1988,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.454033"
+      },
+      "findings": [
+        "f-a868bb6b55"
+      ]
+    },
+    {
+      "key": "ref34",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/0009-2614(96)00600-8",
+        "title": "Achieving linear scaling in exchange-correlation density functional quadratures",
+        "year": 1996,
+        "venue": "Chemical Physics Letters",
+        "doi": "10.1016/0009-2614(96)00600-8"
+      },
+      "findings": [
+        "f-5f5b4d5882"
+      ]
+    },
+    {
+      "key": "ref35",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.54.1703",
+        "title": "Separable dual-space Gaussian pseudopotentials",
+        "year": 1996,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.54.1703"
+      },
+      "findings": [
+        "f-c2f6d6dd97"
+      ]
+    },
+    {
+      "key": "ref36",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0007045",
+        "title": "CP2K: An electronic structure and molecular dynamics software package - Quickstep: Efficient and accurate electronic structure calculations",
+        "year": 2020,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0007045"
+      },
+      "findings": [
+        "f-26efb7adaa"
+      ]
+    },
+    {
+      "key": "ref37",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/sdata.2014.22",
+        "title": "Quantum chemistry structures and properties of 134 kilo molecules",
+        "year": 2014,
+        "venue": "Scientific Data",
+        "doi": "10.1038/sdata.2014.22"
+      },
+      "findings": [
+        "f-14c83c3b86"
+      ]
+    },
+    {
+      "key": "ref38",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41597-022-01882-6",
+        "title": "SPICE, A Dataset of Drug-like Molecules and Peptides for Training Machine Learning Potentials",
+        "year": 2023,
+        "venue": "Scientific Data",
+        "doi": "10.1038/s41597-022-01882-6"
+      },
+      "findings": [
+        "f-88beaed15c"
+      ]
+    },
+    {
+      "key": "ref39",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41586-024-08127-z",
+        "title": "Ab initio characterization of protein molecular dynamics with AI2BMD",
+        "year": 2024,
+        "venue": "Nature",
+        "doi": "10.1038/s41586-024-08127-z"
+      },
+      "findings": [
+        "f-c761720ba1",
+        "f-98f31a4f41"
+      ]
+    },
+    {
+      "key": "ref40",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a57867187e"
+      ]
+    },
+    {
+      "key": "ref41",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f463039be8"
+      ]
+    },
+    {
+      "key": "ref42",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/075280-2709",
+        "title": "Equivariant Neural Operator Learning with Graphon Convolution",
+        "year": 2023,
+        "venue": "Advances in Neural Information Processing Systems 36",
+        "doi": "10.52202/075280-2709"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref43",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-025-60095-8",
+        "title": "Image super-resolution inspired electron density prediction",
+        "year": 2025,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-025-60095-8"
+      },
+      "findings": [
+        "f-fa143ce8ae"
+      ]
+    },
+    {
+      "key": "ref44",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/j100142a004",
+        "title": "A well-behaved electrostatic potential based method using charge restraints for deriving atomic charges: the RESP model",
+        "year": 1993,
+        "venue": "The Journal of Physical Chemistry",
+        "doi": "10.1021/j100142a004"
+      },
+      "findings": [
+        "f-c6ecca184b"
+      ]
+    },
+    {
+      "key": "ref45",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf00549096",
+        "title": "Bonded-atom fragments for describing molecular charge densities",
+        "year": 1977,
+        "venue": "Theoretica Chimica Acta",
+        "doi": "10.1007/bf00549096"
+      },
+      "findings": [
+        "f-fc530cae3e"
+      ]
+    },
+    {
+      "key": "ref46",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ct200866d",
+        "title": "Charge Model 5: An Extension of Hirshfeld Population Analysis for the Accurate Description of Molecular Interactions in Gaseous and Condensed Phases",
+        "year": 2012,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/ct200866d"
+      },
+      "findings": [
+        "f-5e2464c5d0"
+      ]
+    },
+    {
+      "key": "ref47",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.8b00042",
+        "title": "Fixed-Charge Atomistic Force Fields for Molecular Dynamics Simulations in the Condensed Phase: An Overview",
+        "year": 2018,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.8b00042"
+      },
+      "findings": [
+        "f-761b78f33a"
+      ]
+    },
+    {
+      "key": "ref48",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ja00124a002",
+        "title": "A Second Generation Force Field for the Simulation of Proteins, Nucleic Acids, and Organic Molecules",
+        "year": 1995,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/ja00124a002"
+      },
+      "findings": [
+        "f-8b1dcdebb0"
+      ]
+    },
+    {
+      "key": "ref49",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/d5ra07866k",
+        "title": "Permanent electrostatic moments through the lens of atoms: assessing variational Hirshfeld methods",
+        "year": 2026,
+        "venue": "RSC Advances",
+        "doi": "10.1039/d5ra07866k"
+      },
+      "findings": [
+        "f-a7d4d1d259"
+      ]
+    },
+    {
+      "key": "ref50",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.7b01252",
+        "title": "How Accurate Is Density Functional Theory at Predicting Dipole Moments? An Assessment Using a New Database of 200 Benchmark Values",
+        "year": 2018,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.7b01252"
+      },
+      "findings": [
+        "f-7436a87db2"
+      ]
+    },
+    {
+      "key": "ref51",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/075280-1761",
+        "title": "QH9: A Quantum Hamiltonian Prediction Benchmark for QM9 Molecules",
+        "year": 2023,
+        "venue": "Advances in Neural Information Processing Systems 36",
+        "doi": "10.52202/075280-1761"
+      },
+      "findings": [
+        "f-b82106ea5b"
+      ]
+    },
+    {
+      "key": "ref52",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/b515623h",
+        "title": "Accurate Coulomb-fitting basis sets for H to Rn",
+        "year": 2006,
+        "venue": "Physical Chemistry Chemical Physics",
+        "doi": "10.1039/b515623h"
+      },
+      "findings": [
+        "f-8fd5ad5490"
+      ]
+    },
+    {
+      "key": "ref53",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jacsau.2c00085",
+        "title": "Describing Chemical Reactivity with Frontier Molecular Orbitalets",
+        "year": 2022,
+        "venue": "JACS Au",
+        "doi": "10.1021/jacsau.2c00085"
+      },
+      "findings": [
+        "f-c505188b92"
+      ]
+    },
+    {
+      "key": "ref54",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ja8087482",
+        "title": "Reliable Prediction of Charge Transfer Excitations in Molecular Complexes Using Time-Dependent Density Functional Theory",
+        "year": 2009,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/ja8087482"
+      },
+      "findings": [
+        "f-213593a08b"
+      ]
+    },
+    {
+      "key": "ref55",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.105.266802",
+        "title": "Fundamental Gaps in Finite Systems from Eigenvalues of a Generalized Kohn-Sham Method",
+        "year": 2010,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.105.266802"
+      },
+      "findings": [
+        "f-3d6cadb8ad"
+      ]
+    },
+    {
+      "key": "ref56",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.6b01807",
+        "title": "Predicting Band Gaps with Hybrid Density Functionals",
+        "year": 2016,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.6b01807"
+      },
+      "findings": [
+        "f-f833626102"
+      ]
+    },
+    {
+      "key": "ref57",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2754cd0479"
+      ]
+    },
+    {
+      "key": "ref58",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/wcms.1340",
+        "title": "P y SCF: the Python‐based simulations of chemistry framework",
+        "year": 2017,
+        "venue": "WIREs Computational Molecular Science",
+        "doi": "10.1002/wcms.1340"
+      },
+      "findings": [
+        "f-74fe1dadfb"
+      ]
+    },
+    {
+      "key": "ref59",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2611.34732",
+        "title": "A general-purpose electron density model for molecular chemistry",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref60",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.4740249",
+        "title": "Comparison of self-consistent field convergence acceleration techniques",
+        "year": 2012,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.4740249"
+      },
+      "findings": [
+        "f-0a8f4e630b"
+      ]
+    },
+    {
+      "key": "ref61",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.chemrev.2c00758",
+        "title": "Orbital-Free Density Functional Theory: An Attractive Electronic Structure Method for Large-Scale First-Principles Simulations",
+        "year": 2023,
+        "venue": "Chemical Reviews",
+        "doi": "10.1021/acs.chemrev.2c00758"
+      },
+      "findings": [
+        "f-4be173e354"
+      ]
+    },
+    {
+      "key": "ref62",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.5c01995",
+        "title": "Machine Learning-Enhanced Orbital-Free Density Functional Theory",
+        "year": 2026,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.5c01995"
+      },
+      "findings": [
+        "f-4ac33587fa"
+      ]
+    },
+    {
+      "key": "ref63",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-022-29002-3",
+        "title": "Nonlocal pseudopotential energy density functional for orbital-free density functional theory",
+        "year": 2022,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-022-29002-3"
+      },
+      "findings": [
+        "f-f6b8e7cb15"
+      ]
+    },
+    {
+      "key": "ref64",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/b9fg-k8tm",
+        "title": "Pseudopotentials for orbital-free DFT: Capturing nonlocality and correcting functional approximants",
+        "year": 2026,
+        "venue": "Physical Review B",
+        "doi": "10.1103/b9fg-k8tm"
+      },
+      "findings": [
+        "f-59edbaae3c"
+      ]
+    },
+    {
+      "key": "ref65",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf00529452",
+        "title": "The virial theorem for non-coulombic interactions and scaled approximate wave functions",
+        "year": 1967,
+        "venue": "Theoretica Chimica Acta",
+        "doi": "10.1007/bf00529452"
+      },
+      "findings": [
+        "f-dfc67f0fcb"
+      ]
+    },
+    {
+      "key": "ref66",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/sdata.2016.9",
+        "title": "First-principles data set of 45,892 isolated and cation-coordinated conformers of 20 proteinogenic amino acids",
+        "year": 2016,
+        "venue": "Scientific Data",
+        "doi": "10.1038/sdata.2016.9"
+      },
+      "findings": [
+        "f-30710bb957"
+      ]
+    },
+    {
+      "key": "ref67",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/00268976.2017.1333644",
+        "title": "Thirty years of density functional theory in computational chemistry: an overview and extensive assessment of 200 density functionals",
+        "year": 2017,
+        "venue": "Molecular Physics",
+        "doi": "10.1080/00268976.2017.1333644"
+      },
+      "findings": [
+        "f-5b361cb87f"
+      ]
+    },
+    {
+      "key": "ref68",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.7b01074",
+        "title": "Toward Accurate Conformational Energies of Smaller Peptides and Medium-Sized Macrocycles: MPCONF196 Benchmark Energy Data Set",
+        "year": 2018,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.7b01074"
+      },
+      "findings": [
+        "f-7eef625462"
+      ]
+    },
+    {
+      "key": "ref69",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/cphc.202400992",
+        "title": "Discriminating High from Low Energy Conformers of Druglike Molecules: An Assessment of Machine Learning Potentials and Quantum Chemical Methods",
+        "year": 2025,
+        "venue": "ChemPhysChem",
+        "doi": "10.1002/cphc.202400992"
+      },
+      "findings": [
+        "f-6039a86ee3"
+      ]
+    },
+    {
+      "key": "ref70",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.0505436102",
+        "title": "Nearsightedness of electronic matter",
+        "year": 2005,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.0505436102"
+      },
+      "findings": [
+        "f-d9b536748f"
+      ]
+    },
+    {
+      "key": "ref71",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jp806282j",
+        "title": "Nearsightedness of Electronic Matter As Seen by a Physicist and a Chemist",
+        "year": 2008,
+        "venue": "The Journal of Physical Chemistry A",
+        "doi": "10.1021/jp806282j"
+      },
+      "findings": [
+        "f-9e89db324a"
+      ]
+    },
+    {
+      "key": "ref72",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.1615053114",
+        "title": "Chemical transferability of functional groups follows from the nearsightedness of electronic matter",
+        "year": 2017,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.1615053114"
+      },
+      "findings": [
+        "f-66af883a85"
+      ]
+    },
+    {
+      "key": "ref73",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cpc.2004.12.014",
+        "title": "Quickstep: Fast and accurate density functional calculations using a mixed Gaussian and plane waves approach",
+        "year": 2005,
+        "venue": "Computer Physics Communications",
+        "doi": "10.1016/j.cpc.2004.12.014"
+      },
+      "findings": [
+        "f-6c55dee9ad"
+      ]
+    },
+    {
+      "key": "ref74",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s2052252514014845",
+        "title": "Hirshfeld atom refinement",
+        "year": 2014,
+        "venue": "IUCrJ",
+        "doi": "10.1107/s2052252514014845"
+      },
+      "findings": [
+        "f-95ff834759"
+      ]
+    },
+    {
+      "key": "ref75",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-5add503fd6"
+      ]
+    },
+    {
+      "key": "ref76",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s2052252525010188",
+        "title": "Linear-scaling aspherical crystallographic refinement of proteins: a case study for crambin and rubredoxin",
+        "year": 2026,
+        "venue": "IUCrJ",
+        "doi": "10.1107/s2052252525010188"
+      },
+      "findings": [
+        "f-6e5f0f680a"
+      ]
+    },
+    {
+      "key": "ref77",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s2052520620002917",
+        "title": "TAAM: a reliable and user friendly tool for hydrogen-atom location using routine X-ray diffraction data",
+        "year": 2020,
+        "venue": "Acta Crystallographica Section B Structural Science, Crystal Engineering and Materials",
+        "doi": "10.1107/s2052520620002917"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref78",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.2c00144",
+        "title": "Multipolar Atom Types from Theory and Statistical Clustering (MATTS) Data Bank: Restructurization and Extension of UBDB",
+        "year": 2022,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.2c00144"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref79",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.9b02646",
+        "title": "Fast and Accurate Quantum Crystallography: From Small to Large, from Light to Heavy",
+        "year": 2019,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.9b02646"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref80",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/d0sc05526c",
+        "title": "Accurate crystal structures and chemical properties from NoSpherA2",
+        "year": 2021,
+        "venue": "Chemical Science",
+        "doi": "10.1039/d0sc05526c"
+      },
+      "findings": [
+        "f-02f23affe3"
+      ]
+    },
+    {
+      "key": "ref81",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s0021889808042726",
+        "title": "OLEX2 : a complete structure solution, refinement and analysis program",
+        "year": 2009,
+        "venue": "Journal of Applied Crystallography",
+        "doi": "10.1107/s0021889808042726"
+      },
+      "findings": [
+        "f-3c44adbd0f"
+      ]
+    },
+    {
+      "key": "ref82",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.97.7.3171",
+        "title": "Accurate protein crystallography at ultra-high resolution: Valence electron distribution in crambin",
+        "year": 2000,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.97.7.3171"
+      },
+      "findings": [
+        "f-21d209dbf7"
+      ]
+    },
+    {
+      "key": "ref83",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.analchem.9b01162",
+        "title": "Programming Conventional Electron Microscopes for Solving Ultrahigh-Resolution Structures of Small and Macro-Molecules",
+        "year": 2019,
+        "venue": "Analytical Chemistry",
+        "doi": "10.1021/acs.analchem.9b01162"
+      },
+      "findings": [
+        "f-86d7b38060"
+      ]
+    },
+    {
+      "key": "ref84",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-025-64313-1",
+        "title": "AQuaRef: machine learning accelerated quantum refinement of protein structures",
+        "year": 2025,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-025-64313-1"
+      },
+      "findings": [
+        "f-f680a6c949"
+      ]
+    },
+    {
+      "key": "ref85",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42004-023-00900-x",
+        "title": "Measurement of charges and chemical bonding in a cryo-EM structure",
+        "year": 2023,
+        "venue": "Communications Chemistry",
+        "doi": "10.1038/s42004-023-00900-x"
+      },
+      "findings": [
+        "f-6eabf0c469"
+      ]
+    },
+    {
+      "key": "ref86",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ja100936w",
+        "title": "Revealing Noncovalent Interactions",
+        "year": 2010,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/ja100936w"
+      },
+      "findings": [
+        "f-2e63ce4d50"
+      ]
+    },
+    {
+      "key": "ref87",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/anie.202504895",
+        "title": "Visualization Analysis of Covalent and Noncovalent Interactions in Real Space",
+        "year": 2025,
+        "venue": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.202504895"
+      },
+      "findings": [
+        "f-b407f70779"
+      ]
+    },
+    {
+      "key": "ref88",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jacs.5c13706",
+        "title": "Noncovalent Interactions in Density Functional Theory: All the Charge Density We Do Not See",
+        "year": 2025,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/jacs.5c13706"
+      },
+      "findings": [
+        "f-8f235b4a42"
+      ]
+    },
+    {
+      "key": "ref89",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.comptc.2019.05.002",
+        "title": "A regression approach to accurate interaction energies using topological descriptors",
+        "year": 2019,
+        "venue": "Computational and Theoretical Chemistry",
+        "doi": "10.1016/j.comptc.2019.05.002"
+      },
+      "findings": [
+        "f-4ab487d623"
+      ]
+    },
+    {
+      "key": "ref90",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.9b00950",
+        "title": "NCIPLOT4 Guide for Biomolecules: An Analysis Tool for Noncovalent Interactions",
+        "year": 2020,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.9b00950"
+      },
+      "findings": [
+        "f-179d1c7d0e"
+      ]
+    },
+    {
+      "key": "ref91",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.1c01406",
+        "title": "Observing Noncovalent Interactions in Experimental Electron Density for Macromolecular Systems: A Novel Perspective for Protein–Ligand Interaction Research",
+        "year": 2022,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.1c01406"
+      },
+      "findings": [
+        "f-1fc171ca1e"
+      ]
+    },
+    {
+      "key": "ref92",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/wcms.1700",
+        "title": "Subsystem density‐functional theory (update)",
+        "year": 2024,
+        "venue": "WIREs Computational Molecular Science",
+        "doi": "10.1002/wcms.1700"
+      },
+      "findings": [
+        "f-c30f2e5520"
+      ]
+    },
+    {
+      "key": "ref93",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42004-026-02038-y",
+        "title": "A quantum-mechanical framework for million-atom scale biological systems",
+        "year": 2026,
+        "venue": "Communications Chemistry",
+        "doi": "10.1038/s42004-026-02038-y"
+      },
+      "findings": [
+        "f-11a7d6bd24"
+      ]
+    },
+    {
+      "key": "ref94",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/nature19098",
+        "title": "HIV-1 uses dynamic capsid pores to import nucleotides and fuel encapsidated DNA synthesis",
+        "year": 2016,
+        "venue": "Nature",
+        "doi": "10.1038/nature19098"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref95",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.1733573",
+        "title": "Atomic Screening Constants from SCF Functions",
+        "year": 1963,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.1733573"
+      },
+      "findings": [
+        "f-55c0d03c75"
+      ]
+    },
+    {
+      "key": "ref96",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.1712084",
+        "title": "Atomic Screening Constants from SCF Functions. II. Atoms with 37 to 86 Electrons",
+        "year": 1967,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.1712084"
+      },
+      "findings": [
+        "f-a45ddd43ce"
+      ]
+    },
+    {
+      "key": "ref97",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/nar/BermanWFGBWSB00",
+        "title": "The Protein Data Bank",
+        "year": 2000,
+        "venue": "Nucleic Acids Res.",
+        "doi": "10.1093/nar/28.1.235"
+      },
+      "findings": [
+        "f-dd738788e0"
+      ]
+    },
+    {
+      "key": "ref98",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.8b01176",
+        "title": "GFN2-xTB─An Accurate and Broadly Parametrized Self-Consistent Tight-Binding Quantum Chemical Method with Multipole Electrostatics and Density-Dependent Dispersion Contributions",
+        "year": 2019,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.8b01176"
+      },
+      "findings": [
+        "f-dcd0e420a8"
+      ]
+    },
+    {
+      "key": "ref99",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1361-648x/aa680e",
+        "title": "The atomic simulation environment—a Python library for working with atoms",
+        "year": 2017,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/1361-648x/aa680e"
+      },
+      "findings": [
+        "f-9093cba2e5"
+      ]
+    },
+    {
+      "key": "ref100",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.1c00471",
+        "title": "Robust and Efficient Implicit Solvation Model for Fast Semiempirical Methods",
+        "year": 2021,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.1c00471"
+      },
+      "findings": [
+        "f-d6987627d4"
+      ]
+    },
+    {
+      "key": "ref101",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/b000027m",
+        "title": "Robust and variational fitting",
+        "year": 2000,
+        "venue": "Physical Chemistry Chemical Physics",
+        "doi": "10.1039/b000027m"
+      },
+      "findings": [
+        "f-1407aa6df3"
+      ]
+    },
+    {
+      "key": "ref102",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.32.2010",
+        "title": "Hellmann-Feynman, virial, and scaling requisites for the exact universal density functionals. Shape of the correlation potential and diamagnetic susceptibility for atoms",
+        "year": 1985,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.32.2010"
+      },
+      "findings": [
+        "f-6a35ae01b2"
+      ]
+    },
+    {
+      "key": "ref103",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.3160670",
+        "title": "Virial theorem in the Kohn–Sham density-functional theory formalism: Accurate calculation of the atomic quantum theory of atoms in molecules energies",
+        "year": 2009,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.3160670"
+      },
+      "findings": [
+        "f-f7a87c291d",
+        "f-b2c281d398"
+      ]
+    },
+    {
+      "key": "ref104",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.1208341109",
+        "title": "Direct observation of hydrogen atom dynamics and interactions by ultrahigh resolution neutron protein crystallography",
+        "year": 2012,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.1208341109"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref105",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s0108768109016966",
+        "title": "Transferability and reproducibility in electron-density studies – bond-topological and atomic properties of tripeptides of the type L-alanyl-X-L-alanine",
+        "year": 2009,
+        "venue": "Acta Crystallographica Section B Structural Science",
+        "doi": "10.1107/s0108768109016966"
+      },
+      "findings": [
+        "f-65a4dc7f03"
+      ]
+    },
+    {
+      "key": "ref106",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s0108768102005839",
+        "title": "Reproducability and transferability of topological properties; experimental charge density of the hexapeptide cyclo-(D,L-Pro)_2–(L-Ala)_4 monohydrate",
+        "year": 2002,
+        "venue": "Acta Crystallographica Section B Structural Science",
+        "doi": "10.1107/s0108768102005839"
+      },
+      "findings": [
+        "f-6026e97d59"
+      ]
+    },
+    {
+      "key": "ref107",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.softx.2017.11.002",
+        "title": "Recent developments in libxc — A comprehensive library of functionals for density functional theory",
+        "year": 2018,
+        "venue": "SoftwareX",
+        "doi": "10.1016/j.softx.2017.11.002"
+      },
+      "findings": [
+        "f-a66c8ed9fb"
+      ]
+    },
+    {
+      "key": "ref108",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.58.3641",
+        "title": "Relativistic separable dual-space Gaussian pseudopotentials from H to Rn",
+        "year": 1998,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.58.3641"
+      },
+      "findings": [
+        "f-4adeab11d7"
+      ]
+    },
+    {
+      "key": "ref109",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/2516-1075/adbf5a",
+        "title": "Nonlocal vs local pseudopotentials affect kinetic energy kernels in orbital-free DFT",
+        "year": 2025,
+        "venue": "Electronic Structure",
+        "doi": "10.1088/2516-1075/adbf5a"
+      },
+      "findings": [
+        "f-82286e6b49"
+      ]
+    },
+    {
+      "key": "ref110",
+      "verdict": "not_found",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a83d60f3d6"
+      ]
+    },
+    {
+      "key": "ref111",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2404.09452",
+        "title": "Enhancing GPU-acceleration in the Python-based Simulations of Chemistry Framework",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref112",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpca.4c05876",
+        "title": "Introducing GPU Acceleration into the Python-Based Simulations of Chemistry Framework",
+        "year": 2025,
+        "venue": "The Journal of Physical Chemistry A",
+        "doi": "10.1021/acs.jpca.4c05876"
+      },
+      "findings": [
+        "f-f9cbb7955d"
+      ]
+    },
+    {
+      "key": "ref113",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b73496e09d"
+      ]
+    },
+    {
+      "key": "ref114",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/b508541a",
+        "title": "Balanced basis sets of split valence, triple zeta valence and quadruple zeta valence quality for H to Rn: Design and assessment of accuracy",
+        "year": 2005,
+        "venue": "Physical Chemistry Chemical Physics",
+        "doi": "10.1039/b508541a"
+      },
+      "findings": [
+        "f-46afed63be"
+      ]
+    },
+    {
+      "key": "ref115",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.3484283",
+        "title": "Property-optimized Gaussian basis sets for molecular response calculations",
+        "year": 2010,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.3484283"
+      },
+      "findings": [
+        "f-19e322f5e8"
+      ]
+    },
+    {
+      "key": "ref116",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0004608",
+        "title": "The ORCA quantum chemistry program package",
+        "year": 2020,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0004608"
+      },
+      "findings": [
+        "f-cea9f2c9bc"
+      ]
+    },
+    {
+      "key": "ref117",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.0c02405",
+        "title": "Accurate and Numerically Efficient r2SCAN Meta-Generalized Gradient Approximation",
+        "year": 2020,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.0c02405"
+      },
+      "findings": [
+        "f-fe6b8e3801"
+      ]
+    },
+    {
+      "key": "ref118",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK",
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ff4a101e6a"
+      ]
+    },
+    {
+      "key": "ref119",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9a4e3305c4"
+      ]
+    },
+    {
+      "key": "ref120",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cell.2024.12.008",
+        "title": "Passage of the HIV capsid cracks the nuclear pore",
+        "year": 2025,
+        "venue": "Cell",
+        "doi": "10.1016/j.cell.2024.12.008"
+      },
+      "findings": [
+        "f-0db7a45560"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-a83d60f3d6",
+      "rule": "REF003",
+      "severity": "error",
+      "key": "ref110",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 739,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref110' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.",
+        "zh": "在 Crossref 和 dblp 中均未找到 'ref110'，且所有来源都已正常应答。请确认该作品确实存在、标题无误。"
+      },
+      "data": {
+        "sources": "Crossref and dblp",
+        "sources_zh": "Crossref 和 dblp",
+        "searched": [
+          "crossref",
+          "dblp"
+        ]
+      }
+    },
+    {
+      "id": "f-0db7a45560",
+      "rule": "REF002",
+      "severity": "error",
+      "key": "ref120",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 755,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref120' (10.1016/j.cell.2024.12.008.9) does not exist: doi.org has no record of it.",
+        "zh": "条目 'ref120' 的 doi（10.1016/j.cell.2024.12.008.9）不存在：doi.org 没有该标识符的记录。"
+      },
+      "data": {
+        "identifier": "10.1016/j.cell.2024.12.008.9",
+        "authority": "doi.org"
+      }
+    },
+    {
+      "id": "f-d0ff133150",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "ref27",
+      "field": "year",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 598,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' gives the year 2025, but Crossref records 2026.",
+        "zh": "条目 'ref27' 的年份是 2025，但 Crossref 记录为 2026。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2025,
+        "found_years": "2026",
+        "suggestion": "2026"
+      }
+    },
+    {
+      "id": "f-ffb5a72b7e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 556,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' has no DOI; Crossref records 10.1088/0953-8984/28/39/393001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref1' 没有 DOI；Crossref 记录的 DOI 是 10.1088/0953-8984/28/39/393001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/0953-8984/28/39/393001",
+        "suggestion": "10.1088/0953-8984/28/39/393001"
+      }
+    },
+    {
+      "id": "f-009c1ccac7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref2",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 557,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref2' has no DOI; Crossref records 10.1093/oxfordhb/9780198844495.001.0001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref2' 没有 DOI；Crossref 记录的 DOI 是 10.1093/oxfordhb/9780198844495.001.0001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/oxfordhb/9780198844495.001.0001",
+        "suggestion": "10.1093/oxfordhb/9780198844495.001.0001"
+      }
+    },
+    {
+      "id": "f-2d6468648d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref3",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 558,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref3' has no DOI; Crossref records 10.1103/revmodphys.71.1253 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref3' 没有 DOI；Crossref 记录的 DOI 是 10.1103/revmodphys.71.1253。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/revmodphys.71.1253",
+        "suggestion": "10.1103/revmodphys.71.1253"
+      }
+    },
+    {
+      "id": "f-9a5d399e34",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref4",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 559,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref4' has no DOI; Crossref records 10.1021/acs.chemrev.4c00297 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref4' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.chemrev.4c00297。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.chemrev.4c00297",
+        "suggestion": "10.1021/acs.chemrev.4c00297"
+      }
+    },
+    {
+      "id": "f-f2b5718c14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref5",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 561,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref5' has no DOI; Crossref records 10.1103/physrev.136.b864 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref5' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrev.136.b864。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrev.136.b864",
+        "suggestion": "10.1103/physrev.136.b864"
+      }
+    },
+    {
+      "id": "f-e6573a2a24",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref6",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 562,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref6' has no DOI; Crossref records 10.1038/514550a for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref6' 没有 DOI；Crossref 记录的 DOI 是 10.1038/514550a。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/514550a",
+        "suggestion": "10.1038/514550a"
+      }
+    },
+    {
+      "id": "f-1320d85856",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref7",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 563,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' could not be verified: similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'ref7'：存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "similar works exist but none matches unambiguously",
+        "reasons_text_zh": "存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-270b5307f3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref8",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 564,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref8' has no DOI; Crossref records 10.1063/1.4704546 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref8' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.4704546。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.4704546",
+        "suggestion": "10.1063/1.4704546"
+      }
+    },
+    {
+      "id": "f-49a360d57f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref10",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 567,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref10' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref10'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-7cace2dcd2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref11",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 568,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref11' has no DOI; Crossref records 10.1038/s41467-019-12875-2 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref11' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-019-12875-2。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-019-12875-2",
+        "suggestion": "10.1038/s41467-019-12875-2"
+      }
+    },
+    {
+      "id": "f-eac51ac315",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref12",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 570,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref12' has no DOI; Crossref records 10.1038/s42256-022-00461-z for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref12' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s42256-022-00461-z。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s42256-022-00461-z",
+        "suggestion": "10.1038/s42256-022-00461-z"
+      }
+    },
+    {
+      "id": "f-2ec2af5efa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref13",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 571,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref13' has no DOI; Crossref records 10.1063/5.0157512 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref13' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0157512。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0157512",
+        "suggestion": "10.1063/5.0157512"
+      }
+    },
+    {
+      "id": "f-68891db439",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref14",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 573,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref14' has no DOI; Crossref records 10.1038/s41570-023-00516-8 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref14' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41570-023-00516-8。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41570-023-00516-8",
+        "suggestion": "10.1038/s41570-023-00516-8"
+      }
+    },
+    {
+      "id": "f-2e5e9df29f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref15",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 575,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref15' has no DOI; Crossref records 10.1038/s41467-017-00839-3 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref15' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-017-00839-3。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-017-00839-3",
+        "suggestion": "10.1038/s41467-017-00839-3"
+      }
+    },
+    {
+      "id": "f-88e1cf5af4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref17",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 580,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref17' has no DOI; Crossref records 10.1021/acs.jctc.6c01494 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref17' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.6c01494。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.6c01494",
+        "suggestion": "10.1021/acs.jctc.6c01494"
+      }
+    },
+    {
+      "id": "f-9f3d0aef25",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref22",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 589,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref22' has no DOI; Crossref records 10.1063/5.0236919 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref22' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0236919。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0236919",
+        "suggestion": "10.1063/5.0236919"
+      }
+    },
+    {
+      "id": "f-b44d512f8e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref24",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 593,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref24' has no DOI; Crossref records 10.1103/physrevlett.125.076402 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref24' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.125.076402。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.125.076402",
+        "suggestion": "10.1103/physrevlett.125.076402"
+      }
+    },
+    {
+      "id": "f-4d129eb5f6",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "ref25",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 594,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref25' has a published correction (reported by Crossref).",
+        "zh": "'ref25' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-e1551c303a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref25",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 594,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref25' has no DOI; Crossref records 10.1063/5.0175689 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref25' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0175689。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0175689",
+        "suggestion": "10.1063/5.0175689"
+      }
+    },
+    {
+      "id": "f-1d32ee0061",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref26",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 596,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref26' has no DOI; Crossref records 10.52202/068431-0830 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref26' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-0830。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-0830",
+        "suggestion": "10.52202/068431-0830"
+      }
+    },
+    {
+      "id": "f-3d9d84a09a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref27",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 598,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' has no DOI; Crossref records 10.1002/advs.78542 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref27' 没有 DOI；Crossref 记录的 DOI 是 10.1002/advs.78542。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/advs.78542",
+        "suggestion": "10.1002/advs.78542"
+      }
+    },
+    {
+      "id": "f-d4a9459aa0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref28",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 599,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref28' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref28'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-f1b8c5a265",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref30",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 602,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref30' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref30'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-b04102b090",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref31",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 604,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref31' has no DOI; Crossref records 10.1103/physrevlett.125.166001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref31' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.125.166001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.125.166001",
+        "suggestion": "10.1103/physrevlett.125.166001"
+      }
+    },
+    {
+      "id": "f-0af9e45989",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref32",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 606,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref32' has no DOI; Crossref records 10.1103/physrevlett.77.3865 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref32' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.77.3865。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.77.3865",
+        "suggestion": "10.1103/physrevlett.77.3865"
+      }
+    },
+    {
+      "id": "f-a868bb6b55",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref33",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 607,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref33' has no DOI; Crossref records 10.1063/1.454033 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref33' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.454033。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.454033",
+        "suggestion": "10.1063/1.454033"
+      }
+    },
+    {
+      "id": "f-5f5b4d5882",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref34",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 608,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref34' has no DOI; Crossref records 10.1016/0009-2614(96)00600-8 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref34' 没有 DOI；Crossref 记录的 DOI 是 10.1016/0009-2614(96)00600-8。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/0009-2614(96)00600-8",
+        "suggestion": "10.1016/0009-2614(96)00600-8"
+      }
+    },
+    {
+      "id": "f-c2f6d6dd97",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref35",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 609,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref35' has no DOI; Crossref records 10.1103/physrevb.54.1703 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref35' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.54.1703。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.54.1703",
+        "suggestion": "10.1103/physrevb.54.1703"
+      }
+    },
+    {
+      "id": "f-26efb7adaa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref36",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 610,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref36' has no DOI; Crossref records 10.1063/5.0007045 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref36' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0007045。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0007045",
+        "suggestion": "10.1063/5.0007045"
+      }
+    },
+    {
+      "id": "f-14c83c3b86",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref37",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 612,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref37' has no DOI; Crossref records 10.1038/sdata.2014.22 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref37' 没有 DOI；Crossref 记录的 DOI 是 10.1038/sdata.2014.22。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/sdata.2014.22",
+        "suggestion": "10.1038/sdata.2014.22"
+      }
+    },
+    {
+      "id": "f-88beaed15c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref38",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 613,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref38' has no DOI; Crossref records 10.1038/s41597-022-01882-6 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref38' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41597-022-01882-6。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41597-022-01882-6",
+        "suggestion": "10.1038/s41597-022-01882-6"
+      }
+    },
+    {
+      "id": "f-c761720ba1",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "ref39",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 615,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref39' has a published correction (reported by Crossref).",
+        "zh": "'ref39' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-98f31a4f41",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref39",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 615,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref39' has no DOI; Crossref records 10.1038/s41586-024-08127-z for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref39' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41586-024-08127-z。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41586-024-08127-z",
+        "suggestion": "10.1038/s41586-024-08127-z"
+      }
+    },
+    {
+      "id": "f-a57867187e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref40",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 617,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref40' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref40'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f463039be8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref41",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 619,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref41' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref41'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-fa143ce8ae",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref43",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 624,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref43' has no DOI; Crossref records 10.1038/s41467-025-60095-8 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref43' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-025-60095-8。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-025-60095-8",
+        "suggestion": "10.1038/s41467-025-60095-8"
+      }
+    },
+    {
+      "id": "f-c6ecca184b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref44",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 625,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref44' has no DOI; Crossref records 10.1021/j100142a004 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref44' 没有 DOI；Crossref 记录的 DOI 是 10.1021/j100142a004。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/j100142a004",
+        "suggestion": "10.1021/j100142a004"
+      }
+    },
+    {
+      "id": "f-fc530cae3e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref45",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 627,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref45' has no DOI; Crossref records 10.1007/bf00549096 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref45' 没有 DOI；Crossref 记录的 DOI 是 10.1007/bf00549096。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/bf00549096",
+        "suggestion": "10.1007/bf00549096"
+      }
+    },
+    {
+      "id": "f-5e2464c5d0",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref46",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 628,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref46' has no DOI; Crossref records 10.1021/ct200866d for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref46' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ct200866d。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ct200866d",
+        "suggestion": "10.1021/ct200866d"
+      }
+    },
+    {
+      "id": "f-761b78f33a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref47",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 630,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref47' has no DOI; Crossref records 10.1021/acs.jcim.8b00042 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref47' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jcim.8b00042。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jcim.8b00042",
+        "suggestion": "10.1021/acs.jcim.8b00042"
+      }
+    },
+    {
+      "id": "f-8b1dcdebb0",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref48",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 631,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref48' has no DOI; Crossref records 10.1021/ja00124a002 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref48' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ja00124a002。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ja00124a002",
+        "suggestion": "10.1021/ja00124a002"
+      }
+    },
+    {
+      "id": "f-a7d4d1d259",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref49",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 633,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref49' has no DOI; Crossref records 10.1039/d5ra07866k for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref49' 没有 DOI；Crossref 记录的 DOI 是 10.1039/d5ra07866k。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/d5ra07866k",
+        "suggestion": "10.1039/d5ra07866k"
+      }
+    },
+    {
+      "id": "f-7436a87db2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref50",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 635,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref50' has no DOI; Crossref records 10.1021/acs.jctc.7b01252 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref50' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.7b01252。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.7b01252",
+        "suggestion": "10.1021/acs.jctc.7b01252"
+      }
+    },
+    {
+      "id": "f-b82106ea5b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref51",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 637,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref51' has no DOI; Crossref records 10.52202/075280-1761 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref51' 没有 DOI；Crossref 记录的 DOI 是 10.52202/075280-1761。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/075280-1761",
+        "suggestion": "10.52202/075280-1761"
+      }
+    },
+    {
+      "id": "f-8fd5ad5490",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref52",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 639,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref52' has no DOI; Crossref records 10.1039/b515623h for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref52' 没有 DOI；Crossref 记录的 DOI 是 10.1039/b515623h。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/b515623h",
+        "suggestion": "10.1039/b515623h"
+      }
+    },
+    {
+      "id": "f-c505188b92",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref53",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 640,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref53' has no DOI; Crossref records 10.1021/jacsau.2c00085 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref53' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jacsau.2c00085。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jacsau.2c00085",
+        "suggestion": "10.1021/jacsau.2c00085"
+      }
+    },
+    {
+      "id": "f-213593a08b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref54",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 641,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref54' has no DOI; Crossref records 10.1021/ja8087482 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref54' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ja8087482。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ja8087482",
+        "suggestion": "10.1021/ja8087482"
+      }
+    },
+    {
+      "id": "f-3d6cadb8ad",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref55",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 643,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref55' has no DOI; Crossref records 10.1103/physrevlett.105.266802 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref55' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.105.266802。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.105.266802",
+        "suggestion": "10.1103/physrevlett.105.266802"
+      }
+    },
+    {
+      "id": "f-f833626102",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref56",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 645,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref56' has no DOI; Crossref records 10.1021/acs.jpclett.6b01807 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref56' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpclett.6b01807。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpclett.6b01807",
+        "suggestion": "10.1021/acs.jpclett.6b01807"
+      }
+    },
+    {
+      "id": "f-2754cd0479",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref57",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 646,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref57' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref57'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-74fe1dadfb",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref58",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 647,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref58' has no DOI; Crossref records 10.1002/wcms.1340 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref58' 没有 DOI；Crossref 记录的 DOI 是 10.1002/wcms.1340。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/wcms.1340",
+        "suggestion": "10.1002/wcms.1340"
+      }
+    },
+    {
+      "id": "f-0a8f4e630b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref60",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 650,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref60' has no DOI; Crossref records 10.1063/1.4740249 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref60' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.4740249。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.4740249",
+        "suggestion": "10.1063/1.4740249"
+      }
+    },
+    {
+      "id": "f-4be173e354",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref61",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 651,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref61' has no DOI; Crossref records 10.1021/acs.chemrev.2c00758 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref61' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.chemrev.2c00758。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.chemrev.2c00758",
+        "suggestion": "10.1021/acs.chemrev.2c00758"
+      }
+    },
+    {
+      "id": "f-4ac33587fa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref62",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 653,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref62' has no DOI; Crossref records 10.1021/acs.jctc.5c01995 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref62' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.5c01995。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.5c01995",
+        "suggestion": "10.1021/acs.jctc.5c01995"
+      }
+    },
+    {
+      "id": "f-f6b8e7cb15",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref63",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 655,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref63' has no DOI; Crossref records 10.1038/s41467-022-29002-3 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref63' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-022-29002-3。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-022-29002-3",
+        "suggestion": "10.1038/s41467-022-29002-3"
+      }
+    },
+    {
+      "id": "f-59edbaae3c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref64",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 657,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref64' has no DOI; Crossref records 10.1103/b9fg-k8tm for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref64' 没有 DOI；Crossref 记录的 DOI 是 10.1103/b9fg-k8tm。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/b9fg-k8tm",
+        "suggestion": "10.1103/b9fg-k8tm"
+      }
+    },
+    {
+      "id": "f-dfc67f0fcb",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref65",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 659,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref65' has no DOI; Crossref records 10.1007/bf00529452 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref65' 没有 DOI；Crossref 记录的 DOI 是 10.1007/bf00529452。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/bf00529452",
+        "suggestion": "10.1007/bf00529452"
+      }
+    },
+    {
+      "id": "f-30710bb957",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref66",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 660,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref66' has no DOI; Crossref records 10.1038/sdata.2016.9 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref66' 没有 DOI；Crossref 记录的 DOI 是 10.1038/sdata.2016.9。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/sdata.2016.9",
+        "suggestion": "10.1038/sdata.2016.9"
+      }
+    },
+    {
+      "id": "f-5b361cb87f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref67",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 662,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref67' has no DOI; Crossref records 10.1080/00268976.2017.1333644 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref67' 没有 DOI；Crossref 记录的 DOI 是 10.1080/00268976.2017.1333644。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1080/00268976.2017.1333644",
+        "suggestion": "10.1080/00268976.2017.1333644"
+      }
+    },
+    {
+      "id": "f-7eef625462",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref68",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 664,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref68' has no DOI; Crossref records 10.1021/acs.jctc.7b01074 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref68' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.7b01074。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.7b01074",
+        "suggestion": "10.1021/acs.jctc.7b01074"
+      }
+    },
+    {
+      "id": "f-6039a86ee3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref69",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 666,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref69' has no DOI; Crossref records 10.1002/cphc.202400992 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref69' 没有 DOI；Crossref 记录的 DOI 是 10.1002/cphc.202400992。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/cphc.202400992",
+        "suggestion": "10.1002/cphc.202400992"
+      }
+    },
+    {
+      "id": "f-d9b536748f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref70",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 668,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref70' has no DOI; Crossref records 10.1073/pnas.0505436102 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref70' 没有 DOI；Crossref 记录的 DOI 是 10.1073/pnas.0505436102。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1073/pnas.0505436102",
+        "suggestion": "10.1073/pnas.0505436102"
+      }
+    },
+    {
+      "id": "f-9e89db324a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref71",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 669,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref71' has no DOI; Crossref records 10.1021/jp806282j for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref71' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jp806282j。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jp806282j",
+        "suggestion": "10.1021/jp806282j"
+      }
+    },
+    {
+      "id": "f-66af883a85",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref72",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 670,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref72' has no DOI; Crossref records 10.1073/pnas.1615053114 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref72' 没有 DOI；Crossref 记录的 DOI 是 10.1073/pnas.1615053114。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1073/pnas.1615053114",
+        "suggestion": "10.1073/pnas.1615053114"
+      }
+    },
+    {
+      "id": "f-6c55dee9ad",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref73",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 672,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref73' has no DOI; Crossref records 10.1016/j.cpc.2004.12.014 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref73' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.cpc.2004.12.014。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.cpc.2004.12.014",
+        "suggestion": "10.1016/j.cpc.2004.12.014"
+      }
+    },
+    {
+      "id": "f-95ff834759",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref74",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 674,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref74' has no DOI; Crossref records 10.1107/s2052252514014845 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref74' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s2052252514014845。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s2052252514014845",
+        "suggestion": "10.1107/s2052252514014845"
+      }
+    },
+    {
+      "id": "f-5add503fd6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref75",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 675,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref75' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref75'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-6e5f0f680a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref76",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 677,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref76' has no DOI; Crossref records 10.1107/s2052252525010188 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref76' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s2052252525010188。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s2052252525010188",
+        "suggestion": "10.1107/s2052252525010188"
+      }
+    },
+    {
+      "id": "f-02f23affe3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref80",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 686,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref80' has no DOI; Crossref records 10.1039/d0sc05526c for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref80' 没有 DOI；Crossref 记录的 DOI 是 10.1039/d0sc05526c。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/d0sc05526c",
+        "suggestion": "10.1039/d0sc05526c"
+      }
+    },
+    {
+      "id": "f-3c44adbd0f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref81",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 688,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref81' has no DOI; Crossref records 10.1107/s0021889808042726 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref81' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s0021889808042726。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s0021889808042726",
+        "suggestion": "10.1107/s0021889808042726"
+      }
+    },
+    {
+      "id": "f-21d209dbf7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref82",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 690,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref82' has no DOI; Crossref records 10.1073/pnas.97.7.3171 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref82' 没有 DOI；Crossref 记录的 DOI 是 10.1073/pnas.97.7.3171。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1073/pnas.97.7.3171",
+        "suggestion": "10.1073/pnas.97.7.3171"
+      }
+    },
+    {
+      "id": "f-86d7b38060",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref83",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 692,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref83' has no DOI; Crossref records 10.1021/acs.analchem.9b01162 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref83' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.analchem.9b01162。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.analchem.9b01162",
+        "suggestion": "10.1021/acs.analchem.9b01162"
+      }
+    },
+    {
+      "id": "f-f680a6c949",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref84",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 694,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref84' has no DOI; Crossref records 10.1038/s41467-025-64313-1 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref84' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-025-64313-1。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-025-64313-1",
+        "suggestion": "10.1038/s41467-025-64313-1"
+      }
+    },
+    {
+      "id": "f-6eabf0c469",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref85",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 696,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref85' has no DOI; Crossref records 10.1038/s42004-023-00900-x for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref85' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s42004-023-00900-x。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s42004-023-00900-x",
+        "suggestion": "10.1038/s42004-023-00900-x"
+      }
+    },
+    {
+      "id": "f-2e63ce4d50",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref86",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 698,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref86' has no DOI; Crossref records 10.1021/ja100936w for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref86' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ja100936w。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ja100936w",
+        "suggestion": "10.1021/ja100936w"
+      }
+    },
+    {
+      "id": "f-b407f70779",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref87",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 700,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref87' has no DOI; Crossref records 10.1002/anie.202504895 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref87' 没有 DOI；Crossref 记录的 DOI 是 10.1002/anie.202504895。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/anie.202504895",
+        "suggestion": "10.1002/anie.202504895"
+      }
+    },
+    {
+      "id": "f-8f235b4a42",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref88",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 701,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref88' has no DOI; Crossref records 10.1021/jacs.5c13706 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref88' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jacs.5c13706。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jacs.5c13706",
+        "suggestion": "10.1021/jacs.5c13706"
+      }
+    },
+    {
+      "id": "f-4ab487d623",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref89",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 704,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref89' has no DOI; Crossref records 10.1016/j.comptc.2019.05.002 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref89' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.comptc.2019.05.002。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.comptc.2019.05.002",
+        "suggestion": "10.1016/j.comptc.2019.05.002"
+      }
+    },
+    {
+      "id": "f-179d1c7d0e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref90",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 706,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref90' has no DOI; Crossref records 10.1021/acs.jcim.9b00950 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref90' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jcim.9b00950。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jcim.9b00950",
+        "suggestion": "10.1021/acs.jcim.9b00950"
+      }
+    },
+    {
+      "id": "f-1fc171ca1e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref91",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 707,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref91' has no DOI; Crossref records 10.1021/acs.jcim.1c01406 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref91' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jcim.1c01406。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jcim.1c01406",
+        "suggestion": "10.1021/acs.jcim.1c01406"
+      }
+    },
+    {
+      "id": "f-c30f2e5520",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref92",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 709,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref92' has no DOI; Crossref records 10.1002/wcms.1700 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref92' 没有 DOI；Crossref 记录的 DOI 是 10.1002/wcms.1700。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/wcms.1700",
+        "suggestion": "10.1002/wcms.1700"
+      }
+    },
+    {
+      "id": "f-11a7d6bd24",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref93",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 710,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref93' has no DOI; Crossref records 10.1038/s42004-026-02038-y for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref93' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s42004-026-02038-y。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s42004-026-02038-y",
+        "suggestion": "10.1038/s42004-026-02038-y"
+      }
+    },
+    {
+      "id": "f-55c0d03c75",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref95",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 713,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref95' has no DOI; Crossref records 10.1063/1.1733573 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref95' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.1733573。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.1733573",
+        "suggestion": "10.1063/1.1733573"
+      }
+    },
+    {
+      "id": "f-a45ddd43ce",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref96",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 714,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref96' has no DOI; Crossref records 10.1063/1.1712084 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref96' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.1712084。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.1712084",
+        "suggestion": "10.1063/1.1712084"
+      }
+    },
+    {
+      "id": "f-dd738788e0",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref97",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 715,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref97' has no DOI; dblp records 10.1093/nar/28.1.235 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref97' 没有 DOI；dblp 记录的 DOI 是 10.1093/nar/28.1.235。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "dblp",
+        "doi": "10.1093/nar/28.1.235",
+        "suggestion": "10.1093/nar/28.1.235"
+      }
+    },
+    {
+      "id": "f-dcd0e420a8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref98",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 717,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref98' has no DOI; Crossref records 10.1021/acs.jctc.8b01176 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref98' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.8b01176。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.8b01176",
+        "suggestion": "10.1021/acs.jctc.8b01176"
+      }
+    },
+    {
+      "id": "f-9093cba2e5",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref99",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 719,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref99' has no DOI; Crossref records 10.1088/1361-648x/aa680e for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref99' 没有 DOI；Crossref 记录的 DOI 是 10.1088/1361-648x/aa680e。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/1361-648x/aa680e",
+        "suggestion": "10.1088/1361-648x/aa680e"
+      }
+    },
+    {
+      "id": "f-d6987627d4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref100",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 721,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref100' has no DOI; Crossref records 10.1021/acs.jctc.1c00471 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref100' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.1c00471。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.1c00471",
+        "suggestion": "10.1021/acs.jctc.1c00471"
+      }
+    },
+    {
+      "id": "f-1407aa6df3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref101",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 723,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref101' has no DOI; Crossref records 10.1039/b000027m for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref101' 没有 DOI；Crossref 记录的 DOI 是 10.1039/b000027m。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/b000027m",
+        "suggestion": "10.1039/b000027m"
+      }
+    },
+    {
+      "id": "f-6a35ae01b2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref102",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 724,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref102' has no DOI; Crossref records 10.1103/physreva.32.2010 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref102' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physreva.32.2010。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physreva.32.2010",
+        "suggestion": "10.1103/physreva.32.2010"
+      }
+    },
+    {
+      "id": "f-f7a87c291d",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref103",
+      "field": "author",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 726,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref103' differ from Crossref: the entry lists 3 of 4 authors without 'and others'.",
+        "zh": "条目 'ref103' 的作者与 Crossref 的记录不一致：条目只列出了 4 位作者中的 3 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Rodríguez, Juan I. and Ayers, Paul W. and Götz, Andreas W. and Castillo-Alvarado, F. L.",
+        "detail": "the entry lists 3 of 4 authors without 'and others'",
+        "detail_zh": "条目只列出了 4 位作者中的 3 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-b2c281d398",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref103",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 726,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref103' has no DOI; Crossref records 10.1063/1.3160670 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref103' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.3160670。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.3160670",
+        "suggestion": "10.1063/1.3160670"
+      }
+    },
+    {
+      "id": "f-65a4dc7f03",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref105",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 730,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref105' has no DOI; Crossref records 10.1107/s0108768109016966 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref105' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s0108768109016966。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s0108768109016966",
+        "suggestion": "10.1107/s0108768109016966"
+      }
+    },
+    {
+      "id": "f-6026e97d59",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref106",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 732,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref106' has no DOI; Crossref records 10.1107/s0108768102005839 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref106' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s0108768102005839。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s0108768102005839",
+        "suggestion": "10.1107/s0108768102005839"
+      }
+    },
+    {
+      "id": "f-a66c8ed9fb",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref107",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 734,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref107' has no DOI; Crossref records 10.1016/j.softx.2017.11.002 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref107' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.softx.2017.11.002。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.softx.2017.11.002",
+        "suggestion": "10.1016/j.softx.2017.11.002"
+      }
+    },
+    {
+      "id": "f-4adeab11d7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref108",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 736,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref108' has no DOI; Crossref records 10.1103/physrevb.58.3641 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref108' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.58.3641。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.58.3641",
+        "suggestion": "10.1103/physrevb.58.3641"
+      }
+    },
+    {
+      "id": "f-82286e6b49",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref109",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 737,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref109' has no DOI; Crossref records 10.1088/2516-1075/adbf5a for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref109' 没有 DOI；Crossref 记录的 DOI 是 10.1088/2516-1075/adbf5a。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/2516-1075/adbf5a",
+        "suggestion": "10.1088/2516-1075/adbf5a"
+      }
+    },
+    {
+      "id": "f-f9cbb7955d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref112",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 743,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref112' has no DOI; Crossref records 10.1021/acs.jpca.4c05876 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref112' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpca.4c05876。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpca.4c05876",
+        "suggestion": "10.1021/acs.jpca.4c05876"
+      }
+    },
+    {
+      "id": "f-b73496e09d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref113",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 744,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref113' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref113'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-46afed63be",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref114",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 746,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref114' has no DOI; Crossref records 10.1039/b508541a for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref114' 没有 DOI；Crossref 记录的 DOI 是 10.1039/b508541a。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/b508541a",
+        "suggestion": "10.1039/b508541a"
+      }
+    },
+    {
+      "id": "f-19e322f5e8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref115",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 748,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref115' has no DOI; Crossref records 10.1063/1.3484283 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref115' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.3484283。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.3484283",
+        "suggestion": "10.1063/1.3484283"
+      }
+    },
+    {
+      "id": "f-cea9f2c9bc",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref116",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 749,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref116' has no DOI; Crossref records 10.1063/5.0004608 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref116' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0004608。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0004608",
+        "suggestion": "10.1063/5.0004608"
+      }
+    },
+    {
+      "id": "f-fe6b8e3801",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref117",
+      "field": "doi",
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 750,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref117' has no DOI; Crossref records 10.1021/acs.jpclett.0c02405 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref117' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpclett.0c02405。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpclett.0c02405",
+        "suggestion": "10.1021/acs.jpclett.0c02405"
+      }
+    },
+    {
+      "id": "f-ff4a101e6a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref118",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 752,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref118' could not be verified: published before 1990, when the indexes cover little; check it by hand; similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'ref118'：1990 年以前的作品，索引收录不全，请人工核对；存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK",
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand; similar works exist but none matches unambiguously",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对；存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-9a4e3305c4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref119",
+      "field": null,
+      "location": {
+        "file": "physics.chem-ph_2612.17340.pdf",
+        "line": 753,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref119' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref119'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 108,
+    "truncated": false
+  }
+}

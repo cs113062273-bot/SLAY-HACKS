@@ -1,0 +1,1102 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:40:30+00:00",
+    "finished_at": "2026-12-14T02:41:20+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "plos_10_1371_journal_pone_0363281.pdf"
+    ],
+    "entries": 50,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 3,
+    "infos": 4,
+    "total_findings": 8
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 44,
+      "metadata_mismatch": 2,
+      "identifier_conflict": 1,
+      "not_found": 0,
+      "cannot_determine": 3
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 7,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 8,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/s12889-024-18345-9",
+        "title": "Effectiveness of human immunodeficiency virus prevention strategies by mapping the geographic dispersion pattern of human immunodeficiency virus prevalence in Nanning, China",
+        "year": 2024,
+        "venue": "BMC Public Health",
+        "doi": "10.1186/s12889-024-18345-9"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2147/ppa.s357580",
+        "title": "Caregiver Burden Among Informal Caregivers of Persons Living with HIV/AIDS in Liangshan Prefecture, China",
+        "year": 2022,
+        "venue": "Patient Preference and Adherence",
+        "doi": "10.2147/ppa.s357580"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1089/apc.2009.0020",
+        "title": "Patients' Perspectives on Informal Caregiver Involvement in HIV Health Care Appointments",
+        "year": 2009,
+        "venue": "AIDS Patient Care and STDs",
+        "doi": "10.1089/apc.2009.0020"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref4",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2147/ppa.s454590",
+        "title": "Beyond the Burden: A Qualitative Inquiry into the Experiences of Chinese Informal Caregivers for People Living with HIV or AIDS",
+        "year": 2024,
+        "venue": "Patient Preference and Adherence",
+        "doi": "10.2147/ppa.s454590"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1136/bmjopen-2023-079474",
+        "title": "Real experience of caregivers of patients with HIV/AIDS from the perspective of iceberg theory: a qualitative research",
+        "year": 2024,
+        "venue": "BMJ Open",
+        "doi": "10.1136/bmjopen-2023-079474"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref6",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cfd81663c3"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/s10823-010-9129-3",
+        "title": "Older Female Caregivers and HIV/AIDS-Related Secondary Stigma in Rural South Africa",
+        "year": 2010,
+        "venue": "Journal of Cross-Cultural Gerontology",
+        "doi": "10.1007/s10823-010-9129-3"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/17441692.2014.1003572",
+        "title": "Network stigma towards people living with HIV/AIDS and their caregivers: An egocentric network study",
+        "year": 2015,
+        "venue": "Global Public Health",
+        "doi": "10.1080/17441692.2014.1003572"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/09540121.2010.542122",
+        "title": "Stigma, burden, social support, and willingness to care among caregivers of PLWHA in home-based care in South Africa",
+        "year": 2011,
+        "venue": "AIDS Care",
+        "doi": "10.1080/09540121.2010.542122"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref10",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1089/apc.2008.0279",
+        "title": "Stigma, Disclosure, and Depressive Symptoms among Informal Caregivers of People Living with HIV/AIDS",
+        "year": 2009,
+        "venue": "AIDS Patient Care and STDs",
+        "doi": "10.1089/apc.2008.0279"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3390/medicina55110745",
+        "title": "Towards a Transversal Definition of Psychological Resilience: A Literature Review",
+        "year": 2019,
+        "venue": "Medicina",
+        "doi": "10.3390/medicina55110745"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/s12889-023-17403-y",
+        "title": "The mediating effect of psychological resilience between social support and anxiety/depression in people living with HIV/AIDS–a study from China",
+        "year": 2023,
+        "venue": "BMC Public Health",
+        "doi": "10.1186/s12889-023-17403-y"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1097/nhh.0000000000001133",
+        "title": "Relationship between Resilience and Caregiver Burden Among Home Caregivers of COVID-19 Patients",
+        "year": 2023,
+        "venue": "Home Healthcare Now",
+        "doi": "10.1097/nhh.0000000000001133"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.paid.2016.02.062",
+        "title": "Resilience moderates the association between stigma and psychological distress among family caregivers of patients with schizophrenia",
+        "year": 2016,
+        "venue": "Personality and Individual Differences",
+        "doi": "10.1016/j.paid.2016.02.062"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/hex.13374",
+        "title": "Towards conceptual convergence: A systematic review of psychological resilience in family caregivers of persons living with chronic neurological conditions",
+        "year": 2021,
+        "venue": "Health Expectations",
+        "doi": "10.1111/hex.13374"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref16",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/09540121.2017.1300631",
+        "title": "Spousal role and caregiver burden in HIV affected families in Anhui Province, China",
+        "year": 2017,
+        "venue": "AIDS Care",
+        "doi": "10.1080/09540121.2017.1300631"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref17",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1440-172x.2009.01812.x",
+        "title": "Caregiver burden of family members of persons living with HIV in Thailand",
+        "year": 2010,
+        "venue": "International Journal of Nursing Practice",
+        "doi": "10.1111/j.1440-172x.2009.01812.x"
+      },
+      "findings": [
+        "f-7d3cd35c77"
+      ]
+    },
+    {
+      "key": "ref18",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4abec9735d"
+      ]
+    },
+    {
+      "key": "ref19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3389/fpsyt.2022.788737",
+        "title": "Resilience and caregiving ability among caregivers of people with stroke: The mediating role of uncertainty in illness",
+        "year": 2022,
+        "venue": "Frontiers in Psychiatry",
+        "doi": "10.3389/fpsyt.2022.788737"
+      },
+      "findings": [
+        "f-ee25ce55a5"
+      ]
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3389/fpubh.2022.857635",
+        "title": "A Resilience-Based Intervention to Mitigate the Effect of HIV-Related Stigma: Protocol for a Stepped Wedge Cluster Randomized Trial",
+        "year": 2022,
+        "venue": "Frontiers in Public Health",
+        "doi": "10.3389/fpubh.2022.857635"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/09540121.2015.1055229",
+        "title": "Using communication privacy management theory to examine HIV disclosure to sexual partners/spouses among PLHIV in Guangxi",
+        "year": 2015,
+        "venue": "AIDS Care",
+        "doi": "10.1080/09540121.2015.1055229"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/s10461-013-0437-9",
+        "title": "HIV Stigma Mechanisms and Well-Being Among PLWH: A Test of the HIV Stigma Framework",
+        "year": 2013,
+        "venue": "AIDS and Behavior",
+        "doi": "10.1007/s10461-013-0437-9"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1371/journal.pone.0121461",
+        "title": "AIDS-Related Stigma and Mental Disorders among People Living with HIV: A Cross-Sectional Study in Cambodia",
+        "year": 2015,
+        "venue": "PLOS ONE",
+        "doi": "10.1371/journal.pone.0121461"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/1471-2458-14-80",
+        "title": "An exploratory survey measuring stigma and discrimination experienced by people living with HIV/AIDS in South Africa: the People Living with HIV Stigma Index",
+        "year": 2014,
+        "venue": "BMC Public Health",
+        "doi": "10.1186/1471-2458-14-80"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1097/qad.0b013e3283320dce",
+        "title": "HIV-related stigma and psychological distress: the harmful effects of specific stigma manifestations in various social settings",
+        "year": 2009,
+        "venue": "AIDS",
+        "doi": "10.1097/qad.0b013e3283320dce"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/jts.20271",
+        "title": "Psychometric analysis and refinement of the connor–davidson resilience scale (CD‐RISC): Validation of a 10‐item measure of resilience",
+        "year": 2007,
+        "venue": "Journal of Traumatic Stress",
+        "doi": "10.1002/jts.20271"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref27",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1440-1819.2010.02130.x",
+        "title": "Psychometric properties of the 10‐item Connor–Davidson Resilience Scale in Chinese earthquake victims",
+        "year": 2010,
+        "venue": "Psychiatry and Clinical Neurosciences",
+        "doi": "10.1111/j.1440-1819.2010.02130.x"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref28",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1046/j.1525-1497.2001.016009606.x",
+        "title": "The PHQ-9",
+        "year": 2001,
+        "venue": "Journal of General Internal Medicine",
+        "doi": "10.1046/j.1525-1497.2001.016009606.x"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref29",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2307/2136404",
+        "title": "A Global Measure of Perceived Stress",
+        "year": 1983,
+        "venue": "Journal of Health and Social Behavior",
+        "doi": "10.2307/2136404"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref30",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1177/1359105316684938",
+        "title": "Reliability and validity of the Perceived Stress Scale-10 in Hispanic Americans with English or Spanish language preference",
+        "year": 2017,
+        "venue": "Journal of Health Psychology",
+        "doi": "10.1177/1359105316684938"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref31",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/1471-2318-14-23",
+        "title": "Subjective caregiver burden: validity of the 10-item short version of the Burden Scale for Family Caregivers BSFC-s",
+        "year": 2014,
+        "venue": "BMC Geriatrics",
+        "doi": "10.1186/1471-2318-14-23"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/s12913-018-3047-4",
+        "title": "Screening for caregivers at risk: Extended validation of the short version of the Burden Scale for Family Caregivers (BSFC-s) with a valid classification system for caregivers caring for an older person at home",
+        "year": 2018,
+        "venue": "BMC Health Services Research",
+        "doi": "10.1186/s12913-018-3047-4"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref33",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_LINK",
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7ae5c535d2"
+      ]
+    },
+    {
+      "key": "ref34",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.socscimed.2005.06.004",
+        "title": "Perceived HIV stigma in AIDS caregiving dyads",
+        "year": 2006,
+        "venue": "Social Science &amp; Medicine",
+        "doi": "10.1016/j.socscimed.2005.06.004"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref35",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1177/1757975914537321",
+        "title": "Actor and partner effects of perceived HIV stigma on social network components among people living with HIV/AIDS and their caregivers",
+        "year": 2014,
+        "venue": "Global Health Promotion",
+        "doi": "10.1177/1757975914537321"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref36",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/s12160-013-9576-5",
+        "title": "The Dynamic Relationship Between Social Support and HIV-Related Stigma in Rural Uganda",
+        "year": 2014,
+        "venue": "Annals of Behavioral Medicine",
+        "doi": "10.1007/s12160-013-9576-5"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref37",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3390/healthcare12191957",
+        "title": "The Impact of Caregiver Affiliate Stigma on the Psychosocial Well-Being of Caregivers of Individuals with Neurodegenerative Disorders: A Scoping Review",
+        "year": 2024,
+        "venue": "Healthcare",
+        "doi": "10.3390/healthcare12191957"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref38",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/geronb/gbq061",
+        "title": "The Effects of Familism and Cultural Justification on the Mental and Physical Health of Family Caregivers",
+        "year": 2010,
+        "venue": "The Journals of Gerontology Series B: Psychological Sciences and Social Sciences",
+        "doi": "10.1093/geronb/gbq061"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref39",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.16966/2380-5536.159",
+        "title": "nderstanding the Association of Internalized HIV Stigma with Retention in HIV Care",
+        "year": 2018,
+        "venue": "Journal of HIV and AIDS",
+        "doi": "10.16966/2380-5536.159"
+      },
+      "findings": [
+        "f-d9d059d1d6"
+      ]
+    },
+    {
+      "key": "ref40",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1037/1091-7527.26.4.431",
+        "title": "Impacts of HIV/AIDS stigma on family identity and interactions in china.",
+        "year": 2008,
+        "venue": "Families, Systems, &amp; Health",
+        "doi": "10.1037/1091-7527.26.4.431"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref41",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1751-9004.2011.00379.x",
+        "title": "Resilience in the Context of Chronic Stress and Health in Adults",
+        "year": 2011,
+        "venue": "Social and Personality Psychology Compass",
+        "doi": "10.1111/j.1751-9004.2011.00379.x"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref42",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3389/fpubh.2021.705573",
+        "title": "Resilience-Focused HIV Care to Promote Psychological Well-Being During COVID-19 and Other Catastrophes",
+        "year": 2021,
+        "venue": "Frontiers in Public Health",
+        "doi": "10.3389/fpubh.2021.705573"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref43",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/s10461-020-02778-5",
+        "title": "An Exploratory Study of Resilience, HIV-Related Stigma, and HIV Care Outcomes Among Men who have Sex with Men (MSM) Living with HIV in Louisiana",
+        "year": 2020,
+        "venue": "AIDS and Behavior",
+        "doi": "10.1007/s10461-020-02778-5"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref44",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/s40615-020-00925-1",
+        "title": "Associations Between Experienced HIV Stigma, Resulting Consequences, and the HIV Care Continuum: Moderating Effects of Two Resilience Characteristics Among Persons Living with HIV (PLWH) in Louisiana",
+        "year": 2020,
+        "venue": "Journal of Racial and Ethnic Health Disparities",
+        "doi": "10.1007/s40615-020-00925-1"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref45",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/20473869.2022.2092934",
+        "title": "Trait resilience as a moderator between personality dysfunction and caregiving stress in caregivers of children and adults with developmental disabilities",
+        "year": 2022,
+        "venue": "International Journal of Developmental Disabilities",
+        "doi": "10.1080/20473869.2022.2092934"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref46",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2307/2136658",
+        "title": "Models for the Stress-Buffering Functions of Coping Resources",
+        "year": 1985,
+        "venue": "Journal of Health and Social Behavior",
+        "doi": "10.2307/2136658"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref47",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-727912594a"
+      ]
+    },
+    {
+      "key": "ref48",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/hsw/hlw025",
+        "title": "The Effects of Caregiving Resources on Perceived Health among Caregivers",
+        "year": 2016,
+        "venue": "Health &amp; Social Work",
+        "doi": "10.1093/hsw/hlw025"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref49",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/j.1939-0025.2010.01067.x",
+        "title": "The social ecology of resilience: Addressing contextual and cultural ambiguity of a nascent construct.",
+        "year": 2011,
+        "venue": "American Journal of Orthopsychiatry",
+        "doi": "10.1111/j.1939-0025.2010.01067.x"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref50",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/s10461-013-0437-9",
+        "title": "HIV Stigma Mechanisms and Well-Being Among PLWH: A Test of the HIV Stigma Framework",
+        "year": 2013,
+        "venue": "AIDS and Behavior",
+        "doi": "10.1007/s10461-013-0437-9"
+      },
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-cfd81663c3",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "ref6",
+      "field": "doi",
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 657,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref6' (10.1371/journal.pone.0363281) resolves to a different work in Crossref: \"Stigma, resilience, and psychological outcomes for different types of HIV caregivers in rural China: A cross-sectional study\" (Shang et al., 2026).",
+        "zh": "条目 'ref6' 的 doi（10.1371/journal.pone.0363281）在 Crossref 中指向另一篇作品：\"Stigma, resilience, and psychological outcomes for different types of HIV caregivers in rural China: A cross-sectional study\"（Shang et al.，2026）。"
+      },
+      "data": {
+        "identifier": "10.1371/journal.pone.0363281",
+        "source": "Crossref",
+        "found_title": "Stigma, resilience, and psychological outcomes for different types of HIV caregivers in rural China: A cross-sectional study",
+        "found_authors": "Shang et al.",
+        "found_year": 2026,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-7d3cd35c77",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref17",
+      "field": "author",
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 683,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref17' differ from Crossref: not on the record: Li L Lee S-J, Rotheram-Borus MJ; the first author is Sung‐Jae Lee.",
+        "zh": "条目 'ref17' 的作者与 Crossref 的记录不一致：记录中没有：Li L Lee S-J、Rotheram-Borus MJ；第一作者应为 Sung‐Jae Lee。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Li L Lee S-J",
+          "Rotheram-Borus MJ"
+        ],
+        "suggestion": "Lee, Sung‐Jae and Li, Li and Jiraphongsa, Chuleeporn and Rotheram‐Borus, Mary J",
+        "detail": "not on the record: Li L Lee S-J, Rotheram-Borus MJ; the first author is Sung‐Jae Lee",
+        "detail_zh": "记录中没有：Li L Lee S-J、Rotheram-Borus MJ；第一作者应为 Sung‐Jae Lee"
+      }
+    },
+    {
+      "id": "f-d9d059d1d6",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref39",
+      "field": "title",
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 734,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref39' differs from Crossref: \"nderstanding the Association of Internalized HIV Stigma with Retention in HIV Care\" (\"understanding\" where the record has \"nderstanding\").",
+        "zh": "条目 'ref39' 的标题与 Crossref 的记录不符：\"nderstanding the Association of Internalized HIV Stigma with Retention in HIV Care\"（“understanding”应为“nderstanding”）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "nderstanding the Association of Internalized HIV Stigma with Retention in HIV Care",
+        "score": "0.99",
+        "difference": "\"understanding\" where the record has \"nderstanding\"",
+        "difference_zh": "“understanding”应为“nderstanding”",
+        "suggestion": "nderstanding the Association of Internalized {HIV} Stigma with Retention in {HIV} Care"
+      }
+    },
+    {
+      "id": "f-84d3ef445d",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "ref50",
+      "field": null,
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 758,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "plos_10_1371_journal_pone_0363281.pdf",
+          "line": 693,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'ref50' and 'ref22' look like the same work (same DOI).",
+        "zh": "条目 'ref50' 与 'ref22' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "ref22",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-4abec9735d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref18",
+      "field": null,
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 685,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref18' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref18'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-ee25ce55a5",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "ref19",
+      "field": null,
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 686,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref19' has a published correction (reported by Crossref).",
+        "zh": "'ref19' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-7ae5c535d2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref33",
+      "field": null,
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 721,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref33' could not be verified: it links to a site no queried source indexes; check the link; a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref33'：条目链接的网站不在任何已查询来源的收录范围内，请人工核对该链接；研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_LINK",
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "it links to a site no queried source indexes; check the link; a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "条目链接的网站不在任何已查询来源的收录范围内，请人工核对该链接；研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-727912594a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref47",
+      "field": null,
+      "location": {
+        "file": "plos_10_1371_journal_pone_0363281.pdf",
+        "line": 752,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref47' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref47'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 8,
+    "truncated": false
+  }
+}

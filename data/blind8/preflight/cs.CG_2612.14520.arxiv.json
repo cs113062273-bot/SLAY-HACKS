@@ -1,0 +1,526 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T01:59:50+00:00",
+    "finished_at": "2026-12-14T02:00:16+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from arXiv-Farthest_Neighbor_Graphs.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-ma47phxu/2612.14520v1",
+    "main": "arXiv-Farthest_Neighbor_Graphs.tex",
+    "bib_files": [
+      "arXiv-Farthest_Neighbor_Graphs.bbl"
+    ],
+    "entries": 18,
+    "cited_keys": 18
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "infos": 2,
+    "total_findings": 4
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 14,
+      "metadata_mismatch": 2,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 2
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 2,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "AKMSW87",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf01840359",
+        "title": "Geometric applications of a matrix-searching algorithm",
+        "year": 1987,
+        "venue": "Algorithmica",
+        "doi": "10.1007/bf01840359"
+      },
+      "findings": []
+    },
+    {
+      "key": "AKL13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1142/8685",
+        "title": "Voronoi Diagrams and Delaunay Triangulations",
+        "year": 2012,
+        "venue": null,
+        "doi": "10.1142/8685"
+      },
+      "findings": []
+    },
+    {
+      "key": "BLL96",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf02086609",
+        "title": "Characterizing proximity trees",
+        "year": 1996,
+        "venue": "Algorithmica",
+        "doi": "10.1007/bf02086609"
+      },
+      "findings": []
+    },
+    {
+      "key": "EW96",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/s0304-3975(97)84223-5",
+        "title": "The logic engine and the realization problem for nearest neighbor graphs",
+        "year": 1996,
+        "venue": "Theoretical Computer Science",
+        "doi": "10.1016/s0304-3975(97)84223-5"
+      },
+      "findings": []
+    },
+    {
+      "key": "EW96b",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf02086608",
+        "title": "The realization problem for Euclidean minimum spanning trees is NP-hard",
+        "year": 1996,
+        "venue": "Algorithmica",
+        "doi": "10.1007/bf02086608"
+      },
+      "findings": []
+    },
+    {
+      "key": "EPY97",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/pl00009293",
+        "title": "On Nearest-Neighbor Graphs",
+        "year": 1997,
+        "venue": "Discrete &amp; Computational Geometry",
+        "doi": "10.1007/pl00009293"
+      },
+      "findings": []
+    },
+    {
+      "key": "Erd46",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/00029890.1946.11991674",
+        "title": "On Sets of Distances of n Points",
+        "year": 1946,
+        "venue": "The American Mathematical Monthly",
+        "doi": "10.1080/00029890.1946.11991674"
+      },
+      "findings": []
+    },
+    {
+      "key": "HP34",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-43effc3ab1"
+      ]
+    },
+    {
+      "key": "IinoSakiyama",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2503.01911",
+        "title": "Planar lattices and equilateral odd-gons",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2503.01911"
+      },
+      "findings": []
+    },
+    {
+      "key": "Lee13",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/978-1-4419-9982-5",
+        "title": "Introduction to Smooth Manifolds",
+        "year": 2012,
+        "venue": "Graduate Texts in Mathematics",
+        "doi": "10.1007/978-1-4419-9982-5"
+      },
+      "findings": [
+        "f-5bd0d6f671"
+      ]
+    },
+    {
+      "key": "MMO19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/978-3-030-03868-7",
+        "title": "Bodies of Constant Width",
+        "year": 2019,
+        "venue": null,
+        "doi": "10.1007/978-3-030-03868-7"
+      },
+      "findings": []
+    },
+    {
+      "key": "MPSY90",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf01840396",
+        "title": "Computing euclidean maximum spanning trees",
+        "year": 1990,
+        "venue": "Algorithmica",
+        "doi": "10.1007/bf01840396"
+      },
+      "findings": []
+    },
+    {
+      "key": "MS92",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf02293049",
+        "title": "Transitions in geometric minimum spanning trees",
+        "year": 1992,
+        "venue": "Discrete &amp; Computational Geometry",
+        "doi": "10.1007/bf02293049"
+      },
+      "findings": []
+    },
+    {
+      "key": "PA95",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/9781118033203",
+        "title": "Combinatorial Geometry",
+        "year": 1995,
+        "venue": null,
+        "doi": "10.1002/9781118033203"
+      },
+      "findings": [
+        "f-d4e81ecf9b"
+      ]
+    },
+    {
+      "key": "SCM24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2407.18006",
+        "title": "The Existential Theory of the Reals as a Complexity Class: A Compendium",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2407.18006"
+      },
+      "findings": []
+    },
+    {
+      "key": "SSX25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.4230/lipics.socg.2025.73",
+        "title": "Embedding Graphs as Euclidean kNN-Graphs",
+        "year": 2025,
+        "venue": "Schloss Dagstuhl – Leibniz-Zentrum für Informatik",
+        "doi": "10.4230/lipics.socg.2025.73"
+      },
+      "findings": []
+    },
+    {
+      "key": "Randjelovic24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.61091/cn237-10",
+        "title": "Realizing prespecified minimum and maximum distances in metric spaces",
+        "year": 2026,
+        "venue": "Congressus Numerantium",
+        "doi": "10.61091/cn237-10"
+      },
+      "findings": []
+    },
+    {
+      "key": "Woo71",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-833e66b698"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-5bd0d6f671",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "Lee13",
+      "field": "year",
+      "location": {
+        "file": "arXiv-Farthest_Neighbor_Graphs.bbl",
+        "line": 67,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Lee13' gives the year 2013, but Crossref records 2012.",
+        "zh": "条目 'Lee13' 的年份是 2013，但 Crossref 记录为 2012。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2013,
+        "found_years": "2012",
+        "suggestion": "2012"
+      }
+    },
+    {
+      "id": "f-d4e81ecf9b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "PA95",
+      "field": "title",
+      "location": {
+        "file": "arXiv-Farthest_Neighbor_Graphs.bbl",
+        "line": 97,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'PA95' differs from Crossref: \"Combinatorial Geometry\" (similarity 0.64).",
+        "zh": "条目 'PA95' 的标题与 Crossref 的记录不符：\"Combinatorial Geometry\"（相似度 0.64）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Combinatorial Geometry",
+        "score": "0.64",
+        "difference": "similarity 0.64",
+        "difference_zh": "相似度 0.64",
+        "suggestion": "Combinatorial Geometry"
+      }
+    },
+    {
+      "id": "f-43effc3ab1",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "HP34",
+      "field": null,
+      "location": {
+        "file": "arXiv-Farthest_Neighbor_Graphs.bbl",
+        "line": 53,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'HP34' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'HP34'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-833e66b698",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Woo71",
+      "field": null,
+      "location": {
+        "file": "arXiv-Farthest_Neighbor_Graphs.bbl",
+        "line": 131,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Woo71' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Woo71'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 4,
+    "truncated": false
+  }
+}

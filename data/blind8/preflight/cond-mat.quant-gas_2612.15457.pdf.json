@@ -1,0 +1,5976 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:10:14+00:00",
+    "finished_at": "2026-12-14T02:12:48+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "cond-mat.quant-gas_2612.15457.pdf"
+    ],
+    "entries": 137,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 2,
+    "warnings": 51,
+    "infos": 109,
+    "total_findings": 162
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 3,
+      "metadata_mismatch": 29,
+      "identifier_conflict": 2,
+      "not_found": 0,
+      "cannot_determine": 103
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 29,
+        "cache_hits": 30,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 8,
+        "cache_hits": 6,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 1,
+        "cache_hits": 30,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 10,
+        "cache_hits": 30,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-04007c53e8"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.78.044023",
+        "title": "Entanglement of quantum fluctuations in the inflationary universe",
+        "year": 2008,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.78.044023"
+      },
+      "findings": [
+        "f-db2aaa6563",
+        "f-7d95de07d2"
+      ]
+    },
+    {
+      "key": "ref3",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.80.124031",
+        "title": "Entanglement of a coarse grained quantum field in the expanding universe",
+        "year": 2009,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.80.124031"
+      },
+      "findings": [
+        "f-1c79169c40",
+        "f-616af7b3c0"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-e3ed819aa2"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-14be817219"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-31531f5d6f"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1320d85856"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.108.045002",
+        "title": "Entanglement partners and monogamy in de Sitter universes",
+        "year": 2023,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.108.045002"
+      },
+      "findings": [
+        "f-320e763054",
+        "f-2949ea0c9a"
+      ]
+    },
+    {
+      "key": "ref9",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-56a710ee16"
+      ]
+    },
+    {
+      "key": "ref10",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1475-7516/2022/04/051",
+        "title": "Discord and decoherence",
+        "year": 2022,
+        "venue": "Journal of Cosmology and Astroparticle Physics",
+        "doi": "10.1088/1475-7516/2022/04/051"
+      },
+      "findings": [
+        "f-b93ebb4d64"
+      ]
+    },
+    {
+      "key": "ref11",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2fdbab3e71"
+      ]
+    },
+    {
+      "key": "ref12",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1751-8121/ab065b",
+        "title": "Spatially overlapped partners in quantum field theory",
+        "year": 2019,
+        "venue": "Journal of Physics A: Mathematical and Theoretical",
+        "doi": "10.1088/1751-8121/ab065b"
+      },
+      "findings": [
+        "f-8420d71d80"
+      ]
+    },
+    {
+      "key": "ref13",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-06461284e7"
+      ]
+    },
+    {
+      "key": "ref14",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.127.211602",
+        "title": "Entanglement Spheres and a UV-IR Connection in Effective Field Theories",
+        "year": 2021,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.127.211602"
+      },
+      "findings": [
+        "f-d582b824a6",
+        "f-b6120dd694"
+      ]
+    },
+    {
+      "key": "ref15",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.103.065007",
+        "title": "Geometric quantum information structure in quantum fields and their lattice simulation",
+        "year": 2021,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.103.065007"
+      },
+      "findings": [
+        "f-84dc7d28cb",
+        "f-52630ea74f"
+      ]
+    },
+    {
+      "key": "ref16",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-bffe5fec85"
+      ]
+    },
+    {
+      "key": "ref17",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-dae67fbad8"
+      ]
+    },
+    {
+      "key": "ref18",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.109.062413",
+        "title": "Partial-transpose-guided entanglement classes and minimum noise filtering in many-body Gaussian quantum systems",
+        "year": 2024,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.109.062413"
+      },
+      "findings": [
+        "f-7ef6b1f54b",
+        "f-a0e7d5e7a0"
+      ]
+    },
+    {
+      "key": "ref19",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9146ae7f9a"
+      ]
+    },
+    {
+      "key": "ref20",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-66db77fa32"
+      ]
+    },
+    {
+      "key": "ref21",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-bf3bee433b"
+      ]
+    },
+    {
+      "key": "ref22",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7293ce4d55"
+      ]
+    },
+    {
+      "key": "ref23",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-6ca75858f4"
+      ]
+    },
+    {
+      "key": "ref24",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f5ce4b8e22"
+      ]
+    },
+    {
+      "key": "ref25",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f4053d23c8"
+      ]
+    },
+    {
+      "key": "ref26",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-293ebbc4f6"
+      ]
+    },
+    {
+      "key": "ref27",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-902127bcfd"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d4a9459aa0"
+      ]
+    },
+    {
+      "key": "ref29",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f143cc98a9"
+      ]
+    },
+    {
+      "key": "ref30",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f1b8c5a265"
+      ]
+    },
+    {
+      "key": "ref31",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8e285d6ba8"
+      ]
+    },
+    {
+      "key": "ref32",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d6f6ae6f4a"
+      ]
+    },
+    {
+      "key": "ref33",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7ae5c535d2"
+      ]
+    },
+    {
+      "key": "ref34",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8b342bd7e4"
+      ]
+    },
+    {
+      "key": "ref35",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-836065bb2e"
+      ]
+    },
+    {
+      "key": "ref36",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0a97065641"
+      ]
+    },
+    {
+      "key": "ref37",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-96e0e4b12c"
+      ]
+    },
+    {
+      "key": "ref38",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c5c604edba"
+      ]
+    },
+    {
+      "key": "ref39",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4e5a0cb4ad"
+      ]
+    },
+    {
+      "key": "ref40",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a57867187e"
+      ]
+    },
+    {
+      "key": "ref41",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f463039be8"
+      ]
+    },
+    {
+      "key": "ref42",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/978-981-19-3079-9_108-1",
+        "title": "Loop Quantum Gravity and Quantum Information",
+        "year": 2023,
+        "venue": "Handbook of Quantum Gravity",
+        "doi": "10.1007/978-981-19-3079-9_108-1"
+      },
+      "findings": [
+        "f-564f9379d5"
+      ]
+    },
+    {
+      "key": "ref43",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b9cd60b17f"
+      ]
+    },
+    {
+      "key": "ref44",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-6f02179326"
+      ]
+    },
+    {
+      "key": "ref45",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-89cfa621f8"
+      ]
+    },
+    {
+      "key": "ref46",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4a2d20650e"
+      ]
+    },
+    {
+      "key": "ref47",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-727912594a"
+      ]
+    },
+    {
+      "key": "ref48",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7ef4828a90"
+      ]
+    },
+    {
+      "key": "ref49",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-937b9cc86f"
+      ]
+    },
+    {
+      "key": "ref50",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a10e9b6884"
+      ]
+    },
+    {
+      "key": "ref51",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8fc6b8a80f"
+      ]
+    },
+    {
+      "key": "ref52",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-091261bf8d"
+      ]
+    },
+    {
+      "key": "ref53",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-57cc0e5ab8"
+      ]
+    },
+    {
+      "key": "ref54",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-621b9953b8"
+      ]
+    },
+    {
+      "key": "ref55",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ee9430029a"
+      ]
+    },
+    {
+      "key": "ref56",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-923c6e612c"
+      ]
+    },
+    {
+      "key": "ref57",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2754cd0479"
+      ]
+    },
+    {
+      "key": "ref58",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1367-2630/ad8675",
+        "title": "Vacuum entanglement probes for ultra-cold atom systems",
+        "year": 2024,
+        "venue": "New Journal of Physics",
+        "doi": "10.1088/1367-2630/ad8675"
+      },
+      "findings": [
+        "f-19e996a7c3",
+        "f-87a114be91"
+      ]
+    },
+    {
+      "key": "ref59",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f0ad3b3496"
+      ]
+    },
+    {
+      "key": "ref60",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ec2da0fbeb"
+      ]
+    },
+    {
+      "key": "ref61",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8c1c3b8c56"
+      ]
+    },
+    {
+      "key": "ref62",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.69.031802",
+        "title": "Squeezing in semiconductor microcavities in the strong-coupling regime",
+        "year": 2004,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.69.031802"
+      },
+      "findings": [
+        "f-f092f80902",
+        "f-5de879d660"
+      ]
+    },
+    {
+      "key": "ref63",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.98.106401",
+        "title": "Four Wave Mixing Oscillation in a Semiconductor Microcavity: Generation of Two Correlated Polariton Populations",
+        "year": 2007,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.98.106401"
+      },
+      "findings": [
+        "f-8a3845150c",
+        "f-4b6a99b0aa"
+      ]
+    },
+    {
+      "key": "ref64",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/ncomms4260",
+        "title": "Polariton-generated intensity squeezing in semiconductor micropillars",
+        "year": 2014,
+        "venue": "Nature Communications",
+        "doi": "10.1038/ncomms4260"
+      },
+      "findings": [
+        "f-b937c468ca"
+      ]
+    },
+    {
+      "key": "ref65",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-877b583973"
+      ]
+    },
+    {
+      "key": "ref66",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/prxquantum.2.030320",
+        "title": "Quantifying Quantum Coherence in Polariton Condensates",
+        "year": 2021,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/prxquantum.2.030320"
+      },
+      "findings": [
+        "f-aa416ce102",
+        "f-826503b8bd"
+      ]
+    },
+    {
+      "key": "ref67",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.130.113601",
+        "title": "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography",
+        "year": 2023,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.130.113601"
+      },
+      "findings": [
+        "f-c0b668671d",
+        "f-0823056199"
+      ]
+    },
+    {
+      "key": "ref68",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s43246-025-00848-6",
+        "title": "Quantum coherence of a long-lifetime exciton-polariton condensate",
+        "year": 2025,
+        "venue": "Communications Materials",
+        "doi": "10.1038/s43246-025-00848-6"
+      },
+      "findings": [
+        "f-91c84ca4c7",
+        "f-7eacd5e367"
+      ]
+    },
+    {
+      "key": "ref69",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-55d566f505"
+      ]
+    },
+    {
+      "key": "ref70",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-e7df4b5ec3"
+      ]
+    },
+    {
+      "key": "ref71",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.133.260201",
+        "title": "Experimental Particle Production in Time-Dependent Spacetimes: A One-Dimensional Scattering Problem",
+        "year": 2024,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.133.260201"
+      },
+      "findings": [
+        "f-046f156f54",
+        "f-e8f4553de0"
+      ]
+    },
+    {
+      "key": "ref72",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b06f6d2d6b"
+      ]
+    },
+    {
+      "key": "ref73",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2852c6ec51"
+      ]
+    },
+    {
+      "key": "ref74",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-23564e17e6"
+      ]
+    },
+    {
+      "key": "ref75",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-5add503fd6"
+      ]
+    },
+    {
+      "key": "ref76",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a32f400cca"
+      ]
+    },
+    {
+      "key": "ref77",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7b94c5644f"
+      ]
+    },
+    {
+      "key": "ref78",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4a231d298d"
+      ]
+    },
+    {
+      "key": "ref79",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.107.174507",
+        "title": "Spectrum of collective excitations of a quantum fluid of polaritons",
+        "year": 2023,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.107.174507"
+      },
+      "findings": [
+        "f-a34c9d48d4",
+        "f-6d1a7ba93e"
+      ]
+    },
+    {
+      "key": "ref80",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2117b33eaa"
+      ]
+    },
+    {
+      "key": "ref81",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-04f081ec67"
+      ]
+    },
+    {
+      "key": "ref82",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-6340e69ad3"
+      ]
+    },
+    {
+      "key": "ref83",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a187149475"
+      ]
+    },
+    {
+      "key": "ref84",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-411c14d760"
+      ]
+    },
+    {
+      "key": "ref85",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-6a305f59f9"
+      ]
+    },
+    {
+      "key": "ref86",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-485b17d050"
+      ]
+    },
+    {
+      "key": "ref87",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c8c10233b1"
+      ]
+    },
+    {
+      "key": "ref88",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8dbd4c2f17"
+      ]
+    },
+    {
+      "key": "ref89",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4a55ec9250"
+      ]
+    },
+    {
+      "key": "ref90",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1201/9781315118727",
+        "title": "Quantum Continuous Variables",
+        "year": 2017,
+        "venue": null,
+        "doi": "10.1201/9781315118727"
+      },
+      "findings": [
+        "f-179d1c7d0e"
+      ]
+    },
+    {
+      "key": "ref91",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ec87ff3a16"
+      ]
+    },
+    {
+      "key": "ref92",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-165681e362"
+      ]
+    },
+    {
+      "key": "ref93",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-5aac26c7ef"
+      ]
+    },
+    {
+      "key": "ref94",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-faaa4d7d58"
+      ]
+    },
+    {
+      "key": "ref95",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1b21123c46"
+      ]
+    },
+    {
+      "key": "ref96",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b2c5fb4407"
+      ]
+    },
+    {
+      "key": "ref97",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4589d4ac3d"
+      ]
+    },
+    {
+      "key": "ref98",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2c12ae9fbd"
+      ]
+    },
+    {
+      "key": "ref99",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-fd94f32286"
+      ]
+    },
+    {
+      "key": "ref100",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/978-3-032-20171-3",
+        "title": "Quantum Fluids, Solitons, and Vortices",
+        "year": 2026,
+        "venue": "Lecture Notes in Physics",
+        "doi": "10.1007/978-3-032-20171-3"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref101",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/acprof:oso/9780198758884.001.0001",
+        "title": "Bose-Einstein Condensation and Superfluidity",
+        "year": 2016,
+        "venue": null,
+        "doi": "10.1093/acprof:oso/9780198758884.001.0001"
+      },
+      "findings": [
+        "f-1407aa6df3"
+      ]
+    },
+    {
+      "key": "ref102",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-818ba5c037"
+      ]
+    },
+    {
+      "key": "ref103",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-244a02c3cd"
+      ]
+    },
+    {
+      "key": "ref104",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c621cc5d0a"
+      ]
+    },
+    {
+      "key": "ref105",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a5a6651435"
+      ]
+    },
+    {
+      "key": "ref106",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-37988592df"
+      ]
+    },
+    {
+      "key": "ref107",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-87b278208e"
+      ]
+    },
+    {
+      "key": "ref108",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-424918a506"
+      ]
+    },
+    {
+      "key": "ref109",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-10d452b8b7"
+      ]
+    },
+    {
+      "key": "ref110",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1142/7184",
+        "title": "Quantum Theory of the Optical and Electronic Properties of Semiconductors",
+        "year": 2009,
+        "venue": null,
+        "doi": "10.1142/7184"
+      },
+      "findings": [
+        "f-5b6c17a32b"
+      ]
+    },
+    {
+      "key": "ref111",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.112.1555",
+        "title": "Theory of the Contribution of Excitons to the Complex Dielectric Constant of Crystals",
+        "year": 1958,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.112.1555"
+      },
+      "findings": [
+        "f-9efec46a95",
+        "f-7b488145a2"
+      ]
+    },
+    {
+      "key": "ref112",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.69.3314",
+        "title": "Observation of the coupled exciton-photon mode splitting in a semiconductor quantum microcavity",
+        "year": 1992,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.69.3314"
+      },
+      "findings": [
+        "f-d378f7493b",
+        "f-c97b90ebae"
+      ]
+    },
+    {
+      "key": "ref113",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b73496e09d"
+      ]
+    },
+    {
+      "key": "ref114",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "IDENTIFIER_EXISTS_NO_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-00c1580014"
+      ]
+    },
+    {
+      "key": "ref115",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.69.023809",
+        "title": "Optical bistability in semiconductor microcavities",
+        "year": 2004,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.69.023809"
+      },
+      "findings": [
+        "f-b2aae3ee70",
+        "f-14c0ae9d3f"
+      ]
+    },
+    {
+      "key": "ref116",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.129.103601",
+        "title": "High-Resolution Coherent Probe Spectroscopy of a Polariton Quantum Fluid",
+        "year": 2022,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.129.103601"
+      },
+      "findings": [
+        "f-64b19d0c6d",
+        "f-18c13afa0f"
+      ]
+    },
+    {
+      "key": "ref117",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-74642dfc58"
+      ]
+    },
+    {
+      "key": "ref118",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.69.031802",
+        "title": "Squeezing in semiconductor microcavities in the strong-coupling regime",
+        "year": 2004,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.69.031802"
+      },
+      "findings": [
+        "f-78643bd10a",
+        "f-cc542f716e"
+      ]
+    },
+    {
+      "key": "ref119",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9a4e3305c4"
+      ]
+    },
+    {
+      "key": "ref120",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3a353408a6"
+      ]
+    },
+    {
+      "key": "ref121",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/prxquantum.2.030320",
+        "title": "Quantifying Quantum Coherence in Polariton Condensates",
+        "year": 2021,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/prxquantum.2.030320"
+      },
+      "findings": [
+        "f-6af1d1306f",
+        "f-e659b5b1a6"
+      ]
+    },
+    {
+      "key": "ref122",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.130.113601",
+        "title": "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography",
+        "year": 2023,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.130.113601"
+      },
+      "findings": [
+        "f-d6e4963ba7",
+        "f-078f36ee56"
+      ]
+    },
+    {
+      "key": "ref123",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-afc6e8fea2"
+      ]
+    },
+    {
+      "key": "ref124",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.98.083602",
+        "title": "Tools for Multimode Quantum Information: Modulation, Detection, and Spatial Quantum Correlations",
+        "year": 2007,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.98.083602"
+      },
+      "findings": [
+        "f-ce833432ae",
+        "f-7a9c998e35"
+      ]
+    },
+    {
+      "key": "ref125",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-d288b19d2d"
+      ]
+    },
+    {
+      "key": "ref126",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cab8a69996"
+      ]
+    },
+    {
+      "key": "ref127",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.67.032102",
+        "title": "Mode optimization for quantum-state tomography with array detectors",
+        "year": 2003,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.67.032102"
+      },
+      "findings": [
+        "f-1f19f42efc",
+        "f-0d8151b4af"
+      ]
+    },
+    {
+      "key": "ref128",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-555d1af596"
+      ]
+    },
+    {
+      "key": "ref129",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41567-025-02927-4",
+        "title": "Supersolid-like sound modes in a driven quantum gas",
+        "year": 2025,
+        "venue": "Nature Physics",
+        "doi": "10.1038/s41567-025-02927-4"
+      },
+      "findings": [
+        "f-f5f6d2c71b"
+      ]
+    },
+    {
+      "key": "ref130",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0c8c19102e"
+      ]
+    },
+    {
+      "key": "ref131",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-e289dc5fdb"
+      ]
+    },
+    {
+      "key": "ref132",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7436e2ef1c"
+      ]
+    },
+    {
+      "key": "ref133",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-fb85778a0f"
+      ]
+    },
+    {
+      "key": "ref134",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2bb65c3420"
+      ]
+    },
+    {
+      "key": "ref135",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-81c79f0083"
+      ]
+    },
+    {
+      "key": "ref136",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-eb50bbb467"
+      ]
+    },
+    {
+      "key": "ref137",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-58a4cb8221"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-877b583973",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "ref65",
+      "field": "doi",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2171,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref65' (10.1038/s41598-020-79686-0) resolves to a different work in Crossref: \"Distinguishing intrinsic photon correlations from external noise with frequency-resolved homodyne detection\" (Lüders and Aßmann, 2020).",
+        "zh": "条目 'ref65' 的 doi（10.1038/s41598-020-79686-0）在 Crossref 中指向另一篇作品：\"Distinguishing intrinsic photon correlations from external noise with frequency-resolved homodyne detection\"（Lüders and Aßmann，2020）。"
+      },
+      "data": {
+        "identifier": "10.1038/s41598-020-79686-0",
+        "source": "Crossref",
+        "found_title": "Distinguishing intrinsic photon correlations from external noise with frequency-resolved homodyne detection",
+        "found_authors": "Lüders and Aßmann",
+        "found_year": 2020,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-cab8a69996",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "ref126",
+      "field": "doi",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2346,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The doi of 'ref126' (10.1103/physrevlett.84.5748) resolves to a different work in Crossref: \"Quantum State Tomography with Array Detectors\" (Beck, 2000).",
+        "zh": "条目 'ref126' 的 doi（10.1103/physrevlett.84.5748）在 Crossref 中指向另一篇作品：\"Quantum State Tomography with Array Detectors\"（Beck，2000）。"
+      },
+      "data": {
+        "identifier": "10.1103/physrevlett.84.5748",
+        "source": "Crossref",
+        "found_title": "Quantum State Tomography with Array Detectors",
+        "found_authors": "Beck",
+        "found_year": 2000,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-7d95de07d2",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref2",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2019,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref2' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref2' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Nambu, Yasusada",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-db2aaa6563",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref2",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2019,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref2' differs from Crossref: \"Entanglement of quantum fluctuations in the inflationary universe\" (similarity 0.06).",
+        "zh": "条目 'ref2' 的标题与 Crossref 的记录不符：\"Entanglement of quantum fluctuations in the inflationary universe\"（相似度 0.06）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Entanglement of quantum fluctuations in the inflationary universe",
+        "score": "0.06",
+        "difference": "similarity 0.06",
+        "difference_zh": "相似度 0.06",
+        "suggestion": "Entanglement of quantum fluctuations in the inflationary universe"
+      }
+    },
+    {
+      "id": "f-616af7b3c0",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref3",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2022,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref3' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref3' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Nambu, Yasusada and Ohsumi, Yuji",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-1c79169c40",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref3",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2022,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref3' differs from Crossref: \"Entanglement of a coarse grained quantum field in the expanding universe\" (similarity 0.08).",
+        "zh": "条目 'ref3' 的标题与 Crossref 的记录不符：\"Entanglement of a coarse grained quantum field in the expanding universe\"（相似度 0.08）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Entanglement of a coarse grained quantum field in the expanding universe",
+        "score": "0.08",
+        "difference": "similarity 0.08",
+        "difference_zh": "相似度 0.08",
+        "suggestion": "Entanglement of a coarse grained quantum field in the expanding universe"
+      }
+    },
+    {
+      "id": "f-2949ea0c9a",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref8",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2032,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref8' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref8' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Nambu, Yasusada and Yamaguchi, Koji",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-320e763054",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref8",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2032,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref8' differs from Crossref: \"Entanglement partners and monogamy in de Sitter universes\" (similarity 0.10).",
+        "zh": "条目 'ref8' 的标题与 Crossref 的记录不符：\"Entanglement partners and monogamy in de Sitter universes\"（相似度 0.10）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Entanglement partners and monogamy in de Sitter universes",
+        "score": "0.10",
+        "difference": "similarity 0.10",
+        "difference_zh": "相似度 0.10",
+        "suggestion": "Entanglement partners and monogamy in de Sitter universes"
+      }
+    },
+    {
+      "id": "f-b93ebb4d64",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref10",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2037,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref10' differs from Crossref: \"Discord and decoherence\" (similarity 0.30).",
+        "zh": "条目 'ref10' 的标题与 Crossref 的记录不符：\"Discord and decoherence\"（相似度 0.30）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Discord and decoherence",
+        "score": "0.30",
+        "difference": "similarity 0.30",
+        "difference_zh": "相似度 0.30",
+        "suggestion": "Discord and decoherence"
+      }
+    },
+    {
+      "id": "f-8420d71d80",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref12",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2043,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref12' differs from Crossref: \"Spatially overlapped partners in quantum field theory\" (similarity 0.40).",
+        "zh": "条目 'ref12' 的标题与 Crossref 的记录不符：\"Spatially overlapped partners in quantum field theory\"（相似度 0.40）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Spatially overlapped partners in quantum field theory",
+        "score": "0.40",
+        "difference": "similarity 0.40",
+        "difference_zh": "相似度 0.40",
+        "suggestion": "Spatially overlapped partners in quantum field theory"
+      }
+    },
+    {
+      "id": "f-b6120dd694",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref14",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2049,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref14' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref14' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Klco, Natalie and Savage, Martin J.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-d582b824a6",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref14",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2049,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref14' differs from Crossref: \"Entanglement Spheres and a UV-IR Connection in Effective Field Theories\" (similarity 0.08).",
+        "zh": "条目 'ref14' 的标题与 Crossref 的记录不符：\"Entanglement Spheres and a UV-IR Connection in Effective Field Theories\"（相似度 0.08）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Entanglement Spheres and a UV-IR Connection in Effective Field Theories",
+        "score": "0.08",
+        "difference": "similarity 0.08",
+        "difference_zh": "相似度 0.08",
+        "suggestion": "Entanglement Spheres and a {UV-IR} Connection in Effective Field Theories"
+      }
+    },
+    {
+      "id": "f-52630ea74f",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref15",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2052,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref15' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref15' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Klco, Natalie and Savage, Martin J.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-84dc7d28cb",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref15",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2052,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref15' differs from Crossref: \"Geometric quantum information structure in quantum fields and their lattice simulation\" (similarity 0.04).",
+        "zh": "条目 'ref15' 的标题与 Crossref 的记录不符：\"Geometric quantum information structure in quantum fields and their lattice simulation\"（相似度 0.04）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Geometric quantum information structure in quantum fields and their lattice simulation",
+        "score": "0.04",
+        "difference": "similarity 0.04",
+        "difference_zh": "相似度 0.04",
+        "suggestion": "Geometric quantum information structure in quantum fields and their lattice simulation"
+      }
+    },
+    {
+      "id": "f-a0e7d5e7a0",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref18",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2062,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref18' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref18' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Gao, Boyu and Klco, Natalie",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-7ef6b1f54b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref18",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2062,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref18' differs from Crossref: \"Partial-transpose-guided entanglement classes and minimum noise filtering in many-body Gaussian quantum systems\" (similarity 0.04).",
+        "zh": "条目 'ref18' 的标题与 Crossref 的记录不符：\"Partial-transpose-guided entanglement classes and minimum noise filtering in many-body Gaussian quantum systems\"（相似度 0.04）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Partial-transpose-guided entanglement classes and minimum noise filtering in many-body Gaussian quantum systems",
+        "score": "0.04",
+        "difference": "similarity 0.04",
+        "difference_zh": "相似度 0.04",
+        "suggestion": "Partial-transpose-guided entanglement classes and minimum noise filtering in many-body Gaussian quantum systems"
+      }
+    },
+    {
+      "id": "f-564f9379d5",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref42",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2115,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref42' differs from Crossref: \"Loop Quantum Gravity and Quantum Information\" (similarity 0.77).",
+        "zh": "条目 'ref42' 的标题与 Crossref 的记录不符：\"Loop Quantum Gravity and Quantum Information\"（相似度 0.77）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Loop Quantum Gravity and Quantum Information",
+        "score": "0.77",
+        "difference": "similarity 0.77",
+        "difference_zh": "相似度 0.77",
+        "suggestion": "Loop Quantum Gravity and Quantum Information"
+      }
+    },
+    {
+      "id": "f-87a114be91",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref58",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2150,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref58' differ from Crossref: not on the record: New Journal of Physics 26, 105001.",
+        "zh": "条目 'ref58' 的作者与 Crossref 的记录不一致：记录中没有：New Journal of Physics 26、105001。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "New Journal of Physics 26",
+          "105001"
+        ],
+        "suggestion": "Gooding, Cisco and Sachs, Allison and Mann, Robert B and Weinfurtner, Silke",
+        "detail": "not on the record: New Journal of Physics 26, 105001",
+        "detail_zh": "记录中没有：New Journal of Physics 26、105001"
+      }
+    },
+    {
+      "id": "f-19e996a7c3",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref58",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2150,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref58' differs from Crossref: \"Vacuum entanglement probes for ultra-cold atom systems\" (similarity 0.09).",
+        "zh": "条目 'ref58' 的标题与 Crossref 的记录不符：\"Vacuum entanglement probes for ultra-cold atom systems\"（相似度 0.09）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Vacuum entanglement probes for ultra-cold atom systems",
+        "score": "0.09",
+        "difference": "similarity 0.09",
+        "difference_zh": "相似度 0.09",
+        "suggestion": "Vacuum entanglement probes for ultra-cold atom systems"
+      }
+    },
+    {
+      "id": "f-f092f80902",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref62",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2160,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref62' differs from Crossref: \"Squeezing in semiconductor microcavities in the strong-coupling regime\" (similarity 0.34).",
+        "zh": "条目 'ref62' 的标题与 Crossref 的记录不符：\"Squeezing in semiconductor microcavities in the strong-coupling regime\"（相似度 0.34）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Squeezing in semiconductor microcavities in the strong-coupling regime",
+        "score": "0.34",
+        "difference": "similarity 0.34",
+        "difference_zh": "相似度 0.34",
+        "suggestion": "Squeezing in semiconductor microcavities in the strong-coupling regime"
+      }
+    },
+    {
+      "id": "f-4b6a99b0aa",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref63",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2163,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref63' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref63' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Romanelli, M. and Leyder, C. and Karr, J. Ph. and Giacobino, E. and Bramati, A.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-8a3845150c",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref63",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2163,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref63' differs from Crossref: \"Four Wave Mixing Oscillation in a Semiconductor Microcavity: Generation of Two Correlated Polariton Populations\" (similarity 0.05).",
+        "zh": "条目 'ref63' 的标题与 Crossref 的记录不符：\"Four Wave Mixing Oscillation in a Semiconductor Microcavity: Generation of Two Correlated Polariton Populations\"（相似度 0.05）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Four Wave Mixing Oscillation in a Semiconductor Microcavity: Generation of Two Correlated Polariton Populations",
+        "score": "0.05",
+        "difference": "similarity 0.05",
+        "difference_zh": "相似度 0.05",
+        "suggestion": "Four Wave Mixing Oscillation in a Semiconductor Microcavity: Generation of Two Correlated Polariton Populations"
+      }
+    },
+    {
+      "id": "f-b937c468ca",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref64",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2167,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref64' differs from Crossref: \"Polariton-generated intensity squeezing in semiconductor micropillars\" (similarity 0.30).",
+        "zh": "条目 'ref64' 的标题与 Crossref 的记录不符：\"Polariton-generated intensity squeezing in semiconductor micropillars\"（相似度 0.30）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Polariton-generated intensity squeezing in semiconductor micropillars",
+        "score": "0.30",
+        "difference": "similarity 0.30",
+        "difference_zh": "相似度 0.30",
+        "suggestion": "Polariton-generated intensity squeezing in semiconductor micropillars"
+      }
+    },
+    {
+      "id": "f-826503b8bd",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref66",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2174,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref66' differ from Crossref: not on the record: and M. Aß- mann, PRX Quantum 2, 030320.",
+        "zh": "条目 'ref66' 的作者与 Crossref 的记录不一致：记录中没有：and M. Aß- mann、PRX Quantum 2、030320。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "and M. Aß- mann",
+          "PRX Quantum 2",
+          "030320"
+        ],
+        "suggestion": "Lüders, Carolin and Pukrop, Matthias and Rozas, Elena and Schneider, Christian and Höfling, Sven and Sperling, Jan and Schumacher, Stefan and Aßmann, Marc",
+        "detail": "not on the record: and M. Aß- mann, PRX Quantum 2, 030320",
+        "detail_zh": "记录中没有：and M. Aß- mann、PRX Quantum 2、030320"
+      }
+    },
+    {
+      "id": "f-aa416ce102",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref66",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2174,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref66' differs from Crossref: \"Quantifying Quantum Coherence in Polariton Condensates\" (similarity 0.30).",
+        "zh": "条目 'ref66' 的标题与 Crossref 的记录不符：\"Quantifying Quantum Coherence in Polariton Condensates\"（相似度 0.30）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Quantifying Quantum Coherence in Polariton Condensates",
+        "score": "0.30",
+        "difference": "similarity 0.30",
+        "difference_zh": "相似度 0.30",
+        "suggestion": "Quantifying Quantum Coherence in Polariton Condensates"
+      }
+    },
+    {
+      "id": "f-0823056199",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref67",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2178,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref67' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref67' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Lüders, Carolin and Pukrop, Matthias and Barkhausen, Franziska and Rozas, Elena and Schneider, Christian and Höfling, Sven and Sperling, Jan and Schumacher, Stefan and Aßmann, Marc",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-c0b668671d",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref67",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2178,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref67' differs from Crossref: \"Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography\" (similarity 0.07).",
+        "zh": "条目 'ref67' 的标题与 Crossref 的记录不符：\"Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography\"（相似度 0.07）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography",
+        "score": "0.07",
+        "difference": "similarity 0.07",
+        "difference_zh": "相似度 0.07",
+        "suggestion": "Tracking Quantum Coherence in Polariton Condensates with {Time-Resolved} Tomography"
+      }
+    },
+    {
+      "id": "f-91c84ca4c7",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref68",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2183,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref68' differs from Crossref: \"Quantum coherence of a long-lifetime exciton-polariton condensate\" (similarity 0.25).",
+        "zh": "条目 'ref68' 的标题与 Crossref 的记录不符：\"Quantum coherence of a long-lifetime exciton-polariton condensate\"（相似度 0.25）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Quantum coherence of a long-lifetime exciton-polariton condensate",
+        "score": "0.25",
+        "difference": "similarity 0.25",
+        "difference_zh": "相似度 0.25",
+        "suggestion": "Quantum coherence of a long-lifetime exciton-polariton condensate"
+      }
+    },
+    {
+      "id": "f-e8f4553de0",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref71",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2194,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref71' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref71' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Sparn, Marius and Kath, Elinor and Liebster, Nikolas and Duchene, Jelte and Schmidt, Christian F. and Tolosa-Simeón, Mireia and Parra-López, Álvaro and Floerchinger, Stefan and Strobel, Helmut and Oberthaler, Markus K.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-046f156f54",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref71",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2194,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref71' differs from Crossref: \"Experimental Particle Production in Time-Dependent Spacetimes: A One-Dimensional Scattering Problem\" (similarity 0.04).",
+        "zh": "条目 'ref71' 的标题与 Crossref 的记录不符：\"Experimental Particle Production in Time-Dependent Spacetimes: A One-Dimensional Scattering Problem\"（相似度 0.04）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Experimental Particle Production in Time-Dependent Spacetimes: A One-Dimensional Scattering Problem",
+        "score": "0.04",
+        "difference": "similarity 0.04",
+        "difference_zh": "相似度 0.04",
+        "suggestion": "Experimental Particle Production in {Time-Dependent} Spacetimes: A {One-Dimensional} Scattering Problem"
+      }
+    },
+    {
+      "id": "f-6d1a7ba93e",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref79",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2216,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref79' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref79' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Claude, F. and Jacquet, M. J. and Carusotto, I. and Glorieux, Q. and Giacobino, E. and Bramati, A.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-a34c9d48d4",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref79",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2216,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref79' differs from Crossref: \"Spectrum of collective excitations of a quantum fluid of polaritons\" (similarity 0.09).",
+        "zh": "条目 'ref79' 的标题与 Crossref 的记录不符：\"Spectrum of collective excitations of a quantum fluid of polaritons\"（相似度 0.09）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Spectrum of collective excitations of a quantum fluid of polaritons",
+        "score": "0.09",
+        "difference": "similarity 0.09",
+        "difference_zh": "相似度 0.09",
+        "suggestion": "Spectrum of collective excitations of a quantum fluid of polaritons"
+      }
+    },
+    {
+      "id": "f-5b6c17a32b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref110",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2291,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref110' differs from Crossref: \"Quantum Theory of the Optical and Electronic Properties of Semiconductors\" (\"world scientific\" is not in the record).",
+        "zh": "条目 'ref110' 的标题与 Crossref 的记录不符：\"Quantum Theory of the Optical and Electronic Properties of Semiconductors\"（多出“world scientific”）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Quantum Theory of the Optical and Electronic Properties of Semiconductors",
+        "score": "0.90",
+        "difference": "\"world scientific\" is not in the record",
+        "difference_zh": "多出“world scientific”",
+        "suggestion": "Quantum Theory of the Optical and Electronic Properties of Semiconductors"
+      }
+    },
+    {
+      "id": "f-9efec46a95",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref111",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2295,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref111' differs from Crossref: \"Theory of the Contribution of Excitons to the Complex Dielectric Constant of Crystals\" (similarity 0.05).",
+        "zh": "条目 'ref111' 的标题与 Crossref 的记录不符：\"Theory of the Contribution of Excitons to the Complex Dielectric Constant of Crystals\"（相似度 0.05）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Theory of the Contribution of Excitons to the Complex Dielectric Constant of Crystals",
+        "score": "0.05",
+        "difference": "similarity 0.05",
+        "difference_zh": "相似度 0.05",
+        "suggestion": "Theory of the Contribution of Excitons to the Complex Dielectric Constant of Crystals"
+      }
+    },
+    {
+      "id": "f-c97b90ebae",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref112",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2298,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref112' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref112' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Weisbuch, C. and Nishioka, M. and Ishikawa, A. and Arakawa, Y.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-d378f7493b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref112",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2298,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref112' differs from Crossref: \"Observation of the coupled exciton-photon mode splitting in a semiconductor quantum microcavity\" (similarity 0.06).",
+        "zh": "条目 'ref112' 的标题与 Crossref 的记录不符：\"Observation of the coupled exciton-photon mode splitting in a semiconductor quantum microcavity\"（相似度 0.06）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Observation of the coupled exciton-photon mode splitting in a semiconductor quantum microcavity",
+        "score": "0.06",
+        "difference": "similarity 0.06",
+        "difference_zh": "相似度 0.06",
+        "suggestion": "Observation of the coupled exciton-photon mode splitting in a semiconductor quantum microcavity"
+      }
+    },
+    {
+      "id": "f-14c0ae9d3f",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref115",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2309,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref115' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref115' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Baas, A. and Karr, J. Ph. and Eleuch, H. and Giacobino, E.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-b2aae3ee70",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref115",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2309,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref115' differs from Crossref: \"Optical bistability in semiconductor microcavities\" (similarity 0.08).",
+        "zh": "条目 'ref115' 的标题与 Crossref 的记录不符：\"Optical bistability in semiconductor microcavities\"（相似度 0.08）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Optical bistability in semiconductor microcavities",
+        "score": "0.08",
+        "difference": "similarity 0.08",
+        "difference_zh": "相似度 0.08",
+        "suggestion": "Optical bistability in semiconductor microcavities"
+      }
+    },
+    {
+      "id": "f-18c13afa0f",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref116",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2312,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref116' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref116' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Claude, F. and Jacquet, M. J. and Usciati, R. and Carusotto, I. and Giacobino, E. and Bramati, A. and Glorieux, Q.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-64b19d0c6d",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref116",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2312,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref116' differs from Crossref: \"High-Resolution Coherent Probe Spectroscopy of a Polariton Quantum Fluid\" (similarity 0.05).",
+        "zh": "条目 'ref116' 的标题与 Crossref 的记录不符：\"High-Resolution Coherent Probe Spectroscopy of a Polariton Quantum Fluid\"（相似度 0.05）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "High-Resolution Coherent Probe Spectroscopy of a Polariton Quantum Fluid",
+        "score": "0.05",
+        "difference": "similarity 0.05",
+        "difference_zh": "相似度 0.05",
+        "suggestion": "{High-Resolution} Coherent Probe Spectroscopy of a Polariton Quantum Fluid"
+      }
+    },
+    {
+      "id": "f-cf147ab552",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "ref118",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2319,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "cond-mat.quant-gas_2612.15457.pdf",
+          "line": 2160,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'ref118' and 'ref62' look like the same work (same DOI).",
+        "zh": "条目 'ref118' 与 'ref62' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "ref62",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-78643bd10a",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref118",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2319,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref118' differs from Crossref: \"Squeezing in semiconductor microcavities in the strong-coupling regime\" (similarity 0.34).",
+        "zh": "条目 'ref118' 的标题与 Crossref 的记录不符：\"Squeezing in semiconductor microcavities in the strong-coupling regime\"（相似度 0.34）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Squeezing in semiconductor microcavities in the strong-coupling regime",
+        "score": "0.34",
+        "difference": "similarity 0.34",
+        "difference_zh": "相似度 0.34",
+        "suggestion": "Squeezing in semiconductor microcavities in the strong-coupling regime"
+      }
+    },
+    {
+      "id": "f-f704079637",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "ref121",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2326,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "cond-mat.quant-gas_2612.15457.pdf",
+          "line": 2174,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'ref121' and 'ref66' look like the same work (same DOI).",
+        "zh": "条目 'ref121' 与 'ref66' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "ref66",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-e659b5b1a6",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref121",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2326,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref121' differ from Crossref: not on the record: and M. Aß- mann, PRX Quantum 2, 030320.",
+        "zh": "条目 'ref121' 的作者与 Crossref 的记录不一致：记录中没有：and M. Aß- mann、PRX Quantum 2、030320。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "and M. Aß- mann",
+          "PRX Quantum 2",
+          "030320"
+        ],
+        "suggestion": "Lüders, Carolin and Pukrop, Matthias and Rozas, Elena and Schneider, Christian and Höfling, Sven and Sperling, Jan and Schumacher, Stefan and Aßmann, Marc",
+        "detail": "not on the record: and M. Aß- mann, PRX Quantum 2, 030320",
+        "detail_zh": "记录中没有：and M. Aß- mann、PRX Quantum 2、030320"
+      }
+    },
+    {
+      "id": "f-6af1d1306f",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref121",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2326,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref121' differs from Crossref: \"Quantifying Quantum Coherence in Polariton Condensates\" (similarity 0.30).",
+        "zh": "条目 'ref121' 的标题与 Crossref 的记录不符：\"Quantifying Quantum Coherence in Polariton Condensates\"（相似度 0.30）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Quantifying Quantum Coherence in Polariton Condensates",
+        "score": "0.30",
+        "difference": "similarity 0.30",
+        "difference_zh": "相似度 0.30",
+        "suggestion": "Quantifying Quantum Coherence in Polariton Condensates"
+      }
+    },
+    {
+      "id": "f-26611dd8c8",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "ref122",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2330,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "cond-mat.quant-gas_2612.15457.pdf",
+          "line": 2178,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'ref122' and 'ref67' look like the same work (same DOI).",
+        "zh": "条目 'ref122' 与 'ref67' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "ref67",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-078f36ee56",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref122",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2330,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref122' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref122' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Lüders, Carolin and Pukrop, Matthias and Barkhausen, Franziska and Rozas, Elena and Schneider, Christian and Höfling, Sven and Sperling, Jan and Schumacher, Stefan and Aßmann, Marc",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-d6e4963ba7",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref122",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2330,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref122' differs from Crossref: \"Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography\" (similarity 0.07).",
+        "zh": "条目 'ref122' 的标题与 Crossref 的记录不符：\"Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography\"（相似度 0.07）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography",
+        "score": "0.07",
+        "difference": "similarity 0.07",
+        "difference_zh": "相似度 0.07",
+        "suggestion": "Tracking Quantum Coherence in Polariton Condensates with {Time-Resolved} Tomography"
+      }
+    },
+    {
+      "id": "f-7a9c998e35",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref124",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2337,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref124' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref124' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Lassen, M. and Delaubert, V. and Janousek, J. and Wagner, K. and Bachor, H.-A. and Lam, P. K. and Treps, N. and Buchhave, P. and Fabre, C. and Harb, C. C.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-ce833432ae",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref124",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2337,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref124' differs from Crossref: \"Tools for Multimode Quantum Information: Modulation, Detection, and Spatial Quantum Correlations\" (similarity 0.04).",
+        "zh": "条目 'ref124' 的标题与 Crossref 的记录不符：\"Tools for Multimode Quantum Information: Modulation, Detection, and Spatial Quantum Correlations\"（相似度 0.04）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Tools for Multimode Quantum Information: Modulation, Detection, and Spatial Quantum Correlations",
+        "score": "0.04",
+        "difference": "similarity 0.04",
+        "difference_zh": "相似度 0.04",
+        "suggestion": "Tools for Multimode Quantum Information: Modulation, Detection, and Spatial Quantum Correlations"
+      }
+    },
+    {
+      "id": "f-0d8151b4af",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref127",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2348,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref127' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref127' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Dawes, A. M. and Beck, M. and Banaszek, K.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-1f19f42efc",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref127",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2348,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref127' differs from Crossref: \"Mode optimization for quantum-state tomography with array detectors\" (similarity 0.06).",
+        "zh": "条目 'ref127' 的标题与 Crossref 的记录不符：\"Mode optimization for quantum-state tomography with array detectors\"（相似度 0.06）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Mode optimization for quantum-state tomography with array detectors",
+        "score": "0.06",
+        "difference": "similarity 0.06",
+        "difference_zh": "相似度 0.06",
+        "suggestion": "Mode optimization for quantum-state tomography with array detectors"
+      }
+    },
+    {
+      "id": "f-f5f6d2c71b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref129",
+      "field": "title",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2353,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref129' differs from Crossref: \"Supersolid-like sound modes in a driven quantum gas\" (similarity 0.21).",
+        "zh": "条目 'ref129' 的标题与 Crossref 的记录不符：\"Supersolid-like sound modes in a driven quantum gas\"（相似度 0.21）。"
+      },
+      "data": {
+        "source": "Crossref",
+        "found_title": "Supersolid-like sound modes in a driven quantum gas",
+        "score": "0.21",
+        "difference": "similarity 0.21",
+        "difference_zh": "相似度 0.21",
+        "suggestion": "Supersolid-like sound modes in a driven quantum gas"
+      }
+    },
+    {
+      "id": "f-04007c53e8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref1",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2017,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref1'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-e3ed819aa2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref4",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2025,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref4' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref4'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-14be817219",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref5",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2026,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref5' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref5'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-31531f5d6f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref6",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2028,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref6' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref6'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-1320d85856",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref7",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2030,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref7'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-56a710ee16",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref9",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2035,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref9' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref9'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2fdbab3e71",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref11",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2041,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref11' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref11'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-06461284e7",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref13",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2047,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref13' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref13'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-bffe5fec85",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref16",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2055,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref16' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref16'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-dae67fbad8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref17",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2059,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref17' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref17'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-9146ae7f9a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref19",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2065,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref19' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref19'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-66db77fa32",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref20",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2069,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref20' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref20'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-bf3bee433b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref21",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2071,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref21' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref21'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-7293ce4d55",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref22",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2073,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref22' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref22'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-6ca75858f4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref23",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2075,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref23' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref23'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-f5ce4b8e22",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref24",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2077,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref24' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref24'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-f4053d23c8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref25",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2079,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref25' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref25'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-293ebbc4f6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref26",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2082,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref26' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref26'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-902127bcfd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref27",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2085,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref27'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-d4a9459aa0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref28",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2087,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref28' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref28'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f143cc98a9",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref29",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2089,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref29' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref29'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f1b8c5a265",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref30",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2091,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref30' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref30'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-8e285d6ba8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref31",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2093,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref31' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref31'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-d6f6ae6f4a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref32",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2095,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref32' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref32'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-7ae5c535d2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref33",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2097,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref33' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref33'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-8b342bd7e4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref34",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2099,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref34' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref34'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-836065bb2e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref35",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2101,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref35' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref35'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-0a97065641",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref36",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2103,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref36' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref36'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-96e0e4b12c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref37",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2105,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref37' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref37'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-c5c604edba",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref38",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2107,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref38' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref38'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4e5a0cb4ad",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref39",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2109,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref39' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref39'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-a57867187e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref40",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2111,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref40' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref40'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f463039be8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref41",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2113,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref41' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref41'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-b9cd60b17f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref43",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2119,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref43' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref43'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-6f02179326",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref44",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2120,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref44' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref44'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-89cfa621f8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref45",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2122,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref45' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref45'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4a2d20650e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref46",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2124,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref46' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref46'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-727912594a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref47",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2126,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref47' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref47'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-7ef4828a90",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref48",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2128,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref48' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref48'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-937b9cc86f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref49",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2130,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref49' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref49'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-a10e9b6884",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref50",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2133,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref50' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref50'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-8fc6b8a80f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref51",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2135,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref51' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref51'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-091261bf8d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref52",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2136,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref52' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref52'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-57cc0e5ab8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref53",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2138,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref53' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref53'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-621b9953b8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref54",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2141,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref54' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref54'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-ee9430029a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref55",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2143,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref55' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref55'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-923c6e612c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref56",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2145,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref56' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref56'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2754cd0479",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref57",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2147,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref57' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref57'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f0ad3b3496",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref59",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2154,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref59' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref59'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-ec2da0fbeb",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref60",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2156,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref60' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref60'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-8c1c3b8c56",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref61",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2158,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref61' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref61'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-5de879d660",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref62",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2160,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref62' differ from Crossref: the entry lists 2 of 4 authors without 'and others'.",
+        "zh": "条目 'ref62' 的作者与 Crossref 的记录不一致：条目只列出了 4 位作者中的 2 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Karr, J. Ph. and Baas, A. and Houdré, R. and Giacobino, E.",
+        "detail": "the entry lists 2 of 4 authors without 'and others'",
+        "detail_zh": "条目只列出了 4 位作者中的 2 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-7eacd5e367",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref68",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2183,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref68' differ from Crossref: the entry lists 8 of 9 authors without 'and others'.",
+        "zh": "条目 'ref68' 的作者与 Crossref 的记录不一致：条目只列出了 9 位作者中的 8 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Brune, Yannik and Rozas, Elena and West, Ken and Baldwin, Kirk and Pfeiffer, Loren N. and Beaumariage, Jonathan and Alnatah, Hassan and Snoke, David W. and Aßmann, Marc",
+        "detail": "the entry lists 8 of 9 authors without 'and others'",
+        "detail_zh": "条目只列出了 9 位作者中的 8 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-55d566f505",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref69",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2187,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref69' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref69'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-e7df4b5ec3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref70",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2190,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref70' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref70'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-b06f6d2d6b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref72",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2199,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref72' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref72'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-2852c6ec51",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref73",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2202,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref73' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref73'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-23564e17e6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref74",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2206,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref74' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref74'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-5add503fd6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref75",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2209,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref75' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref75'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-a32f400cca",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref76",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2211,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref76' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref76'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-7b94c5644f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref77",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2212,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref77' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref77'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4a231d298d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref78",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2214,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref78' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref78'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2117b33eaa",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref80",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2220,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref80' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref80'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-04f081ec67",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref81",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2224,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref81' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref81'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-6340e69ad3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref82",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2227,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref82' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref82'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-a187149475",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref83",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2230,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref83' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref83'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-411c14d760",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref84",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2233,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref84' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref84'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-6a305f59f9",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref85",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2235,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref85' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref85'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-485b17d050",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref86",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2237,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref86' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref86'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-c8c10233b1",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref87",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2239,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref87' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref87'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-8dbd4c2f17",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref88",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2241,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref88' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref88'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4a55ec9250",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref89",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2243,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref89' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref89'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-179d1c7d0e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref90",
+      "field": "doi",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2245,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref90' has no DOI; Crossref records 10.1201/9781315118727 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref90' 没有 DOI；Crossref 记录的 DOI 是 10.1201/9781315118727。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1201/9781315118727",
+        "suggestion": "10.1201/9781315118727"
+      }
+    },
+    {
+      "id": "f-ec87ff3a16",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref91",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2247,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref91' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref91'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-165681e362",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref92",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2249,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref92' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref92'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-5aac26c7ef",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref93",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2251,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref93' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref93'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-faaa4d7d58",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref94",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2253,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref94' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref94'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-1b21123c46",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref95",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2255,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref95' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref95'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-b2c5fb4407",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref96",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2257,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref96' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref96'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-4589d4ac3d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref97",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2259,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref97' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref97'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2c12ae9fbd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref98",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2261,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref98' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref98'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-fd94f32286",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref99",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2263,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref99' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref99'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-1407aa6df3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref101",
+      "field": "doi",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2271,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref101' has no DOI; Crossref records 10.1093/acprof:oso/9780198758884.001.0001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref101' 没有 DOI；Crossref 记录的 DOI 是 10.1093/acprof:oso/9780198758884.001.0001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/acprof:oso/9780198758884.001.0001",
+        "suggestion": "10.1093/acprof:oso/9780198758884.001.0001"
+      }
+    },
+    {
+      "id": "f-818ba5c037",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref102",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2275,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref102' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref102'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-244a02c3cd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref103",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2277,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref103' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref103'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-c621cc5d0a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref104",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2279,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref104' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref104'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-a5a6651435",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref105",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2282,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref105' could not be verified: grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'ref105'：没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "OLD_WORK"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-37988592df",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref106",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2283,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref106' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref106'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-87b278208e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref107",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2286,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref107' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref107'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-424918a506",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref108",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2288,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref108' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref108'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-10d452b8b7",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref109",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2290,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref109' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref109'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-7b488145a2",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref111",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2295,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref111' differ from Crossref: not on the record: Phys.",
+        "zh": "条目 'ref111' 的作者与 Crossref 的记录不一致：记录中没有：Phys。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Phys"
+        ],
+        "suggestion": "Hopfield, J. J.",
+        "detail": "not on the record: Phys",
+        "detail_zh": "记录中没有：Phys"
+      }
+    },
+    {
+      "id": "f-b73496e09d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref113",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2302,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref113' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref113'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-00c1580014",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref114",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2304,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref114' could not be verified: the identifier exists but no source returned its metadata.",
+        "zh": "无法核实 'ref114'：标识符存在，但没有来源返回其元数据。"
+      },
+      "data": {
+        "reasons": [
+          "IDENTIFIER_EXISTS_NO_METADATA"
+        ],
+        "reasons_text": "the identifier exists but no source returned its metadata",
+        "reasons_text_zh": "标识符存在，但没有来源返回其元数据"
+      }
+    },
+    {
+      "id": "f-74642dfc58",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref117",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2316,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref117' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref117'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-cc542f716e",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref118",
+      "field": "author",
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2319,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref118' differ from Crossref: the entry lists 2 of 4 authors without 'and others'.",
+        "zh": "条目 'ref118' 的作者与 Crossref 的记录不一致：条目只列出了 4 位作者中的 2 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Karr, J. Ph. and Baas, A. and Houdré, R. and Giacobino, E.",
+        "detail": "the entry lists 2 of 4 authors without 'and others'",
+        "detail_zh": "条目只列出了 4 位作者中的 2 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-9a4e3305c4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref119",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2322,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref119' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref119'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-3a353408a6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref120",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2324,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref120' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref120'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-afc6e8fea2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref123",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2335,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref123' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref123'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-d288b19d2d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref125",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2342,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref125' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref125'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-555d1af596",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref128",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2351,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref128' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref128'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-0c8c19102e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref130",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2357,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref130' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref130'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-e289dc5fdb",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref131",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2361,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref131' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref131'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-7436e2ef1c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref132",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2364,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref132' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref132'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-fb85778a0f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref133",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2367,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref133' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref133'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2bb65c3420",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref134",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2370,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref134' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref134'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-81c79f0083",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref135",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2373,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref135' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref135'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-eb50bbb467",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref136",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2374,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref136' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref136'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-58a4cb8221",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref137",
+      "field": null,
+      "location": {
+        "file": "cond-mat.quant-gas_2612.15457.pdf",
+        "line": 2375,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref137' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref137'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 162,
+    "truncated": false
+  }
+}

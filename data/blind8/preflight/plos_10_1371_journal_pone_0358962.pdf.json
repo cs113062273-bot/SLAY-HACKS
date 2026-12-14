@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:39:49+00:00",
+    "finished_at": "2026-12-14T02:40:28+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "plos_10_1371_journal_pone_0358962.pdf"
+    ],
+    "entries": 27,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "infos": 4,
+    "total_findings": 5
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 25,
+      "metadata_mismatch": 1,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 1
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 5,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 5,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2471/blt.06.036673",
+        "title": "Global epidemiology of haemoglobin disorders and derived service indicators",
+        "year": 2008,
+        "venue": "Bulletin of the World Health Organization",
+        "doi": "10.2471/blt.06.036673"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2147/jbm.s406196",
+        "title": "A Critical Review of Sickle Cell Disease Burden and Challenges in Sub-Saharan Africa",
+        "year": 2023,
+        "venue": "Journal of Blood Medicine",
+        "doi": "10.2147/jbm.s406196"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/s2214-109x(15)00288-0",
+        "title": "Burden of sickle cell trait and disease in the Uganda Sickle Surveillance Study (US3): a cross-sectional study",
+        "year": 2016,
+        "venue": "The Lancet Global Health",
+        "doi": "10.1016/s2214-109x(15)00288-0"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref4",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1172/jci111464",
+        "title": "Hydroxyurea enhances fetal hemoglobin production in sickle cell anemia.",
+        "year": 1984,
+        "venue": "Journal of Clinical Investigation",
+        "doi": "10.1172/jci111464"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3324/haematol.2010.023325",
+        "title": "Hydroxyurea therapy requires HbF induction for clinical benefit in a sickle cell mouse model",
+        "year": 2010,
+        "venue": "Haematologica",
+        "doi": "10.3324/haematol.2010.023325"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref6",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1056/nejmct0708272",
+        "title": "Hydroxyurea for the Treatment of Sickle Cell Anemia",
+        "year": 2008,
+        "venue": "New England Journal of Medicine",
+        "doi": "10.1056/nejmct0708272"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref7",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1111/bjh.17687",
+        "title": "Hydroxyurea treatment and neurocognitive functioning in sickle cell disease from school age to young adulthood",
+        "year": 2021,
+        "venue": "British Journal of Haematology",
+        "doi": "10.1111/bjh.17687"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/pbc.27650",
+        "title": "Hydroxyurea use in young infants with sickle cell disease",
+        "year": 2019,
+        "venue": "Pediatric Blood &amp; Cancer",
+        "doi": "10.1002/pbc.27650"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1117/12.2297218",
+        "title": "Computed aided system for separation and classification of the abnormal erythrocytes in human blood",
+        "year": 2017,
+        "venue": "Biophotonics—Riga 2017",
+        "doi": "10.1117/12.2297218"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref10",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.5001/omj.2019.64",
+        "title": "Hydroxyurea: Pattern of Use, Patient Adherence, and Safety Profile in Patients with Sickle Cell Disease in Oman",
+        "year": 2019,
+        "venue": "Oman Medical Journal",
+        "doi": "10.5001/omj.2019.64"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.4314/tmj.v31i1.346",
+        "title": "Clinical epidemiology of individuals with Sickle cell anemia using Hydroxyurea at Muhimbili National Hospital, Dar Es Salaam, Tanzania",
+        "year": 2020,
+        "venue": "Tanzania Medical Journal",
+        "doi": "10.4314/tmj.v31i1.346"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1182/blood.v110.11.80.80",
+        "title": "Hydroxyurea Utilization in Nigeria, a Lesson in Public Health.",
+        "year": 2007,
+        "venue": "Blood",
+        "doi": "10.1182/blood.v110.11.80.80"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/s12913-024-11125-6",
+        "title": "Understanding patient-related barriers to hydroxyurea use among adolescent and adult patients with sickle cell disease in Mulago and Kiruddu hospitals, Uganda, a qualitative study",
+        "year": 2024,
+        "venue": "BMC Health Services Research",
+        "doi": "10.1186/s12913-024-11125-6"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/03630269.2019.1649278",
+        "title": "Barriers to the use of hydroxyurea in the management of sickle cell disease in Nigeria",
+        "year": 2019,
+        "venue": "Hemoglobin",
+        "doi": "10.1080/03630269.2019.1649278"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3390/healthcare10112223",
+        "title": "Barriers and Facilitators of Availability of Hydroxyurea for Sickle Cell Disease in Tanzania; A Qualitative Study of Pharmaceutical Manufacturers, Importers, and Regulators",
+        "year": 2022,
+        "venue": "Healthcare",
+        "doi": "10.3390/healthcare10112223"
+      },
+      "findings": [
+        "f-35f4b4e260",
+        "f-2e5e9df29f"
+      ]
+    },
+    {
+      "key": "ref16",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3390/hemato2040048",
+        "title": "Barriers and Facilitators of Use of Hydroxyurea among Children with Sickle Cell Disease: Experiences of Stakeholders in Tanzania",
+        "year": 2021,
+        "venue": "Hemato",
+        "doi": "10.3390/hemato2040048"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref17",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.2147/ppa.s390568",
+        "title": "Utilization of Hydroxyurea Among Patients Diagnosed with Sickle Cell Disease in Jazan, Saudi Arabia",
+        "year": 2022,
+        "venue": "Patient Preference and Adherence",
+        "doi": "10.2147/ppa.s390568"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.4314/ahs.v21i2.36",
+        "title": "Level of utilization and provider-related barriers to the use of hydroxyurea in the treatment of sickle cell disease patients in Jos, North-Central Nigeria",
+        "year": 2021,
+        "venue": "African Health Sciences",
+        "doi": "10.4314/ahs.v21i2.36"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/s13104-015-1344-0",
+        "title": "Hydroxyurea therapy for children with sickle cell disease: describing how caregivers make this decision",
+        "year": 2015,
+        "venue": "BMC Research Notes",
+        "doi": "10.1186/s13104-015-1344-0"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref20",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-66db77fa32"
+      ]
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/s0140-6736(17)30193-9",
+        "title": "Sickle cell disease",
+        "year": 2017,
+        "venue": "The Lancet",
+        "doi": "10.1016/s0140-6736(17)30193-9"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/s0027-9684(15)31069-5",
+        "title": "A Systematic Review of Barriers and Interventions to Improve Appropriate Use of Therapies for Sickle Cell Disease",
+        "year": 2009,
+        "venue": "Journal of the National Medical Association",
+        "doi": "10.1016/s0027-9684(15)31069-5"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1182/blood-2023-190408",
+        "title": "Knowledge and Perceptions about Curative Therapies for Sickle Cell Disease and Hydroxyurea Among Caregivers and Patients at a Large Tertiary Care Center: A Survey Study",
+        "year": 2023,
+        "venue": "Blood",
+        "doi": "10.1182/blood-2023-190408"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/pbc.24381",
+        "title": "Parental and other factors associated with hydroxyurea use for pediatric sickle cell disease",
+        "year": 2012,
+        "venue": "Pediatric Blood &amp; Cancer",
+        "doi": "10.1002/pbc.24381"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref25",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.3389/fgene.2021.765958",
+        "title": "Barriers to Therapeutic Use of Hydroxyurea for Sickle Cell Disease in Nigeria: A Cross-Sectional Survey",
+        "year": 2022,
+        "venue": "Frontiers in Genetics",
+        "doi": "10.3389/fgene.2021.765958"
+      },
+      "findings": [
+        "f-0c5b2b3c2f"
+      ]
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1186/s12955-019-1225-7",
+        "title": "Treatment patterns and economic burden of sickle-cell disease patients prescribed hydroxyurea: a retrospective claims-based study",
+        "year": 2019,
+        "venue": "Health and Quality of Life Outcomes",
+        "doi": "10.1186/s12955-019-1225-7"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref27",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/pbc.27740",
+        "title": "Greater number of perceived barriers to hydroxyurea associated with poorer health‐related quality of life in youth with sickle cell disease",
+        "year": 2019,
+        "venue": "Pediatric Blood &amp; Cancer",
+        "doi": "10.1002/pbc.27740"
+      },
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-0c5b2b3c2f",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref25",
+      "field": "author",
+      "location": {
+        "file": "plos_10_1371_journal_pone_0358962.pdf",
+        "line": 501,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref25' differ from Crossref: not on the record: Gyamfi J Okocha EC; the first author is Emmanuel Chide Okocha.",
+        "zh": "条目 'ref25' 的作者与 Crossref 的记录不一致：记录中没有：Gyamfi J Okocha EC；第一作者应为 Emmanuel Chide Okocha。"
+      },
+      "data": {
+        "source": "Crossref",
+        "missing": [
+          "Gyamfi J Okocha EC"
+        ],
+        "suggestion": "Okocha, Emmanuel Chide and Gyamfi, Joyce and Ryan, Nessa and Babalola, Oluwatoyin and Etuk, Eno-Abasi and Chianumba, Reuben and Nwegbu, Maxwell and Isa, Hezekiah and Madu, Anazoeze Jude and Adegoke, Samuel and Nnebe-Agumandu, Uche and Brown, Biobele and Peprah, Emmanuel and Nnodu, Obiageli E.",
+        "detail": "not on the record: Gyamfi J Okocha EC; the first author is Emmanuel Chide Okocha",
+        "detail_zh": "记录中没有：Gyamfi J Okocha EC；第一作者应为 Emmanuel Chide Okocha"
+      }
+    },
+    {
+      "id": "f-35f4b4e260",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref15",
+      "field": "author",
+      "location": {
+        "file": "plos_10_1371_journal_pone_0358962.pdf",
+        "line": 475,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref15' differ from Crossref: the entry lists 6 of 15 authors without 'and others'.",
+        "zh": "条目 'ref15' 的作者与 Crossref 的记录不一致：条目只列出了 15 位作者中的 6 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Mlyuka, Hamu J. and Kilonzi, Manase and Mutagonda, Ritah F. and Chirande, Lulu and Mikomangwa, Wigilya P. and Myemba, David T. and Sambayi, Godfrey and Mwakawanga, Dorkasi L. and Ndunguru, Joyce and Jonathan, Agnes and Makani, Julie and Ruggajo, Paschal and Minja, Irene K. and Balandya, Emmanuel and Kamuhabwa, Appolinary A. R.",
+        "detail": "the entry lists 6 of 15 authors without 'and others'",
+        "detail_zh": "条目只列出了 15 位作者中的 6 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-2e5e9df29f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref15",
+      "field": "doi",
+      "location": {
+        "file": "plos_10_1371_journal_pone_0358962.pdf",
+        "line": 475,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref15' has no DOI; Crossref records 10.3390/healthcare10112223 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref15' 没有 DOI；Crossref 记录的 DOI 是 10.3390/healthcare10112223。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.3390/healthcare10112223",
+        "suggestion": "10.3390/healthcare10112223"
+      }
+    },
+    {
+      "id": "f-a4f85be269",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ref20",
+      "field": null,
+      "location": {
+        "file": "plos_10_1371_journal_pone_0358962.pdf",
+        "line": 488,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ref20' (@article) lacks required field(s): year.",
+        "zh": "条目 'ref20'（@article）缺少必填字段：year。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "year"
+      }
+    },
+    {
+      "id": "f-66db77fa32",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref20",
+      "field": null,
+      "location": {
+        "file": "plos_10_1371_journal_pone_0358962.pdf",
+        "line": 488,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref20' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref20'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 5,
+    "truncated": false
+  }
+}

@@ -1,0 +1,1832 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:24:28+00:00",
+    "finished_at": "2026-12-14T02:28:04+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "quant-ph_2612.17309.pdf"
+    ],
+    "entries": 47,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 41,
+    "total_findings": 41
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 42,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 5
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 40,
+        "cache_hits": 2,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 5,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 5,
+        "cache_hits": 12,
+        "stale_hits": 0,
+        "negatives": 2,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 0,
+        "cache_hits": 6,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 2,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.69.2863",
+        "title": "Density matrix formulation for quantum renormalization groups",
+        "year": 1992,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.69.2863"
+      },
+      "findings": [
+        "f-ffb5a72b7e"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.91.147902",
+        "title": "Efficient Classical Simulation of Slightly Entangled Quantum Computations",
+        "year": 2003,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.91.147902"
+      },
+      "findings": [
+        "f-009c1ccac7"
+      ]
+    },
+    {
+      "key": "ref3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.aop.2010.09.012",
+        "title": "The density-matrix renormalization group in the age of matrix product states",
+        "year": 2011,
+        "venue": "Annals of Physics",
+        "doi": "10.1016/j.aop.2010.09.012"
+      },
+      "findings": [
+        "f-2d6468648d"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.aop.2014.06.013",
+        "title": "A practical introduction to tensor networks: Matrix product states and projected entangled pair states",
+        "year": 2014,
+        "venue": "Annals of Physics",
+        "doi": "10.1016/j.aop.2014.06.013"
+      },
+      "findings": [
+        "f-9a5d399e34"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.93.045003",
+        "title": "Matrix product states and projected entangled pair states: Concepts, symmetries, theorems",
+        "year": 2021,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.93.045003"
+      },
+      "findings": [
+        "f-f2b5718c14"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/050644756",
+        "title": "Simulating Quantum Computation by Contracting Tensor Networks",
+        "year": 2008,
+        "venue": "SIAM Journal on Computing",
+        "doi": "10.1137/050644756"
+      },
+      "findings": [
+        "f-e6573a2a24"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.97.035127",
+        "title": "Quantum dynamics of thermalizing systems",
+        "year": 2018,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.97.035127"
+      },
+      "findings": [
+        "f-723e2daa8e"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.105.075131",
+        "title": "Dissipation-assisted operator evolution method for capturing hydrodynamic transport",
+        "year": 2022,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.105.075131"
+      },
+      "findings": [
+        "f-270b5307f3"
+      ]
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.99.062337",
+        "title": "Simulation of qubit quantum circuits via Pauli propagation",
+        "year": 2019,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.99.062337"
+      },
+      "findings": [
+        "f-bc77f2c97d"
+      ]
+    },
+    {
+      "key": "ref10",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-49a360d57f"
+      ]
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2308.09109",
+        "title": "Classical surrogate simulation of quantum systems with LOWESA",
+        "year": 2023,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2308.09109"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/6vd7-l9bn",
+        "title": "Pauli Propagation: A Computational Framework for Simulating Quantum Systems",
+        "year": 2026,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/6vd7-l9bn"
+      },
+      "findings": [
+        "f-eac51ac315"
+      ]
+    },
+    {
+      "key": "ref13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2609.12840",
+        "title": "State-adapted generalized mean-field projections for Pauli propagation of Heisenberg dynamics",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2609.12840"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.97.190501",
+        "title": "Efficient Solvability of Hamiltonians and Limits on the Power of Some Quantum Computational Models",
+        "year": 2006,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.97.190501"
+      },
+      "findings": [
+        "f-68891db439"
+      ]
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/3y65-f5w6",
+        "title": "Lie-algebraic classical simulations for quantum computing",
+        "year": 2025,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/3y65-f5w6"
+      },
+      "findings": [
+        "f-2e5e9df29f"
+      ]
+    },
+    {
+      "key": "ref16",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2604.16701",
+        "title": "Enabling Lie-Algebraic Classical Simulation beyond Free Fermions",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2604.16701"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref17",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2603.13072",
+        "title": "Practical framework for simulating permutation-equivariant quantum circuits",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2603.13072"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.22331/q-2023-11-28-1189",
+        "title": "Efficient classical algorithms for simulating symmetric quantum systems",
+        "year": 2023,
+        "venue": "Quantum",
+        "doi": "10.22331/q-2023-11-28-1189"
+      },
+      "findings": [
+        "f-72af16b1c8"
+      ]
+    },
+    {
+      "key": "ref19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1006/aphy.2000.6017",
+        "title": "The Theory of a General Quantum System Interacting with a Linear Dissipative System",
+        "year": 2000,
+        "venue": "Annals of Physics",
+        "doi": "10.1006/aphy.2000.6017"
+      },
+      "findings": [
+        "f-30004ff423"
+      ]
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.102.240603",
+        "title": "Matrix Product States for Dynamical Simulation of Infinite Chains",
+        "year": 2009,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.102.240603"
+      },
+      "findings": [
+        "f-4acfecd9d2"
+      ]
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-018-05617-3",
+        "title": "Efficient non-Markovian quantum dynamics using time-evolving matrix product operators",
+        "year": 2018,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-018-05617-3"
+      },
+      "findings": [
+        "f-acdd3e216c"
+      ]
+    },
+    {
+      "key": "ref22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.123.240602",
+        "title": "Exploiting the Causal Tensor Network Structure of Quantum Processes to Efficiently Simulate Non-Markovian Path Integrals",
+        "year": 2019,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.123.240602"
+      },
+      "findings": [
+        "f-9f3d0aef25"
+      ]
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevx.11.021040",
+        "title": "Influence Matrix Approach to Many-Body Floquet Dynamics",
+        "year": 2021,
+        "venue": "Physical Review X",
+        "doi": "10.1103/physrevx.11.021040"
+      },
+      "findings": [
+        "f-89ea6809f9"
+      ]
+    },
+    {
+      "key": "ref24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevresearch.6.033021",
+        "title": "Temporal entropy and the complexity of computing the expectation value of local operators after a quench",
+        "year": 2024,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/physrevresearch.6.033021"
+      },
+      "findings": [
+        "f-b44d512f8e"
+      ]
+    },
+    {
+      "key": "ref25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/s39j-czpf",
+        "title": "Temporal Entanglement Transition in Chaotic Quantum Many-Body Dynamics",
+        "year": 2026,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/s39j-czpf"
+      },
+      "findings": [
+        "f-e1551c303a"
+      ]
+    },
+    {
+      "key": "ref26",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.68.13",
+        "title": "Dynamical mean-field theory of strongly correlated fermion systems and the limit of infinite dimensions",
+        "year": 1996,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.68.13"
+      },
+      "findings": [
+        "f-1d32ee0061"
+      ]
+    },
+    {
+      "key": "ref27",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-902127bcfd"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.109.186404",
+        "title": "Density Matrix Embedding: A Simple Alternative to Dynamical Mean-Field Theory",
+        "year": 2012,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.109.186404"
+      },
+      "findings": [
+        "f-f854590000"
+      ]
+    },
+    {
+      "key": "ref29",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.5012766",
+        "title": "A real-time extension of density matrix embedding theory for non-equilibrium electron dynamics",
+        "year": 2018,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.5012766"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref30",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.98.214421",
+        "title": "Hybrid quantum-classical method for simulating high-temperature dynamics of nuclear spins in solids",
+        "year": 2018,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.98.214421"
+      },
+      "findings": [
+        "f-c214f3597f"
+      ]
+    },
+    {
+      "key": "ref31",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.101.024428",
+        "title": "Free induction decays in nuclear spin- 12 lattices with a small number of interacting neighbors: The cases of silicon and fluorapatite",
+        "year": 2020,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.101.024428"
+      },
+      "findings": [
+        "f-b04102b090"
+      ]
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.aop.2018.06.001",
+        "title": "Cluster truncated Wigner approximation in strongly interacting systems",
+        "year": 2018,
+        "venue": "Annals of Physics",
+        "doi": "10.1016/j.aop.2018.06.001"
+      },
+      "findings": [
+        "f-0af9e45989"
+      ]
+    },
+    {
+      "key": "ref33",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.110.054204",
+        "title": "Cluster truncated Wigner approximation for bond-disordered Heisenberg spin models",
+        "year": 2024,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.110.054204"
+      },
+      "findings": [
+        "f-a868bb6b55"
+      ]
+    },
+    {
+      "key": "ref34",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.111.023315",
+        "title": "Two-dimensional correlation propagation dynamics with a cluster discrete phase-space method",
+        "year": 2025,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.111.023315"
+      },
+      "findings": [
+        "f-5f5b4d5882"
+      ]
+    },
+    {
+      "key": "ref35",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-836065bb2e"
+      ]
+    },
+    {
+      "key": "ref36",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevresearch.3.043168",
+        "title": "Dynamic mean-field theory for dense spin systems at infinite temperature",
+        "year": 2021,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/physrevresearch.3.043168"
+      },
+      "findings": [
+        "f-26efb7adaa"
+      ]
+    },
+    {
+      "key": "ref37",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevresearch.5.043191",
+        "title": "Understanding the dynamics of randomly positioned dipolar spin ensembles",
+        "year": 2023,
+        "venue": "Physical Review Research",
+        "doi": "10.1103/physrevresearch.5.043191"
+      },
+      "findings": [
+        "f-14c83c3b86"
+      ]
+    },
+    {
+      "key": "ref38",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf01015734",
+        "title": "Consistent histories and the interpretation of quantum mechanics",
+        "year": 1984,
+        "venue": "Journal of Statistical Physics",
+        "doi": "10.1007/bf01015734"
+      },
+      "findings": [
+        "f-88beaed15c"
+      ]
+    },
+    {
+      "key": "ref39",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.97.187202",
+        "title": "Numerical Linked-Cluster Approach to Quantum Lattice Models",
+        "year": 2006,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.97.187202"
+      },
+      "findings": [
+        "f-98f31a4f41"
+      ]
+    },
+    {
+      "key": "ref40",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.120.070603",
+        "title": "Quantum Quenches and Relaxation Dynamics in the Thermodynamic Limit",
+        "year": 2018,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.120.070603"
+      },
+      "findings": [
+        "f-c3948e4da8"
+      ]
+    },
+    {
+      "key": "ref41",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f463039be8"
+      ]
+    },
+    {
+      "key": "ref42",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.78.129901",
+        "title": "Publisher's Note: Quantum many-body theory of qubit decoherence in a finite-size spin bath [Phys. Rev. B78, 085315 (2008)]",
+        "year": 2008,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.78.129901"
+      },
+      "findings": [
+        "f-a764d387da"
+      ]
+    },
+    {
+      "key": "ref43",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.79.115320",
+        "title": "Quantum many-body theory of qubit decoherence in a finite-size spin bath. II. Ensemble dynamics",
+        "year": 2009,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.79.115320"
+      },
+      "findings": [
+        "f-fa143ce8ae"
+      ]
+    },
+    {
+      "key": "ref44",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2611.23207",
+        "title": "Local interference algorithms for observables in large random circuits",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2611.23207"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref45",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jp962071j",
+        "title": "ONIOM: A Multilayered Integrated MO + MM Method for Geometry Optimizations and Single Point Energy Predictions. A Test for Diels−Alder Reactions and Pt(P(t-Bu)3)2 + H2 Oxidative Addition",
+        "year": 1996,
+        "venue": "The Journal of Physical Chemistry",
+        "doi": "10.1021/jp962071j"
+      },
+      "findings": [
+        "f-fc530cae3e"
+      ]
+    },
+    {
+      "key": "ref46",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4a2d20650e"
+      ]
+    },
+    {
+      "key": "ref47",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.90.115431",
+        "title": "Converting a real quantum spin bath to an effective classical noise acting on a central spin",
+        "year": 2014,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.90.115431"
+      },
+      "findings": [
+        "f-761b78f33a"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-ffb5a72b7e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 435,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' has no DOI; Crossref records 10.1103/physrevlett.69.2863 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref1' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.69.2863。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.69.2863",
+        "suggestion": "10.1103/physrevlett.69.2863"
+      }
+    },
+    {
+      "id": "f-009c1ccac7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref2",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 438,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref2' has no DOI; Crossref records 10.1103/physrevlett.91.147902 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref2' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.91.147902。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.91.147902",
+        "suggestion": "10.1103/physrevlett.91.147902"
+      }
+    },
+    {
+      "id": "f-2d6468648d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref3",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 441,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref3' has no DOI; Crossref records 10.1016/j.aop.2010.09.012 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref3' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.aop.2010.09.012。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.aop.2010.09.012",
+        "suggestion": "10.1016/j.aop.2010.09.012"
+      }
+    },
+    {
+      "id": "f-9a5d399e34",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref4",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 444,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref4' has no DOI; Crossref records 10.1016/j.aop.2014.06.013 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref4' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.aop.2014.06.013。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.aop.2014.06.013",
+        "suggestion": "10.1016/j.aop.2014.06.013"
+      }
+    },
+    {
+      "id": "f-f2b5718c14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref5",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 447,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref5' has no DOI; Crossref records 10.1103/revmodphys.93.045003 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref5' 没有 DOI；Crossref 记录的 DOI 是 10.1103/revmodphys.93.045003。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/revmodphys.93.045003",
+        "suggestion": "10.1103/revmodphys.93.045003"
+      }
+    },
+    {
+      "id": "f-e6573a2a24",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref6",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 451,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref6' has no DOI; Crossref records 10.1137/050644756 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref6' 没有 DOI；Crossref 记录的 DOI 是 10.1137/050644756。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1137/050644756",
+        "suggestion": "10.1137/050644756"
+      }
+    },
+    {
+      "id": "f-723e2daa8e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref7",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 454,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' has no DOI; Crossref records 10.1103/physrevb.97.035127 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref7' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.97.035127。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.97.035127",
+        "suggestion": "10.1103/physrevb.97.035127"
+      }
+    },
+    {
+      "id": "f-270b5307f3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref8",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 457,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref8' has no DOI; Crossref records 10.1103/physrevb.105.075131 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref8' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.105.075131。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.105.075131",
+        "suggestion": "10.1103/physrevb.105.075131"
+      }
+    },
+    {
+      "id": "f-bc77f2c97d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref9",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 461,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref9' has no DOI; Crossref records 10.1103/physreva.99.062337 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref9' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physreva.99.062337。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physreva.99.062337",
+        "suggestion": "10.1103/physreva.99.062337"
+      }
+    },
+    {
+      "id": "f-49a360d57f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref10",
+      "field": null,
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 464,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref10' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref10'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-eac51ac315",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref12",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 472,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref12' has no DOI; Crossref records 10.1103/6vd7-l9bn for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref12' 没有 DOI；Crossref 记录的 DOI 是 10.1103/6vd7-l9bn。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/6vd7-l9bn",
+        "suggestion": "10.1103/6vd7-l9bn"
+      }
+    },
+    {
+      "id": "f-68891db439",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref14",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 480,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref14' has no DOI; Crossref records 10.1103/physrevlett.97.190501 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref14' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.97.190501。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.97.190501",
+        "suggestion": "10.1103/physrevlett.97.190501"
+      }
+    },
+    {
+      "id": "f-2e5e9df29f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref15",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 484,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref15' has no DOI; Crossref records 10.1103/3y65-f5w6 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref15' 没有 DOI；Crossref 记录的 DOI 是 10.1103/3y65-f5w6。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/3y65-f5w6",
+        "suggestion": "10.1103/3y65-f5w6"
+      }
+    },
+    {
+      "id": "f-72af16b1c8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref18",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 496,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref18' has no DOI; Crossref records 10.22331/q-2023-11-28-1189 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref18' 没有 DOI；Crossref 记录的 DOI 是 10.22331/q-2023-11-28-1189。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.22331/q-2023-11-28-1189",
+        "suggestion": "10.22331/q-2023-11-28-1189"
+      }
+    },
+    {
+      "id": "f-30004ff423",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref19",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 499,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref19' has no DOI; Crossref records 10.1006/aphy.2000.6017 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref19' 没有 DOI；Crossref 记录的 DOI 是 10.1006/aphy.2000.6017。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1006/aphy.2000.6017",
+        "suggestion": "10.1006/aphy.2000.6017"
+      }
+    },
+    {
+      "id": "f-4acfecd9d2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref20",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 502,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref20' has no DOI; Crossref records 10.1103/physrevlett.102.240603 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref20' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.102.240603。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.102.240603",
+        "suggestion": "10.1103/physrevlett.102.240603"
+      }
+    },
+    {
+      "id": "f-acdd3e216c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref21",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 506,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref21' has no DOI; Crossref records 10.1038/s41467-018-05617-3 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref21' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-018-05617-3。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-018-05617-3",
+        "suggestion": "10.1038/s41467-018-05617-3"
+      }
+    },
+    {
+      "id": "f-9f3d0aef25",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref22",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 510,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref22' has no DOI; Crossref records 10.1103/physrevlett.123.240602 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref22' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.123.240602。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.123.240602",
+        "suggestion": "10.1103/physrevlett.123.240602"
+      }
+    },
+    {
+      "id": "f-89ea6809f9",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref23",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 514,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref23' has no DOI; Crossref records 10.1103/physrevx.11.021040 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref23' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevx.11.021040。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevx.11.021040",
+        "suggestion": "10.1103/physrevx.11.021040"
+      }
+    },
+    {
+      "id": "f-b44d512f8e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref24",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 517,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref24' has no DOI; Crossref records 10.1103/physrevresearch.6.033021 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref24' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevresearch.6.033021。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevresearch.6.033021",
+        "suggestion": "10.1103/physrevresearch.6.033021"
+      }
+    },
+    {
+      "id": "f-e1551c303a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref25",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 521,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref25' has no DOI; Crossref records 10.1103/s39j-czpf for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref25' 没有 DOI；Crossref 记录的 DOI 是 10.1103/s39j-czpf。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/s39j-czpf",
+        "suggestion": "10.1103/s39j-czpf"
+      }
+    },
+    {
+      "id": "f-1d32ee0061",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref26",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 525,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref26' has no DOI; Crossref records 10.1103/revmodphys.68.13 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref26' 没有 DOI；Crossref 记录的 DOI 是 10.1103/revmodphys.68.13。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/revmodphys.68.13",
+        "suggestion": "10.1103/revmodphys.68.13"
+      }
+    },
+    {
+      "id": "f-902127bcfd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref27",
+      "field": null,
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 529,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref27'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-f854590000",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref28",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 532,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref28' has no DOI; Crossref records 10.1103/physrevlett.109.186404 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref28' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.109.186404。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.109.186404",
+        "suggestion": "10.1103/physrevlett.109.186404"
+      }
+    },
+    {
+      "id": "f-c214f3597f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref30",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 539,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref30' has no DOI; Crossref records 10.1103/physrevb.98.214421 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref30' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.98.214421。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.98.214421",
+        "suggestion": "10.1103/physrevb.98.214421"
+      }
+    },
+    {
+      "id": "f-b04102b090",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref31",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 543,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref31' has no DOI; Crossref records 10.1103/physrevb.101.024428 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref31' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.101.024428。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.101.024428",
+        "suggestion": "10.1103/physrevb.101.024428"
+      }
+    },
+    {
+      "id": "f-0af9e45989",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref32",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 547,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref32' has no DOI; Crossref records 10.1016/j.aop.2018.06.001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref32' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.aop.2018.06.001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.aop.2018.06.001",
+        "suggestion": "10.1016/j.aop.2018.06.001"
+      }
+    },
+    {
+      "id": "f-a868bb6b55",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref33",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 550,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref33' has no DOI; Crossref records 10.1103/physrevb.110.054204 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref33' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.110.054204。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.110.054204",
+        "suggestion": "10.1103/physrevb.110.054204"
+      }
+    },
+    {
+      "id": "f-5f5b4d5882",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref34",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 553,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref34' has no DOI; Crossref records 10.1103/physreva.111.023315 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref34' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physreva.111.023315。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physreva.111.023315",
+        "suggestion": "10.1103/physreva.111.023315"
+      }
+    },
+    {
+      "id": "f-836065bb2e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref35",
+      "field": null,
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 556,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref35' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'ref35'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-26efb7adaa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref36",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 559,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref36' has no DOI; Crossref records 10.1103/physrevresearch.3.043168 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref36' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevresearch.3.043168。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevresearch.3.043168",
+        "suggestion": "10.1103/physrevresearch.3.043168"
+      }
+    },
+    {
+      "id": "f-14c83c3b86",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref37",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 563,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref37' has no DOI; Crossref records 10.1103/physrevresearch.5.043191 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref37' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevresearch.5.043191。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevresearch.5.043191",
+        "suggestion": "10.1103/physrevresearch.5.043191"
+      }
+    },
+    {
+      "id": "f-88beaed15c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref38",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 567,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref38' has no DOI; Crossref records 10.1007/bf01015734 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref38' 没有 DOI；Crossref 记录的 DOI 是 10.1007/bf01015734。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/bf01015734",
+        "suggestion": "10.1007/bf01015734"
+      }
+    },
+    {
+      "id": "f-98f31a4f41",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref39",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 570,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref39' has no DOI; Crossref records 10.1103/physrevlett.97.187202 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref39' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.97.187202。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.97.187202",
+        "suggestion": "10.1103/physrevlett.97.187202"
+      }
+    },
+    {
+      "id": "f-c3948e4da8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref40",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 573,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref40' has no DOI; Crossref records 10.1103/physrevlett.120.070603 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref40' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.120.070603。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.120.070603",
+        "suggestion": "10.1103/physrevlett.120.070603"
+      }
+    },
+    {
+      "id": "f-f463039be8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref41",
+      "field": null,
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 576,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref41' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref41'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-a764d387da",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref42",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 579,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref42' has no DOI; Crossref records 10.1103/physrevb.78.129901 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref42' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.78.129901。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.78.129901",
+        "suggestion": "10.1103/physrevb.78.129901"
+      }
+    },
+    {
+      "id": "f-fa143ce8ae",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref43",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 584,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref43' has no DOI; Crossref records 10.1103/physrevb.79.115320 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref43' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.79.115320。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.79.115320",
+        "suggestion": "10.1103/physrevb.79.115320"
+      }
+    },
+    {
+      "id": "f-fc530cae3e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref45",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 592,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref45' has no DOI; Crossref records 10.1021/jp962071j for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref45' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jp962071j。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jp962071j",
+        "suggestion": "10.1021/jp962071j"
+      }
+    },
+    {
+      "id": "f-4a2d20650e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref46",
+      "field": null,
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 598,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref46' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref46'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-761b78f33a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref47",
+      "field": "doi",
+      "location": {
+        "file": "quant-ph_2612.17309.pdf",
+        "line": 601,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref47' has no DOI; Crossref records 10.1103/physrevb.90.115431 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref47' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.90.115431。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.90.115431",
+        "suggestion": "10.1103/physrevb.90.115431"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 41,
+    "truncated": false
+  }
+}

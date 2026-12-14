@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:08:01+00:00",
+    "finished_at": "2026-12-14T02:09:21+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "math.AG_2612.15717.pdf"
+    ],
+    "entries": 12,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 4,
+    "infos": 9,
+    "total_findings": 13
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 2,
+      "metadata_mismatch": 4,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 6
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 11,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 2,
+        "cache_hits": 4,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 3,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1090/jams/1045",
+        "title": "Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory",
+        "year": 2024,
+        "venue": "Journal of the American Mathematical Society",
+        "doi": "10.1090/jams/1045"
+      },
+      "findings": [
+        "f-ffb5a72b7e"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-85d3f67d68"
+      ]
+    },
+    {
+      "key": "ref3",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2303.02729",
+        "title": "Logarithmic motivic homotopy theory",
+        "year": 2023,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-1c79169c40",
+        "f-c241c81f65"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2611.39983",
+        "title": "Logarithmic Suslin Rigidity and Comparisons of logarithmic motives",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-f7d82bda7b"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2410.16757",
+        "title": "Remarks on the motivic sphere without 𝔸^1-invariance",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-c4313fa659"
+      ]
+    },
+    {
+      "key": "ref6",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-31531f5d6f"
+      ]
+    },
+    {
+      "key": "ref7",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1320d85856"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2503.01043",
+        "title": "Construction of logarithmic cohomology theories I",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-320e763054"
+      ]
+    },
+    {
+      "key": "ref9",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-56a710ee16"
+      ]
+    },
+    {
+      "key": "ref10",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.jalgebra.2026.03.012",
+        "title": "Construction of logarithmic cohomology theories II: On Chow groups",
+        "year": 2026,
+        "venue": "Journal of Algebra",
+        "doi": "10.1016/j.jalgebra.2026.03.012"
+      },
+      "findings": [
+        "f-880c7dd84e"
+      ]
+    },
+    {
+      "key": "ref11",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_VENUE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2fdbab3e71"
+      ]
+    },
+    {
+      "key": "ref12",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2eb592b0fe"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-1c79169c40",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref3",
+      "field": "title",
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 549,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref3' differs from arXiv: \"Logarithmic motivic homotopy theory\" (\"preprint\" is not in the record).",
+        "zh": "条目 'ref3' 的标题与 arXiv 的记录不符：\"Logarithmic motivic homotopy theory\"（多出“preprint”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Logarithmic motivic homotopy theory",
+        "score": "0.89",
+        "difference": "\"preprint\" is not in the record",
+        "difference_zh": "多出“preprint”",
+        "suggestion": "Logarithmic motivic homotopy theory"
+      }
+    },
+    {
+      "id": "f-f7d82bda7b",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref4",
+      "field": "title",
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 551,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref4' differs from arXiv: \"Logarithmic Suslin Rigidity and Comparisons of logarithmic motives\" (\"preprint\" is not in the record).",
+        "zh": "条目 'ref4' 的标题与 arXiv 的记录不符：\"Logarithmic Suslin Rigidity and Comparisons of logarithmic motives\"（多出“preprint”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Logarithmic Suslin Rigidity and Comparisons of logarithmic motives",
+        "score": "0.94",
+        "difference": "\"preprint\" is not in the record",
+        "difference_zh": "多出“preprint”",
+        "suggestion": "Logarithmic Suslin Rigidity and Comparisons of logarithmic motives"
+      }
+    },
+    {
+      "id": "f-c4313fa659",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref5",
+      "field": "title",
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 553,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref5' differs from arXiv: \"Remarks on the motivic sphere without 𝔸^1-invariance\" (\"preprint\" is not in the record).",
+        "zh": "条目 'ref5' 的标题与 arXiv 的记录不符：\"Remarks on the motivic sphere without 𝔸^1-invariance\"（多出“preprint”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Remarks on the motivic sphere without 𝔸^1-invariance",
+        "score": "0.91",
+        "difference": "\"preprint\" is not in the record",
+        "difference_zh": "多出“preprint”",
+        "suggestion": "Remarks on the motivic sphere without 𝔸^1-invariance"
+      }
+    },
+    {
+      "id": "f-320e763054",
+      "rule": "REF012",
+      "severity": "warning",
+      "key": "ref8",
+      "field": "title",
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 559,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The title of 'ref8' differs from arXiv: \"Construction of logarithmic cohomology theories I\" (\"preprint\" is not in the record).",
+        "zh": "条目 'ref8' 的标题与 arXiv 的记录不符：\"Construction of logarithmic cohomology theories I\"（多出“preprint”）。"
+      },
+      "data": {
+        "source": "arXiv",
+        "found_title": "Construction of logarithmic cohomology theories I",
+        "score": "0.92",
+        "difference": "\"preprint\" is not in the record",
+        "difference_zh": "多出“preprint”",
+        "suggestion": "Construction of logarithmic cohomology theories I"
+      }
+    },
+    {
+      "id": "f-ffb5a72b7e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref1",
+      "field": "doi",
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 545,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref1' has no DOI; Crossref records 10.1090/jams/1045 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref1' 没有 DOI；Crossref 记录的 DOI 是 10.1090/jams/1045。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1090/jams/1045",
+        "suggestion": "10.1090/jams/1045"
+      }
+    },
+    {
+      "id": "f-85d3f67d68",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref2",
+      "field": null,
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 547,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref2' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref2'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-c241c81f65",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "ref3",
+      "field": "author",
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 549,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref3' differ from arXiv: the entry lists 2 of 3 authors without 'and others'.",
+        "zh": "条目 'ref3' 的作者与 arXiv 的记录不一致：条目只列出了 3 位作者中的 2 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "arXiv",
+        "suggestion": "Binda, Federico and Park, Doosung and Østvær, Paul Arne",
+        "detail": "the entry lists 2 of 3 authors without 'and others'",
+        "detail_zh": "条目只列出了 3 位作者中的 2 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-31531f5d6f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref6",
+      "field": null,
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 555,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref6' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref6'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-1320d85856",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref7",
+      "field": null,
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 557,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref7'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-56a710ee16",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref9",
+      "field": null,
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 561,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref9' could not be verified: similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'ref9'：存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "similar works exist but none matches unambiguously",
+        "reasons_text_zh": "存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-880c7dd84e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref10",
+      "field": "doi",
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 563,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref10' has no DOI; Crossref records 10.1016/j.jalgebra.2026.03.012 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref10' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.jalgebra.2026.03.012。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.jalgebra.2026.03.012",
+        "suggestion": "10.1016/j.jalgebra.2026.03.012"
+      }
+    },
+    {
+      "id": "f-2fdbab3e71",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref11",
+      "field": null,
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 565,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref11' could not be verified: a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand.",
+        "zh": "无法核实 'ref11'：研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_VENUE"
+        ],
+        "reasons_text": "a workshop paper, an older book chapter or a web-only publication, which the indexes often leave out; check it by hand",
+        "reasons_text_zh": "研讨会论文、较早的图书章节或只在网上发表的文章，索引常未收录，请人工核对"
+      }
+    },
+    {
+      "id": "f-2eb592b0fe",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref12",
+      "field": null,
+      "location": {
+        "file": "math.AG_2612.15717.pdf",
+        "line": 567,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref12' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref12'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 13,
+    "truncated": false
+  }
+}

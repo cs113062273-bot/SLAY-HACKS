@@ -1,0 +1,7002 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:09:23+00:00",
+    "finished_at": "2026-12-14T02:10:13+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from Draft_final.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-euyr23vt/2612.15457v1",
+    "main": "Draft_final.tex",
+    "bib_files": [
+      "Draft_final.bbl"
+    ],
+    "entries": 137,
+    "cited_keys": 137
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 3,
+    "infos": 223,
+    "total_findings": 226
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 37,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 0,
+      "not_found": 0,
+      "cannot_determine": 100
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 7,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 5,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "Botero:2003wov",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-82ffd97fd0"
+      ]
+    },
+    {
+      "key": "PhysRevD.78.044023",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.78.044023",
+        "title": "Entanglement of quantum fluctuations in the inflationary universe",
+        "year": 2008,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.78.044023"
+      },
+      "findings": []
+    },
+    {
+      "key": "PhysRevD.80.124031",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.80.124031",
+        "title": "Entanglement of a coarse grained quantum field in the expanding universe",
+        "year": 2009,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.80.124031"
+      },
+      "findings": []
+    },
+    {
+      "key": "Nambu:2013rta",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7c93f32e43"
+      ]
+    },
+    {
+      "key": "Hotta:2015yla",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-539fa57da9"
+      ]
+    },
+    {
+      "key": "Hollands:2017dov",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4db9fb8e20"
+      ]
+    },
+    {
+      "key": "Bianchi:2019pvv",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-da36664f6b"
+      ]
+    },
+    {
+      "key": "PhysRevD.108.045002",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.108.045002",
+        "title": "Entanglement partners and monogamy in de Sitter universes",
+        "year": 2023,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.108.045002"
+      },
+      "findings": []
+    },
+    {
+      "key": "Ruep:2021fjh",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1e8ef2d493"
+      ]
+    },
+    {
+      "key": "Martin_2022",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1475-7516/2022/04/051",
+        "title": "Discord and decoherence",
+        "year": 2022,
+        "venue": "Journal of Cosmology and Astroparticle Physics",
+        "doi": "10.1088/1475-7516/2022/04/051"
+      },
+      "findings": []
+    },
+    {
+      "key": "Klco:2021cxq",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-fca2e6e4bf"
+      ]
+    },
+    {
+      "key": "Trevison_2019",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1751-8121/ab065b",
+        "title": "Spatially overlapped partners in quantum field theory",
+        "year": 2019,
+        "venue": "Journal of Physics A: Mathematical and Theoretical",
+        "doi": "10.1088/1751-8121/ab065b"
+      },
+      "findings": []
+    },
+    {
+      "key": "Martin:2021xml",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-70d1544c70"
+      ]
+    },
+    {
+      "key": "NatalieUVIR",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.127.211602",
+        "title": "Entanglement Spheres and a UV-IR Connection in Effective Field Theories",
+        "year": 2021,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.127.211602"
+      },
+      "findings": []
+    },
+    {
+      "key": "Natalie1",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevd.103.065007",
+        "title": "Geometric quantum information structure in quantum fields and their lattice simulation",
+        "year": 2021,
+        "venue": "Physical Review D",
+        "doi": "10.1103/physrevd.103.065007"
+      },
+      "findings": []
+    },
+    {
+      "key": "Espinosa_Portal_s_2022",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1475-7516/2022/07/037",
+        "title": "Real-space Bell inequalities in de Sitter",
+        "year": 2022,
+        "venue": "Journal of Cosmology and Astroparticle Physics",
+        "doi": "10.1088/1475-7516/2022/07/037"
+      },
+      "findings": []
+    },
+    {
+      "key": "Agullo:2023fnp",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-84a09de35e"
+      ]
+    },
+    {
+      "key": "Natalie3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.109.062413",
+        "title": "Partial-transpose-guided entanglement classes and minimum noise filtering in many-body Gaussian quantum systems",
+        "year": 2024,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.109.062413"
+      },
+      "findings": []
+    },
+    {
+      "key": "Agullo:2024har",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-332f33e346"
+      ]
+    },
+    {
+      "key": "Pye:2026siw",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0981467c42"
+      ]
+    },
+    {
+      "key": "Pye:2026ehc",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4ad2388257"
+      ]
+    },
+    {
+      "key": "Schrodinger:2008pyl",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-826815202a"
+      ]
+    },
+    {
+      "key": "Einstein:1935rr",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-46fbc58a24"
+      ]
+    },
+    {
+      "key": "Aspect:1982fx",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f658857be1"
+      ]
+    },
+    {
+      "key": "Horodecki:2009zz",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-758333d0cf"
+      ]
+    },
+    {
+      "key": "Nielsen:2012yss",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1017/cbo9780511976667",
+        "title": "Quantum Computation and Quantum Information",
+        "year": null,
+        "venue": null,
+        "doi": "10.1017/cbo9780511976667"
+      },
+      "findings": [
+        "f-db306caec8"
+      ]
+    },
+    {
+      "key": "Degen:2016pxo",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0eb752c081"
+      ]
+    },
+    {
+      "key": "Georgescu:2013oza",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8c35669b92"
+      ]
+    },
+    {
+      "key": "Gisin:2007hui",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-62de5a8da2"
+      ]
+    },
+    {
+      "key": "Acin:2017gyd",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3e18fafbfb"
+      ]
+    },
+    {
+      "key": "Witten:2018zxz",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-98e4f9ef80"
+      ]
+    },
+    {
+      "key": "Calabrese:2004eu",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9856a4c82d"
+      ]
+    },
+    {
+      "key": "Beane:2018oxh",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ac0e0ccedb"
+      ]
+    },
+    {
+      "key": "Afik:2020onf",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7dd8935ed0"
+      ]
+    },
+    {
+      "key": "Afik:2022kwm",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cd0b8069e4"
+      ]
+    },
+    {
+      "key": "Afik:2022dgh",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1461c192f3"
+      ]
+    },
+    {
+      "key": "ATLAS:2023fsd",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b7dd9d66e6"
+      ]
+    },
+    {
+      "key": "Jacobson:1995ab",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-554860d49d"
+      ]
+    },
+    {
+      "key": "Ryu:2006bv",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ba7ad8a21d"
+      ]
+    },
+    {
+      "key": "VanRaamsdonk:2010pw",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-beb0a29760"
+      ]
+    },
+    {
+      "key": "Swingle:2018ekw",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ea98722dc7"
+      ]
+    },
+    {
+      "key": "Bianchi_2023",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/978-981-19-3079-9_108-1",
+        "title": "Loop Quantum Gravity and Quantum Information",
+        "year": 2023,
+        "venue": "Handbook of Quantum Gravity",
+        "doi": "10.1007/978-981-19-3079-9_108-1"
+      },
+      "findings": []
+    },
+    {
+      "key": "Reznik:2000mm",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-34c205337d"
+      ]
+    },
+    {
+      "key": "Reznik:2003mnx",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3af9194318"
+      ]
+    },
+    {
+      "key": "Pozas-Kerstjens:2015gta",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-46cdb50260"
+      ]
+    },
+    {
+      "key": "Peres:2002wx",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3ecab83279"
+      ]
+    },
+    {
+      "key": "Ralph:2012mdp",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-68f5dcf82b"
+      ]
+    },
+    {
+      "key": "Agullo:2024cln",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-8067658b77"
+      ]
+    },
+    {
+      "key": "Agullo:2025dxp",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1b9ca06a8e"
+      ]
+    },
+    {
+      "key": "Agullo:2025lug",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cacc738e41"
+      ]
+    },
+    {
+      "key": "Reeh:1961ujh",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-dd01dd836d"
+      ]
+    },
+    {
+      "key": "Hackl:2019hfl",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-55a67328c6"
+      ]
+    },
+    {
+      "key": "Gluza:2019rgx",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f744f02281"
+      ]
+    },
+    {
+      "key": "Tajik:2022ycs",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c65d5b9bec"
+      ]
+    },
+    {
+      "key": "Jarema:2025yfo",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-343cf955e5"
+      ]
+    },
+    {
+      "key": "Jarema:2025aip",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-e58ef7d7db"
+      ]
+    },
+    {
+      "key": "Lindel:2023rfi",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-fb24eac02a"
+      ]
+    },
+    {
+      "key": "Gooding_2024",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1367-2630/ad8675",
+        "title": "Vacuum entanglement probes for ultra-cold atom systems",
+        "year": 2024,
+        "venue": "New Journal of Physics",
+        "doi": "10.1088/1367-2630/ad8675"
+      },
+      "findings": []
+    },
+    {
+      "key": "Teixido-Bonfill:2025wqb",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a7853fb078"
+      ]
+    },
+    {
+      "key": "Perche:2025buo",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-55ebff1c12"
+      ]
+    },
+    {
+      "key": "Agullo:2024lry",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-80a0e8c119"
+      ]
+    },
+    {
+      "key": "Karr2004SqueezingPolaritons",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.69.031802",
+        "title": "Squeezing in semiconductor microcavities in the strong-coupling regime",
+        "year": 2004,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.69.031802"
+      },
+      "findings": []
+    },
+    {
+      "key": "Bramati2007CorrelatedPolaritons",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.98.106401",
+        "title": "Four Wave Mixing Oscillation in a Semiconductor Microcavity: Generation of Two Correlated Polariton Populations",
+        "year": 2007,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.98.106401"
+      },
+      "findings": []
+    },
+    {
+      "key": "Boulier:2014us",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/ncomms4260",
+        "title": "Polariton-generated intensity squeezing in semiconductor micropillars",
+        "year": 2014,
+        "venue": "Nature Communications",
+        "doi": "10.1038/ncomms4260"
+      },
+      "findings": [
+        "f-13e51373b7"
+      ]
+    },
+    {
+      "key": "2020FreqResolvedHomodyne",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41598-020-79686-0",
+        "title": "Distinguishing intrinsic photon correlations from external noise with frequency-resolved homodyne detection",
+        "year": 2020,
+        "venue": "Scientific Reports",
+        "doi": "10.1038/s41598-020-79686-0"
+      },
+      "findings": []
+    },
+    {
+      "key": "2021BalancedHomodinePolaritons",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/prxquantum.2.030320",
+        "title": "Quantifying Quantum Coherence in Polariton Condensates",
+        "year": 2021,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/prxquantum.2.030320"
+      },
+      "findings": []
+    },
+    {
+      "key": "2023TimeResolvedHomodyne",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.130.113601",
+        "title": "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography",
+        "year": 2023,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.130.113601"
+      },
+      "findings": []
+    },
+    {
+      "key": "Brune:2025wz",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s43246-025-00848-6",
+        "title": "Quantum coherence of a long-lifetime exciton-polariton condensate",
+        "year": 2025,
+        "venue": "Communications Materials",
+        "doi": "10.1038/s43246-025-00848-6"
+      },
+      "findings": []
+    },
+    {
+      "key": "Eckel:2017uqx",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-aef9fd6a38"
+      ]
+    },
+    {
+      "key": "Viermann2022Nature",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ca1c7954fa"
+      ]
+    },
+    {
+      "key": "Sparn2024PRL",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.133.260201",
+        "title": "Experimental Particle Production in Time-Dependent Spacetimes: A One-Dimensional Scattering Problem",
+        "year": 2024,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.133.260201"
+      },
+      "findings": []
+    },
+    {
+      "key": "Nguyen:2015ilv",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a937f08c55"
+      ]
+    },
+    {
+      "key": "Jacquet:2021scv",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1268487ff4"
+      ]
+    },
+    {
+      "key": "Jaskula:2012ab",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-e510d5d4f1"
+      ]
+    },
+    {
+      "key": "Hung:2012nc",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4eaaf72388"
+      ]
+    },
+    {
+      "key": "Steinhauer:2015saa",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2b30d749b3"
+      ]
+    },
+    {
+      "key": "MunozdeNova:2018fxv",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9514c20ddb"
+      ]
+    },
+    {
+      "key": "Busch:2013gna",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-48c2ac391d"
+      ]
+    },
+    {
+      "key": "Claude2023",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.107.174507",
+        "title": "Spectrum of collective excitations of a quantum fluid of polaritons",
+        "year": 2023,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.107.174507"
+      },
+      "findings": []
+    },
+    {
+      "key": "Stepanov_2019_reservoir",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a35d69849d"
+      ]
+    },
+    {
+      "key": "frerot2024phonons",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-166fd9d9ae"
+      ]
+    },
+    {
+      "key": "DAuria2009",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7bfe497b90"
+      ]
+    },
+    {
+      "key": "Zhu2026",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f204c7b1e9"
+      ]
+    },
+    {
+      "key": "Haag:1992hx",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-347f29ddd5"
+      ]
+    },
+    {
+      "key": "Summers:1985pzz",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-4dc39c0f77"
+      ]
+    },
+    {
+      "key": "Summers:1987fn",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7f9fe027e2"
+      ]
+    },
+    {
+      "key": "Bombelli:1986rw",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-49feb54f71"
+      ]
+    },
+    {
+      "key": "Srednicki:1993im",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-bed4e66597"
+      ]
+    },
+    {
+      "key": "Klco:2020rga",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-756d1d0a5e"
+      ]
+    },
+    {
+      "key": "Serafini2017",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1201/9781315118727",
+        "title": "Quantum Continuous Variables",
+        "year": 2017,
+        "venue": null,
+        "doi": "10.1201/9781315118727"
+      },
+      "findings": [
+        "f-2b48fd1c01"
+      ]
+    },
+    {
+      "key": "Vidal:2002zz",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-36d212b2c3"
+      ]
+    },
+    {
+      "key": "Plenio:2005cwa",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-58bc0ede53"
+      ]
+    },
+    {
+      "key": "Audenaert:2002cct",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1d24ff873c"
+      ]
+    },
+    {
+      "key": "Simon:1999lfr",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-397dc4b1ad"
+      ]
+    },
+    {
+      "key": "Werner:2000pxg",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-881f2976ad"
+      ]
+    },
+    {
+      "key": "Ribes-Metidieri:2025nfw",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-eb6b7a469d"
+      ]
+    },
+    {
+      "key": "Trevison:2018ear",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ac20cf0ee8"
+      ]
+    },
+    {
+      "key": "Karpishkov:2020brv",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-aba7b96439"
+      ]
+    },
+    {
+      "key": "Barcelo:2026vlr",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-91fcdc000d"
+      ]
+    },
+    {
+      "key": "Barenghi2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/978-3-032-20171-3",
+        "title": "Quantum Fluids, Solitons, and Vortices",
+        "year": 2026,
+        "venue": "Lecture Notes in Physics",
+        "doi": "10.1007/978-3-032-20171-3"
+      },
+      "findings": [
+        "f-756faac6e2"
+      ]
+    },
+    {
+      "key": "pitaevskii2016bose",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/acprof:oso/9780198758884.001.0001",
+        "title": "Bose-Einstein Condensation and Superfluidity",
+        "year": 2016,
+        "venue": null,
+        "doi": "10.1093/acprof:oso/9780198758884.001.0001"
+      },
+      "findings": [
+        "f-7bd5e325fd"
+      ]
+    },
+    {
+      "key": "Carusotto:2012vz",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-80b23e9b34"
+      ]
+    },
+    {
+      "key": "Visser:1997ux",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c01a2dd642"
+      ]
+    },
+    {
+      "key": "Torres:2016iee",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-df4885e3fa"
+      ]
+    },
+    {
+      "key": "Bogolyubov:1947zz",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "OLD_WORK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9676788f28"
+      ]
+    },
+    {
+      "key": "Schweigler:2015maa",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0a28a1e666"
+      ]
+    },
+    {
+      "key": "Garay:1999sk",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-99ae3b6246"
+      ]
+    },
+    {
+      "key": "Chen:2021xhd",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9f61cc1d05"
+      ]
+    },
+    {
+      "key": "PrivComm",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3f330a37a9"
+      ]
+    },
+    {
+      "key": "HaugKoch2009",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1142/7184",
+        "title": "Quantum Theory of the Optical and Electronic Properties of Semiconductors",
+        "year": 2009,
+        "venue": null,
+        "doi": "10.1142/7184"
+      },
+      "findings": []
+    },
+    {
+      "key": "Hopfield1958",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.112.1555",
+        "title": "Theory of the Contribution of Excitons to the Complex Dielectric Constant of Crystals",
+        "year": 1958,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.112.1555"
+      },
+      "findings": []
+    },
+    {
+      "key": "Weisbuch1992",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.69.3314",
+        "title": "Observation of the coupled exciton-photon mode splitting in a semiconductor quantum microcavity",
+        "year": 1992,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.69.3314"
+      },
+      "findings": []
+    },
+    {
+      "key": "SanvittoKenaCohen2016",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f5e1532b1d"
+      ]
+    },
+    {
+      "key": "Basov2025",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1515/nanoph-2025-0001",
+        "title": "Polaritonic quantum matter",
+        "year": 2025,
+        "venue": "Nanophotonics",
+        "doi": "10.1515/nanoph-2025-0001"
+      },
+      "findings": []
+    },
+    {
+      "key": "Baas2004",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.69.023809",
+        "title": "Optical bistability in semiconductor microcavities",
+        "year": 2004,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.69.023809"
+      },
+      "findings": []
+    },
+    {
+      "key": "Claude2022",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.129.103601",
+        "title": "High-Resolution Coherent Probe Spectroscopy of a Polariton Quantum Fluid",
+        "year": 2022,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.129.103601"
+      },
+      "findings": []
+    },
+    {
+      "key": "Falque:2023ctx",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-85c874b393"
+      ]
+    },
+    {
+      "key": "Karr_2004",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.69.031802",
+        "title": "Squeezing in semiconductor microcavities in the strong-coupling regime",
+        "year": 2004,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.69.031802"
+      },
+      "findings": []
+    },
+    {
+      "key": "Lvovsky:2009zz",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-a939cd7626"
+      ]
+    },
+    {
+      "key": "WallsMilburn2008",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9340e1efb1"
+      ]
+    },
+    {
+      "key": "Luders2021",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/prxquantum.2.030320",
+        "title": "Quantifying Quantum Coherence in Polariton Condensates",
+        "year": 2021,
+        "venue": "PRX Quantum",
+        "doi": "10.1103/prxquantum.2.030320"
+      },
+      "findings": []
+    },
+    {
+      "key": "Luders2023",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.130.113601",
+        "title": "Tracking Quantum Coherence in Polariton Condensates with Time-Resolved Tomography",
+        "year": 2023,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.130.113601"
+      },
+      "findings": []
+    },
+    {
+      "key": "Fabre2019_HomodineReview",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2a74c28727"
+      ]
+    },
+    {
+      "key": "Lassen_SpatialTomography2007",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.98.083602",
+        "title": "Tools for Multimode Quantum Information: Modulation, Detection, and Spatial Quantum Correlations",
+        "year": 2007,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.98.083602"
+      },
+      "findings": []
+    },
+    {
+      "key": "LaVolpe_ModernHomodineSpatioTemporalModulation_2020",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "UNINDEXED_LINK"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-ea5eea5309"
+      ]
+    },
+    {
+      "key": "Beck_SpatialHomo2000",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.84.5748",
+        "title": "Quantum State Tomography with Array Detectors",
+        "year": 2000,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.84.5748"
+      },
+      "findings": []
+    },
+    {
+      "key": "Dawes_ModeOptimization2003",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.67.032102",
+        "title": "Mode optimization for quantum-state tomography with array detectors",
+        "year": 2003,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.67.032102"
+      },
+      "findings": []
+    },
+    {
+      "key": "Ferrini_MultiPixelHomodine2013",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f7be620bfb"
+      ]
+    },
+    {
+      "key": "Liebster2025",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41567-025-02927-4",
+        "title": "Supersolid-like sound modes in a driven quantum gas",
+        "year": 2025,
+        "venue": "Nature Physics",
+        "doi": "10.1038/s41567-025-02927-4"
+      },
+      "findings": []
+    },
+    {
+      "key": "Gondret2025arXiv",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-92af47ff75"
+      ]
+    },
+    {
+      "key": "Svancara:2023yrf",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cae8439c5a"
+      ]
+    },
+    {
+      "key": "Delhom:2023gni",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-f33bf1f513"
+      ]
+    },
+    {
+      "key": "Guerrero:2025kdn",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c2b5155a5e"
+      ]
+    },
+    {
+      "key": "SRPolaritons",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-119454d604"
+      ]
+    },
+    {
+      "key": "Steinhauer:2014dra",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-cdb5c06771"
+      ]
+    },
+    {
+      "key": "Agullo:2026jfu",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-7fbf2a37e6"
+      ]
+    },
+    {
+      "key": "Chin2010",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "INSUFFICIENT_METADATA"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9ff7dff64f"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-4009cded0e",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "Karr_2004",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1023,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "Draft_final.bbl",
+          "line": 466,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'Karr_2004' and 'Karr2004SqueezingPolaritons' look like the same work (same DOI).",
+        "zh": "条目 'Karr_2004' 与 'Karr2004SqueezingPolaritons' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "Karr2004SqueezingPolaritons",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-ef5698d668",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "Luders2021",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1046,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "Draft_final.bbl",
+          "line": 513,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'Luders2021' and '2021BalancedHomodinePolaritons' look like the same work (same DOI).",
+        "zh": "条目 'Luders2021' 与 '2021BalancedHomodinePolaritons' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "2021BalancedHomodinePolaritons",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-89e783b20a",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "Luders2023",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1062,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "Draft_final.bbl",
+          "line": 529,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'Luders2023' and '2023TimeResolvedHomodyne' look like the same work (same DOI).",
+        "zh": "条目 'Luders2023' 与 '2023TimeResolvedHomodyne' 疑似同一篇文献（DOI相同）。"
+      },
+      "data": {
+        "other": "2023TimeResolvedHomodyne",
+        "reason": "DOI",
+        "reason_zh": "DOI"
+      }
+    },
+    {
+      "id": "f-1d0c66d054",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Botero:2003wov",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 15,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Botero:2003wov' (@article) lacks required field(s): title.",
+        "zh": "条目 'Botero:2003wov'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-82ffd97fd0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Botero:2003wov",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 15,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Botero:2003wov' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Botero:2003wov'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-b7caa1afbb",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "PhysRevD.78.044023",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 21,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'PhysRevD.78.044023' (@article) lacks required field(s): title.",
+        "zh": "条目 'PhysRevD.78.044023'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-56915004f0",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "PhysRevD.80.124031",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 27,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'PhysRevD.80.124031' (@article) lacks required field(s): title.",
+        "zh": "条目 'PhysRevD.80.124031'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-b236878357",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Nambu:2013rta",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 34,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Nambu:2013rta' (@article) lacks required field(s): title.",
+        "zh": "条目 'Nambu:2013rta'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-7c93f32e43",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Nambu:2013rta",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 34,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Nambu:2013rta' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Nambu:2013rta'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-76a367265d",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Hotta:2015yla",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 39,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Hotta:2015yla' (@article) lacks required field(s): title.",
+        "zh": "条目 'Hotta:2015yla'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-539fa57da9",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hotta:2015yla",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 39,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hotta:2015yla' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hotta:2015yla'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-17504c6522",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Hollands:2017dov",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 47,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Hollands:2017dov' (@article) lacks required field(s): title.",
+        "zh": "条目 'Hollands:2017dov'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-4db9fb8e20",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hollands:2017dov",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 47,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hollands:2017dov' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hollands:2017dov'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-c0922a2c0c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Bianchi:2019pvv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 53,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Bianchi:2019pvv' (@article) lacks required field(s): title.",
+        "zh": "条目 'Bianchi:2019pvv'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-da36664f6b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Bianchi:2019pvv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 53,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Bianchi:2019pvv' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Bianchi:2019pvv'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-6ff6c63205",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "PhysRevD.108.045002",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 59,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'PhysRevD.108.045002' (@article) lacks required field(s): title.",
+        "zh": "条目 'PhysRevD.108.045002'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-23dad9a8d8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Ruep:2021fjh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 66,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Ruep:2021fjh' (@article) lacks required field(s): title.",
+        "zh": "条目 'Ruep:2021fjh'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1e8ef2d493",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Ruep:2021fjh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 66,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Ruep:2021fjh' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Ruep:2021fjh'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-dd23033034",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Martin_2022",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 71,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Martin_2022' (@article) lacks required field(s): title.",
+        "zh": "条目 'Martin_2022'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-8fd517a50b",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Klco:2021cxq",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 80,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Klco:2021cxq' (@article) lacks required field(s): title.",
+        "zh": "条目 'Klco:2021cxq'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-fca2e6e4bf",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Klco:2021cxq",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 80,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Klco:2021cxq' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Klco:2021cxq'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-fb125efa9a",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Trevison_2019",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 88,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Trevison_2019' (@article) lacks required field(s): title.",
+        "zh": "条目 'Trevison_2019'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-28488eabe5",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Martin:2021xml",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 99,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Martin:2021xml' (@article) lacks required field(s): title.",
+        "zh": "条目 'Martin:2021xml'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-70d1544c70",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Martin:2021xml",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 99,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Martin:2021xml' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Martin:2021xml'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-ef05b387ff",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "NatalieUVIR",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 105,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'NatalieUVIR' (@article) lacks required field(s): title.",
+        "zh": "条目 'NatalieUVIR'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-240c0186ad",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Natalie1",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 112,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Natalie1' (@article) lacks required field(s): title.",
+        "zh": "条目 'Natalie1'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-04aee203a4",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Espinosa_Portal_s_2022",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 119,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Espinosa_Portal_s_2022' (@article) lacks required field(s): title.",
+        "zh": "条目 'Espinosa_Portal_s_2022'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-98b426a465",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Agullo:2023fnp",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 128,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Agullo:2023fnp' (@article) lacks required field(s): title.",
+        "zh": "条目 'Agullo:2023fnp'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-84a09de35e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Agullo:2023fnp",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 128,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Agullo:2023fnp' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Agullo:2023fnp'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a34ec2ceba",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Natalie3",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 138,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Natalie3' (@article) lacks required field(s): title.",
+        "zh": "条目 'Natalie3'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ba954d45b6",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Agullo:2024har",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 145,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Agullo:2024har' (@article) lacks required field(s): title.",
+        "zh": "条目 'Agullo:2024har'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-332f33e346",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Agullo:2024har",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 145,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Agullo:2024har' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Agullo:2024har'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-0981467c42",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Pye:2026siw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 161,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Pye:2026siw' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'Pye:2026siw'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-4ad2388257",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Pye:2026ehc",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 168,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Pye:2026ehc' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'Pye:2026ehc'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-9405b3cc06",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Schrodinger:2008pyl",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 175,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Schrodinger:2008pyl' (@article) lacks required field(s): title.",
+        "zh": "条目 'Schrodinger:2008pyl'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-826815202a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Schrodinger:2008pyl",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 175,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Schrodinger:2008pyl' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Schrodinger:2008pyl'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-0d4f801672",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Einstein:1935rr",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 180,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Einstein:1935rr' (@article) lacks required field(s): title.",
+        "zh": "条目 'Einstein:1935rr'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-46fbc58a24",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Einstein:1935rr",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 180,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Einstein:1935rr' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Einstein:1935rr'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-f81863639b",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Aspect:1982fx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 188,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Aspect:1982fx' (@article) lacks required field(s): title.",
+        "zh": "条目 'Aspect:1982fx'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f658857be1",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Aspect:1982fx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 188,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Aspect:1982fx' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Aspect:1982fx'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-7e5479ec24",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Horodecki:2009zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 196,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Horodecki:2009zz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Horodecki:2009zz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-758333d0cf",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Horodecki:2009zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 196,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Horodecki:2009zz' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Horodecki:2009zz'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-db306caec8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "Nielsen:2012yss",
+      "field": "doi",
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 206,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Nielsen:2012yss' has no DOI; Crossref records 10.1017/cbo9780511976667 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'Nielsen:2012yss' 没有 DOI；Crossref 记录的 DOI 是 10.1017/cbo9780511976667。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1017/cbo9780511976667",
+        "suggestion": "10.1017/cbo9780511976667"
+      }
+    },
+    {
+      "id": "f-f169b35b29",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Degen:2016pxo",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 213,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Degen:2016pxo' (@article) lacks required field(s): title.",
+        "zh": "条目 'Degen:2016pxo'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-0eb752c081",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Degen:2016pxo",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 213,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Degen:2016pxo' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Degen:2016pxo'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-0202a6af17",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Georgescu:2013oza",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 221,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Georgescu:2013oza' (@article) lacks required field(s): title.",
+        "zh": "条目 'Georgescu:2013oza'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-8c35669b92",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Georgescu:2013oza",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 221,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Georgescu:2013oza' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Georgescu:2013oza'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-365af9736c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Gisin:2007hui",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 229,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Gisin:2007hui' (@article) lacks required field(s): title.",
+        "zh": "条目 'Gisin:2007hui'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-62de5a8da2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Gisin:2007hui",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 229,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Gisin:2007hui' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Gisin:2007hui'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-eb771ba77c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Acin:2017gyd",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 235,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Acin:2017gyd' (@article) lacks required field(s): title.",
+        "zh": "条目 'Acin:2017gyd'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-3e18fafbfb",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Acin:2017gyd",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 235,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Acin:2017gyd' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Acin:2017gyd'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-ab863d2fc8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Witten:2018zxz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 241,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Witten:2018zxz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Witten:2018zxz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-98e4f9ef80",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Witten:2018zxz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 241,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Witten:2018zxz' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Witten:2018zxz'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-4f50e1de4b",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Calabrese:2004eu",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 246,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Calabrese:2004eu' (@article) lacks required field(s): title.",
+        "zh": "条目 'Calabrese:2004eu'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9856a4c82d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Calabrese:2004eu",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 246,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Calabrese:2004eu' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Calabrese:2004eu'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-fda38444ef",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Beane:2018oxh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 252,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Beane:2018oxh' (@article) lacks required field(s): title.",
+        "zh": "条目 'Beane:2018oxh'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ac0e0ccedb",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Beane:2018oxh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 252,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Beane:2018oxh' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Beane:2018oxh'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-201934755a",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Afik:2020onf",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 261,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Afik:2020onf' (@article) lacks required field(s): title.",
+        "zh": "条目 'Afik:2020onf'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-7dd8935ed0",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Afik:2020onf",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 261,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Afik:2020onf' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Afik:2020onf'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-532288c739",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Afik:2022kwm",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 267,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Afik:2022kwm' (@article) lacks required field(s): title.",
+        "zh": "条目 'Afik:2022kwm'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-cd0b8069e4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Afik:2022kwm",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 267,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Afik:2022kwm' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Afik:2022kwm'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-342441c33f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Afik:2022dgh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 273,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Afik:2022dgh' (@article) lacks required field(s): title.",
+        "zh": "条目 'Afik:2022dgh'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1461c192f3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Afik:2022dgh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 273,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Afik:2022dgh' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Afik:2022dgh'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-9146ba7790",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "ATLAS:2023fsd",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 279,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'ATLAS:2023fsd' (@article) lacks required field(s): title.",
+        "zh": "条目 'ATLAS:2023fsd'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-b7dd9d66e6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ATLAS:2023fsd",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 279,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ATLAS:2023fsd' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'ATLAS:2023fsd'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-0a7b8a63df",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Jacobson:1995ab",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 285,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Jacobson:1995ab' (@article) lacks required field(s): title.",
+        "zh": "条目 'Jacobson:1995ab'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-554860d49d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Jacobson:1995ab",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 285,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Jacobson:1995ab' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Jacobson:1995ab'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-9eeee4f403",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Ryu:2006bv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 290,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Ryu:2006bv' (@article) lacks required field(s): title.",
+        "zh": "条目 'Ryu:2006bv'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ba7ad8a21d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Ryu:2006bv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 290,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Ryu:2006bv' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Ryu:2006bv'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-7d7d74ecab",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "VanRaamsdonk:2010pw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 296,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'VanRaamsdonk:2010pw' (@article) lacks required field(s): title.",
+        "zh": "条目 'VanRaamsdonk:2010pw'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-beb0a29760",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "VanRaamsdonk:2010pw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 296,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'VanRaamsdonk:2010pw' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'VanRaamsdonk:2010pw'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-edbdf87bac",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Swingle:2018ekw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 301,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Swingle:2018ekw' (@article) lacks required field(s): title.",
+        "zh": "条目 'Swingle:2018ekw'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ea98722dc7",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Swingle:2018ekw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 301,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Swingle:2018ekw' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Swingle:2018ekw'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-34c205337d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Reznik:2000mm",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 314,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Reznik:2000mm' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Reznik:2000mm'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-101380e7bc",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Reznik:2003mnx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 318,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Reznik:2003mnx' (@article) lacks required field(s): title.",
+        "zh": "条目 'Reznik:2003mnx'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-3af9194318",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Reznik:2003mnx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 318,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Reznik:2003mnx' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Reznik:2003mnx'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-7ac755100c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Pozas-Kerstjens:2015gta",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 326,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Pozas-Kerstjens:2015gta' (@article) lacks required field(s): title.",
+        "zh": "条目 'Pozas-Kerstjens:2015gta'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-46cdb50260",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Pozas-Kerstjens:2015gta",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 326,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Pozas-Kerstjens:2015gta' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Pozas-Kerstjens:2015gta'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-7287f9fc9c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Peres:2002wx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 334,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Peres:2002wx' (@article) lacks required field(s): title.",
+        "zh": "条目 'Peres:2002wx'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-3ecab83279",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Peres:2002wx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 334,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Peres:2002wx' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Peres:2002wx'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-ba02ea8573",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Ralph:2012mdp",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 340,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Ralph:2012mdp' (@article) lacks required field(s): title.",
+        "zh": "条目 'Ralph:2012mdp'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-68f5dcf82b",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Ralph:2012mdp",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 340,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Ralph:2012mdp' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Ralph:2012mdp'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a0435730ff",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Agullo:2024cln",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 346,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Agullo:2024cln' (@article) lacks required field(s): title.",
+        "zh": "条目 'Agullo:2024cln'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-8067658b77",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Agullo:2024cln",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 346,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Agullo:2024cln' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'Agullo:2024cln'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-1b9ca06a8e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Agullo:2025dxp",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 354,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Agullo:2025dxp' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Agullo:2025dxp'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-cacc738e41",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Agullo:2025lug",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 364,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Agullo:2025lug' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Agullo:2025lug'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-018cf90c40",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Reeh:1961ujh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 372,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Reeh:1961ujh' (@article) lacks required field(s): title.",
+        "zh": "条目 'Reeh:1961ujh'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-dd01dd836d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Reeh:1961ujh",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 372,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Reeh:1961ujh' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Reeh:1961ujh'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-48e278fd67",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Hackl:2019hfl",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 378,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Hackl:2019hfl' (@article) lacks required field(s): title.",
+        "zh": "条目 'Hackl:2019hfl'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-55a67328c6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hackl:2019hfl",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 378,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hackl:2019hfl' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hackl:2019hfl'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-5e1d35ffde",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Gluza:2019rgx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 384,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Gluza:2019rgx' (@article) lacks required field(s): title.",
+        "zh": "条目 'Gluza:2019rgx'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f744f02281",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Gluza:2019rgx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 384,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Gluza:2019rgx' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Gluza:2019rgx'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-2bb36c61e9",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Tajik:2022ycs",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 395,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Tajik:2022ycs' (@article) lacks required field(s): title.",
+        "zh": "条目 'Tajik:2022ycs'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-c65d5b9bec",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Tajik:2022ycs",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 395,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Tajik:2022ycs' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Tajik:2022ycs'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-343cf955e5",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Jarema:2025yfo",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 400,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Jarema:2025yfo' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Jarema:2025yfo'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-e58ef7d7db",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Jarema:2025aip",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 409,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Jarema:2025aip' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Jarema:2025aip'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-e949829d14",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Lindel:2023rfi",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 419,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Lindel:2023rfi' (@article) lacks required field(s): title.",
+        "zh": "条目 'Lindel:2023rfi'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-fb24eac02a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Lindel:2023rfi",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 419,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Lindel:2023rfi' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Lindel:2023rfi'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-bac1cb8cdc",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Gooding_2024",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 429,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Gooding_2024' (@article) lacks required field(s): title.",
+        "zh": "条目 'Gooding_2024'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-6a6e547987",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Teixido-Bonfill:2025wqb",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 440,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Teixido-Bonfill:2025wqb' (@article) lacks required field(s): title.",
+        "zh": "条目 'Teixido-Bonfill:2025wqb'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-a7853fb078",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Teixido-Bonfill:2025wqb",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 440,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Teixido-Bonfill:2025wqb' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'Teixido-Bonfill:2025wqb'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-9c2c52bdb1",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Perche:2025buo",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 450,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Perche:2025buo' (@article) lacks required field(s): title.",
+        "zh": "条目 'Perche:2025buo'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-55ebff1c12",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Perche:2025buo",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 450,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Perche:2025buo' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'Perche:2025buo'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-eb2193b19e",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Agullo:2024lry",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 458,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Agullo:2024lry' (@article) lacks required field(s): title.",
+        "zh": "条目 'Agullo:2024lry'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-80a0e8c119",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Agullo:2024lry",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 458,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Agullo:2024lry' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Agullo:2024lry'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-731952c7ef",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Karr2004SqueezingPolaritons",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 466,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Karr2004SqueezingPolaritons' (@article) lacks required field(s): title.",
+        "zh": "条目 'Karr2004SqueezingPolaritons'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-6a540609da",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Bramati2007CorrelatedPolaritons",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 477,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Bramati2007CorrelatedPolaritons' (@article) lacks required field(s): title.",
+        "zh": "条目 'Bramati2007CorrelatedPolaritons'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-87f1407839",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Boulier:2014us",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 488,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Boulier:2014us' (@article) lacks required field(s): title.",
+        "zh": "条目 'Boulier:2014us'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-13e51373b7",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "Boulier:2014us",
+      "field": "author",
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 488,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'Boulier:2014us' differ from Crossref: the entry lists 10 of 11 authors without 'and others'.",
+        "zh": "条目 'Boulier:2014us' 的作者与 Crossref 的记录不一致：条目只列出了 11 位作者中的 10 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Boulier, T. and Bamba, M. and Amo, A. and Adrados, C. and Lemaitre, A. and Galopin, E. and Sagnes, I. and Bloch, J. and Ciuti, C. and Giacobino, E. and Bramati, A.",
+        "detail": "the entry lists 10 of 11 authors without 'and others'",
+        "detail_zh": "条目只列出了 11 位作者中的 10 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-6e3b39791d",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "2020FreqResolvedHomodyne",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 505,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry '2020FreqResolvedHomodyne' (@article) lacks required field(s): title.",
+        "zh": "条目 '2020FreqResolvedHomodyne'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ad87ccb9b5",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "2021BalancedHomodinePolaritons",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 513,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry '2021BalancedHomodinePolaritons' (@article) lacks required field(s): title.",
+        "zh": "条目 '2021BalancedHomodinePolaritons'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-4ecd703b02",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "2023TimeResolvedHomodyne",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 529,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry '2023TimeResolvedHomodyne' (@article) lacks required field(s): title.",
+        "zh": "条目 '2023TimeResolvedHomodyne'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-0e69548ca5",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Brune:2025wz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 546,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Brune:2025wz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Brune:2025wz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ef8f97344f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Eckel:2017uqx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 562,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Eckel:2017uqx' (@article) lacks required field(s): title.",
+        "zh": "条目 'Eckel:2017uqx'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-aef9fd6a38",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Eckel:2017uqx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 562,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Eckel:2017uqx' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Eckel:2017uqx'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-892d0094d5",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Viermann2022Nature",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 573,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Viermann2022Nature' (@article) lacks required field(s): title.",
+        "zh": "条目 'Viermann2022Nature'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ca1c7954fa",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Viermann2022Nature",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 573,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Viermann2022Nature' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Viermann2022Nature'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-b803d5ffab",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Sparn2024PRL",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 590,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Sparn2024PRL' (@article) lacks required field(s): title.",
+        "zh": "条目 'Sparn2024PRL'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9803012d01",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Nguyen:2015ilv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 607,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Nguyen:2015ilv' (@article) lacks required field(s): title.",
+        "zh": "条目 'Nguyen:2015ilv'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-a937f08c55",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Nguyen:2015ilv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 607,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Nguyen:2015ilv' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Nguyen:2015ilv'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-f539e450f3",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Jacquet:2021scv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 622,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Jacquet:2021scv' (@article) lacks required field(s): title.",
+        "zh": "条目 'Jacquet:2021scv'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1268487ff4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Jacquet:2021scv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 622,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Jacquet:2021scv' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Jacquet:2021scv'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-5778a0983a",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Jaskula:2012ab",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 637,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Jaskula:2012ab' (@article) lacks required field(s): title.",
+        "zh": "条目 'Jaskula:2012ab'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-e510d5d4f1",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Jaskula:2012ab",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 637,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Jaskula:2012ab' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Jaskula:2012ab'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-c8eccadbac",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Hung:2012nc",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 649,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Hung:2012nc' (@article) lacks required field(s): title.",
+        "zh": "条目 'Hung:2012nc'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-4eaaf72388",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hung:2012nc",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 649,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hung:2012nc' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Hung:2012nc'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8d6bf2ad00",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Steinhauer:2015saa",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 657,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Steinhauer:2015saa' (@article) lacks required field(s): title.",
+        "zh": "条目 'Steinhauer:2015saa'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-2b30d749b3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Steinhauer:2015saa",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 657,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Steinhauer:2015saa' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Steinhauer:2015saa'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a715c19541",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "MunozdeNova:2018fxv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 662,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'MunozdeNova:2018fxv' (@article) lacks required field(s): title.",
+        "zh": "条目 'MunozdeNova:2018fxv'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9514c20ddb",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "MunozdeNova:2018fxv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 662,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'MunozdeNova:2018fxv' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'MunozdeNova:2018fxv'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8c9d3573f8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Busch:2013gna",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 673,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Busch:2013gna' (@article) lacks required field(s): title.",
+        "zh": "条目 'Busch:2013gna'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-48c2ac391d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Busch:2013gna",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 673,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Busch:2013gna' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Busch:2013gna'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-82e935618f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Claude2023",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 682,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Claude2023' (@article) lacks required field(s): title.",
+        "zh": "条目 'Claude2023'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-51085306aa",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Stepanov_2019_reservoir",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 694,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Stepanov_2019_reservoir' (@article) lacks required field(s): title.",
+        "zh": "条目 'Stepanov_2019_reservoir'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-a35d69849d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Stepanov_2019_reservoir",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 694,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Stepanov_2019_reservoir' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Stepanov_2019_reservoir'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-4767054920",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "frerot2024phonons",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 709,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'frerot2024phonons' (@article) lacks required field(s): title.",
+        "zh": "条目 'frerot2024phonons'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-166fd9d9ae",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "frerot2024phonons",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 709,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'frerot2024phonons' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'frerot2024phonons'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e0da3008b9",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "DAuria2009",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 723,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'DAuria2009' (@article) lacks required field(s): title.",
+        "zh": "条目 'DAuria2009'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-7bfe497b90",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "DAuria2009",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 723,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'DAuria2009' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'DAuria2009'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-304a248923",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Zhu2026",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 734,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Zhu2026' (@article) lacks required field(s): title.",
+        "zh": "条目 'Zhu2026'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f204c7b1e9",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Zhu2026",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 734,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Zhu2026' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'Zhu2026'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-347f29ddd5",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Haag:1992hx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 749,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Haag:1992hx' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Haag:1992hx'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-5580b86e43",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Summers:1985pzz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 755,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Summers:1985pzz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Summers:1985pzz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-4dc39c0f77",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Summers:1985pzz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 755,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Summers:1985pzz' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Summers:1985pzz'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-2140a9194f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Summers:1987fn",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 761,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Summers:1987fn' (@article) lacks required field(s): title.",
+        "zh": "条目 'Summers:1987fn'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-7f9fe027e2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Summers:1987fn",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 761,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Summers:1987fn' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Summers:1987fn'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-3332406a19",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Bombelli:1986rw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 767,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Bombelli:1986rw' (@article) lacks required field(s): title.",
+        "zh": "条目 'Bombelli:1986rw'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-49feb54f71",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Bombelli:1986rw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 767,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Bombelli:1986rw' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Bombelli:1986rw'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-c7732f3f6c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Srednicki:1993im",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 776,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Srednicki:1993im' (@article) lacks required field(s): title.",
+        "zh": "条目 'Srednicki:1993im'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-bed4e66597",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Srednicki:1993im",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 776,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Srednicki:1993im' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Srednicki:1993im'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-74c429d322",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Klco:2020rga",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 781,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Klco:2020rga' (@article) lacks required field(s): title.",
+        "zh": "条目 'Klco:2020rga'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-756d1d0a5e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Klco:2020rga",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 781,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Klco:2020rga' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Klco:2020rga'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-2b48fd1c01",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "Serafini2017",
+      "field": "doi",
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 788,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Serafini2017' has no DOI; Crossref records 10.1201/9781315118727 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'Serafini2017' 没有 DOI；Crossref 记录的 DOI 是 10.1201/9781315118727。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1201/9781315118727",
+        "suggestion": "10.1201/9781315118727"
+      }
+    },
+    {
+      "id": "f-0f5220c6e2",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Vidal:2002zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 794,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Vidal:2002zz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Vidal:2002zz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-36d212b2c3",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Vidal:2002zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 794,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Vidal:2002zz' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Vidal:2002zz'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-dc37e93f49",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Plenio:2005cwa",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 800,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Plenio:2005cwa' (@article) lacks required field(s): title.",
+        "zh": "条目 'Plenio:2005cwa'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-58bc0ede53",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Plenio:2005cwa",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 800,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Plenio:2005cwa' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Plenio:2005cwa'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-58e21262bb",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Audenaert:2002cct",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 805,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Audenaert:2002cct' (@article) lacks required field(s): title.",
+        "zh": "条目 'Audenaert:2002cct'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1d24ff873c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Audenaert:2002cct",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 805,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Audenaert:2002cct' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Audenaert:2002cct'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-f3b5f9cde7",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Simon:1999lfr",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 813,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Simon:1999lfr' (@article) lacks required field(s): title.",
+        "zh": "条目 'Simon:1999lfr'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-397dc4b1ad",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Simon:1999lfr",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 813,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Simon:1999lfr' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Simon:1999lfr'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-5db4d08ac8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Werner:2000pxg",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 818,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Werner:2000pxg' (@article) lacks required field(s): title.",
+        "zh": "条目 'Werner:2000pxg'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-881f2976ad",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Werner:2000pxg",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 818,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Werner:2000pxg' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Werner:2000pxg'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-f638d127d0",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Ribes-Metidieri:2025nfw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 824,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Ribes-Metidieri:2025nfw' (@article) lacks required field(s): title.",
+        "zh": "条目 'Ribes-Metidieri:2025nfw'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-eb6b7a469d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Ribes-Metidieri:2025nfw",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 824,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Ribes-Metidieri:2025nfw' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'Ribes-Metidieri:2025nfw'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-cec50807b5",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Trevison:2018ear",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 833,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Trevison:2018ear' (@article) lacks required field(s): title.",
+        "zh": "条目 'Trevison:2018ear'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ac20cf0ee8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Trevison:2018ear",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 833,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Trevison:2018ear' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Trevison:2018ear'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-9ae52fd474",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Karpishkov:2020brv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 843,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Karpishkov:2020brv' (@article) lacks required field(s): title.",
+        "zh": "条目 'Karpishkov:2020brv'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-aba7b96439",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Karpishkov:2020brv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 843,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Karpishkov:2020brv' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Karpishkov:2020brv'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-466b1bad37",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Barcelo:2026vlr",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 851,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Barcelo:2026vlr' (@article) lacks required field(s): title.",
+        "zh": "条目 'Barcelo:2026vlr'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-91fcdc000d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Barcelo:2026vlr",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 851,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Barcelo:2026vlr' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'Barcelo:2026vlr'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-756faac6e2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "Barenghi2026",
+      "field": "doi",
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 859,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Barenghi2026' has no DOI; Crossref records 10.1007/978-3-032-20171-3 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'Barenghi2026' 没有 DOI；Crossref 记录的 DOI 是 10.1007/978-3-032-20171-3。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/978-3-032-20171-3",
+        "suggestion": "10.1007/978-3-032-20171-3"
+      }
+    },
+    {
+      "id": "f-7bd5e325fd",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "pitaevskii2016bose",
+      "field": "doi",
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 871,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'pitaevskii2016bose' has no DOI; Crossref records 10.1093/acprof:oso/9780198758884.001.0001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'pitaevskii2016bose' 没有 DOI；Crossref 记录的 DOI 是 10.1093/acprof:oso/9780198758884.001.0001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/acprof:oso/9780198758884.001.0001",
+        "suggestion": "10.1093/acprof:oso/9780198758884.001.0001"
+      }
+    },
+    {
+      "id": "f-3b3ef9b16f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Carusotto:2012vz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 879,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Carusotto:2012vz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Carusotto:2012vz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-80b23e9b34",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Carusotto:2012vz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 879,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Carusotto:2012vz' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Carusotto:2012vz'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-8046646bea",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Visser:1997ux",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 885,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Visser:1997ux' (@article) lacks required field(s): title.",
+        "zh": "条目 'Visser:1997ux'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-c01a2dd642",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Visser:1997ux",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 885,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Visser:1997ux' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Visser:1997ux'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-caa271bee4",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Torres:2016iee",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 890,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Torres:2016iee' (@article) lacks required field(s): title.",
+        "zh": "条目 'Torres:2016iee'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-df4885e3fa",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Torres:2016iee",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 890,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Torres:2016iee' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Torres:2016iee'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-588a0cf9e5",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Bogolyubov:1947zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 902,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Bogolyubov:1947zz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Bogolyubov:1947zz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9676788f28",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Bogolyubov:1947zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 902,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Bogolyubov:1947zz' could not be verified: published before 1990, when the indexes cover little; check it by hand.",
+        "zh": "无法核实 'Bogolyubov:1947zz'：1990 年以前的作品，索引收录不全，请人工核对。"
+      },
+      "data": {
+        "reasons": [
+          "OLD_WORK"
+        ],
+        "reasons_text": "published before 1990, when the indexes cover little; check it by hand",
+        "reasons_text_zh": "1990 年以前的作品，索引收录不全，请人工核对"
+      }
+    },
+    {
+      "id": "f-f7c076dddc",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Schweigler:2015maa",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 907,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Schweigler:2015maa' (@article) lacks required field(s): title.",
+        "zh": "条目 'Schweigler:2015maa'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-0a28a1e666",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Schweigler:2015maa",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 907,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Schweigler:2015maa' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Schweigler:2015maa'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-fddf02cc5e",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Garay:1999sk",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 923,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Garay:1999sk' (@article) lacks required field(s): title.",
+        "zh": "条目 'Garay:1999sk'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-99ae3b6246",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Garay:1999sk",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 923,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Garay:1999sk' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Garay:1999sk'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-62230df9e9",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Chen:2021xhd",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 932,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Chen:2021xhd' (@article) lacks required field(s): title.",
+        "zh": "条目 'Chen:2021xhd'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9f61cc1d05",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Chen:2021xhd",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 932,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Chen:2021xhd' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Chen:2021xhd'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-3f330a37a9",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "PrivComm",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 940,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'PrivComm' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'PrivComm'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-504ac3403e",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Hopfield1958",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 951,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Hopfield1958' (@article) lacks required field(s): title.",
+        "zh": "条目 'Hopfield1958'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-50c4a86967",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Weisbuch1992",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 957,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Weisbuch1992' (@article) lacks required field(s): title.",
+        "zh": "条目 'Weisbuch1992'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-394495dc50",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "SanvittoKenaCohen2016",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 967,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'SanvittoKenaCohen2016' (@article) lacks required field(s): title.",
+        "zh": "条目 'SanvittoKenaCohen2016'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f5e1532b1d",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "SanvittoKenaCohen2016",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 967,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'SanvittoKenaCohen2016' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'SanvittoKenaCohen2016'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-54caa85dbb",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Basov2025",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 974,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Basov2025' (@article) lacks required field(s): title.",
+        "zh": "条目 'Basov2025'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f6698f41d8",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Baas2004",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 989,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Baas2004' (@article) lacks required field(s): title.",
+        "zh": "条目 'Baas2004'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-406382289c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Claude2022",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 999,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Claude2022' (@article) lacks required field(s): title.",
+        "zh": "条目 'Claude2022'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-81412708e4",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Falque:2023ctx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1012,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Falque:2023ctx' (@article) lacks required field(s): title.",
+        "zh": "条目 'Falque:2023ctx'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-85c874b393",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Falque:2023ctx",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1012,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Falque:2023ctx' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Falque:2023ctx'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-e34e09f13b",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Karr_2004",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1023,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Karr_2004' (@article) lacks required field(s): title.",
+        "zh": "条目 'Karr_2004'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-76515d8e85",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Lvovsky:2009zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1033,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Lvovsky:2009zz' (@article) lacks required field(s): title.",
+        "zh": "条目 'Lvovsky:2009zz'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-a939cd7626",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Lvovsky:2009zz",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1033,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Lvovsky:2009zz' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Lvovsky:2009zz'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-9340e1efb1",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "WallsMilburn2008",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1039,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'WallsMilburn2008' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'WallsMilburn2008'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-fecb3e503a",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Luders2021",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1046,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Luders2021' (@article) lacks required field(s): title.",
+        "zh": "条目 'Luders2021'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-062ee7053c",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Luders2023",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1062,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Luders2023' (@article) lacks required field(s): title.",
+        "zh": "条目 'Luders2023'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-081ff044d9",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Fabre2019_HomodineReview",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1079,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Fabre2019_HomodineReview' (@article) lacks required field(s): title.",
+        "zh": "条目 'Fabre2019_HomodineReview'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-2a74c28727",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Fabre2019_HomodineReview",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1079,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Fabre2019_HomodineReview' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Fabre2019_HomodineReview'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-072d98e094",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Lassen_SpatialTomography2007",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1085,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Lassen_SpatialTomography2007' (@article) lacks required field(s): title.",
+        "zh": "条目 'Lassen_SpatialTomography2007'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-dd07ed2558",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "LaVolpe_ModernHomodineSpatioTemporalModulation_2020",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1102,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'LaVolpe_ModernHomodineSpatioTemporalModulation_2020' (@article) lacks required field(s): title.",
+        "zh": "条目 'LaVolpe_ModernHomodineSpatioTemporalModulation_2020'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-ea5eea5309",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "LaVolpe_ModernHomodineSpatioTemporalModulation_2020",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1102,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'LaVolpe_ModernHomodineSpatioTemporalModulation_2020' could not be verified: it links to a site no queried source indexes; check the link.",
+        "zh": "无法核实 'LaVolpe_ModernHomodineSpatioTemporalModulation_2020'：条目链接的网站不在任何已查询来源的收录范围内，请人工核对该链接。"
+      },
+      "data": {
+        "reasons": [
+          "UNINDEXED_LINK"
+        ],
+        "reasons_text": "it links to a site no queried source indexes; check the link",
+        "reasons_text_zh": "条目链接的网站不在任何已查询来源的收录范围内，请人工核对该链接"
+      }
+    },
+    {
+      "id": "f-68a317a059",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Beck_SpatialHomo2000",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1117,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Beck_SpatialHomo2000' (@article) lacks required field(s): title.",
+        "zh": "条目 'Beck_SpatialHomo2000'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1060658267",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Dawes_ModeOptimization2003",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1123,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Dawes_ModeOptimization2003' (@article) lacks required field(s): title.",
+        "zh": "条目 'Dawes_ModeOptimization2003'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f7be620bfb",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Ferrini_MultiPixelHomodine2013",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1132,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Ferrini_MultiPixelHomodine2013' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Ferrini_MultiPixelHomodine2013'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-7d7beed38d",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Liebster2025",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1141,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Liebster2025' (@article) lacks required field(s): title.",
+        "zh": "条目 'Liebster2025'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-1a21293fe6",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Gondret2025arXiv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1154,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Gondret2025arXiv' (@article) lacks required field(s): title.",
+        "zh": "条目 'Gondret2025arXiv'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-92af47ff75",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Gondret2025arXiv",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1154,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Gondret2025arXiv' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Gondret2025arXiv'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a208ee5a34",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Svancara:2023yrf",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1171,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Svancara:2023yrf' (@article) lacks required field(s): title.",
+        "zh": "条目 'Svancara:2023yrf'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-cae8439c5a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Svancara:2023yrf",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1171,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Svancara:2023yrf' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Svancara:2023yrf'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-dfd841d5cb",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Delhom:2023gni",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1186,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Delhom:2023gni' (@article) lacks required field(s): title.",
+        "zh": "条目 'Delhom:2023gni'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-f33bf1f513",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Delhom:2023gni",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1186,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Delhom:2023gni' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Delhom:2023gni'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-a8408f52fc",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Guerrero:2025kdn",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1200,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Guerrero:2025kdn' (@article) lacks required field(s): title.",
+        "zh": "条目 'Guerrero:2025kdn'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-c2b5155a5e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Guerrero:2025kdn",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1200,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Guerrero:2025kdn' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Guerrero:2025kdn'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-119454d604",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "SRPolaritons",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1210,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'SRPolaritons' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'SRPolaritons'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-8e85a644c6",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Steinhauer:2014dra",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1222,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Steinhauer:2014dra' (@article) lacks required field(s): title.",
+        "zh": "条目 'Steinhauer:2014dra'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-cdb5c06771",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Steinhauer:2014dra",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1222,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Steinhauer:2014dra' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Steinhauer:2014dra'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    },
+    {
+      "id": "f-7fbf2a37e6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Agullo:2026jfu",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1227,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Agullo:2026jfu' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'Agullo:2026jfu'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-649387b90f",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "Chin2010",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1232,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'Chin2010' (@article) lacks required field(s): title.",
+        "zh": "条目 'Chin2010'（@article）缺少必填字段：title。"
+      },
+      "data": {
+        "entry_type": "article",
+        "fields": "title"
+      }
+    },
+    {
+      "id": "f-9ff7dff64f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Chin2010",
+      "field": null,
+      "location": {
+        "file": "Draft_final.bbl",
+        "line": 1232,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Chin2010' could not be verified: the title is missing or too short to search reliably.",
+        "zh": "无法核实 'Chin2010'：标题缺失或过短，无法可靠检索。"
+      },
+      "data": {
+        "reasons": [
+          "INSUFFICIENT_METADATA"
+        ],
+        "reasons_text": "the title is missing or too short to search reliably",
+        "reasons_text_zh": "标题缺失或过短，无法可靠检索"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 226,
+    "truncated": false
+  }
+}

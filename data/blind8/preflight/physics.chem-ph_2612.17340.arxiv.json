@@ -1,0 +1,4684 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:28:18+00:00",
+    "finished_at": "2026-12-14T02:38:47+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from Article.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-t9dft0ec/2612.17340v1",
+    "main": "Article.tex",
+    "bib_files": [
+      "Article.bbl"
+    ],
+    "entries": 120,
+    "cited_keys": 120
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 6,
+    "infos": 107,
+    "total_findings": 114
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 109,
+      "metadata_mismatch": 4,
+      "identifier_conflict": 0,
+      "not_found": 1,
+      "cannot_determine": 6
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {
+          "rate_limited": 1
+        }
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 109,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 14,
+        "cache_hits": 1,
+        "stale_hits": 0,
+        "negatives": 2,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "cole2016applications",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/0953-8984/28/39/393001",
+        "title": "Applications of large-scale density functional theory in biology",
+        "year": 2016,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/0953-8984/28/39/393001"
+      },
+      "findings": [
+        "f-cbca2b6ede"
+      ]
+    },
+    {
+      "key": "freire2022oxford",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1093/oxfordhb/9780198844495.001.0001",
+        "title": "The Oxford Handbook of the History of Quantum Interpretations",
+        "year": 2022,
+        "venue": null,
+        "doi": "10.1093/oxfordhb/9780198844495.001.0001"
+      },
+      "findings": [
+        "f-447558a00e"
+      ]
+    },
+    {
+      "key": "kohn1999nobel",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/revmodphys.71.1253",
+        "title": "Nobel Lecture: Electronic structure of matter—wave functions and density functionals",
+        "year": 1999,
+        "venue": "Reviews of Modern Physics",
+        "doi": "10.1103/revmodphys.71.1253"
+      },
+      "findings": [
+        "f-e4cd33b410"
+      ]
+    },
+    {
+      "key": "koch2024analysis",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.chemrev.4c00297",
+        "title": "The Analysis of Electron Densities: From Basics to Emergent Applications",
+        "year": 2024,
+        "venue": "Chemical Reviews",
+        "doi": "10.1021/acs.chemrev.4c00297"
+      },
+      "findings": [
+        "f-eab03b4e4d"
+      ]
+    },
+    {
+      "key": "hohenberg1964inhomogeneous",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrev.136.b864",
+        "title": "Inhomogeneous Electron Gas",
+        "year": 1964,
+        "venue": "Physical Review",
+        "doi": "10.1103/physrev.136.b864"
+      },
+      "findings": [
+        "f-c6082ba2be"
+      ]
+    },
+    {
+      "key": "van2014top",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/514550a",
+        "title": "The top 100 papers",
+        "year": 2014,
+        "venue": "Nature",
+        "doi": "10.1038/514550a"
+      },
+      "findings": [
+        "f-93fc3b29db"
+      ]
+    },
+    {
+      "key": "van2025top",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-3c1954907f"
+      ]
+    },
+    {
+      "key": "burke2012perspective",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.4704546",
+        "title": "Perspective on density functional theory",
+        "year": 2012,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.4704546"
+      },
+      "findings": [
+        "f-f18a4e8d53"
+      ]
+    },
+    {
+      "key": "camps2025quantum",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2509.09882",
+        "title": "Quantum Computing Technology Roadmaps and Capability Assessment for Scientific Computing -- An analysis of use cases from the NERSC workload",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2509.09882"
+      },
+      "findings": []
+    },
+    {
+      "key": "turner2022archer2",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-951d9972a2"
+      ]
+    },
+    {
+      "key": "schutt2019unifying",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-019-12875-2",
+        "title": "Unifying machine learning and quantum chemistry with a deep neural network for molecular wavefunctions",
+        "year": 2019,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-019-12875-2"
+      },
+      "findings": [
+        "f-d4546be512"
+      ]
+    },
+    {
+      "key": "barrett2022autoregressive",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42256-022-00461-z",
+        "title": "Autoregressive neural-network wavefunctions for ab initio quantum chemistry",
+        "year": 2022,
+        "venue": "Nature Machine Intelligence",
+        "doi": "10.1038/s42256-022-00461-z"
+      },
+      "findings": [
+        "f-b1f29aacb4"
+      ]
+    },
+    {
+      "key": "schatzle2023deepqmc",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0157512",
+        "title": "DeepQMC: An open-source software suite for variational optimization of deep-learning molecular wave functions",
+        "year": 2023,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0157512"
+      },
+      "findings": [
+        "f-55abbf9106"
+      ]
+    },
+    {
+      "key": "hermann2023ab",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41570-023-00516-8",
+        "title": "Ab initio quantum chemistry with neural-network wavefunctions",
+        "year": 2023,
+        "venue": "Nature Reviews Chemistry",
+        "doi": "10.1038/s41570-023-00516-8"
+      },
+      "findings": [
+        "f-702dd82a63"
+      ]
+    },
+    {
+      "key": "brockherde2017bypassing",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-017-00839-3",
+        "title": "Bypassing the Kohn-Sham equations with machine learning",
+        "year": 2017,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-017-00839-3"
+      },
+      "findings": [
+        "f-ede5bee0dd"
+      ]
+    },
+    {
+      "key": "GPWNO2024",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/KimA24",
+        "title": "Gaussian Plane-Wave Neural Operator for Electron Density Estimation",
+        "year": 2024,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "deephartree2026",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.6c01494",
+        "title": "DeepHartree: A Poisson-Coupled Neural Field for One-Shot Density Functional Theory",
+        "year": 2026,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.6c01494"
+      },
+      "findings": [
+        "f-040f6328c6"
+      ]
+    },
+    {
+      "key": "ideepdft",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-022-00863-y",
+        "title": "Equivariant graph neural networks for fast electron density estimation of molecules, liquids, and solids",
+        "year": 2022,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-022-00863-y"
+      },
+      "findings": [
+        "f-4ba298cb91"
+      ]
+    },
+    {
+      "key": "charge3net2024",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-024-01343-1",
+        "title": "Higher-order equivariant neural networks for charge density prediction in materials",
+        "year": 2024,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-024-01343-1"
+      },
+      "findings": [
+        "f-f322d3265a"
+      ]
+    },
+    {
+      "key": "escn2024",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/nips/0005RBWMKSJ24",
+        "title": "A Recipe for Charge Density Prediction",
+        "year": 2024,
+        "venue": "NeurIPS",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "electra2024",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2503.08305",
+        "title": "ELECTRA: A Cartesian Network for 3D Charge Density Prediction with Floating Orbitals",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2503.08305"
+      },
+      "findings": []
+    },
+    {
+      "key": "cheng2025highly",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0236919",
+        "title": "Highly accurate real-space electron densities with neural networks",
+        "year": 2025,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0236919"
+      },
+      "findings": [
+        "f-d420c823a2"
+      ]
+    },
+    {
+      "key": "klockow2026function",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/KlockowILH26",
+        "title": "A Function-Centric Graph Neural Network Approach for Predicting Electron Densities",
+        "year": 2026,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "moreno2020deep",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.125.076402",
+        "title": "Deep Learning the Hohenberg-Kohn Maps of Density Functional Theory",
+        "year": 2020,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.125.076402"
+      },
+      "findings": [
+        "f-7e5662afbf"
+      ]
+    },
+    {
+      "key": "manzhos2023machine",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0175689",
+        "title": "Machine learning of kinetic energy densities with target and feature smoothing: Better results with fewer training data",
+        "year": 2023,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0175689"
+      },
+      "findings": [
+        "f-2908ce4c3e",
+        "f-8641e20cfa"
+      ]
+    },
+    {
+      "key": "batiata22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-0830",
+        "title": "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-0830"
+      },
+      "findings": [
+        "f-9b8279a5e6"
+      ]
+    },
+    {
+      "key": "2508.19118",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/advs.78542",
+        "title": "MACE4IRmol: An Uncertainty‐Aware Foundation Model for Molecular Infrared Spectroscopy",
+        "year": 2026,
+        "venue": "Advanced Science",
+        "doi": "10.1002/advs.78542"
+      },
+      "findings": [
+        "f-d41204b03e",
+        "f-37bfab1408"
+      ]
+    },
+    {
+      "key": "2603.14700",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-56f3148635"
+      ]
+    },
+    {
+      "key": "Zhang2026",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41524-026-02023-y",
+        "title": "Constructing machine learning interatomic potentials with minimum amount of ab initio data",
+        "year": 2026,
+        "venue": "npj Computational Materials",
+        "doi": "10.1038/s41524-026-02023-y"
+      },
+      "findings": [
+        "f-23d55c2d3b"
+      ]
+    },
+    {
+      "key": "2312.15211",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-c9dffd6a32"
+      ]
+    },
+    {
+      "key": "pozdnyakov2020incompleteness",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.125.166001",
+        "title": "Incompleteness of Atomic Structure Representations",
+        "year": 2020,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.125.166001"
+      },
+      "findings": [
+        "f-2e1fd467d1"
+      ]
+    },
+    {
+      "key": "perdew1996generalized",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.77.3865",
+        "title": "Generalized Gradient Approximation Made Simple",
+        "year": 1996,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.77.3865"
+      },
+      "findings": [
+        "f-306ffcf7ec"
+      ]
+    },
+    {
+      "key": "becke1988multicenter",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.454033",
+        "title": "A multicenter numerical integration scheme for polyatomic molecules",
+        "year": 1988,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.454033"
+      },
+      "findings": [
+        "f-74ab1eb5aa"
+      ]
+    },
+    {
+      "key": "stratmann1996achieving",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/0009-2614(96)00600-8",
+        "title": "Achieving linear scaling in exchange-correlation density functional quadratures",
+        "year": 1996,
+        "venue": "Chemical Physics Letters",
+        "doi": "10.1016/0009-2614(96)00600-8"
+      },
+      "findings": [
+        "f-43c510df36"
+      ]
+    },
+    {
+      "key": "goedecker1996separable",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.54.1703",
+        "title": "Separable dual-space Gaussian pseudopotentials",
+        "year": 1996,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.54.1703"
+      },
+      "findings": [
+        "f-9370f05c7f"
+      ]
+    },
+    {
+      "key": "kuhne2020cp2k",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0007045",
+        "title": "CP2K: An electronic structure and molecular dynamics software package - Quickstep: Efficient and accurate electronic structure calculations",
+        "year": 2020,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0007045"
+      },
+      "findings": [
+        "f-e326b2cb5b"
+      ]
+    },
+    {
+      "key": "Ramakrishnan2014-ro",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/sdata.2014.22",
+        "title": "Quantum chemistry structures and properties of 134 kilo molecules",
+        "year": 2014,
+        "venue": "Scientific Data",
+        "doi": "10.1038/sdata.2014.22"
+      },
+      "findings": [
+        "f-c583423aa7"
+      ]
+    },
+    {
+      "key": "Eastman2023-qg",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41597-022-01882-6",
+        "title": "SPICE, A Dataset of Drug-like Molecules and Peptides for Training Machine Learning Potentials",
+        "year": 2023,
+        "venue": "Scientific Data",
+        "doi": "10.1038/s41597-022-01882-6"
+      },
+      "findings": [
+        "f-1c6691891e"
+      ]
+    },
+    {
+      "key": "Wang2024-cl",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "corrected"
+      ],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41586-024-08127-z",
+        "title": "Ab initio characterization of protein molecular dynamics with AI2BMD",
+        "year": 2024,
+        "venue": "Nature",
+        "doi": "10.1038/s41586-024-08127-z"
+      },
+      "findings": [
+        "f-e9f9d36217",
+        "f-a705ca959d"
+      ]
+    },
+    {
+      "key": "mardirossian2016omegab97m",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.4952647",
+        "title": "ω B97M-V: A combinatorially optimized, range-separated hybrid, meta-GGA density functional with VV10 nonlocal correlation",
+        "year": 2016,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.4952647"
+      },
+      "findings": [
+        "f-11d243fbf6"
+      ]
+    },
+    {
+      "key": "openmol25",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1f33a79516"
+      ]
+    },
+    {
+      "key": "infgcn2023",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/075280-2709",
+        "title": "Equivariant Neural Operator Learning with Graphon Convolution",
+        "year": 2023,
+        "venue": "Advances in Neural Information Processing Systems 36",
+        "doi": "10.52202/075280-2709"
+      },
+      "findings": []
+    },
+    {
+      "key": "li2025image",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-025-60095-8",
+        "title": "Image super-resolution inspired electron density prediction",
+        "year": 2025,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-025-60095-8"
+      },
+      "findings": [
+        "f-6334ade9c5"
+      ]
+    },
+    {
+      "key": "bayly1993well",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/j100142a004",
+        "title": "A well-behaved electrostatic potential based method using charge restraints for deriving atomic charges: the RESP model",
+        "year": 1993,
+        "venue": "The Journal of Physical Chemistry",
+        "doi": "10.1021/j100142a004"
+      },
+      "findings": [
+        "f-229b719d31"
+      ]
+    },
+    {
+      "key": "hirshfeld1977bonded",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf00549096",
+        "title": "Bonded-atom fragments for describing molecular charge densities",
+        "year": 1977,
+        "venue": "Theoretica Chimica Acta",
+        "doi": "10.1007/bf00549096"
+      },
+      "findings": [
+        "f-f260db2051"
+      ]
+    },
+    {
+      "key": "marenich2012charge",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ct200866d",
+        "title": "Charge Model 5: An Extension of Hirshfeld Population Analysis for the Accurate Description of Molecular Interactions in Gaseous and Condensed Phases",
+        "year": 2012,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/ct200866d"
+      },
+      "findings": [
+        "f-6424eabc61"
+      ]
+    },
+    {
+      "key": "riniker2018fixed",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.8b00042",
+        "title": "Fixed-Charge Atomistic Force Fields for Molecular Dynamics Simulations in the Condensed Phase: An Overview",
+        "year": 2018,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.8b00042"
+      },
+      "findings": [
+        "f-3c08f8c5d9"
+      ]
+    },
+    {
+      "key": "cornell1995second",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ja00124a002",
+        "title": "A Second Generation Force Field for the Simulation of Proteins, Nucleic Acids, and Organic Molecules",
+        "year": 1995,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/ja00124a002"
+      },
+      "findings": [
+        "f-c98c5e8d63"
+      ]
+    },
+    {
+      "key": "van2026permanent",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/d5ra07866k",
+        "title": "Permanent electrostatic moments through the lens of atoms: assessing variational Hirshfeld methods",
+        "year": 2026,
+        "venue": "RSC Advances",
+        "doi": "10.1039/d5ra07866k"
+      },
+      "findings": [
+        "f-a08a4c6e14"
+      ]
+    },
+    {
+      "key": "hait2018accurate",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.7b01252",
+        "title": "How Accurate Is Density Functional Theory at Predicting Dipole Moments? An Assessment Using a New Database of 200 Benchmark Values",
+        "year": 2018,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.7b01252"
+      },
+      "findings": [
+        "f-cf08dbc5db"
+      ]
+    },
+    {
+      "key": "yu2023qh9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/075280-1761",
+        "title": "QH9: A Quantum Hamiltonian Prediction Benchmark for QM9 Molecules",
+        "year": 2023,
+        "venue": "Advances in Neural Information Processing Systems 36",
+        "doi": "10.52202/075280-1761"
+      },
+      "findings": [
+        "f-a8f06c5718"
+      ]
+    },
+    {
+      "key": "weigend2006accurate",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/b515623h",
+        "title": "Accurate Coulomb-fitting basis sets for H to Rn",
+        "year": 2006,
+        "venue": "Physical Chemistry Chemical Physics",
+        "doi": "10.1039/b515623h"
+      },
+      "findings": [
+        "f-6d0fa9385d"
+      ]
+    },
+    {
+      "key": "yu2022describing",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jacsau.2c00085",
+        "title": "Describing Chemical Reactivity with Frontier Molecular Orbitalets",
+        "year": 2022,
+        "venue": "JACS Au",
+        "doi": "10.1021/jacsau.2c00085"
+      },
+      "findings": [
+        "f-e24ff44bdd"
+      ]
+    },
+    {
+      "key": "stein2009reliable",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ja8087482",
+        "title": "Reliable Prediction of Charge Transfer Excitations in Molecular Complexes Using Time-Dependent Density Functional Theory",
+        "year": 2009,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/ja8087482"
+      },
+      "findings": [
+        "f-22ba038f09"
+      ]
+    },
+    {
+      "key": "stein2010fundamental",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevlett.105.266802",
+        "title": "Fundamental Gaps in Finite Systems from Eigenvalues of a Generalized Kohn-Sham Method",
+        "year": 2010,
+        "venue": "Physical Review Letters",
+        "doi": "10.1103/physrevlett.105.266802"
+      },
+      "findings": [
+        "f-d9c911044e"
+      ]
+    },
+    {
+      "key": "garza2016predicting",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.6b01807",
+        "title": "Predicting Band Gaps with Hybrid Density Functionals",
+        "year": 2016,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.6b01807"
+      },
+      "findings": [
+        "f-255b49791d"
+      ]
+    },
+    {
+      "key": "scuseria2026perspectivehsescreenedhybrid",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-1c3d3b96cf"
+      ]
+    },
+    {
+      "key": "sun2018pyscf",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/wcms.1340",
+        "title": "P y SCF: the Python‐based simulations of chemistry framework",
+        "year": 2017,
+        "venue": "WIREs Computational Molecular Science",
+        "doi": "10.1002/wcms.1340"
+      },
+      "findings": [
+        "f-ec2a005bfe"
+      ]
+    },
+    {
+      "key": "pegolo2026general",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2611.34732",
+        "title": "A general-purpose electron density model for molecular chemistry",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2611.34732"
+      },
+      "findings": []
+    },
+    {
+      "key": "garza2012comparison",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.4740249",
+        "title": "Comparison of self-consistent field convergence acceleration techniques",
+        "year": 2012,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.4740249"
+      },
+      "findings": [
+        "f-43f875bed8"
+      ]
+    },
+    {
+      "key": "mi2023orbital",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.chemrev.2c00758",
+        "title": "Orbital-Free Density Functional Theory: An Attractive Electronic Structure Method for Large-Scale First-Principles Simulations",
+        "year": 2023,
+        "venue": "Chemical Reviews",
+        "doi": "10.1021/acs.chemrev.2c00758"
+      },
+      "findings": [
+        "f-b45f082fea"
+      ]
+    },
+    {
+      "key": "chen2026machine",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.5c01995",
+        "title": "Machine Learning-Enhanced Orbital-Free Density Functional Theory",
+        "year": 2026,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.5c01995"
+      },
+      "findings": [
+        "f-6f07668e0f"
+      ]
+    },
+    {
+      "key": "xu2022nonlocal",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-022-29002-3",
+        "title": "Nonlocal pseudopotential energy density functional for orbital-free density functional theory",
+        "year": 2022,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-022-29002-3"
+      },
+      "findings": [
+        "f-ecb6a0c81c"
+      ]
+    },
+    {
+      "key": "rios2026pseudopotentials",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/b9fg-k8tm",
+        "title": "Pseudopotentials for orbital-free DFT: Capturing nonlocality and correcting functional approximants",
+        "year": 2026,
+        "venue": "Physical Review B",
+        "doi": "10.1103/b9fg-k8tm"
+      },
+      "findings": [
+        "f-cecf03865f"
+      ]
+    },
+    {
+      "key": "schmidtke1967virial",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1007/bf00529452",
+        "title": "The virial theorem for non-coulombic interactions and scaled approximate wave functions",
+        "year": 1967,
+        "venue": "Theoretica Chimica Acta",
+        "doi": "10.1007/bf00529452"
+      },
+      "findings": [
+        "f-e54eddca47"
+      ]
+    },
+    {
+      "key": "ropo2016first",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/sdata.2016.9",
+        "title": "First-principles data set of 45,892 isolated and cation-coordinated conformers of 20 proteinogenic amino acids",
+        "year": 2016,
+        "venue": "Scientific Data",
+        "doi": "10.1038/sdata.2016.9"
+      },
+      "findings": [
+        "f-b0bd0eb74c"
+      ]
+    },
+    {
+      "key": "mardirossian2017thirty",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1080/00268976.2017.1333644",
+        "title": "Thirty years of density functional theory in computational chemistry: an overview and extensive assessment of 200 density functionals",
+        "year": 2017,
+        "venue": "Molecular Physics",
+        "doi": "10.1080/00268976.2017.1333644"
+      },
+      "findings": [
+        "f-8a3d7e2b1d"
+      ]
+    },
+    {
+      "key": "rezac2018toward",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.7b01074",
+        "title": "Toward Accurate Conformational Energies of Smaller Peptides and Medium-Sized Macrocycles: MPCONF196 Benchmark Energy Data Set",
+        "year": 2018,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.7b01074"
+      },
+      "findings": [
+        "f-73ffdfde15"
+      ]
+    },
+    {
+      "key": "kong2025discriminating",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/cphc.202400992",
+        "title": "Discriminating High from Low Energy Conformers of Druglike Molecules: An Assessment of Machine Learning Potentials and Quantum Chemical Methods",
+        "year": 2025,
+        "venue": "ChemPhysChem",
+        "doi": "10.1002/cphc.202400992"
+      },
+      "findings": [
+        "f-b73015186b"
+      ]
+    },
+    {
+      "key": "prodan2005nearsightedness",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.0505436102",
+        "title": "Nearsightedness of electronic matter",
+        "year": 2005,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.0505436102"
+      },
+      "findings": [
+        "f-aa4cc0b248"
+      ]
+    },
+    {
+      "key": "bader2008nearsightedness",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jp806282j",
+        "title": "Nearsightedness of Electronic Matter As Seen by a Physicist and a Chemist",
+        "year": 2008,
+        "venue": "The Journal of Physical Chemistry A",
+        "doi": "10.1021/jp806282j"
+      },
+      "findings": [
+        "f-184ab9878d"
+      ]
+    },
+    {
+      "key": "fias2017chemical",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.1615053114",
+        "title": "Chemical transferability of functional groups follows from the nearsightedness of electronic matter",
+        "year": 2017,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.1615053114"
+      },
+      "findings": [
+        "f-8b8655f910"
+      ]
+    },
+    {
+      "key": "vandevondele2005quickstep",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cpc.2004.12.014",
+        "title": "Quickstep: Fast and accurate density functional calculations using a mixed Gaussian and plane waves approach",
+        "year": 2005,
+        "venue": "Computer Physics Communications",
+        "doi": "10.1016/j.cpc.2004.12.014"
+      },
+      "findings": [
+        "f-8c6035280a"
+      ]
+    },
+    {
+      "key": "capelli2014hirshfeld",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s2052252514014845",
+        "title": "Hirshfeld atom refinement",
+        "year": 2014,
+        "venue": "IUCrJ",
+        "doi": "10.1107/s2052252514014845"
+      },
+      "findings": [
+        "f-bb45bfa4ed"
+      ]
+    },
+    {
+      "key": "bergmann2020fraghar",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s2052252519015975",
+        "title": "fragHAR: towardsab initioquantum-crystallographic X-ray structure refinement for polypeptides and proteins",
+        "year": 2020,
+        "venue": "IUCrJ",
+        "doi": "10.1107/s2052252519015975"
+      },
+      "findings": [
+        "f-b506a457c8"
+      ]
+    },
+    {
+      "key": "bergmann2026linear",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s2052252525010188",
+        "title": "Linear-scaling aspherical crystallographic refinement of proteins: a case study for crambin and rubredoxin",
+        "year": 2026,
+        "venue": "IUCrJ",
+        "doi": "10.1107/s2052252525010188"
+      },
+      "findings": [
+        "f-7d283929dc"
+      ]
+    },
+    {
+      "key": "jha2020taam",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s2052520620002917",
+        "title": "TAAM: a reliable and user friendly tool for hydrogen-atom location using routine X-ray diffraction data",
+        "year": 2020,
+        "venue": "Acta Crystallographica Section B Structural Science, Crystal Engineering and Materials",
+        "doi": "10.1107/s2052520620002917"
+      },
+      "findings": []
+    },
+    {
+      "key": "jha2022matts",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.2c00144",
+        "title": "Multipolar Atom Types from Theory and Statistical Clustering (MATTS) Data Bank: Restructurization and Extension of UBDB",
+        "year": 2022,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.2c00144"
+      },
+      "findings": []
+    },
+    {
+      "key": "malaspina2019harelmo",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.9b02646",
+        "title": "Fast and Accurate Quantum Crystallography: From Small to Large, from Light to Heavy",
+        "year": 2019,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.9b02646"
+      },
+      "findings": []
+    },
+    {
+      "key": "kleemiss2021accurate",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/d0sc05526c",
+        "title": "Accurate crystal structures and chemical properties from NoSpherA2",
+        "year": 2021,
+        "venue": "Chemical Science",
+        "doi": "10.1039/d0sc05526c"
+      },
+      "findings": [
+        "f-6a6d5af2cf"
+      ]
+    },
+    {
+      "key": "dolomanov2009olex2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s0021889808042726",
+        "title": "OLEX2 : a complete structure solution, refinement and analysis program",
+        "year": 2009,
+        "venue": "Journal of Applied Crystallography",
+        "doi": "10.1107/s0021889808042726"
+      },
+      "findings": [
+        "f-550945e807"
+      ]
+    },
+    {
+      "key": "jelsch2000accurate",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.97.7.3171",
+        "title": "Accurate protein crystallography at ultra-high resolution: Valence electron distribution in crambin",
+        "year": 2000,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.97.7.3171"
+      },
+      "findings": [
+        "f-f1961334e1"
+      ]
+    },
+    {
+      "key": "zhou2019programming",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.analchem.9b01162",
+        "title": "Programming Conventional Electron Microscopes for Solving Ultrahigh-Resolution Structures of Small and Macro-Molecules",
+        "year": 2019,
+        "venue": "Analytical Chemistry",
+        "doi": "10.1021/acs.analchem.9b01162"
+      },
+      "findings": [
+        "f-6a822d925e"
+      ]
+    },
+    {
+      "key": "zubatyuk2025aquaref",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s41467-025-64313-1",
+        "title": "AQuaRef: machine learning accelerated quantum refinement of protein structures",
+        "year": 2025,
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-025-64313-1"
+      },
+      "findings": [
+        "f-0dcfe5b486"
+      ]
+    },
+    {
+      "key": "maki2023measurement",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42004-023-00900-x",
+        "title": "Measurement of charges and chemical bonding in a cryo-EM structure",
+        "year": 2023,
+        "venue": "Communications Chemistry",
+        "doi": "10.1038/s42004-023-00900-x"
+      },
+      "findings": [
+        "f-1536090009"
+      ]
+    },
+    {
+      "key": "johnson2010revealing",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/ja100936w",
+        "title": "Revealing Noncovalent Interactions",
+        "year": 2010,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/ja100936w"
+      },
+      "findings": [
+        "f-0164586943"
+      ]
+    },
+    {
+      "key": "lu2025visualization",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/anie.202504895",
+        "title": "Visualization Analysis of Covalent and Noncovalent Interactions in Real Space",
+        "year": 2025,
+        "venue": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.202504895"
+      },
+      "findings": [
+        "f-67e1815f35"
+      ]
+    },
+    {
+      "key": "khabibrakhmanov2025noncovalent",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/jacs.5c13706",
+        "title": "Noncovalent Interactions in Density Functional Theory: All the Charge Density We Do Not See",
+        "year": 2025,
+        "venue": "Journal of the American Chemical Society",
+        "doi": "10.1021/jacs.5c13706"
+      },
+      "findings": [
+        "f-486e53668d"
+      ]
+    },
+    {
+      "key": "peccati2019regression",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.comptc.2019.05.002",
+        "title": "A regression approach to accurate interaction energies using topological descriptors",
+        "year": 2019,
+        "venue": "Computational and Theoretical Chemistry",
+        "doi": "10.1016/j.comptc.2019.05.002"
+      },
+      "findings": [
+        "f-e1fda0e1b8"
+      ]
+    },
+    {
+      "key": "peccati2020nciplot4",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.9b00950",
+        "title": "NCIPLOT4 Guide for Biomolecules: An Analysis Tool for Noncovalent Interactions",
+        "year": 2020,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.9b00950"
+      },
+      "findings": [
+        "f-0ec495ba78"
+      ]
+    },
+    {
+      "key": "ding2022observing",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jcim.1c01406",
+        "title": "Observing Noncovalent Interactions in Experimental Electron Density for Macromolecular Systems: A Novel Perspective for Protein–Ligand Interaction Research",
+        "year": 2022,
+        "venue": "Journal of Chemical Information and Modeling",
+        "doi": "10.1021/acs.jcim.1c01406"
+      },
+      "findings": [
+        "f-bfb26ac1ea"
+      ]
+    },
+    {
+      "key": "jacob2024subsystem",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1002/wcms.1700",
+        "title": "Subsystem density‐functional theory (update)",
+        "year": 2024,
+        "venue": "WIREs Computational Molecular Science",
+        "doi": "10.1002/wcms.1700"
+      },
+      "findings": [
+        "f-3b91ebf983"
+      ]
+    },
+    {
+      "key": "wieners2026quantum",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/s42004-026-02038-y",
+        "title": "A quantum-mechanical framework for million-atom scale biological systems",
+        "year": 2026,
+        "venue": "Communications Chemistry",
+        "doi": "10.1038/s42004-026-02038-y"
+      },
+      "findings": [
+        "f-32c6698a14"
+      ]
+    },
+    {
+      "key": "jacques2016capsidpores",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1038/nature19098",
+        "title": "HIV-1 uses dynamic capsid pores to import nucleotides and fuel encapsidated DNA synthesis",
+        "year": 2016,
+        "venue": "Nature",
+        "doi": "10.1038/nature19098"
+      },
+      "findings": []
+    },
+    {
+      "key": "clementi1963atomic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.1733573",
+        "title": "Atomic Screening Constants from SCF Functions",
+        "year": 1963,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.1733573"
+      },
+      "findings": [
+        "f-40898f2f71"
+      ]
+    },
+    {
+      "key": "clementi1967atomic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.1712084",
+        "title": "Atomic Screening Constants from SCF Functions. II. Atoms with 37 to 86 Electrons",
+        "year": 1967,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.1712084"
+      },
+      "findings": [
+        "f-cf1e27971b"
+      ]
+    },
+    {
+      "key": "berman2000protein",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/nar/BermanWFGBWSB00",
+        "title": "The Protein Data Bank",
+        "year": 2000,
+        "venue": "Nucleic Acids Res.",
+        "doi": "10.1093/nar/28.1.235"
+      },
+      "findings": [
+        "f-a91097ad2f"
+      ]
+    },
+    {
+      "key": "bannwarth2019gfn2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.8b01176",
+        "title": "GFN2-xTB─An Accurate and Broadly Parametrized Self-Consistent Tight-Binding Quantum Chemical Method with Multipole Electrostatics and Density-Dependent Dispersion Contributions",
+        "year": 2019,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.8b01176"
+      },
+      "findings": [
+        "f-860ac929aa"
+      ]
+    },
+    {
+      "key": "hjorth2017atomic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/1361-648x/aa680e",
+        "title": "The atomic simulation environment—a Python library for working with atoms",
+        "year": 2017,
+        "venue": "Journal of Physics: Condensed Matter",
+        "doi": "10.1088/1361-648x/aa680e"
+      },
+      "findings": [
+        "f-9dadba44b3"
+      ]
+    },
+    {
+      "key": "ehlert2021robust",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jctc.1c00471",
+        "title": "Robust and Efficient Implicit Solvation Model for Fast Semiempirical Methods",
+        "year": 2021,
+        "venue": "Journal of Chemical Theory and Computation",
+        "doi": "10.1021/acs.jctc.1c00471"
+      },
+      "findings": [
+        "f-785c3f3669"
+      ]
+    },
+    {
+      "key": "dunlap2000robust",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/b000027m",
+        "title": "Robust and variational fitting",
+        "year": 2000,
+        "venue": "Physical Chemistry Chemical Physics",
+        "doi": "10.1039/b000027m"
+      },
+      "findings": [
+        "f-a63eebfae5"
+      ]
+    },
+    {
+      "key": "levy1985hellmann",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physreva.32.2010",
+        "title": "Hellmann-Feynman, virial, and scaling requisites for the exact universal density functionals. Shape of the correlation potential and diamagnetic susceptibility for atoms",
+        "year": 1985,
+        "venue": "Physical Review A",
+        "doi": "10.1103/physreva.32.2010"
+      },
+      "findings": [
+        "f-f420f8e46a"
+      ]
+    },
+    {
+      "key": "rodriguez2009virial",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.3160670",
+        "title": "Virial theorem in the Kohn–Sham density-functional theory formalism: Accurate calculation of the atomic quantum theory of atoms in molecules energies",
+        "year": 2009,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.3160670"
+      },
+      "findings": [
+        "f-071bd7e24b",
+        "f-fb0c550603"
+      ]
+    },
+    {
+      "key": "chen2012direct",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1073/pnas.1208341109",
+        "title": "Direct observation of hydrogen atom dynamics and interactions by ultrahigh resolution neutron protein crystallography",
+        "year": 2012,
+        "venue": "Proceedings of the National Academy of Sciences",
+        "doi": "10.1073/pnas.1208341109"
+      },
+      "findings": []
+    },
+    {
+      "key": "grabowsky2009transferability",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s0108768109016966",
+        "title": "Transferability and reproducibility in electron-density studies – bond-topological and atomic properties of tripeptides of the type L-alanyl-X-L-alanine",
+        "year": 2009,
+        "venue": "Acta Crystallographica Section B Structural Science",
+        "doi": "10.1107/s0108768109016966"
+      },
+      "findings": [
+        "f-4f4dd2a195"
+      ]
+    },
+    {
+      "key": "dittrich2002reproducability",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1107/s0108768102005839",
+        "title": "Reproducability and transferability of topological properties; experimental charge density of the hexapeptide cyclo-(D,L-Pro)_2–(L-Ala)_4 monohydrate",
+        "year": 2002,
+        "venue": "Acta Crystallographica Section B Structural Science",
+        "doi": "10.1107/s0108768102005839"
+      },
+      "findings": [
+        "f-7967726bb6"
+      ]
+    },
+    {
+      "key": "lehtola2018recent",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.softx.2017.11.002",
+        "title": "Recent developments in libxc — A comprehensive library of functionals for density functional theory",
+        "year": 2018,
+        "venue": "SoftwareX",
+        "doi": "10.1016/j.softx.2017.11.002"
+      },
+      "findings": [
+        "f-8ffbdbac79"
+      ]
+    },
+    {
+      "key": "hartwigsen1998relativistic",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1103/physrevb.58.3641",
+        "title": "Relativistic separable dual-space Gaussian pseudopotentials from H to Rn",
+        "year": 1998,
+        "venue": "Physical Review B",
+        "doi": "10.1103/physrevb.58.3641"
+      },
+      "findings": [
+        "f-7354ca61b0"
+      ]
+    },
+    {
+      "key": "moldabekov2025nonlocal",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1088/2516-1075/adbf5a",
+        "title": "Nonlocal vs local pseudopotentials affect kinetic energy kernels in orbital-free DFT",
+        "year": 2025,
+        "venue": "Electronic Structure",
+        "doi": "10.1088/2516-1075/adbf5a"
+      },
+      "findings": [
+        "f-99b2dcf2c2"
+      ]
+    },
+    {
+      "key": "sun2020pyscf",
+      "verdict": "not_found",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-40eac5b6ba"
+      ]
+    },
+    {
+      "key": "wu2024gpu4pyscf",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "datacite",
+        "id": "10.48550/arxiv.2404.09452",
+        "title": "Enhancing GPU-acceleration in the Python-based Simulations of Chemistry Framework",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2404.09452"
+      },
+      "findings": []
+    },
+    {
+      "key": "li2025gpu4pyscf",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpca.4c05876",
+        "title": "Introducing GPU Acceleration into the Python-Based Simulations of Chemistry Framework",
+        "year": 2025,
+        "venue": "The Journal of Physical Chemistry A",
+        "doi": "10.1021/acs.jpca.4c05876"
+      },
+      "findings": [
+        "f-ff7dcf0f04"
+      ]
+    },
+    {
+      "key": "mardirossian2016wb97mv",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.4952647",
+        "title": "ω B97M-V: A combinatorially optimized, range-separated hybrid, meta-GGA density functional with VV10 nonlocal correlation",
+        "year": 2016,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.4952647"
+      },
+      "findings": [
+        "f-90e69f1ed1"
+      ]
+    },
+    {
+      "key": "weigend2005def2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1039/b508541a",
+        "title": "Balanced basis sets of split valence, triple zeta valence and quadruple zeta valence quality for H to Rn: Design and assessment of accuracy",
+        "year": 2005,
+        "venue": "Physical Chemistry Chemical Physics",
+        "doi": "10.1039/b508541a"
+      },
+      "findings": [
+        "f-50ed8151f9"
+      ]
+    },
+    {
+      "key": "rappoport2010property",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.3484283",
+        "title": "Property-optimized Gaussian basis sets for molecular response calculations",
+        "year": 2010,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.3484283"
+      },
+      "findings": [
+        "f-1e0d0bb7d5"
+      ]
+    },
+    {
+      "key": "neese2020orca",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/5.0004608",
+        "title": "The ORCA quantum chemistry program package",
+        "year": 2020,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/5.0004608"
+      },
+      "findings": [
+        "f-a8fedb8bb5"
+      ]
+    },
+    {
+      "key": "furness2020r2scan",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1021/acs.jpclett.0c02405",
+        "title": "Accurate and Numerically Efficient r2SCAN Meta-Generalized Gradient Approximation",
+        "year": 2020,
+        "venue": "The Journal of Physical Chemistry Letters",
+        "doi": "10.1021/acs.jpclett.0c02405"
+      },
+      "findings": [
+        "f-752c91051c"
+      ]
+    },
+    {
+      "key": "dunning1989gaussian",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1063/1.456153",
+        "title": "Gaussian basis sets for use in correlated molecular calculations. I. The atoms boron through neon and hydrogen",
+        "year": 1989,
+        "venue": "The Journal of Chemical Physics",
+        "doi": "10.1063/1.456153"
+      },
+      "findings": [
+        "f-f4064612e2"
+      ]
+    },
+    {
+      "key": "barnett2019finufft",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1137/18m120885x",
+        "title": "A Parallel Nonuniform Fast Fourier Transform Library Based on an “Exponential of Semicircle\" Kernel",
+        "year": 2019,
+        "venue": "SIAM Journal on Scientific Computing",
+        "doi": "10.1137/18m120885x"
+      },
+      "findings": [
+        "f-ca2e832857"
+      ]
+    },
+    {
+      "key": "kreysing2025passage",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1016/j.cell.2024.12.008",
+        "title": "Passage of the HIV capsid cracks the nuclear pore",
+        "year": 2025,
+        "venue": "Cell",
+        "doi": "10.1016/j.cell.2024.12.008"
+      },
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-40eac5b6ba",
+      "rule": "REF003",
+      "severity": "error",
+      "key": "sun2020pyscf",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 840,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'sun2020pyscf' was not found in Crossref and dblp, and every source responded. Check that the work exists and that its title is correct.",
+        "zh": "在 Crossref 和 dblp 中均未找到 'sun2020pyscf'，且所有来源都已正常应答。请确认该作品确实存在、标题无误。"
+      },
+      "data": {
+        "sources": "Crossref and dblp",
+        "sources_zh": "Crossref 和 dblp",
+        "searched": [
+          "crossref",
+          "dblp"
+        ]
+      }
+    },
+    {
+      "id": "f-4ba298cb91",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "ideepdft",
+      "field": "year",
+      "location": {
+        "file": "Article.bbl",
+        "line": 125,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ideepdft' gives the year 2057, but Crossref records 2022.",
+        "zh": "条目 'ideepdft' 的年份是 2057，但 Crossref 记录为 2022。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2057,
+        "found_years": "2022",
+        "suggestion": "2022"
+      }
+    },
+    {
+      "id": "f-f322d3265a",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "charge3net2024",
+      "field": "year",
+      "location": {
+        "file": "Article.bbl",
+        "line": 134,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'charge3net2024' gives the year 2057, but Crossref records 2024.",
+        "zh": "条目 'charge3net2024' 的年份是 2057，但 Crossref 记录为 2024。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2057,
+        "found_years": "2024",
+        "suggestion": "2024"
+      }
+    },
+    {
+      "id": "f-d41204b03e",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "2508.19118",
+      "field": "year",
+      "location": {
+        "file": "Article.bbl",
+        "line": 198,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'2508.19118' gives the year 2025, but Crossref records 2026.",
+        "zh": "条目 '2508.19118' 的年份是 2025，但 Crossref 记录为 2026。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2025,
+        "found_years": "2026",
+        "suggestion": "2026"
+      }
+    },
+    {
+      "id": "f-23d55c2d3b",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "Zhang2026",
+      "field": "year",
+      "location": {
+        "file": "Article.bbl",
+        "line": 212,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Zhang2026' gives the year 2057, but Crossref records 2026.",
+        "zh": "条目 'Zhang2026' 的年份是 2057，但 Crossref 记录为 2026。"
+      },
+      "data": {
+        "source": "Crossref",
+        "year": 2057,
+        "found_years": "2026",
+        "suggestion": "2026"
+      }
+    },
+    {
+      "id": "f-61129033ae",
+      "rule": "CIT004",
+      "severity": "warning",
+      "key": "mardirossian2016wb97mv",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 864,
+        "column": 1
+      },
+      "related": [
+        {
+          "file": "Article.bbl",
+          "line": 299,
+          "column": 1
+        }
+      ],
+      "message": {
+        "en": "Entries 'mardirossian2016wb97mv' and 'mardirossian2016omegab97m' look like the same work (same title and year).",
+        "zh": "条目 'mardirossian2016wb97mv' 与 'mardirossian2016omegab97m' 疑似同一篇文献（标题与年份相同）。"
+      },
+      "data": {
+        "other": "mardirossian2016omegab97m",
+        "reason": "title and year",
+        "reason_zh": "标题与年份"
+      }
+    },
+    {
+      "id": "f-60571a5d13",
+      "rule": "TEX001",
+      "severity": "warning",
+      "key": null,
+      "field": null,
+      "location": {
+        "file": "Article.tex",
+        "line": 51,
+        "column": 3
+      },
+      "related": [],
+      "message": {
+        "en": "Included file '#1-words.sum' was not found; citations in it are not checked.",
+        "zh": "找不到被包含的文件 '#1-words.sum'，其中的引用未被检查。"
+      },
+      "data": {
+        "name": "#1-words.sum",
+        "detail": "#1-words.sum"
+      }
+    },
+    {
+      "id": "f-538a6c7885",
+      "rule": "RUN002",
+      "severity": "info",
+      "key": null,
+      "field": null,
+      "location": null,
+      "related": [],
+      "message": {
+        "en": "5 reference(s) were checked through DataCite because arXiv did not answer. What only arXiv knows (withdrawn papers, titles of earlier versions) was not checked; re-run later for a full check.",
+        "zh": "有 5 条文献因 arXiv 未应答，改用 DataCite 核查。只有 arXiv 掌握的信息（论文是否撤回、早期版本的标题）这次未能核查；稍后重新运行可完整核查。"
+      },
+      "data": {
+        "count": 5,
+        "sources": "arXiv",
+        "substitutes": "DataCite",
+        "substituted": [
+          "arxiv"
+        ]
+      }
+    },
+    {
+      "id": "f-cbca2b6ede",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "cole2016applications",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 8,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'cole2016applications' has no DOI; Crossref records 10.1088/0953-8984/28/39/393001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'cole2016applications' 没有 DOI；Crossref 记录的 DOI 是 10.1088/0953-8984/28/39/393001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/0953-8984/28/39/393001",
+        "suggestion": "10.1088/0953-8984/28/39/393001"
+      }
+    },
+    {
+      "id": "f-9ff93b62ba",
+      "rule": "CIT006",
+      "severity": "info",
+      "key": "freire2022oxford",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 14,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "Entry 'freire2022oxford' (@book) lacks required field(s): publisher.",
+        "zh": "条目 'freire2022oxford'（@book）缺少必填字段：publisher。"
+      },
+      "data": {
+        "entry_type": "book",
+        "fields": "publisher"
+      }
+    },
+    {
+      "id": "f-447558a00e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "freire2022oxford",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 14,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'freire2022oxford' has no DOI; Crossref records 10.1093/oxfordhb/9780198844495.001.0001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'freire2022oxford' 没有 DOI；Crossref 记录的 DOI 是 10.1093/oxfordhb/9780198844495.001.0001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1093/oxfordhb/9780198844495.001.0001",
+        "suggestion": "10.1093/oxfordhb/9780198844495.001.0001"
+      }
+    },
+    {
+      "id": "f-e4cd33b410",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "kohn1999nobel",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 19,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'kohn1999nobel' has no DOI; Crossref records 10.1103/revmodphys.71.1253 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'kohn1999nobel' 没有 DOI；Crossref 记录的 DOI 是 10.1103/revmodphys.71.1253。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/revmodphys.71.1253",
+        "suggestion": "10.1103/revmodphys.71.1253"
+      }
+    },
+    {
+      "id": "f-eab03b4e4d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "koch2024analysis",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 26,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'koch2024analysis' has no DOI; Crossref records 10.1021/acs.chemrev.4c00297 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'koch2024analysis' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.chemrev.4c00297。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.chemrev.4c00297",
+        "suggestion": "10.1021/acs.chemrev.4c00297"
+      }
+    },
+    {
+      "id": "f-c6082ba2be",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hohenberg1964inhomogeneous",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 35,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hohenberg1964inhomogeneous' has no DOI; Crossref records 10.1103/physrev.136.b864 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hohenberg1964inhomogeneous' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrev.136.b864。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrev.136.b864",
+        "suggestion": "10.1103/physrev.136.b864"
+      }
+    },
+    {
+      "id": "f-93fc3b29db",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "van2014top",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 40,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'van2014top' has no DOI; Crossref records 10.1038/514550a for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'van2014top' 没有 DOI；Crossref 记录的 DOI 是 10.1038/514550a。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/514550a",
+        "suggestion": "10.1038/514550a"
+      }
+    },
+    {
+      "id": "f-3c1954907f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "van2025top",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 45,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'van2025top' could not be verified: similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'van2025top'：存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "similar works exist but none matches unambiguously",
+        "reasons_text_zh": "存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-f18a4e8d53",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "burke2012perspective",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 50,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'burke2012perspective' has no DOI; Crossref records 10.1063/1.4704546 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'burke2012perspective' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.4704546。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.4704546",
+        "suggestion": "10.1063/1.4704546"
+      }
+    },
+    {
+      "id": "f-951d9972a2",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "turner2022archer2",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 63,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'turner2022archer2' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'turner2022archer2'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-d4546be512",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "schutt2019unifying",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 71,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'schutt2019unifying' has no DOI; Crossref records 10.1038/s41467-019-12875-2 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'schutt2019unifying' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-019-12875-2。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-019-12875-2",
+        "suggestion": "10.1038/s41467-019-12875-2"
+      }
+    },
+    {
+      "id": "f-b1f29aacb4",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "barrett2022autoregressive",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 79,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'barrett2022autoregressive' has no DOI; Crossref records 10.1038/s42256-022-00461-z for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'barrett2022autoregressive' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s42256-022-00461-z。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s42256-022-00461-z",
+        "suggestion": "10.1038/s42256-022-00461-z"
+      }
+    },
+    {
+      "id": "f-55abbf9106",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "schatzle2023deepqmc",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 87,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'schatzle2023deepqmc' has no DOI; Crossref records 10.1063/5.0157512 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'schatzle2023deepqmc' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0157512。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0157512",
+        "suggestion": "10.1063/5.0157512"
+      }
+    },
+    {
+      "id": "f-702dd82a63",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hermann2023ab",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 95,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hermann2023ab' has no DOI; Crossref records 10.1038/s41570-023-00516-8 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hermann2023ab' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41570-023-00516-8。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41570-023-00516-8",
+        "suggestion": "10.1038/s41570-023-00516-8"
+      }
+    },
+    {
+      "id": "f-ede5bee0dd",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "brockherde2017bypassing",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 103,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'brockherde2017bypassing' has no DOI; Crossref records 10.1038/s41467-017-00839-3 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'brockherde2017bypassing' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-017-00839-3。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-017-00839-3",
+        "suggestion": "10.1038/s41467-017-00839-3"
+      }
+    },
+    {
+      "id": "f-040f6328c6",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "deephartree2026",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 120,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'deephartree2026' has no DOI; Crossref records 10.1021/acs.jctc.6c01494 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'deephartree2026' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.6c01494。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.6c01494",
+        "suggestion": "10.1021/acs.jctc.6c01494"
+      }
+    },
+    {
+      "id": "f-d420c823a2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "cheng2025highly",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 163,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'cheng2025highly' has no DOI; Crossref records 10.1063/5.0236919 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'cheng2025highly' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0236919。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0236919",
+        "suggestion": "10.1063/5.0236919"
+      }
+    },
+    {
+      "id": "f-7e5662afbf",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "moreno2020deep",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 179,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'moreno2020deep' has no DOI; Crossref records 10.1103/physrevlett.125.076402 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'moreno2020deep' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.125.076402。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.125.076402",
+        "suggestion": "10.1103/physrevlett.125.076402"
+      }
+    },
+    {
+      "id": "f-2908ce4c3e",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "manzhos2023machine",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 185,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'manzhos2023machine' has a published correction (reported by Crossref).",
+        "zh": "'manzhos2023machine' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-8641e20cfa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "manzhos2023machine",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 185,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'manzhos2023machine' has no DOI; Crossref records 10.1063/5.0175689 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'manzhos2023machine' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0175689。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0175689",
+        "suggestion": "10.1063/5.0175689"
+      }
+    },
+    {
+      "id": "f-9b8279a5e6",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "batiata22",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 191,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'batiata22' has no DOI; Crossref records 10.52202/068431-0830 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'batiata22' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-0830。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-0830",
+        "suggestion": "10.52202/068431-0830"
+      }
+    },
+    {
+      "id": "f-37bfab1408",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "2508.19118",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 198,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'2508.19118' has no DOI; Crossref records 10.1002/advs.78542 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 '2508.19118' 没有 DOI；Crossref 记录的 DOI 是 10.1002/advs.78542。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/advs.78542",
+        "suggestion": "10.1002/advs.78542"
+      }
+    },
+    {
+      "id": "f-56f3148635",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "2603.14700",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 205,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'2603.14700' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 '2603.14700'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-c9dffd6a32",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "2312.15211",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 221,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'2312.15211' could not be verified: grey literature without an identifier (book, report, software, web page); similar works exist but none matches unambiguously.",
+        "zh": "无法核实 '2312.15211'：没有标识符的灰色文献（图书、报告、软件、网页等）；存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); similar works exist but none matches unambiguously",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-2e1fd467d1",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "pozdnyakov2020incompleteness",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 229,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'pozdnyakov2020incompleteness' has no DOI; Crossref records 10.1103/physrevlett.125.166001 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'pozdnyakov2020incompleteness' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.125.166001。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.125.166001",
+        "suggestion": "10.1103/physrevlett.125.166001"
+      }
+    },
+    {
+      "id": "f-306ffcf7ec",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "perdew1996generalized",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 237,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'perdew1996generalized' has no DOI; Crossref records 10.1103/physrevlett.77.3865 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'perdew1996generalized' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.77.3865。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.77.3865",
+        "suggestion": "10.1103/physrevlett.77.3865"
+      }
+    },
+    {
+      "id": "f-74ab1eb5aa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "becke1988multicenter",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 244,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'becke1988multicenter' has no DOI; Crossref records 10.1063/1.454033 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'becke1988multicenter' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.454033。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.454033",
+        "suggestion": "10.1063/1.454033"
+      }
+    },
+    {
+      "id": "f-43c510df36",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "stratmann1996achieving",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 250,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'stratmann1996achieving' has no DOI; Crossref records 10.1016/0009-2614(96)00600-8 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'stratmann1996achieving' 没有 DOI；Crossref 记录的 DOI 是 10.1016/0009-2614(96)00600-8。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/0009-2614(96)00600-8",
+        "suggestion": "10.1016/0009-2614(96)00600-8"
+      }
+    },
+    {
+      "id": "f-9370f05c7f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "goedecker1996separable",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 258,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'goedecker1996separable' has no DOI; Crossref records 10.1103/physrevb.54.1703 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'goedecker1996separable' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.54.1703。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.54.1703",
+        "suggestion": "10.1103/physrevb.54.1703"
+      }
+    },
+    {
+      "id": "f-e326b2cb5b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "kuhne2020cp2k",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 264,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'kuhne2020cp2k' has no DOI; Crossref records 10.1063/5.0007045 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'kuhne2020cp2k' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0007045。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0007045",
+        "suggestion": "10.1063/5.0007045"
+      }
+    },
+    {
+      "id": "f-c583423aa7",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "Ramakrishnan2014-ro",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 273,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Ramakrishnan2014-ro' has no DOI; Crossref records 10.1038/sdata.2014.22 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'Ramakrishnan2014-ro' 没有 DOI；Crossref 记录的 DOI 是 10.1038/sdata.2014.22。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/sdata.2014.22",
+        "suggestion": "10.1038/sdata.2014.22"
+      }
+    },
+    {
+      "id": "f-1c6691891e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "Eastman2023-qg",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 280,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Eastman2023-qg' has no DOI; Crossref records 10.1038/s41597-022-01882-6 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'Eastman2023-qg' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41597-022-01882-6。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41597-022-01882-6",
+        "suggestion": "10.1038/s41597-022-01882-6"
+      }
+    },
+    {
+      "id": "f-e9f9d36217",
+      "rule": "REF005",
+      "severity": "info",
+      "key": "Wang2024-cl",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 289,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Wang2024-cl' has a published correction (reported by Crossref).",
+        "zh": "'Wang2024-cl' 有已发布的更正（依据：Crossref）。"
+      },
+      "data": {
+        "notice": "a published correction",
+        "notice_zh": "已发布的更正",
+        "sources": "Crossref",
+        "sources_zh": "Crossref"
+      }
+    },
+    {
+      "id": "f-a705ca959d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "Wang2024-cl",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 289,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Wang2024-cl' has no DOI; Crossref records 10.1038/s41586-024-08127-z for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'Wang2024-cl' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41586-024-08127-z。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41586-024-08127-z",
+        "suggestion": "10.1038/s41586-024-08127-z"
+      }
+    },
+    {
+      "id": "f-11d243fbf6",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "mardirossian2016omegab97m",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 299,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'mardirossian2016omegab97m' has no DOI; Crossref records 10.1063/1.4952647 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'mardirossian2016omegab97m' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.4952647。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.4952647",
+        "suggestion": "10.1063/1.4952647"
+      }
+    },
+    {
+      "id": "f-1f33a79516",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "openmol25",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 307,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'openmol25' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'openmol25'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-6334ade9c5",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "li2025image",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 328,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'li2025image' has no DOI; Crossref records 10.1038/s41467-025-60095-8 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'li2025image' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-025-60095-8。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-025-60095-8",
+        "suggestion": "10.1038/s41467-025-60095-8"
+      }
+    },
+    {
+      "id": "f-229b719d31",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "bayly1993well",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 334,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bayly1993well' has no DOI; Crossref records 10.1021/j100142a004 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'bayly1993well' 没有 DOI；Crossref 记录的 DOI 是 10.1021/j100142a004。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/j100142a004",
+        "suggestion": "10.1021/j100142a004"
+      }
+    },
+    {
+      "id": "f-f260db2051",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hirshfeld1977bonded",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 341,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hirshfeld1977bonded' has no DOI; Crossref records 10.1007/bf00549096 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hirshfeld1977bonded' 没有 DOI；Crossref 记录的 DOI 是 10.1007/bf00549096。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/bf00549096",
+        "suggestion": "10.1007/bf00549096"
+      }
+    },
+    {
+      "id": "f-6424eabc61",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "marenich2012charge",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 347,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'marenich2012charge' has no DOI; Crossref records 10.1021/ct200866d for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'marenich2012charge' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ct200866d。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ct200866d",
+        "suggestion": "10.1021/ct200866d"
+      }
+    },
+    {
+      "id": "f-3c08f8c5d9",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "riniker2018fixed",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 357,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'riniker2018fixed' has no DOI; Crossref records 10.1021/acs.jcim.8b00042 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'riniker2018fixed' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jcim.8b00042。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jcim.8b00042",
+        "suggestion": "10.1021/acs.jcim.8b00042"
+      }
+    },
+    {
+      "id": "f-c98c5e8d63",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "cornell1995second",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 364,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'cornell1995second' has no DOI; Crossref records 10.1021/ja00124a002 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'cornell1995second' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ja00124a002。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ja00124a002",
+        "suggestion": "10.1021/ja00124a002"
+      }
+    },
+    {
+      "id": "f-a08a4c6e14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "van2026permanent",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 374,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'van2026permanent' has no DOI; Crossref records 10.1039/d5ra07866k for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'van2026permanent' 没有 DOI；Crossref 记录的 DOI 是 10.1039/d5ra07866k。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/d5ra07866k",
+        "suggestion": "10.1039/d5ra07866k"
+      }
+    },
+    {
+      "id": "f-cf08dbc5db",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hait2018accurate",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 382,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hait2018accurate' has no DOI; Crossref records 10.1021/acs.jctc.7b01252 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hait2018accurate' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.7b01252。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.7b01252",
+        "suggestion": "10.1021/acs.jctc.7b01252"
+      }
+    },
+    {
+      "id": "f-a8f06c5718",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "yu2023qh9",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 389,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'yu2023qh9' has no DOI; Crossref records 10.52202/075280-1761 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'yu2023qh9' 没有 DOI；Crossref 记录的 DOI 是 10.52202/075280-1761。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/075280-1761",
+        "suggestion": "10.52202/075280-1761"
+      }
+    },
+    {
+      "id": "f-6d0fa9385d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "weigend2006accurate",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 396,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'weigend2006accurate' has no DOI; Crossref records 10.1039/b515623h for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'weigend2006accurate' 没有 DOI；Crossref 记录的 DOI 是 10.1039/b515623h。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/b515623h",
+        "suggestion": "10.1039/b515623h"
+      }
+    },
+    {
+      "id": "f-e24ff44bdd",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "yu2022describing",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 402,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'yu2022describing' has no DOI; Crossref records 10.1021/jacsau.2c00085 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'yu2022describing' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jacsau.2c00085。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jacsau.2c00085",
+        "suggestion": "10.1021/jacsau.2c00085"
+      }
+    },
+    {
+      "id": "f-22ba038f09",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "stein2009reliable",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 407,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'stein2009reliable' has no DOI; Crossref records 10.1021/ja8087482 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'stein2009reliable' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ja8087482。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ja8087482",
+        "suggestion": "10.1021/ja8087482"
+      }
+    },
+    {
+      "id": "f-d9c911044e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "stein2010fundamental",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 414,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'stein2010fundamental' has no DOI; Crossref records 10.1103/physrevlett.105.266802 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'stein2010fundamental' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevlett.105.266802。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevlett.105.266802",
+        "suggestion": "10.1103/physrevlett.105.266802"
+      }
+    },
+    {
+      "id": "f-255b49791d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "garza2016predicting",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 422,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'garza2016predicting' has no DOI; Crossref records 10.1021/acs.jpclett.6b01807 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'garza2016predicting' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpclett.6b01807。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpclett.6b01807",
+        "suggestion": "10.1021/acs.jpclett.6b01807"
+      }
+    },
+    {
+      "id": "f-1c3d3b96cf",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "scuseria2026perspectivehsescreenedhybrid",
+      "field": null,
+      "location": {
+        "file": "Article.bbl",
+        "line": 428,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'scuseria2026perspectivehsescreenedhybrid' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'scuseria2026perspectivehsescreenedhybrid'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-ec2a005bfe",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "sun2018pyscf",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 433,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'sun2018pyscf' has no DOI; Crossref records 10.1002/wcms.1340 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'sun2018pyscf' 没有 DOI；Crossref 记录的 DOI 是 10.1002/wcms.1340。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/wcms.1340",
+        "suggestion": "10.1002/wcms.1340"
+      }
+    },
+    {
+      "id": "f-43f875bed8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "garza2012comparison",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 447,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'garza2012comparison' has no DOI; Crossref records 10.1063/1.4740249 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'garza2012comparison' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.4740249。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.4740249",
+        "suggestion": "10.1063/1.4740249"
+      }
+    },
+    {
+      "id": "f-b45f082fea",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "mi2023orbital",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 453,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'mi2023orbital' has no DOI; Crossref records 10.1021/acs.chemrev.2c00758 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'mi2023orbital' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.chemrev.2c00758。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.chemrev.2c00758",
+        "suggestion": "10.1021/acs.chemrev.2c00758"
+      }
+    },
+    {
+      "id": "f-6f07668e0f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "chen2026machine",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 460,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'chen2026machine' has no DOI; Crossref records 10.1021/acs.jctc.5c01995 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'chen2026machine' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.5c01995。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.5c01995",
+        "suggestion": "10.1021/acs.jctc.5c01995"
+      }
+    },
+    {
+      "id": "f-ecb6a0c81c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "xu2022nonlocal",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 467,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'xu2022nonlocal' has no DOI; Crossref records 10.1038/s41467-022-29002-3 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'xu2022nonlocal' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-022-29002-3。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-022-29002-3",
+        "suggestion": "10.1038/s41467-022-29002-3"
+      }
+    },
+    {
+      "id": "f-cecf03865f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "rios2026pseudopotentials",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 473,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'rios2026pseudopotentials' has no DOI; Crossref records 10.1103/b9fg-k8tm for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'rios2026pseudopotentials' 没有 DOI；Crossref 记录的 DOI 是 10.1103/b9fg-k8tm。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/b9fg-k8tm",
+        "suggestion": "10.1103/b9fg-k8tm"
+      }
+    },
+    {
+      "id": "f-e54eddca47",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "schmidtke1967virial",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 481,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'schmidtke1967virial' has no DOI; Crossref records 10.1007/bf00529452 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'schmidtke1967virial' 没有 DOI；Crossref 记录的 DOI 是 10.1007/bf00529452。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1007/bf00529452",
+        "suggestion": "10.1007/bf00529452"
+      }
+    },
+    {
+      "id": "f-b0bd0eb74c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ropo2016first",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 488,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ropo2016first' has no DOI; Crossref records 10.1038/sdata.2016.9 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ropo2016first' 没有 DOI；Crossref 记录的 DOI 是 10.1038/sdata.2016.9。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/sdata.2016.9",
+        "suggestion": "10.1038/sdata.2016.9"
+      }
+    },
+    {
+      "id": "f-8a3d7e2b1d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "mardirossian2017thirty",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 494,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'mardirossian2017thirty' has no DOI; Crossref records 10.1080/00268976.2017.1333644 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'mardirossian2017thirty' 没有 DOI；Crossref 记录的 DOI 是 10.1080/00268976.2017.1333644。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1080/00268976.2017.1333644",
+        "suggestion": "10.1080/00268976.2017.1333644"
+      }
+    },
+    {
+      "id": "f-73ffdfde15",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "rezac2018toward",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 501,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'rezac2018toward' has no DOI; Crossref records 10.1021/acs.jctc.7b01074 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'rezac2018toward' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.7b01074。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.7b01074",
+        "suggestion": "10.1021/acs.jctc.7b01074"
+      }
+    },
+    {
+      "id": "f-b73015186b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "kong2025discriminating",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 508,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'kong2025discriminating' has no DOI; Crossref records 10.1002/cphc.202400992 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'kong2025discriminating' 没有 DOI；Crossref 记录的 DOI 是 10.1002/cphc.202400992。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/cphc.202400992",
+        "suggestion": "10.1002/cphc.202400992"
+      }
+    },
+    {
+      "id": "f-aa4cc0b248",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "prodan2005nearsightedness",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 514,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'prodan2005nearsightedness' has no DOI; Crossref records 10.1073/pnas.0505436102 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'prodan2005nearsightedness' 没有 DOI；Crossref 记录的 DOI 是 10.1073/pnas.0505436102。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1073/pnas.0505436102",
+        "suggestion": "10.1073/pnas.0505436102"
+      }
+    },
+    {
+      "id": "f-184ab9878d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "bader2008nearsightedness",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 520,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bader2008nearsightedness' has no DOI; Crossref records 10.1021/jp806282j for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'bader2008nearsightedness' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jp806282j。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jp806282j",
+        "suggestion": "10.1021/jp806282j"
+      }
+    },
+    {
+      "id": "f-8b8655f910",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "fias2017chemical",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 527,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'fias2017chemical' has no DOI; Crossref records 10.1073/pnas.1615053114 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'fias2017chemical' 没有 DOI；Crossref 记录的 DOI 是 10.1073/pnas.1615053114。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1073/pnas.1615053114",
+        "suggestion": "10.1073/pnas.1615053114"
+      }
+    },
+    {
+      "id": "f-8c6035280a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "vandevondele2005quickstep",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 535,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'vandevondele2005quickstep' has no DOI; Crossref records 10.1016/j.cpc.2004.12.014 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'vandevondele2005quickstep' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.cpc.2004.12.014。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.cpc.2004.12.014",
+        "suggestion": "10.1016/j.cpc.2004.12.014"
+      }
+    },
+    {
+      "id": "f-bb45bfa4ed",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "capelli2014hirshfeld",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 544,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'capelli2014hirshfeld' has no DOI; Crossref records 10.1107/s2052252514014845 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'capelli2014hirshfeld' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s2052252514014845。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s2052252514014845",
+        "suggestion": "10.1107/s2052252514014845"
+      }
+    },
+    {
+      "id": "f-b506a457c8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "bergmann2020fraghar",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 551,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bergmann2020fraghar' has no DOI; Crossref records 10.1107/s2052252519015975 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'bergmann2020fraghar' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s2052252519015975。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s2052252519015975",
+        "suggestion": "10.1107/s2052252519015975"
+      }
+    },
+    {
+      "id": "f-7d283929dc",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "bergmann2026linear",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 558,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bergmann2026linear' has no DOI; Crossref records 10.1107/s2052252525010188 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'bergmann2026linear' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s2052252525010188。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s2052252525010188",
+        "suggestion": "10.1107/s2052252525010188"
+      }
+    },
+    {
+      "id": "f-6a6d5af2cf",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "kleemiss2021accurate",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 598,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'kleemiss2021accurate' has no DOI; Crossref records 10.1039/d0sc05526c for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'kleemiss2021accurate' 没有 DOI；Crossref 记录的 DOI 是 10.1039/d0sc05526c。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/d0sc05526c",
+        "suggestion": "10.1039/d0sc05526c"
+      }
+    },
+    {
+      "id": "f-550945e807",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "dolomanov2009olex2",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 607,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'dolomanov2009olex2' has no DOI; Crossref records 10.1107/s0021889808042726 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'dolomanov2009olex2' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s0021889808042726。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s0021889808042726",
+        "suggestion": "10.1107/s0021889808042726"
+      }
+    },
+    {
+      "id": "f-f1961334e1",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "jelsch2000accurate",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 616,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'jelsch2000accurate' has no DOI; Crossref records 10.1073/pnas.97.7.3171 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'jelsch2000accurate' 没有 DOI；Crossref 记录的 DOI 是 10.1073/pnas.97.7.3171。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1073/pnas.97.7.3171",
+        "suggestion": "10.1073/pnas.97.7.3171"
+      }
+    },
+    {
+      "id": "f-6a822d925e",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "zhou2019programming",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 625,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'zhou2019programming' has no DOI; Crossref records 10.1021/acs.analchem.9b01162 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'zhou2019programming' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.analchem.9b01162。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.analchem.9b01162",
+        "suggestion": "10.1021/acs.analchem.9b01162"
+      }
+    },
+    {
+      "id": "f-0dcfe5b486",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "zubatyuk2025aquaref",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 632,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'zubatyuk2025aquaref' has no DOI; Crossref records 10.1038/s41467-025-64313-1 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'zubatyuk2025aquaref' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s41467-025-64313-1。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s41467-025-64313-1",
+        "suggestion": "10.1038/s41467-025-64313-1"
+      }
+    },
+    {
+      "id": "f-1536090009",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "maki2023measurement",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 641,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'maki2023measurement' has no DOI; Crossref records 10.1038/s42004-023-00900-x for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'maki2023measurement' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s42004-023-00900-x。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s42004-023-00900-x",
+        "suggestion": "10.1038/s42004-023-00900-x"
+      }
+    },
+    {
+      "id": "f-0164586943",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "johnson2010revealing",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 648,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'johnson2010revealing' has no DOI; Crossref records 10.1021/ja100936w for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'johnson2010revealing' 没有 DOI；Crossref 记录的 DOI 是 10.1021/ja100936w。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/ja100936w",
+        "suggestion": "10.1021/ja100936w"
+      }
+    },
+    {
+      "id": "f-67e1815f35",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "lu2025visualization",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 656,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'lu2025visualization' has no DOI; Crossref records 10.1002/anie.202504895 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'lu2025visualization' 没有 DOI；Crossref 记录的 DOI 是 10.1002/anie.202504895。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/anie.202504895",
+        "suggestion": "10.1002/anie.202504895"
+      }
+    },
+    {
+      "id": "f-486e53668d",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "khabibrakhmanov2025noncovalent",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 663,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'khabibrakhmanov2025noncovalent' has no DOI; Crossref records 10.1021/jacs.5c13706 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'khabibrakhmanov2025noncovalent' 没有 DOI；Crossref 记录的 DOI 是 10.1021/jacs.5c13706。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/jacs.5c13706",
+        "suggestion": "10.1021/jacs.5c13706"
+      }
+    },
+    {
+      "id": "f-e1fda0e1b8",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "peccati2019regression",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 672,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'peccati2019regression' has no DOI; Crossref records 10.1016/j.comptc.2019.05.002 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'peccati2019regression' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.comptc.2019.05.002。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.comptc.2019.05.002",
+        "suggestion": "10.1016/j.comptc.2019.05.002"
+      }
+    },
+    {
+      "id": "f-0ec495ba78",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "peccati2020nciplot4",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 680,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'peccati2020nciplot4' has no DOI; Crossref records 10.1021/acs.jcim.9b00950 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'peccati2020nciplot4' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jcim.9b00950。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jcim.9b00950",
+        "suggestion": "10.1021/acs.jcim.9b00950"
+      }
+    },
+    {
+      "id": "f-bfb26ac1ea",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ding2022observing",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 687,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ding2022observing' has no DOI; Crossref records 10.1021/acs.jcim.1c01406 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ding2022observing' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jcim.1c01406。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jcim.1c01406",
+        "suggestion": "10.1021/acs.jcim.1c01406"
+      }
+    },
+    {
+      "id": "f-3b91ebf983",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "jacob2024subsystem",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 697,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'jacob2024subsystem' has no DOI; Crossref records 10.1002/wcms.1700 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'jacob2024subsystem' 没有 DOI；Crossref 记录的 DOI 是 10.1002/wcms.1700。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1002/wcms.1700",
+        "suggestion": "10.1002/wcms.1700"
+      }
+    },
+    {
+      "id": "f-32c6698a14",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "wieners2026quantum",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 703,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'wieners2026quantum' has no DOI; Crossref records 10.1038/s42004-026-02038-y for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'wieners2026quantum' 没有 DOI；Crossref 记录的 DOI 是 10.1038/s42004-026-02038-y。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1038/s42004-026-02038-y",
+        "suggestion": "10.1038/s42004-026-02038-y"
+      }
+    },
+    {
+      "id": "f-40898f2f71",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "clementi1963atomic",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 718,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'clementi1963atomic' has no DOI; Crossref records 10.1063/1.1733573 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'clementi1963atomic' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.1733573。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.1733573",
+        "suggestion": "10.1063/1.1733573"
+      }
+    },
+    {
+      "id": "f-cf1e27971b",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "clementi1967atomic",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 724,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'clementi1967atomic' has no DOI; Crossref records 10.1063/1.1712084 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'clementi1967atomic' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.1712084。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.1712084",
+        "suggestion": "10.1063/1.1712084"
+      }
+    },
+    {
+      "id": "f-a91097ad2f",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "berman2000protein",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 732,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'berman2000protein' has no DOI; dblp records 10.1093/nar/28.1.235 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'berman2000protein' 没有 DOI；dblp 记录的 DOI 是 10.1093/nar/28.1.235。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "dblp",
+        "doi": "10.1093/nar/28.1.235",
+        "suggestion": "10.1093/nar/28.1.235"
+      }
+    },
+    {
+      "id": "f-860ac929aa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "bannwarth2019gfn2",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 740,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'bannwarth2019gfn2' has no DOI; Crossref records 10.1021/acs.jctc.8b01176 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'bannwarth2019gfn2' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.8b01176。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.8b01176",
+        "suggestion": "10.1021/acs.jctc.8b01176"
+      }
+    },
+    {
+      "id": "f-9dadba44b3",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hjorth2017atomic",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 749,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hjorth2017atomic' has no DOI; Crossref records 10.1088/1361-648x/aa680e for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hjorth2017atomic' 没有 DOI；Crossref 记录的 DOI 是 10.1088/1361-648x/aa680e。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/1361-648x/aa680e",
+        "suggestion": "10.1088/1361-648x/aa680e"
+      }
+    },
+    {
+      "id": "f-785c3f3669",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ehlert2021robust",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 760,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ehlert2021robust' has no DOI; Crossref records 10.1021/acs.jctc.1c00471 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ehlert2021robust' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jctc.1c00471。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jctc.1c00471",
+        "suggestion": "10.1021/acs.jctc.1c00471"
+      }
+    },
+    {
+      "id": "f-a63eebfae5",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "dunlap2000robust",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 768,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'dunlap2000robust' has no DOI; Crossref records 10.1039/b000027m for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'dunlap2000robust' 没有 DOI；Crossref 记录的 DOI 是 10.1039/b000027m。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/b000027m",
+        "suggestion": "10.1039/b000027m"
+      }
+    },
+    {
+      "id": "f-f420f8e46a",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "levy1985hellmann",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 774,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'levy1985hellmann' has no DOI; Crossref records 10.1103/physreva.32.2010 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'levy1985hellmann' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physreva.32.2010。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physreva.32.2010",
+        "suggestion": "10.1103/physreva.32.2010"
+      }
+    },
+    {
+      "id": "f-071bd7e24b",
+      "rule": "REF011",
+      "severity": "info",
+      "key": "rodriguez2009virial",
+      "field": "author",
+      "location": {
+        "file": "Article.bbl",
+        "line": 781,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'rodriguez2009virial' differ from Crossref: the entry lists 3 of 4 authors without 'and others'.",
+        "zh": "条目 'rodriguez2009virial' 的作者与 Crossref 的记录不一致：条目只列出了 4 位作者中的 3 位，且没有写 'and others'。"
+      },
+      "data": {
+        "source": "Crossref",
+        "suggestion": "Rodríguez, Juan I. and Ayers, Paul W. and Götz, Andreas W. and Castillo-Alvarado, F. L.",
+        "detail": "the entry lists 3 of 4 authors without 'and others'",
+        "detail_zh": "条目只列出了 4 位作者中的 3 位，且没有写 'and others'"
+      }
+    },
+    {
+      "id": "f-fb0c550603",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "rodriguez2009virial",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 781,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'rodriguez2009virial' has no DOI; Crossref records 10.1063/1.3160670 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'rodriguez2009virial' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.3160670。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.3160670",
+        "suggestion": "10.1063/1.3160670"
+      }
+    },
+    {
+      "id": "f-4f4dd2a195",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "grabowsky2009transferability",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 799,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'grabowsky2009transferability' has no DOI; Crossref records 10.1107/s0108768109016966 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'grabowsky2009transferability' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s0108768109016966。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s0108768109016966",
+        "suggestion": "10.1107/s0108768109016966"
+      }
+    },
+    {
+      "id": "f-7967726bb6",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "dittrich2002reproducability",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 808,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'dittrich2002reproducability' has no DOI; Crossref records 10.1107/s0108768102005839 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'dittrich2002reproducability' 没有 DOI；Crossref 记录的 DOI 是 10.1107/s0108768102005839。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1107/s0108768102005839",
+        "suggestion": "10.1107/s0108768102005839"
+      }
+    },
+    {
+      "id": "f-8ffbdbac79",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "lehtola2018recent",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 818,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'lehtola2018recent' has no DOI; Crossref records 10.1016/j.softx.2017.11.002 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'lehtola2018recent' 没有 DOI；Crossref 记录的 DOI 是 10.1016/j.softx.2017.11.002。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1016/j.softx.2017.11.002",
+        "suggestion": "10.1016/j.softx.2017.11.002"
+      }
+    },
+    {
+      "id": "f-7354ca61b0",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "hartwigsen1998relativistic",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 825,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'hartwigsen1998relativistic' has no DOI; Crossref records 10.1103/physrevb.58.3641 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'hartwigsen1998relativistic' 没有 DOI；Crossref 记录的 DOI 是 10.1103/physrevb.58.3641。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1103/physrevb.58.3641",
+        "suggestion": "10.1103/physrevb.58.3641"
+      }
+    },
+    {
+      "id": "f-99b2dcf2c2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "moldabekov2025nonlocal",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 832,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'moldabekov2025nonlocal' has no DOI; Crossref records 10.1088/2516-1075/adbf5a for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'moldabekov2025nonlocal' 没有 DOI；Crossref 记录的 DOI 是 10.1088/2516-1075/adbf5a。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1088/2516-1075/adbf5a",
+        "suggestion": "10.1088/2516-1075/adbf5a"
+      }
+    },
+    {
+      "id": "f-ff7dcf0f04",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "li2025gpu4pyscf",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 856,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'li2025gpu4pyscf' has no DOI; Crossref records 10.1021/acs.jpca.4c05876 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'li2025gpu4pyscf' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpca.4c05876。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpca.4c05876",
+        "suggestion": "10.1021/acs.jpca.4c05876"
+      }
+    },
+    {
+      "id": "f-90e69f1ed1",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "mardirossian2016wb97mv",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 864,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'mardirossian2016wb97mv' has no DOI; Crossref records 10.1063/1.4952647 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'mardirossian2016wb97mv' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.4952647。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.4952647",
+        "suggestion": "10.1063/1.4952647"
+      }
+    },
+    {
+      "id": "f-50ed8151f9",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "weigend2005def2",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 871,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'weigend2005def2' has no DOI; Crossref records 10.1039/b508541a for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'weigend2005def2' 没有 DOI；Crossref 记录的 DOI 是 10.1039/b508541a。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1039/b508541a",
+        "suggestion": "10.1039/b508541a"
+      }
+    },
+    {
+      "id": "f-1e0d0bb7d5",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "rappoport2010property",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 878,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'rappoport2010property' has no DOI; Crossref records 10.1063/1.3484283 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'rappoport2010property' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.3484283。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.3484283",
+        "suggestion": "10.1063/1.3484283"
+      }
+    },
+    {
+      "id": "f-a8fedb8bb5",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "neese2020orca",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 884,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'neese2020orca' has no DOI; Crossref records 10.1063/5.0004608 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'neese2020orca' 没有 DOI；Crossref 记录的 DOI 是 10.1063/5.0004608。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/5.0004608",
+        "suggestion": "10.1063/5.0004608"
+      }
+    },
+    {
+      "id": "f-752c91051c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "furness2020r2scan",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 890,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'furness2020r2scan' has no DOI; Crossref records 10.1021/acs.jpclett.0c02405 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'furness2020r2scan' 没有 DOI；Crossref 记录的 DOI 是 10.1021/acs.jpclett.0c02405。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1021/acs.jpclett.0c02405",
+        "suggestion": "10.1021/acs.jpclett.0c02405"
+      }
+    },
+    {
+      "id": "f-f4064612e2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "dunning1989gaussian",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 898,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'dunning1989gaussian' has no DOI; Crossref records 10.1063/1.456153 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'dunning1989gaussian' 没有 DOI；Crossref 记录的 DOI 是 10.1063/1.456153。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1063/1.456153",
+        "suggestion": "10.1063/1.456153"
+      }
+    },
+    {
+      "id": "f-ca2e832857",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "barnett2019finufft",
+      "field": "doi",
+      "location": {
+        "file": "Article.bbl",
+        "line": 904,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'barnett2019finufft' has no DOI; Crossref records 10.1137/18m120885x for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'barnett2019finufft' 没有 DOI；Crossref 记录的 DOI 是 10.1137/18m120885x。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1137/18m120885x",
+        "suggestion": "10.1137/18m120885x"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 114,
+    "truncated": false
+  }
+}

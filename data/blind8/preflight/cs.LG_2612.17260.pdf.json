@@ -1,0 +1,1677 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:04:23+00:00",
+    "finished_at": "2026-12-14T02:06:49+00:00",
+    "build_data": null,
+    "notes": []
+  },
+  "project": {
+    "root": "C:/Users/c9408/Desktop/SLAY HACKS/data/pdfs/blind8",
+    "main": null,
+    "bib_files": [
+      "cs.LG_2612.17260.pdf"
+    ],
+    "entries": 57,
+    "cited_keys": 0
+  },
+  "summary": {
+    "errors": 3,
+    "warnings": 8,
+    "infos": 15,
+    "total_findings": 26
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 43,
+      "metadata_mismatch": 5,
+      "identifier_conflict": 3,
+      "not_found": 0,
+      "cannot_determine": 6
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 20,
+        "cache_hits": 11,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 1,
+        "cache_hits": 122,
+        "stale_hits": 0,
+        "negatives": 1,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 0,
+        "cache_hits": 2,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 2,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "ref1",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-18593a87c3"
+      ]
+    },
+    {
+      "key": "ref2",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2502.02737",
+        "title": "SmolLM2: When Smol Goes Big -- Data-Centric Training of a Small Language Model",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref3",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "arxiv",
+        "id": "2511.17127",
+        "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-a7ca910e13"
+      ]
+    },
+    {
+      "key": "ref4",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2470f31b51"
+      ]
+    },
+    {
+      "key": "ref5",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2605-29664",
+        "title": "AMDP: Asynchronous Multi-Directional Pipeline Parallelism for Large-Scale Models Training",
+        "year": 2026,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref6",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-1307",
+        "title": "SAPipe: Staleness-Aware Pipeline for Data Parallel DNN Training",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-1307"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref7",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2601.09200",
+        "title": "A.X K1 Technical Report",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-7152d98de0"
+      ]
+    },
+    {
+      "key": "ref8",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2606.07881",
+        "title": "Breaking the Bubble: Asynchronous Pipeline Parallel Training with Bounded Weight Inconsistency",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref9",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2505.02222",
+        "title": "Practical Efficiency of Muon for Pretraining",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref10",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2403.08837",
+        "title": "Cyclic Data Parallelism for Efficient Parallelism of Deep Neural Networks",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref11",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "1911.04610",
+        "title": "XPipe: Efficient Pipeline Model Parallelism for Multi-GPU DNN Training",
+        "year": 2019,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref12",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/tkde.2025.3543225",
+        "title": "PipeOptim: Ensuring Effective 1F1B Schedule With Optimizer-Dependent Weight Prediction",
+        "year": 2025,
+        "venue": "IEEE Transactions on Knowledge and Data Engineering",
+        "doi": "10.1109/tkde.2025.3543225"
+      },
+      "findings": []
+    },
+    {
+      "key": "ref13",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/nips/HageleBKAWJ24",
+        "title": "Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations",
+        "year": 2024,
+        "venue": "NeurIPS",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref14",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-2176",
+        "title": "Training Compute-Optimal Large Language Models",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-2176"
+      },
+      "findings": [
+        "f-68891db439"
+      ]
+    },
+    {
+      "key": "ref15",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2606.03498",
+        "title": "Demystifying Pipeline Parallelism: First Theory for PipeDream",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref16",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2603-21191",
+        "title": "On the Role of Batch Size in Stochastic Conditional Gradient Methods",
+        "year": 2026,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": [
+        "f-a2be6b1bb1"
+      ]
+    },
+    {
+      "key": "ref17",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-dae67fbad8"
+      ]
+    },
+    {
+      "key": "ref18",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2602.03515",
+        "title": "Mitigating Staleness in Asynchronous Pipeline Parallelism via Basis Rotation",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref19",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2507.20534",
+        "title": "Kimi K2: Open Agentic Intelligence",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref20",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-1251",
+        "title": "Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-1251"
+      },
+      "findings": [
+        "f-4acfecd9d2"
+      ]
+    },
+    {
+      "key": "ref21",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2503.04715",
+        "title": "Predictable Scale: Part I, Step Law -- Optimal Hyperparameter Scaling Law in Large Language Model Pretraining",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref22",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2412.19437",
+        "title": "DeepSeek-V3 Technical Report",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref23",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2502.16982",
+        "title": "Muon is Scalable for LLM Training",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref24",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "arxiv",
+        "id": "2402.14905",
+        "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+        "year": 2024,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-d7af7ce5a6"
+      ]
+    },
+    {
+      "key": "ref25",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/LoshchilovH19",
+        "title": "Decoupled Weight Decay Regularization",
+        "year": 2019,
+        "venue": "ICLR (Poster)",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref26",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-293ebbc4f6"
+      ]
+    },
+    {
+      "key": "ref27",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-902127bcfd"
+      ]
+    },
+    {
+      "key": "ref28",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/MaranjyanR26",
+        "title": "Ringleader ASGD: The First Asynchronous SGD with Optimal Time Complexity under Data Heterogeneity",
+        "year": 2026,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref29",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/uai/MaranjyanOR25",
+        "title": "MindFlayer SGD: Efficient Parallel SGD in the Presence of Heterogeneous and Random Worker Compute Times",
+        "year": 2025,
+        "venue": "UAI",
+        "doi": null
+      },
+      "findings": [
+        "f-591acb236c"
+      ]
+    },
+    {
+      "key": "ref30",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/MaranjyanSRO25",
+        "title": "ATA: Adaptive Task Allocation for Efficient Resource Management in Distributed Machine Learning",
+        "year": 2025,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref31",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/MaranjyanTR25",
+        "title": "Ringmaster ASGD: The First Asynchronous SGD with Optimal Time Complexity",
+        "year": 2025,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref32",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-2605-20866",
+        "title": "LOSCAR-SGD: Local SGD with Communication-Computation Overlap and Delay-Corrected Sparse Model Averaging",
+        "year": 2026,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref33",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "1812.06162",
+        "title": "An Empirical Model of Large-Batch Training",
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref34",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/085713-3898",
+        "title": "Critical Batch Size Revisited: A Simple Empirical Approach to Large-Batch Language Model Training",
+        "year": 2025,
+        "venue": "Advances in Neural Information Processing Systems 38",
+        "doi": "10.52202/085713-3898"
+      },
+      "findings": [
+        "f-5f5b4d5882"
+      ]
+    },
+    {
+      "key": "ref35",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/068431-0031",
+        "title": "Asynchronous SGD Beats Minibatch SGD Under Arbitrary Delays",
+        "year": 2022,
+        "venue": "Advances in Neural Information Processing Systems 35",
+        "doi": "10.52202/068431-0031"
+      },
+      "findings": [
+        "f-c2f6d6dd97"
+      ]
+    },
+    {
+      "key": "ref36",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/3341301.3359646",
+        "title": "PipeDream",
+        "year": 2019,
+        "venue": "Proceedings of the 27th ACM Symposium on Operating Systems Principles",
+        "doi": "10.1145/3341301.3359646"
+      },
+      "findings": [
+        "f-26efb7adaa"
+      ]
+    },
+    {
+      "key": "ref37",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/NarayananPSCZ21",
+        "title": "Memory-Efficient Pipeline-Parallel DNN Training",
+        "year": 2021,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref38",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1145/3458817.3476209",
+        "title": "Efficient large-scale language model training on GPU clusters using megatron-LM",
+        "year": 2021,
+        "venue": "Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+        "doi": "10.1145/3458817.3476209"
+      },
+      "findings": [
+        "f-88beaed15c"
+      ]
+    },
+    {
+      "key": "ref39",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.52202/079017-0970",
+        "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+        "year": 2024,
+        "venue": "Advances in Neural Information Processing Systems 37",
+        "doi": "10.52202/079017-0970"
+      },
+      "findings": [
+        "f-98f31a4f41"
+      ]
+    },
+    {
+      "key": "ref40",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-161a545c48"
+      ]
+    },
+    {
+      "key": "ref41",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/QiWHL24",
+        "title": "Zero Bubble (Almost) Pipeline Parallelism",
+        "year": 2024,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref42",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/sc41405.2020.00024",
+        "title": "ZeRO: Memory optimizations Toward Training Trillion Parameter Models",
+        "year": 2020,
+        "venue": "SC20: International Conference for High Performance Computing, Networking, Storage and Analysis",
+        "doi": "10.1109/sc41405.2020.00024"
+      },
+      "findings": [
+        "f-a764d387da"
+      ]
+    },
+    {
+      "key": "ref43",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "journals/corr/abs-1106-5730",
+        "title": "HOGWILD!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent",
+        "year": 2011,
+        "venue": "CoRR",
+        "doi": null
+      },
+      "findings": [
+        "f-4dcbcc9fb2"
+      ]
+    },
+    {
+      "key": "ref44",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2101.06840",
+        "title": "ZeRO-Offload: Democratizing Billion-Scale Model Training",
+        "year": 2021,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref45",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2605.18174",
+        "title": "Ringmaster LMO: Asynchronous Linear Minimization Oracle Momentum Method",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref46",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "1909.05350",
+        "title": "The Error-Feedback Framework: Better Rates for SGD with Delayed Gradients and Compressed Communication",
+        "year": 2019,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref47",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-727912594a"
+      ]
+    },
+    {
+      "key": "ref48",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2605.08871",
+        "title": "Rennala MVR: Improved Time Complexity for Parallel Stochastic Optimization via Momentum-Based Variance Reduction",
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref49",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "AMBIGUOUS_CANDIDATES"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-937b9cc86f"
+      ]
+    },
+    {
+      "key": "ref50",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "crossref",
+        "id": "10.1109/tpami.2024.3423382",
+        "title": "Adan: Adaptive Nesterov Momentum Algorithm for Faster Optimizing Deep Models",
+        "year": 2024,
+        "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "doi": "10.1109/tpami.2024.3423382"
+      },
+      "findings": [
+        "f-7436a87db2"
+      ]
+    },
+    {
+      "key": "ref51",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [
+        "preprint_published"
+      ],
+      "matched": {
+        "source": "arxiv",
+        "id": "1910.05124",
+        "title": "PipeMare: Asynchronous Pipeline Parallel DNN Training",
+        "year": 2019,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": [
+        "f-a6fc9df37b"
+      ]
+    },
+    {
+      "key": "ref52",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "1708.03888",
+        "title": "Large Batch Training of Convolutional Networks",
+        "year": 2017,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref53",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/YouLRHKBSDKH20",
+        "title": "Large Batch Optimization for Deep Learning: Training BERT in 76 minutes",
+        "year": 2020,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref54",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/iclr/ZhangM0WZGFK25",
+        "title": "How Does Critical Batch Size Scale in Pre-training?",
+        "year": 2025,
+        "venue": "ICLR",
+        "doi": null
+      },
+      "findings": []
+    },
+    {
+      "key": "ref55",
+      "verdict": "metadata_mismatch",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "dblp",
+        "id": "conf/icml/ZhuangWLT0L21",
+        "title": "Accumulated Decoupled Learning with Gradient Staleness Mitigation for Convolutional Neural Networks",
+        "year": 2021,
+        "venue": "ICML",
+        "doi": null
+      },
+      "findings": [
+        "f-774c3d0cd8"
+      ]
+    },
+    {
+      "key": "ref56",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-923c6e612c"
+      ]
+    },
+    {
+      "key": "ref57",
+      "verdict": "verified",
+      "reasons": [],
+      "flags": [],
+      "matched": {
+        "source": "arxiv",
+        "id": "2507.22448",
+        "title": "Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance",
+        "year": 2025,
+        "venue": "arXiv",
+        "doi": null
+      },
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-18593a87c3",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "ref1",
+      "field": "eprint",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 645,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The eprint of 'ref1' (2608.28308) resolves to a different work in arXiv: \"Deriving Scaling Laws for OpenEuroLLM Models: Learning Rate, Batch Size and Loss\" (Ajroldi et al., 2026).",
+        "zh": "条目 'ref1' 的 eprint（2608.28308）在 arXiv 中指向另一篇作品：\"Deriving Scaling Laws for OpenEuroLLM Models: Learning Rate, Batch Size and Loss\"（Ajroldi et al.，2026）。"
+      },
+      "data": {
+        "identifier": "2608.28308",
+        "source": "arXiv",
+        "found_title": "Deriving Scaling Laws for OpenEuroLLM Models: Learning Rate, Batch Size and Loss",
+        "found_authors": "Ajroldi et al.",
+        "found_year": 2026,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-2470f31b51",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "ref4",
+      "field": "eprint",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 661,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The eprint of 'ref4' (1809.02839) resolves to a different work in arXiv: \"Efficient and Robust Parallel DNN Training through Model Parallelism on Multi-GPU Platform\" (Chen et al., 2018).",
+        "zh": "条目 'ref4' 的 eprint（1809.02839）在 arXiv 中指向另一篇作品：\"Efficient and Robust Parallel DNN Training through Model Parallelism on Multi-GPU Platform\"（Chen et al.，2018）。"
+      },
+      "data": {
+        "identifier": "1809.02839",
+        "source": "arXiv",
+        "found_title": "Efficient and Robust Parallel DNN Training through Model Parallelism on Multi-GPU Platform",
+        "found_authors": "Chen et al.",
+        "found_year": 2018,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-161a545c48",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "ref40",
+      "field": "eprint",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 782,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The eprint of 'ref40' (2605.27605) resolves to a different work in arXiv: \"Laguna M.1/XS.2 Technical Report\" (Abadji et al., 2026).",
+        "zh": "条目 'ref40' 的 eprint（2605.27605）在 arXiv 中指向另一篇作品：\"Laguna M.1/XS.2 Technical Report\"（Abadji et al.，2026）。"
+      },
+      "data": {
+        "identifier": "2605.27605",
+        "source": "arXiv",
+        "found_title": "Laguna M.1/XS.2 Technical Report",
+        "found_authors": "Abadji et al.",
+        "found_year": 2026,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-a7ca910e13",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "ref3",
+      "field": "eprint",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 655,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref3' cites a preprint that has been published in ISC High Performance (2026), DOI 10.23919/isc.2026.11520488. Cite the published version and keep the eprint field.",
+        "zh": "'ref3' 引用的预印本已正式发表于 ISC High Performance（2026），DOI 10.23919/isc.2026.11520488。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "ISC High Performance",
+        "found_year": 2026,
+        "published_id": "conf/supercomputer/AnthonyTSRMGSWI26",
+        "doi": "10.23919/isc.2026.11520488",
+        "doi_note": ", DOI 10.23919/isc.2026.11520488",
+        "doi_note_zh": "，DOI 10.23919/isc.2026.11520488",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "ISC High Performance"
+          ],
+          [
+            "year",
+            "2026"
+          ],
+          [
+            "doi",
+            "10.23919/isc.2026.11520488"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-7152d98de0",
+      "rule": "REF013",
+      "severity": "warning",
+      "key": "ref7",
+      "field": "year",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 673,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref7' gives the year 2016, but arXiv records 2026.",
+        "zh": "条目 'ref7' 的年份是 2016，但 arXiv 记录为 2026。"
+      },
+      "data": {
+        "source": "arXiv",
+        "year": 2016,
+        "found_years": "2026",
+        "suggestion": "2026"
+      }
+    },
+    {
+      "id": "f-a2be6b1bb1",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref16",
+      "field": "author",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 703,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref16' differ from dblp: other given names: Tony Silveti-Falls (recorded: Antonio Silveti-Falls).",
+        "zh": "条目 'ref16' 的作者与 dblp 的记录不一致：名字不同：Tony Silveti-Falls（记录为 Antonio Silveti-Falls）。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [],
+        "suggestion": "Islamov, Rustem and Machacek, Roman and Lucchi, Aurélien and Silveti-Falls, Antonio and Gorbunov, Eduard and Cevher, Volkan",
+        "detail": "other given names: Tony Silveti-Falls (recorded: Antonio Silveti-Falls)",
+        "detail_zh": "名字不同：Tony Silveti-Falls（记录为 Antonio Silveti-Falls）"
+      }
+    },
+    {
+      "id": "f-d7af7ce5a6",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "ref24",
+      "field": "eprint",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 729,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref24' cites a preprint that has been published in ICML (2024). Cite the published version and keep the eprint field.",
+        "zh": "'ref24' 引用的预印本已正式发表于 ICML（2024）。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "ICML",
+        "found_year": 2024,
+        "published_id": "conf/icml/Liu0ILTFXCSKLC24",
+        "doi": "",
+        "doi_note": "",
+        "doi_note_zh": "",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "ICML"
+          ],
+          [
+            "year",
+            "2024"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-591acb236c",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref29",
+      "field": "author",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 746,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref29' differ from dblp: other given names: Artavazd Maranjyan (recorded: Arto Maranjyan).",
+        "zh": "条目 'ref29' 的作者与 dblp 的记录不一致：名字不同：Artavazd Maranjyan（记录为 Arto Maranjyan）。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [],
+        "suggestion": "Maranjyan, Arto and Omar, Omar Shaikh and Richtárik, Peter",
+        "detail": "other given names: Artavazd Maranjyan (recorded: Arto Maranjyan)",
+        "detail_zh": "名字不同：Artavazd Maranjyan（记录为 Arto Maranjyan）"
+      }
+    },
+    {
+      "id": "f-4dcbcc9fb2",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref43",
+      "field": "author",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 794,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref43' differ from dblp: the first author is Feng Niu.",
+        "zh": "条目 'ref43' 的作者与 dblp 的记录不一致：第一作者应为 Feng Niu。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [],
+        "suggestion": "Niu, Feng and Recht, Benjamin and Ré, Christopher and Wright, Stephen J.",
+        "detail": "the first author is Feng Niu",
+        "detail_zh": "第一作者应为 Feng Niu"
+      }
+    },
+    {
+      "id": "f-a6fc9df37b",
+      "rule": "REF015",
+      "severity": "warning",
+      "key": "ref51",
+      "field": "eprint",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 816,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref51' cites a preprint that has been published in MLSys (2021). Cite the published version and keep the eprint field.",
+        "zh": "'ref51' 引用的预印本已正式发表于 MLSys（2021）。建议改引正式版本，并保留 eprint 字段。"
+      },
+      "data": {
+        "found_venue": "MLSys",
+        "found_year": 2021,
+        "published_id": "conf/mlsys/Yang00RAS21",
+        "doi": "",
+        "doi_note": "",
+        "doi_note_zh": "",
+        "published_fields": [
+          [
+            "@type",
+            "inproceedings"
+          ],
+          [
+            "booktitle",
+            "MLSys"
+          ],
+          [
+            "year",
+            "2021"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f-774c3d0cd8",
+      "rule": "REF011",
+      "severity": "warning",
+      "key": "ref55",
+      "field": "author",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 831,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The authors of 'ref55' differ from dblp: not on the record: Toh Kar-Ann.",
+        "zh": "条目 'ref55' 的作者与 dblp 的记录不一致：记录中没有：Toh Kar-Ann。"
+      },
+      "data": {
+        "source": "dblp",
+        "missing": [
+          "Toh Kar-Ann"
+        ],
+        "suggestion": "Zhuang, Huiping and Weng, Zhenyu and Luo, Fulin and Toj, Kar-Ann and Li, Haizhou and Lin, Zhiping",
+        "detail": "not on the record: Toh Kar-Ann",
+        "detail_zh": "记录中没有：Toh Kar-Ann"
+      }
+    },
+    {
+      "id": "f-68891db439",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref14",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 696,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref14' has no DOI; Crossref records 10.52202/068431-2176 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref14' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-2176。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-2176",
+        "suggestion": "10.52202/068431-2176"
+      }
+    },
+    {
+      "id": "f-dae67fbad8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref17",
+      "field": null,
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 706,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref17' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref17'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-4acfecd9d2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref20",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 714,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref20' has no DOI; Crossref records 10.52202/068431-1251 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref20' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-1251。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-1251",
+        "suggestion": "10.52202/068431-1251"
+      }
+    },
+    {
+      "id": "f-293ebbc4f6",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref26",
+      "field": null,
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 735,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref26' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'ref26'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-902127bcfd",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref27",
+      "field": null,
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 738,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref27' could not be verified: similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'ref27'：存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "similar works exist but none matches unambiguously",
+        "reasons_text_zh": "存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-5f5b4d5882",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref34",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 760,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref34' has no DOI; Crossref records 10.52202/085713-3898 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref34' 没有 DOI；Crossref 记录的 DOI 是 10.52202/085713-3898。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/085713-3898",
+        "suggestion": "10.52202/085713-3898"
+      }
+    },
+    {
+      "id": "f-c2f6d6dd97",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref35",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 763,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref35' has no DOI; Crossref records 10.52202/068431-0031 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref35' 没有 DOI；Crossref 记录的 DOI 是 10.52202/068431-0031。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/068431-0031",
+        "suggestion": "10.52202/068431-0031"
+      }
+    },
+    {
+      "id": "f-26efb7adaa",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref36",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 766,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref36' has no DOI; Crossref records 10.1145/3341301.3359646 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref36' 没有 DOI；Crossref 记录的 DOI 是 10.1145/3341301.3359646。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1145/3341301.3359646",
+        "suggestion": "10.1145/3341301.3359646"
+      }
+    },
+    {
+      "id": "f-88beaed15c",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref38",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 774,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref38' has no DOI; Crossref records 10.1145/3458817.3476209 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref38' 没有 DOI；Crossref 记录的 DOI 是 10.1145/3458817.3476209。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1145/3458817.3476209",
+        "suggestion": "10.1145/3458817.3476209"
+      }
+    },
+    {
+      "id": "f-98f31a4f41",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref39",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 779,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref39' has no DOI; Crossref records 10.52202/079017-0970 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref39' 没有 DOI；Crossref 记录的 DOI 是 10.52202/079017-0970。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.52202/079017-0970",
+        "suggestion": "10.52202/079017-0970"
+      }
+    },
+    {
+      "id": "f-a764d387da",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref42",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 791,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref42' has no DOI; Crossref records 10.1109/sc41405.2020.00024 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref42' 没有 DOI；Crossref 记录的 DOI 是 10.1109/sc41405.2020.00024。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1109/sc41405.2020.00024",
+        "suggestion": "10.1109/sc41405.2020.00024"
+      }
+    },
+    {
+      "id": "f-727912594a",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref47",
+      "field": null,
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 805,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref47' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'ref47'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-937b9cc86f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref49",
+      "field": null,
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 810,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref49' could not be verified: similar works exist but none matches unambiguously.",
+        "zh": "无法核实 'ref49'：存在相似作品，但无法确定是哪一篇。"
+      },
+      "data": {
+        "reasons": [
+          "AMBIGUOUS_CANDIDATES"
+        ],
+        "reasons_text": "similar works exist but none matches unambiguously",
+        "reasons_text_zh": "存在相似作品，但无法确定是哪一篇"
+      }
+    },
+    {
+      "id": "f-7436a87db2",
+      "rule": "REF016",
+      "severity": "info",
+      "key": "ref50",
+      "field": "doi",
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 813,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref50' has no DOI; Crossref records 10.1109/tpami.2024.3423382 for it. Adding it makes the reference unambiguous.",
+        "zh": "条目 'ref50' 没有 DOI；Crossref 记录的 DOI 是 10.1109/tpami.2024.3423382。补上它可以让这条引用不再有歧义。"
+      },
+      "data": {
+        "source": "Crossref",
+        "doi": "10.1109/tpami.2024.3423382",
+        "suggestion": "10.1109/tpami.2024.3423382"
+      }
+    },
+    {
+      "id": "f-923c6e612c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "ref56",
+      "field": null,
+      "location": {
+        "file": "cs.LG_2612.17260.pdf",
+        "line": 836,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'ref56' could not be verified: too recent to be indexed yet.",
+        "zh": "无法核实 'ref56'：过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "TOO_NEW"
+        ],
+        "reasons_text": "too recent to be indexed yet",
+        "reasons_text_zh": "过新，可能尚未被收录"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 26,
+    "truncated": false
+  }
+}

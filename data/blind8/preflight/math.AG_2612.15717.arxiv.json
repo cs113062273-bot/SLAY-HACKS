@@ -1,0 +1,614 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "paper-preflight",
+    "version": "1.0.0"
+  },
+  "run": {
+    "complete": true,
+    "started_at": "2026-12-14T02:06:51+00:00",
+    "finished_at": "2026-12-14T02:08:00+00:00",
+    "build_data": null,
+    "notes": [
+      "References read from logMS.bbl: no .bib file was found. Fixes are not proposed for a compiled bibliography."
+    ]
+  },
+  "project": {
+    "root": "C:/Users/c9408/AppData/Local/Temp/paper-preflight-arxiv-cmnpi24m/2612.15717v1",
+    "main": "logMS.tex",
+    "bib_files": [
+      "logMS.bbl"
+    ],
+    "entries": 12,
+    "cited_keys": 12
+  },
+  "summary": {
+    "errors": 1,
+    "warnings": 0,
+    "infos": 12,
+    "total_findings": 13
+  },
+  "verification": {
+    "mode": "online",
+    "verdicts": {
+      "verified": 0,
+      "metadata_mismatch": 0,
+      "identifier_conflict": 1,
+      "not_found": 0,
+      "cannot_determine": 11
+    },
+    "unverified_offline": 0,
+    "sources": {
+      "arxiv": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {
+          "rate_limited": 1
+        }
+      },
+      "cran": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "crossref": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "datacite": {
+        "requests": 1,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "dblp": {
+        "requests": 2,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 2,
+        "unavailable": {}
+      },
+      "doiorg": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "github": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "huggingface": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openalex": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openlibrary": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "openml": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pubmed": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "pypi": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "wayback": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      },
+      "web": {
+        "requests": 0,
+        "cache_hits": 0,
+        "stale_hits": 0,
+        "negatives": 0,
+        "unavailable": {}
+      }
+    }
+  },
+  "references": [
+    {
+      "key": "AHI25",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-66cc031be4"
+      ]
+    },
+    {
+      "key": "logDM",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-5591f6111c"
+      ]
+    },
+    {
+      "key": "logSH",
+      "verdict": "identifier_conflict",
+      "reasons": [],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2f091ec55a"
+      ]
+    },
+    {
+      "key": "Chen",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "SOURCES_UNAVAILABLE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-2d9384c9f8"
+      ]
+    },
+    {
+      "key": "Hoy",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "SOURCES_UNAVAILABLE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-9eb49b5843"
+      ]
+    },
+    {
+      "key": "Hoy_Oberwolfach",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-307299ba31"
+      ]
+    },
+    {
+      "key": "MV",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-de80e24947"
+      ]
+    },
+    {
+      "key": "logSHF1",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "SOURCES_UNAVAILABLE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-86c317cbcf"
+      ]
+    },
+    {
+      "key": "loghomotopy",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-0b96756980"
+      ]
+    },
+    {
+      "key": "logSHF2",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE",
+        "TOO_NEW"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-79de39b68f"
+      ]
+    },
+    {
+      "key": "VoeICM",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-6b59fc9e8f"
+      ]
+    },
+    {
+      "key": "zbMATH00963264",
+      "verdict": "cannot_determine",
+      "reasons": [
+        "GREY_LITERATURE"
+      ],
+      "flags": [],
+      "matched": null,
+      "findings": [
+        "f-b199ef9f0e"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-2f091ec55a",
+      "rule": "REF001",
+      "severity": "error",
+      "key": "logSH",
+      "field": "eprint",
+      "location": {
+        "file": "logMS.bbl",
+        "line": 9,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "The eprint of 'logSH' (2303.02729) resolves to a different work in DataCite: \"Logarithmic motivic homotopy theory\" (Binda et al., 2023).",
+        "zh": "条目 'logSH' 的 eprint（2303.02729）在 DataCite 中指向另一篇作品：\"Logarithmic motivic homotopy theory\"（Binda et al.，2023）。"
+      },
+      "data": {
+        "identifier": "2303.02729",
+        "source": "DataCite",
+        "found_title": "Logarithmic motivic homotopy theory",
+        "found_authors": "Binda et al.",
+        "found_year": 2023,
+        "remove": true
+      }
+    },
+    {
+      "id": "f-538a6c7885",
+      "rule": "RUN002",
+      "severity": "info",
+      "key": null,
+      "field": null,
+      "location": null,
+      "related": [],
+      "message": {
+        "en": "4 reference(s) were checked through DataCite because arXiv did not answer. What only arXiv knows (withdrawn papers, titles of earlier versions) was not checked; re-run later for a full check.",
+        "zh": "有 4 条文献因 arXiv 未应答，改用 DataCite 核查。只有 arXiv 掌握的信息（论文是否撤回、早期版本的标题）这次未能核查；稍后重新运行可完整核查。"
+      },
+      "data": {
+        "count": 4,
+        "sources": "arXiv",
+        "substitutes": "DataCite",
+        "substituted": [
+          "arxiv"
+        ]
+      }
+    },
+    {
+      "id": "f-66cc031be4",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "AHI25",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 3,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'AHI25' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'AHI25'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-5591f6111c",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "logDM",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 6,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'logDM' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'logDM'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-2d9384c9f8",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Chen",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 13,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Chen' could not be verified: a source was unavailable.",
+        "zh": "无法核实 'Chen'：有来源不可用。"
+      },
+      "data": {
+        "reasons": [
+          "SOURCES_UNAVAILABLE"
+        ],
+        "reasons_text": "a source was unavailable",
+        "reasons_text_zh": "有来源不可用"
+      }
+    },
+    {
+      "id": "f-9eb49b5843",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hoy",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 17,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hoy' could not be verified: a source was unavailable.",
+        "zh": "无法核实 'Hoy'：有来源不可用。"
+      },
+      "data": {
+        "reasons": [
+          "SOURCES_UNAVAILABLE"
+        ],
+        "reasons_text": "a source was unavailable",
+        "reasons_text_zh": "有来源不可用"
+      }
+    },
+    {
+      "id": "f-307299ba31",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "Hoy_Oberwolfach",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 21,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'Hoy_Oberwolfach' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'Hoy_Oberwolfach'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-de80e24947",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "MV",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 25,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'MV' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'MV'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-86c317cbcf",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "logSHF1",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 28,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'logSHF1' could not be verified: a source was unavailable.",
+        "zh": "无法核实 'logSHF1'：有来源不可用。"
+      },
+      "data": {
+        "reasons": [
+          "SOURCES_UNAVAILABLE"
+        ],
+        "reasons_text": "a source was unavailable",
+        "reasons_text_zh": "有来源不可用"
+      }
+    },
+    {
+      "id": "f-0b96756980",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "loghomotopy",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 32,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'loghomotopy' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'loghomotopy'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-79de39b68f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "logSHF2",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 35,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'logSHF2' could not be verified: grey literature without an identifier (book, report, software, web page); too recent to be indexed yet.",
+        "zh": "无法核实 'logSHF2'：没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE",
+          "TOO_NEW"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page); too recent to be indexed yet",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）；过新，可能尚未被收录"
+      }
+    },
+    {
+      "id": "f-6b59fc9e8f",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "VoeICM",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 38,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'VoeICM' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'VoeICM'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    },
+    {
+      "id": "f-b199ef9f0e",
+      "rule": "REF090",
+      "severity": "info",
+      "key": "zbMATH00963264",
+      "field": null,
+      "location": {
+        "file": "logMS.bbl",
+        "line": 41,
+        "column": 1
+      },
+      "related": [],
+      "message": {
+        "en": "'zbMATH00963264' could not be verified: grey literature without an identifier (book, report, software, web page).",
+        "zh": "无法核实 'zbMATH00963264'：没有标识符的灰色文献（图书、报告、软件、网页等）。"
+      },
+      "data": {
+        "reasons": [
+          "GREY_LITERATURE"
+        ],
+        "reasons_text": "grey literature without an identifier (book, report, software, web page)",
+        "reasons_text_zh": "没有标识符的灰色文献（图书、报告、软件、网页等）"
+      }
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 13,
+    "truncated": false
+  }
+}

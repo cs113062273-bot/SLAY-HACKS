@@ -29,4 +29,4 @@ On-screen text overlays (small, bottom left):
 - 1:55 "Samples replay recorded index responses. Uploads use live lookups."
 - 2:25 "Sources: Badalova & Mayr 2026 (104 references); eighth frozen audit, 14 PDFs, December 13, 2026."
 
-Do not say "the best" or "the strongest" about HALLMARK: paper-preflight reports the same F1 (.959) on a later version with a different scoring, and the two have not been run on identical data.
+Do not say "the best" or "the strongest" about HALLMARK: run side by side on the same 831 entries on December 14, paper-preflight scored F1 .949 and BibWarden .937, with fewer false alarms (1.9% vs 4.2%).
