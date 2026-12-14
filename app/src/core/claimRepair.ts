@@ -65,8 +65,42 @@ const VERBS: Record<string, { base: string; dir: 'down' | 'up' | 'better' | 'non
   halve: { base: 'halve', dir: 'down' }, increase: { base: 'increase', dir: 'up' }, raise: { base: 'raise', dir: 'up' },
   boost: { base: 'boost', dir: 'up' }, double: { base: 'double', dir: 'up' }, improve: { base: 'improve', dir: 'better' },
   cause: { base: 'cause', dir: 'none' }, 'lead to': { base: 'lead to', dir: 'none' }, 'protect against': { base: 'protect against', dir: 'down' },
+  // the verbs of laboratory and molecular findings
+  inhibit: { base: 'inhibit', dir: 'down' }, suppress: { base: 'suppress', dir: 'down' }, attenuate: { base: 'attenuate', dir: 'down' },
+  diminish: { base: 'diminish', dir: 'down' }, downregulate: { base: 'downregulate', dir: 'down' }, impair: { base: 'impair', dir: 'down' },
+  promote: { base: 'promote', dir: 'up' }, enhance: { base: 'enhance', dir: 'up' }, upregulate: { base: 'upregulate', dir: 'up' },
+  elevate: { base: 'elevate', dir: 'up' }, stimulate: { base: 'stimulate', dir: 'up' },
 };
-const VERB = /\b(?:(significantly|statistically significantly|substantially|markedly|dramatically|greatly|strongly|consistently|effectively)\s+)?(reduc(?:es|ed|e)|lower(?:s|ed)?|decreas(?:es|ed|e)|increas(?:es|ed|e)|rais(?:es|ed|e)|improv(?:es|ed|e)|prevent(?:s|ed)?|caus(?:es|ed|e)|cuts?|boost(?:s|ed)?|protect(?:s|ed)? against|leads? to|led to|eliminat(?:es|ed|e)|halv(?:es|ed|e)|doubl(?:es|ed|e))\b/gi;
+const VERB = /\b(?:(significantly|statistically significantly|substantially|markedly|dramatically|greatly|strongly|consistently|effectively)\s+)?(reduc(?:es|ed|e)|lower(?:s|ed)?|decreas(?:es|ed|e)|increas(?:es|ed|e)|rais(?:es|ed|e)|improv(?:es|ed|e)|prevent(?:s|ed)?|caus(?:es|ed|e)|cuts?|boost(?:s|ed)?|protect(?:s|ed)? against|leads? to|led to|eliminat(?:es|ed|e)|halv(?:es|ed|e)|doubl(?:es|ed|e)|inhibit(?:s|ed)?|suppress(?:es|ed)?|attenuat(?:es|ed|e)|diminish(?:es|ed)?|(?:down|up)-?regulat(?:es|ed|e)|impair(?:s|ed)?|promot(?:es|ed|e)|enhanc(?:es|ed|e)|elevat(?:es|ed|e)|stimulat(?:es|ed|e))\b/gi;
+/** A copular comparative: "X was higher in Y", "levels are significantly lower", "expression is elevated". */
+const COMPARATIVE = /\b(is|are|was|were)\s+(?:(significantly|statistically significantly|substantially|markedly|consistently)\s+)?(higher|lower|greater|smaller|elevated|reduced|increased|decreased|upregulated|downregulated)\b/gi;
+const COMPARATIVE_DIR: Record<string, 'up' | 'down'> = { higher: 'up', greater: 'up', elevated: 'up', increased: 'up', upregulated: 'up', lower: 'down', smaller: 'down', reduced: 'down', decreased: 'down', downregulated: 'down' };
+const OPPOSITE_ADJ: Record<string, string> = { higher: 'lower', lower: 'higher', greater: 'smaller', smaller: 'greater', elevated: 'reduced', reduced: 'elevated', increased: 'decreased', decreased: 'increased', upregulated: 'downregulated', downregulated: 'upregulated' };
+
+const EFFECT_WORD = /\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i;
+// "promoter" and "enhancer" are genomic elements, not changes
+const DOWN_WORD = /\b(?:reduc|lower|decreas|declin|attenuat|diminish|inhibit|suppress|down-?regulat)\w*|\b(?:fell|dropped|smaller)\b/i;
+const UP_WORD = /\b(?:increas|higher|elevat|rais|up-?regulat)\w*|\b(?:promot(?:e|es|ed|ing)|enhanc(?:e|es|ed|ing|ement)|rose|doubled|greater)\b/i;
+
+/**
+ * The source's word for the opposite change, when it sits within a few words of the claim's outcome ("reduced the
+ * incidence of cancer" against "increases cancer incidence") and no same-direction word does. A change word elsewhere
+ * in a long sentence belongs to another clause and says nothing about this outcome.
+ */
+function oppositeNear(sentence: string, object: string, same: RegExp, other: RegExp, before = false): string | undefined {
+  const w = words(object);
+  const target = new Set(before ? w.slice(-3) : w.slice(0, 3));
+  if (!target.size) return undefined;
+  const toks = sentence.split(/\s+/);
+  const near = (k: number) => toks.slice(Math.max(0, k - 5), k + 6).some((t) => words(t).some((w) => target.has(w)));
+  let found: string | undefined;
+  for (let k = 0; k < toks.length; k++) {
+    if (!near(k)) continue;
+    if (same.test(toks[k])) return undefined;
+    if (!found && other.test(toks[k])) found = toks[k].match(other)![0];
+  }
+  return found;
+}
 
 export interface Predicate {
   start: number;
@@ -78,22 +112,51 @@ export interface Predicate {
   base: string;
   dir: 'down' | 'up' | 'better' | 'none';
   tense: 'past' | 'singular' | 'plural';
+  /** "was" in "was higher": a copular comparative, negated and reversed on the adjective */
+  copula?: string;
 }
 
 /** The claim's main effect predicate ("significantly reduces"), skipping adjectives ("a reduced ejection fraction") and negated verbs. */
 export function mainPredicate(claim: string): Predicate | undefined {
+  const verb = verbPredicate(claim);
+  const cmp = comparativePredicate(claim);
+  return cmp && (!verb || cmp.start < verb.start) ? cmp : verb;
+}
+
+function comparativePredicate(claim: string): Predicate | undefined {
+  for (const m of claim.matchAll(COMPARATIVE)) {
+    // "which was higher" and "that were lower" describe something else; a negated copula is already a null claim
+    if (/\b(?:who|which|that|not)\s*$/i.test(claim.slice(Math.max(0, m.index! - 12), m.index!))) continue;
+    const copula = m[1].toLowerCase();
+    const adj = m[3].toLowerCase();
+    const adjStart = m.index! + m[0].length - m[3].length;
+    return {
+      start: m.index!, end: m.index! + m[0].length, verbStart: adjStart, adverb: m[2]?.toLowerCase(), verb: adj, base: adj,
+      dir: COMPARATIVE_DIR[adj], tense: copula === 'was' || copula === 'were' ? 'past' : copula === 'is' ? 'singular' : 'plural', copula,
+    };
+  }
+  return undefined;
+}
+
+function verbPredicate(claim: string): Predicate | undefined {
   for (const m of claim.matchAll(VERB)) {
     const before = claim.slice(Math.max(0, m.index! - 24), m.index!);
     if (/\b(?:a|an|the|of|with|and|in|to|by|for|than|not|no|never|n't|did|does|do|may|might|could|can|would|will|should|to)\s*$/i.test(before)) continue;
     if (/\b(?:who|which|that)\s*$/i.test(before)) continue;
-    const verb = m[2].toLowerCase();
+    // a change noun, not the predicate: "a significant increase", "a 47% increase", "significant increases in distress"
+    const form = m[2].toLowerCase();
+    if (!/(?:ed|s)$/.test(form) && /\b(?:a|an)\s+(?:[\p{L}\d%.,–-]+\s+){1,2}$/iu.test(before)) continue;
+    if (/\d\s*(?:%|percent|-fold)\s+$/i.test(before)) continue; // "48% increase among", "a 30% reduced risk"
+    if (!/ed$/.test(form) && /^\s+(?:in|of)\b(?!\s+(?:vitro|vivo|situ)\b)/i.test(claim.slice(m.index! + m[0].length))
+      && /\b(?:\p{L}+(?:ant|ent|al|ic|ive|ous)|large|small|marked|modest|further|greater|overall|sharp|slight|rapid|steady|similar|such|no|any|many|several|few|these|those|their|its|\d+(?:\.\d+)?%?)\s+$/iu.test(before)) continue;
+    const verb = form;
     const key = verb.replace(/^(led|leads?) to$/, 'lead to').replace(/^protect(?:s|ed)? against$/, 'protect against')
       .replace(/(?:es|ed|s)$/, '').replace(/^reduc$/, 'reduce').replace(/^decreas$/, 'decrease').replace(/^increas$/, 'increase')
       .replace(/^rais$/, 'raise').replace(/^improv$/, 'improve').replace(/^caus$/, 'cause').replace(/^eliminat$/, 'eliminate')
-      .replace(/^halv$/, 'halve').replace(/^doubl$/, 'double').replace(/^cuts$/, 'cut');
+      .replace(/^halv$/, 'halve').replace(/^doubl$/, 'double').replace(/^cuts$/, 'cut').replace(/-/g, '');
     const v = VERBS[key] ?? VERBS[key + 'e'];
     if (!v) continue;
-    const tense = /ed\b|^led to$|^cut$/.test(verb) ? 'past' : /^\w+s\b/.test(verb) ? 'singular' : 'plural';
+    const tense = /ed\b|^led to$|^cut$/.test(verb) ? 'past' : /^[\w-]+(?<!s)s\b|sses\b|shes\b/.test(verb) ? 'singular' : 'plural';
     return { start: m.index!, end: m.index! + m[0].length, verbStart: m.index! + m[0].length - m[2].length, adverb: m[1]?.toLowerCase(), verb, base: v.base, dir: v.dir, tense };
   }
   return undefined;
@@ -113,6 +176,11 @@ const MOD = '(?:(?!(?:in|among|for|of|with|the|a|an|and|or|to|who|this|that|thes
 const POP = new RegExp(`\\b(in|among|for)\\s+((?:all\\s+)?(?:[0-9][0-9,.]*\\s+)?${MOD}{0,3}?${HEAD}\\b(?:\\s+(?:with|without|who (?:were|are|had|have)|aged|older than|younger than|at (?:high|increased|low|elevated) [\\p{L} -]{0,30}?risk)\\b[^,.;:()]*)?)`, 'giu');
 const AGE = /\b(?:aged\s+(\d{2})\s*(?:to|-|–)\s*(\d{2})(?:\s+years)?|(\d{2})\s+to\s+(\d{2})\s+years of age|(\d{2})\s+years of age or older|aged\s+(\d{2})\s+years or older)\b/i;
 const QUANT = /(?:\s+by\s+(?:about\s+|approximately\s+|nearly\s+|almost\s+|over\s+|more than\s+)?|\b(?:a|an)\s+)?(\d+(?:\.\d+)?)\s*(%|percent\b|-fold\b|\s+fold\b)/gi;
+const CHANGE_NOUN = '(?:reduction|decrease|increase|rise|drop|decline|improvement|lower|higher|fewer|more|greater)\\b';
+/** "by 30%", or an article before the number and a change word after it ("a 30% reduction"). The article test alone would
+ * read "Child–Pugh A 19%", a class and a rate, as an amount of change. */
+const amountOfChange = (claim: string, m: RegExpMatchArray) => /^\s+by\b/i.test(m[0])
+  || (/^(?:a|an)\s/i.test(m[0]) && new RegExp(`^\\s*(?:relative\\s+|absolute\\s+)?${CHANGE_NOUN}`, 'i').test(claim.slice(m.index! + m[0].length)));
 export const RATIO = /\(?\b(hazard ratio|odds ratio|relative risk|risk ratio|HR|OR|RR)\b[,:=\s]+(\d+\.\d+)(?:[;,]\s*95%\s*(?:CI|confidence interval)(?:\s*\[CI\])?[,:\s]*\d+\.\d+\s*(?:to|-|–)\s*\d+\.\d+)?\)?/i;
 const ENDPOINTS = ['mortality', 'death', 'survival', 'hospitalization', 'hospitalisation', 'readmission', 'recurrence', 'relapse', 'remission', 'incidence', 'progression'];
 
@@ -152,6 +220,9 @@ const qualifierConflict = (claimPop: string, src: string) => {
 
 /* ------------------------------ alignment ------------------------------ */
 
+/** A departure that makes the claim say something the source does not: shared by claim repair and the citation trail. */
+export const isBlocking = (f: Facet) => f.status === 'conflict' || f.status === 'overstated' || (f.status === 'unsupported' && f.dimension === 'Effect size');
+
 export interface Alignment {
   facets: Facet[];
   design?: 'randomized trial' | 'observational study';
@@ -186,8 +257,14 @@ export function alignClaim(claim: string, passages: SourceSentence[], context: S
     if (nul && nul.o >= 2) {
       facets.push({ dimension: 'Direction', status: 'conflict', claim: said, source: /signific/i.test(nul.s.text) ? 'No significant effect' : 'No effect', at: nul.i, quote: nul.s.text.match(NULL_RESULT)![0] });
     } else {
-      const fx = best((t) => /\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i.test(t), passages.length ? passages : all);
-      if (fx && fx.o >= 2) facets.push({ dimension: 'Direction', status: 'match', claim: said, source: nul ? 'Effect reported' : fx.s.text.match(/\b(?:reduc|lower|decreas|increas|higher|improv|prevent|benefit|superior)\w*/i)![0], at: fx.i });
+      const fx = best((t) => EFFECT_WORD.test(t) || DOWN_WORD.test(t) || UP_WORD.test(t), passages.length ? passages : all);
+      // the closest result sentence reports only the opposite change ("increased" claimed, "decreased" reported)
+      const [same, other] = predicate.dir === 'down' ? [DOWN_WORD, UP_WORD] : predicate.dir === 'up' ? [UP_WORD, DOWN_WORD] : [undefined, undefined];
+      // the outcome follows an active verb ("reduces mortality") and precedes a comparative ("mortality was lower")
+      const outcome = predicate.copula ? claim.slice(0, predicate.start) : claim.slice(predicate.end);
+      const opposite = fx && fx.o >= 2 && same ? oppositeNear(fx.s.text, outcome, same, other!, !!predicate.copula) : undefined;
+      if (opposite) facets.push({ dimension: 'Direction', status: 'conflict', claim: said, source: 'Opposite effect', at: fx!.i, quote: opposite });
+      else if (fx && fx.o >= 2) facets.push({ dimension: 'Direction', status: 'match', claim: said, source: nul ? 'Effect reported' : (fx.s.text.match(EFFECT_WORD) ?? fx.s.text.match(DOWN_WORD) ?? fx.s.text.match(UP_WORD))![0], at: fx.i });
     }
     // Certainty: a causal verb for an observational finding.
     if (design === 'observational study') {
@@ -250,10 +327,14 @@ export function alignClaim(claim: string, passages: SourceSentence[], context: S
     const value = m[1];
     const unit = /fold/i.test(m[2]) ? '-fold' : '%';
     const num = `(?<![\\d.])${value.replace('.', '\\.')}\\s*(?:%|percent|-fold|\\s+fold)`;
-    // an amount of change ("by 30%", "a 30% reduction") must be printed as an amount of change, not as a threshold or a rate
-    const re = /^\s+by\b|^(?:a|an)\s/i.test(m[0])
-      ? new RegExp(`\\bby\\s+(?:about\\s+|approximately\\s+|nearly\\s+)?${num}|${num}\\s+(?:relative\\s+|absolute\\s+)?(?:reduction|decrease|increase|lower|higher|improvement|fewer|more|greater)`, 'i')
-      : new RegExp(num, 'i');
+    // an amount of change ("by 30%", "a 30% reduction") must be printed as an amount of change, not as a threshold or a rate;
+    // a share ("34% of new infections") must not be matched by an amount of change ("a 34% increase"); a bracketed
+    // interval may sit between the number and the change word ("a 34% (95% CI: 8.4%–60.4%) increase")
+    const re = amountOfChange(claim, m)
+      ? new RegExp(`\\bby\\s+(?:about\\s+|approximately\\s+|nearly\\s+)?${num}|${num}(?:\\s*\\([^()]*\\))?\\s+(?:relative\\s+|absolute\\s+)?${CHANGE_NOUN}`, 'i')
+      : unit === '%' && /^\s+of\b/i.test(claim.slice(m.index! + m[0].length))
+        ? new RegExp(`(?<!\\bby\\s+(?:about\\s+|approximately\\s+|nearly\\s+)?)(?<!\\ban?\\s+)${num}(?!(?:\\s*\\([^()]*\\))?\\s+(?:relative\\s+|absolute\\s+)?${CHANGE_NOUN})`, 'i')
+        : new RegExp(num, 'i');
     const hit = best((t) => re.test(t));
     if (hit) facets.push({ dimension: 'Effect size', status: 'match', claim: value + unit, source: hit.s.text.match(re)![0], at: hit.i });
     else facets.push({ dimension: 'Effect size', status: 'unsupported', claim: value + unit, source: 'Not printed in the cited text' });
@@ -274,6 +355,7 @@ function conjugate(p: Predicate, negate: boolean, assocDir?: string) {
     const be = p.tense === 'past' ? 'was' : p.tense === 'singular' ? 'is' : 'are';
     return `${be} associated with${assocDir ? ' ' + assocDir : ''}`;
   }
+  if (p.copula) return `${p.copula} not${negate && p.adverb?.includes('significantly') ? ' significantly' : ''} ${p.base}`;
   const aux = p.tense === 'past' ? 'did not' : p.tense === 'singular' ? 'does not' : 'do not';
   return `${aux}${negate && p.adverb?.includes('significantly') ? ' significantly' : ''} ${p.base}`;
 }
@@ -287,9 +369,18 @@ export function repairEdits(claim: string, a: Alignment, context: SourceSentence
   const p = a.predicate;
   const f = (d: Dimension) => a.facets.find((x) => x.dimension === d && x.status !== 'match');
 
-  // Direction: negate the main predicate ("significantly reduces" → "did not significantly reduce").
+  // Direction: the source's verb for an opposite effect ("increased" → "decreased"); otherwise negate the main
+  // predicate ("significantly reduces" → "did not significantly reduce").
   const dir = f('Direction');
-  if (p && dir) edits.push({ dimension: 'Direction', start: p.start, end: p.end, text: conjugate(p, true), at: dir.at, quote: dir.quote });
+  if (p && dir && dir.source === 'Opposite effect') {
+    const q = dir.quote!.toLowerCase();
+    const base = /^increas/.test(q) ? 'increase' : /^rais/.test(q) ? 'raise' : /^reduc/.test(q) ? 'reduce' : /^lower/.test(q) ? 'lower'
+      : /^inhibit/.test(q) ? 'inhibit' : /^suppress/.test(q) ? 'suppress' : /^promot/.test(q) ? 'promote' : /^enhanc/.test(q) ? 'enhance'
+      : p.dir === 'down' ? 'increase' : 'decrease';
+    const text = p.copula ? OPPOSITE_ADJ[p.base] ?? p.base
+      : p.tense === 'past' ? base.replace(/e?$/, 'ed') : p.tense === 'singular' ? base.replace(/(s|sh)?$/, (x) => (x ? `${x}es` : 's')) : base;
+    edits.push({ dimension: 'Direction', start: p.verbStart, end: p.end, text, at: dir.at, quote: dir.quote });
+  } else if (p && dir) edits.push({ dimension: 'Direction', start: p.start, end: p.end, text: conjugate(p, true), at: dir.at, quote: dir.quote });
 
   // Certainty: causal verb → association, keeping the direction ("reduces mortality" → "was associated with lower mortality").
   const cert = f('Certainty');
@@ -347,10 +438,10 @@ export function repairEdits(claim: string, a: Alignment, context: SourceSentence
     const value = fx.claim.replace(/%|-fold$/, '');
     for (const m of claim.matchAll(QUANT)) {
       if (m[1] !== value) continue;
+      // only an amount of change can go without breaking the sentence ("by 30%", "a 30% reduction")
+      if (!amountOfChange(claim, m)) continue;
       const lead = m[0].match(/^\s+by\b/i);
       const article = m[0].match(/^(a|an)\s+/i);
-      // only an amount of change can go without breaking the sentence ("by 30%", "a 30% reduction")
-      if (!lead && !article) continue;
       // "by 30%" goes entirely; "a 30% reduction" keeps its article; a bare "30%" goes with its trailing space
       const start = article ? m.index! + article[0].length : m.index!;
       let end = m.index! + m[0].length;
@@ -395,11 +486,19 @@ export function applyEdits(claim: string, edits: Edit[]): string | undefined {
   for (let k = 1; k < sorted.length; k++) if (sorted[k].start < sorted[k - 1].end) return undefined;
   let out = '';
   let at = 0;
+  // only lowercase a/an before a letter: "Child–Pugh A" and "a 34%" are left alone
+  const join = (head: string, next: string) => {
+    const m = head.match(/\b(an?)\s+$/);
+    const w = next.trimStart();
+    if (!m || !/^\p{L}/u.test(w)) return head + next;
+    const want = /^[aeiou]/i.test(w) && !/^(?:uni|use|usu|eu|one\b)/i.test(w) ? 'an' : 'a';
+    return head.slice(0, m.index) + want + head.slice(m.index! + m[1].length) + next;
+  };
   for (const e of sorted) {
-    out += claim.slice(at, e.start) + e.text;
+    out = join(out + claim.slice(at, e.start), e.text);
     at = e.end;
   }
-  out += claim.slice(at);
+  out = join(out, claim.slice(at));
   return out.replace(/\s{2,}/g, ' ').replace(/\s+([.,;)])/g, '$1').replace(/^\s+/, '');
 }
 

@@ -53,6 +53,8 @@ const ARXIV_RES = [
   /\babs\/(\d{4}\.\d{4,5})(v\d+)?/gi,
   /10\.48550\/arxiv\.(\d{4}\.\d{4,5})/gi,
   /arxiv[^0-9]{0,30}?(\d{4}\.\d{4,5})(v\d+)?/gi,
+  // REVTeX/APS style prints the identifier bare as the last item: "Phys. Rev. D 91, 124060 (2015), 1503.06109."
+  /(?<=[)\p{L}\d]\s*,\s*)(\d{2}(?:0[1-9]|1[0-2])\.\d{4,5})(v\d+)?(?=\s*(?:\[[\w.-]+\])?\s*\.?\s*$)/gu,
   // pre-2007 identifiers: "arXiv:gr-qc/0703035", "hep-ph/0406184", "math.AG/0101001"
   new RegExp(String.raw`(?<![\w/])(${OLD_ARXIV})(v\d+)?`, 'gi'),
 ];
@@ -393,6 +395,8 @@ export function parseReference(input: string): ParsedRef {
     .replace(/\b(?:url|URL|Available (?:at|from)|Retrieved from|Accessed|\(visited on [^)]*\))\s*:?/g, ' ')
     .replace(/(?:,\s*)?\b(?:in\s+)?(?:arxiv\s+preprint|corr|arxiv)\b[\s,:]*(?:arxiv)?[\s,:]*(?:abs\/)?\d{4}\.[\dXx?_]{3,5}(?:v\d+)?(?:\s*\[[^\]]*\])?/gi, '. arXiv. ')
     .replace(new RegExp(String.raw`(?:,\s*)?\b(?:arxiv\s+preprint|arxiv)\b[\s,:]*${OLD_ARXIV}(?:v\d+)?`, 'gi'), '. arXiv. ')
+    // the bare REVTeX identifier at the end (see ARXIV_RES)
+    .replace(/(?<=[)\p{L}\d]\s*),\s*\d{2}(?:0[1-9]|1[0-2])\.\d{4,5}(?:v\d+)?(?:\s*\[[\w.-]+\])?\s*\.?\s*$/u, ', arXiv.')
     .replace(/\bPMID:?\s*\d{5,9}|\bPMCID:?\s*PMC\d+/gi, ' ')
     // "LHCb collaboration, R. Aaij et al., Title" / "Heavy Flavor Averaging Group, S. Banerjee et al.": the group
     // name precedes the person list; keep the persons
@@ -606,7 +610,8 @@ export function parseReference(input: string): ParsedRef {
   }
 
   const arxivOnly = arxivIds.length && body.match(/^(.+?)[,.]\s+arXiv(?:\s+e-prints)?(?:\s*\((?:1[89]|20)\d\d\))?\.?$/i);
-  const arxivAuthors = arxivOnly && `${arxivOnly[1]}, arXiv`.match(APS_HEAD);
+  // REVTeX puts the year after the authors: "T. Haas (2025), 2510.13783."
+  const arxivAuthors = arxivOnly && `${arxivOnly[1].replace(/\s*\((?:1[89]|20)\d\d[a-z]?\)$/, '')}, arXiv`.match(APS_HEAD);
   if (arxivAuthors && arxivAuthors[2] === 'arXiv') {
     authorsText = arxivAuthors[1];
     title = undefined;
@@ -732,6 +737,11 @@ export function parseReference(input: string): ParsedRef {
 
   // a "title" that carries a DOI is the tail of an untitled entry ("A. Sukys and R. Grima, Bioinformatics 10.1093/…")
   if (title && /\b10\.\d{4,9}\//.test(title)) title = undefined;
+  // the placeholder left where a bare identifier was removed is not a title
+  if (title && arxivIds.length && /^arxiv\.?$/i.test(title.trim())) {
+    title = undefined;
+    titleOmitted = true;
+  }
   let kind = classifyKind(raw, urls, dois, arxivIds, venue);
   if (kind === 'book' && title) title = title.replace(/,\s*(?:encyclop[ae]dia|lecture notes|series)\s+[^,]+,\s*vol\.?\s*\d+$/i, '');
   // a GitHub "owner/repo" name cited without a URL ("Raspberrypi/rp2350_hacking_challenge_2, Raspberry Pi, 2026")

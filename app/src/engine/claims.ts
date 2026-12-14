@@ -6,9 +6,12 @@ import { ambiguousEffect, mainClauseOppositeEffect } from '../core/claimProbe';
 import { claimParts, partsForMarker } from '../core/claimParts';
 import { splitSentences } from '../core/doc';
 import type { Http } from '../core/http';
-import { europePmcByDoi, europePmcFullText, openalexDoi, s2Paper } from '../core/sources';
+import { europePmcByDoi, europePmcByPmid, europePmcXml, openalexDoi, s2Paper } from '../core/sources';
+import { citingPassages, jatsSentences, MAX_ORIGINS, namesCitedWork, pdfSentenceCites, RELAY_MIN_SUPPORT, sameFinding, trailOutcome, type CitedWork } from '../core/trail';
+import { parseReference } from '../core/parse';
+import { verifyReference } from '../core/verify';
 import type { RefResult } from '../core/types';
-import { cache, type ClaimCheck, type ClaimPart, type Evidence, type Getter, type Setter } from './session';
+import { cache, type ClaimCheck, type ClaimPart, type Evidence, type Getter, type Setter, type Trail, type TrailOrigin } from './session';
 import { assessClaim, combineParts, jointFromParts, labelFromParts, type PartOnSource } from './claimConfig';
 import { planClaimChecks, type SelectedClaim } from './claimPlan';
 import { rankSentences } from './rank';
@@ -22,6 +25,25 @@ let repairRunner: ((global: number) => Promise<void>) | null = null;
 export async function repairClaim(global: number) {
   await repairRunner?.(global);
 }
+/** claims whose citation trail is followed automatically after a run; the rest on request */
+const AUTO_TRAILS = 25;
+let trailRunner: ((global: number) => Promise<void>) | null = null;
+export async function traceClaim(global: number) {
+  await trailRunner?.(global);
+}
+
+/** A work credited by the cited source, as a reference the source fetcher can read: by its identifiers, else identified from its printed text. */
+export async function resolveWork(w: CitedWork, http: Http): Promise<RefResult | null> {
+  const parsed = parseReference(w.text);
+  if (w.arxiv || w.doi) return { parsed: { ...parsed, arxivIds: w.arxiv ? [w.arxiv] : parsed.arxivIds }, match: { doi: w.doi, arxivId: w.arxiv, url: w.doi ? `https://doi.org/${w.doi}` : undefined } } as RefResult;
+  if (w.pmid) {
+    const rec = await europePmcByPmid(http, w.pmid).catch(() => null);
+    return rec ? ({ parsed, match: rec } as RefResult) : null;
+  }
+  if (!w.title) return null;
+  const r = await verifyReference(w.text, { http }, 0).catch(() => null);
+  return r?.match && /^verified/.test(r.verdict) ? r : null;
+}
 
 interface Source {
   kind: 'abstract' | 'full text' | 'your PDF';
@@ -30,6 +52,9 @@ interface Source {
   url?: string;
   pages?: number[];
   vecs?: Map<number, number[]>;
+  /** for each sentence, indices into `bib` of the works it cites (full text only) */
+  cites?: number[][];
+  bib?: CitedWork[];
 }
 
 export function matchedArxivId(r: RefResult): string | undefined {
@@ -52,7 +77,7 @@ async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; 
   if (arx) {
     // extracted sentences are cached, so a repeat audit neither re-downloads nor re-parses the PDF
     const url = `https://arxiv.org/pdf/${arx}`;
-    const key = `fulltext:arxiv:pages:${arx}`;
+    const key = `fulltext:arxiv:cites:${arx}`;
     try {
       const hit = (await cache.get(key)) as Source | undefined;
       if (hit) return hit;
@@ -62,7 +87,7 @@ async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; 
         const d = await docFromPdf(await res.arrayBuffer());
         const indices = d.sentences.flatMap((s, i) => s.length > 30 && s.length < 600 ? [i] : []);
         if (indices.length > 20) {
-          const source: Source = { kind: 'full text', url, sentences: indices.map((i) => d.sentences[i]), pages: indices.map((i) => d.sentencePages![i]) };
+          const source: Source = { kind: 'full text', url, sentences: indices.map((i) => d.sentences[i]), pages: indices.map((i) => d.sentencePages![i]), ...pdfSentenceCites(d, indices) };
           await cache.set(key, source).catch(() => undefined);
           return source;
         }
@@ -77,9 +102,9 @@ async function getSource(r: RefResult, http: Http, own?: { sentences: string[]; 
   if (m.doi) {
     const epmc = await europePmcByDoi(http, m.doi).catch(() => null);
     if (epmc?.pmcid && epmc.isOA) {
-      const paras = await europePmcFullText(http, epmc.pmcid).catch(() => null);
-      const sents = (paras ?? []).flatMap((p) => splitSentences(p)).filter((s) => s.length > 30 && s.length < 600);
-      if (sents.length > 20) return { kind: 'full text', url: `https://pmc.ncbi.nlm.nih.gov/articles/${epmc.pmcid}/`, sentences: sents };
+      const xml = await europePmcXml(http, epmc.pmcid, epmc.openAccess).catch(() => null);
+      const text = xml ? jatsSentences(xml) : null;
+      if (text && text.sentences.length > 20) return { kind: 'full text', url: `https://pmc.ncbi.nlm.nih.gov/articles/${epmc.pmcid}/`, ...text };
     }
     if (!abs && epmc?.abstract) {
       abs = epmc.abstract;
@@ -139,6 +164,8 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
   const ml = mlMod!; // only used while modelOk
   /** what a repair needs for each claim of this run, by task index */
   const repairInputs = new Map<number, { claim: string; src: Source; nRefs: number; passages: Evidence[] }>();
+  /** what following a claim's citation trail needs, by task index */
+  const trailInputs = new Map<number, { claim: string; src: Source; label: ClaimCheck['label']; used: Evidence[] }>();
   const context = (src: Source) => src.sentences.map((text, k) => ({ text, page: src.pages?.[k] }));
 
   // fetch sources (deduplicated by reference), 3 at a time, while the model downloads
@@ -177,6 +204,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
   if (modelOk && my === current()) await jointChecks();
   if (my === current()) set({ claimPhase: modelOk ? 'done' : 'unavailable' });
   if (modelOk && my === current()) await runRepairs();
+  if (modelOk && my === current()) await runTrails();
 
   async function processBatch(batch: { i: number; src: Source | null }[]) {
     for (const { i, src } of batch) {
@@ -261,6 +289,73 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
     await repairOne(global - existing.length);
   };
 
+  /**
+   * Citation trail. The passage a claim rests on cites other works, so the cited source may only be repeating them.
+   * Each credited work (up to three) is fetched and the claim is verified against it, exactly as against the cited
+   * source. Nothing is searched for: the candidates are the works the cited source itself credits.
+   */
+  async function traceOne(i: number) {
+    const input = trailInputs.get(i);
+    const c = get().claims[i + existing.length];
+    if (!input || !c || c.trailState === 'running' || c.trail || my !== current()) return;
+    update(i, { trailState: 'running' });
+    try {
+      const { claim, src } = input;
+      const candidates = citingPassages(src, input.used);
+      // the citing passage that, read alone, best supports the claim
+      let best = { e: candidates[0].e, k: candidates[0].k, support: -1 };
+      for (const x of candidates) {
+        const r = await ml.verifyPassages(claim, [{ text: x.e.text, position: x.k }]);
+        const support = r.probs?.[0] ?? 0;
+        if (support > best.support) best = { ...x, support };
+      }
+      const supported = input.label === 'supported';
+      // a supported claim is relayed only if the citing passage itself carries the support
+      if (supported && best.support < RELAY_MIN_SUPPORT) {
+        update(i, { trailState: 'done', trail: { passage: best.e, passageSupport: best.support, origins: [], outcome: 'unresolved' } });
+        return;
+      }
+      const works = src.cites![best.k].map((j) => src.bib![j]).slice(0, MAX_ORIGINS);
+      const origins: TrailOrigin[] = [];
+      for (const work of works) {
+        if (my !== current()) return;
+        const ref = await resolveWork(work, http).catch(() => null);
+        const origin = ref ? await getSource(ref, http).catch(() => null) : null;
+        if (!origin || origin.kind === 'your PDF') {
+          origins.push({ work, status: 'no_source' });
+          continue;
+        }
+        const r = await verifyText(claim, origin, 1);
+        const read = (r.used ?? r.evidence).slice(0, 2);
+        const { same, facets } = sameFinding(claim, read.map((e) => e.text), origin.sentences);
+        origins.push({
+          work, status: 'done', label: r.label, support: r.probs?.[0], sourceKind: origin.kind, url: origin.url, evidence: read,
+          relays: citingPassages(origin, read.slice(0, 1)).length > 0, same, facets,
+        });
+      }
+      const outcome: Trail['outcome'] = trailOutcome(supported, origins);
+      update(i, { trailState: 'done', trail: { passage: best.e, passageSupport: best.support, origins, outcome } });
+    } catch (e) {
+      console.warn('Citation trail failed:', e);
+      update(i, { trailState: undefined });
+    }
+  }
+
+  /** Trails after the repairs: claims the cited source does not support first, then supported claims. */
+  async function runTrails() {
+    const rank = (c: ClaimCheck) => (c.label === 'supported' ? 1 : 0);
+    const queued = [...trailInputs.keys()].filter((i) => get().claims[i + existing.length]?.trailState === 'queued')
+      .sort((a, b) => rank(get().claims[a + existing.length]) - rank(get().claims[b + existing.length]) || a - b);
+    for (const i of queued.slice(0, AUTO_TRAILS)) {
+      if (my !== current()) return;
+      await traceOne(i);
+    }
+  }
+  trailRunner = async (global: number) => {
+    if (my !== current() || get().claimPhase !== 'done') return;
+    await traceOne(global - existing.length);
+  };
+
   async function processOne(i: number, src: Source | null) {
     const t = tasks[i];
     const cit = doc.citances[t.citanceId];
@@ -326,6 +421,11 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
       const aligned = alignClaim(claim, passages, context(src));
       const repairable = !!whole.probs && (!scope || scope.attribution === 'part') && needsRepair(label, aligned);
       if (repairable) repairInputs.set(i, { claim, src, nRefs, passages });
+      // a single-work claim whose passages cite other works can be followed back to them
+      // (not when the sentence names the cited work's authors: it then reports that work itself)
+      const traceable = !!whole.probs && nRefs === 1 && !scope && label !== 'mention' && !namesCitedWork(claim, results[t.refIndex]?.parsed.authors[0]?.family)
+        && citingPassages(src, passages).length > 0;
+      if (traceable) trailInputs.set(i, { claim, src, label, used: passages });
       const note = basis === 'effect' ? 'The verifier scored the opposite effect higher on these same passages.'
         : !whole.probs ? `The whole sentence exceeds the verifier’s input limit, so the label follows its parts${open ? `; ${open} part${open > 1 ? 's' : ''} could not be checked` : ''}.`
         : weakest !== undefined ? `The ${scope ? 'cited part' : 'sentence'} as a whole scores as supported, but one of its parts is not supported by the cited text: “${parts![weakest].text}”`
@@ -339,7 +439,7 @@ export async function runClaimChecks(my: number, current: () => number, get: Get
         probs: whole.probs ? { ACCURATE: whole.probs[0], NOT_ACCURATE: whole.probs[1], NEI: whole.probs[2] } : undefined,
         label, wholeLabel: basis === 'parts' && whole.probs ? whole.label : undefined, note,
         unrelated: !!whole.probs && !whole.bound && label === 'review' && whole.probs[2] > whole.probs[1],
-        alignment: { facets: aligned.facets, design: aligned.design }, repairState: repairable ? 'queued' : undefined,
+        alignment: { facets: aligned.facets, design: aligned.design }, repairState: repairable ? 'queued' : undefined, trailState: traceable ? 'queued' : undefined,
       });
     } catch (e) {
       console.error('Claim verification failed:', e);

@@ -1,5 +1,7 @@
 import type { Doc } from '../core/doc';
 import { compareClaimEffects } from '../core/claimAlignment';
+import { wordDiff } from '../core/claimRepair';
+import type { CitedWork } from '../core/trail';
 import type { FieldCheck, RefResult } from '../core/types';
 import { repairKey, type ClaimCheck, type State } from '../engine/session';
 import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, alertTier, isProblem } from './labels';
@@ -8,8 +10,8 @@ import { planClaimChecks } from '../engine/claimPlan';
 /** links that work outside this browser session (a local PDF's blob URL does not) */
 const publicUrl = (url?: string) => (url && /^https?:\/\//i.test(url) ? url : undefined);
 
-export function download(name: string, text: string, type = 'text/plain') {
-  const url = URL.createObjectURL(new Blob([text], { type }));
+export function download(name: string, text: string | Blob, type = 'text/plain') {
+  const url = URL.createObjectURL(typeof text === 'string' ? new Blob([text], { type }) : text);
   const a = document.createElement('a');
   a.href = url;
   a.download = name;
@@ -121,6 +123,11 @@ export function jsonReport(s: State): string {
             edits: c.repair.edits?.map((e) => ({ dimension: e.dimension, from: (c.scope?.text ?? ci.claim).slice(e.start, e.end), to: e.text, sourceQuote: e.quote ?? null })),
             approvedSentence: s.approvedRepairs[repairKey(c)] ?? null,
           },
+          trail: c.trail && {
+            outcome: c.trail.outcome, passage: c.trail.passage.text, passagePage: c.trail.passage.page ?? null, passageSupport: c.trail.passageSupport,
+            origins: c.trail.origins.map((o) => ({ reference: o.work.text, doi: o.work.doi ?? null, pmid: o.work.pmid ?? null, arxiv: o.work.arxiv ?? null, status: o.status, label: o.label ?? null, support: o.support ?? null, sameFinding: !!o.same, source: o.sourceKind ?? null, evidence: o.evidence?.map((e) => e.text) ?? [], citesFurther: !!o.relays })),
+            approvedCitation: s.approvedSwaps[repairKey(c)] ?? null,
+          },
           joint: c.joint && {
             label: c.joint.label, method: 'each part verified against each cited work alone', refs: c.joint.refs.map((r) => r + 1),
             parts: c.joint.parts.map((x) => ({ text: x.text, support: x.support, supportedBy: x.ref !== undefined ? x.ref + 1 : null, evidence: x.evidence ? { text: x.evidence.text, page: x.evidence.page ?? null } : null })),
@@ -222,8 +229,9 @@ export function correctedBibtex(s: State): string {
 export function correctionLog(s: State): string[] {
   const doc = s.doc!;
   const fixed = s.claims.filter((c) => c.repair?.status === 'repaired');
-  const refused = s.claims.filter((c) => c.repair?.status === 'none');
-  if (!fixed.length && !refused.length) return [];
+  const refused = s.claims.filter((c) => c.repair?.status === 'none' && c.trail?.outcome !== 'recovered');
+  const trails = trailLog(s);
+  if (!fixed.length && !refused.length) return trails;
   const lines = ['## Claim corrections', ''];
   for (const c of fixed) {
     const ci = doc.citances[c.citanceId];
@@ -241,20 +249,178 @@ export function correctionLog(s: State): string[] {
     for (const c of refused) lines.push(`- Ref ${c.refIndex + 1}: ${doc.citances[c.citanceId].sentence} (${c.repair!.reason})`);
     lines.push('');
   }
+  return [...lines, ...trails];
+}
+
+const workLabel = (w: CitedWork) => `${w.first ?? ''}${w.year ? ` ${w.year}` : ''}`.trim() || w.title || w.text.slice(0, 60);
+
+/** Citation trails that changed what the claim should cite, with the passages on both sides. */
+function trailLog(s: State): string[] {
+  const doc = s.doc!;
+  const shown = s.claims.filter((c) => c.trail && (c.trail.outcome === 'origin-supports' || c.trail.outcome === 'recovered'));
+  if (!shown.length) return [];
+  const title = { 'origin-supports': 'Secondary citation: the original supports the claim', recovered: 'Not supported by the cited work; a work it credits supports it', 'source-own': 'The cited work is the source: none of the works it credits states the claim', unresolved: '' };
+  const lines = ['## Citation trails', ''];
+  for (const c of shown) {
+    const t = c.trail!;
+    const ci = doc.citances[c.citanceId];
+    const swap = s.approvedSwaps[repairKey(c)];
+    lines.push(`### ${title[t.outcome]} (ref ${c.refIndex + 1})${swap ? ', citation change approved' : ''}`, '', `- Sentence: ${ci.sentence}`,
+      `- Cited source's passage: “${t.passage.text}”${t.passage.page ? ` (page ${t.passage.page})` : ''}, crediting ${t.origins.map((o) => workLabel(o.work)).join(', ')}`);
+    for (const o of t.origins) {
+      const verdict = o.status !== 'done' ? 'could not be read' : o.label === 'supported' && o.same ? 'supports the claim' : o.label === 'supported' ? 'is related but does not state the same finding' : 'does not support the claim';
+      lines.push(`- ${workLabel(o.work)} ${verdict}${o.sourceKind ? ` (${o.sourceKind})` : ''}${o.evidence?.[0] ? `: “${o.evidence[0].text}”` : ''}`, `  Reference as printed by the cited source: ${o.work.text}`);
+    }
+    if (swap) lines.push(`- Approved: cite ${swap}`);
+    lines.push('');
+  }
   return lines;
 }
 
-/** The manuscript's own text with every approved claim correction applied (text, Markdown and DOCX inputs). */
+/**
+ * Several approved corrections of one sentence (one per citation in it), merged word by word: each correction is
+ * reduced to its deletions and insertions against the original sentence and all are applied together, so a later
+ * correction is not lost because an earlier one already rewrote the sentence. Where two corrections rewrite the same
+ * words, the first one approved wins.
+ */
+export function mergeSentenceEdits(original: string, revisions: string[]): string {
+  const words = original.split(/\s+/).filter(Boolean);
+  const del = new Set<number>();
+  const ins = new Map<number, string[]>();
+  for (const revised of revisions) {
+    const mine = { del: new Set<number>(), ins: new Map<number, string[]>() };
+    let i = 0;
+    for (const d of wordDiff(original, revised)) {
+      const n = d.text.split(/\s+/).filter(Boolean).length;
+      if (d.kind === 'same') i += n;
+      else if (d.kind === 'del') for (let k = 0; k < n; k++) mine.del.add(i++);
+      else mine.ins.set(i, [...(mine.ins.get(i) ?? []), d.text]);
+    }
+    const clash = [...mine.del].some((k) => del.has(k)) || [...mine.ins.keys()].some((k) => ins.has(k));
+    if (clash) continue;
+    mine.del.forEach((k) => del.add(k));
+    mine.ins.forEach((v, k) => ins.set(k, v));
+  }
+  const out: string[] = [];
+  for (let k = 0; k <= words.length; k++) {
+    out.push(...(ins.get(k) ?? []));
+    if (k < words.length && !del.has(k)) out.push(words[k]);
+  }
+  return out.join(' ');
+}
+
+/** Labels of a numeric marker, ranges expanded: "[2–4, 8]" → 2, 3, 4, 8. */
+function markerLabels(inner: string): number[] | undefined {
+  const out: number[] = [];
+  for (const part of inner.split(/\s*[,;]\s*/)) {
+    const m = part.match(/^(\d+)(?:\s*[-–—]\s*(\d+))?$/);
+    if (!m) return undefined;
+    const [a, b] = [Number(m[1]), Number(m[2] ?? m[1])];
+    if (b < a || b - a > 50) return undefined;
+    for (let k = a; k <= b; k++) out.push(k);
+  }
+  return out;
+}
+
+/** "1, 2, 3, 5" → "1–3, 5", keeping the author's separator. */
+function joinLabels(labels: number[], sep: string): string {
+  const parts: string[] = [];
+  for (let i = 0; i < labels.length; i++) {
+    let j = i;
+    while (j + 1 < labels.length && labels[j + 1] === labels[j] + 1) j++;
+    parts.push(j - i >= 2 ? `${labels[i]}–${labels[j]}` : j > i ? `${labels[i]}${sep}${labels[j]}` : `${labels[i]}`);
+    i = j;
+  }
+  return parts.join(sep);
+}
+
+/** The sentence with `from` replaced by `to` inside the numeric marker at `offset` (or the first one holding it). */
+export function swapCitation(sentence: string, marker: string, offset: number | undefined, from: number, to: number): string | undefined {
+  const at = offset !== undefined && sentence.startsWith(marker, offset) ? offset : sentence.indexOf(marker);
+  if (at < 0) return undefined;
+  const m = marker.match(/^([[(]\s*)(.*?)(\s*[\])])$/);
+  const labels = m && markerLabels(m[2]);
+  if (!m || !labels?.includes(from)) return undefined;
+  const sep = m[2].match(/\d\s*([,;]\s*)/)?.[1] ?? ', ';
+  const next = [...new Set(labels.map((x) => (x === from ? to : x)))].sort((a, b) => a - b);
+  return sentence.slice(0, at) + m[1] + joinLabels(next, sep) + m[3] + sentence.slice(at + marker.length);
+}
+
+interface AddedReference { label: number; text: string }
+
+/**
+ * Approved citation changes as a plan: each new work gets the next free number (one number per work, however many
+ * sentences take it), and only the approved sentence's marker changes. Other sentences citing the old work keep it.
+ * Numeric citation styles only; an author-year manuscript keeps its changes in the correction log.
+ */
+function swapPlan(s: State): { edits: Map<number, { original: string; revisions: string[] }>; added: AddedReference[] } {
+  const edits = new Map<number, { original: string; revisions: string[] }>();
+  const added: AddedReference[] = [];
+  if (!s.doc || s.doc.style !== 'numeric') return { edits, added };
+  const labels = s.doc.references.map((r) => Number(r.label)).filter(Number.isFinite);
+  let next = Math.max(s.doc.references.length, ...labels) + 1;
+  for (const [key, text] of Object.entries(s.approvedSwaps)) {
+    const c = s.claims.find((x) => repairKey(x) === key);
+    const from = c && Number(s.doc.references[c.refIndex]?.label);
+    if (!c || !Number.isFinite(from)) continue;
+    const ci = s.doc.citances[c.citanceId];
+    const ref = added.find((a) => a.text === text) ?? (added.push({ label: next++, text }), added[added.length - 1]);
+    const swapped = swapCitation(ci.sentence, ci.marker, ci.offset, from!, ref.label);
+    if (!swapped) { added.splice(added.indexOf(ref), 1); next--; continue; }
+    const entry = edits.get(ci.sentenceIndex) ?? edits.set(ci.sentenceIndex, { original: ci.sentence, revisions: [] }).get(ci.sentenceIndex)!;
+    entry.revisions.push(swapped);
+  }
+  return { edits, added };
+}
+
+/** Each corrected sentence once: the original with its approved claim corrections and citation changes merged. */
+export function approvedSentences(s: State): { original: string; corrected: string }[] {
+  if (!s.doc) return [];
+  // corrections grouped by sentence, in approval order; claim corrections first, then citation changes
+  const bySentence = new Map<number, { original: string; revisions: string[] }>();
+  for (const [key, corrected] of Object.entries(s.approvedRepairs)) {
+    const c = s.claims.find((x) => repairKey(x) === key);
+    if (!c) continue;
+    const ci = s.doc.citances[c.citanceId];
+    const entry = bySentence.get(ci.sentenceIndex) ?? bySentence.set(ci.sentenceIndex, { original: ci.sentence, revisions: [] }).get(ci.sentenceIndex)!;
+    entry.revisions.push(corrected);
+  }
+  for (const [i, { original, revisions }] of swapPlan(s).edits) {
+    const entry = bySentence.get(i) ?? bySentence.set(i, { original, revisions: [] }).get(i)!;
+    entry.revisions.push(...revisions);
+  }
+  return [...bySentence.values()].map(({ original, revisions }) => ({ original, corrected: revisions.length === 1 ? revisions[0] : mergeSentenceEdits(original, revisions) }));
+}
+
+/** New bibliography entries for approved citation changes, printed in the style of the last entry ("[9] …", "9. …"). */
+export function addedReferences(s: State): { after: string; text: string }[] {
+  const last = s.doc?.rawReferences.at(-1) ?? s.doc?.references.at(-1)?.raw;
+  if (!last) return [];
+  const lead = last.match(/^\s*(\[|\()?(\d+)([\].):]?)\s+/);
+  return swapPlan(s).added.map(({ label, text }) => ({
+    after: last,
+    text: lead ? `${lead[1] ?? ''}${label}${lead[3]} ${text}` : text,
+  }));
+}
+
+/** Every approved change, claim corrections and citation changes together. */
+export const approvedChangeCount = (s: State) => Object.keys(s.approvedRepairs).length + [...swapPlan(s).edits.values()].reduce((n, e) => n + e.revisions.length, 0);
+
+const loosePattern = (text: string) => new RegExp(text.trim().split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s+'));
+
+/** The manuscript's own text with every approved claim correction and citation change applied (text, Markdown and DOCX inputs). */
 export function revisedManuscript(s: State): string | undefined {
   if (!s.sourceText || !s.doc) return undefined;
   let text = s.sourceText;
-  for (const c of s.claims) {
-    const corrected = s.approvedRepairs[repairKey(c)];
-    if (!corrected) continue;
-    const original = s.doc.citances[c.citanceId].sentence;
-    // the extracted sentence may differ from the file in whitespace and line breaks
-    const pattern = new RegExp(original.trim().split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s+'));
-    text = text.replace(pattern, corrected);
+  // the extracted sentence may differ from the file in whitespace and line breaks
+  for (const { original, corrected } of approvedSentences(s)) text = text.replace(loosePattern(original), () => corrected);
+  const added = addedReferences(s);
+  if (added.length) {
+    const m = loosePattern(added[0].after).exec(text);
+    // the new entries follow the last one, separated as the existing entries are (blank line or line break)
+    const gap = /\n[ \t]*\r?\n[ \t]*[[(]?\d+[\].):]?\s/.test(text) ? '\n\n' : '\n';
+    const block = added.map((a) => gap + a.text).join('');
+    text = m ? text.slice(0, m.index + m[0].length) + block + text.slice(m.index + m[0].length) : text.replace(/\s*$/, '') + block + '\n';
   }
   return text;
 }

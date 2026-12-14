@@ -85,7 +85,7 @@ export function Landing() {
         <section className="hero page-width" aria-labelledby="audit-heading">
           <div className="hero-intro">
             <h1 id="audit-heading">Make every citation<br />say what the <em>source</em> says.</h1>
-            <p className="lede">BibWarden checks each reference and citing sentence against the cited paper, then proposes a correction built from the paper’s own words.</p>
+            <p className="lede">BibWarden checks each reference and citing sentence against the cited paper, follows the claim back to the work that paper credits, and proposes a correction built from the source’s own words.</p>
             <figure className="finding-preview repair-preview" aria-labelledby="finding-caption">
               <figcaption id="finding-caption"><span className="chip issue-chip tone-warn">Overstated effect</span><span>Sample manuscript, checked against Freedman et al., <i>N Engl J Med</i> 2012</span></figcaption>
               <p className="cite before">Drinking coffee <mark>reduces</mark> mortality <mark>by 30%</mark> in <mark>all adults</mark> [1].</p>
@@ -175,7 +175,7 @@ export function Landing() {
             </div>
             <dl className="evaluation-metrics">
               <div><dt>Reference benchmark</dt><dd><strong>.971 F1</strong><span>best of five published checkers: .644</span></dd></div>
-              <div><dt>HALLMARK held-out test</dt><dd><strong>.959 F1</strong><span>825 citations, no language model</span></dd></div>
+              <div><dt>HALLMARK held-out test</dt><dd><strong>.937 F1</strong><span>831 citations, no language model</span></dd></div>
               <div><dt>References recovered</dt><dd><strong>99.2%</strong><span>772 of 778 entries in 14 unseen PDFs</span></dd></div>
               <div><dt>False alarms</dt><dd><strong>4.5%</strong><span>35 of 772 references in the same audit</span></dd></div>
             </dl>

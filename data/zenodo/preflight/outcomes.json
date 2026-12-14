@@ -1,0 +1,1113 @@
+[
+ {
+  "doc": "P1",
+  "num": "R1",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R2",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R3",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R4",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P1",
+  "num": "R5",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R6",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R7",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R8",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R9",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R10",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R11",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R12",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R13",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R14",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R15",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R16",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF014"
+  ]
+ },
+ {
+  "doc": "P1",
+  "num": "R17",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R18",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R19",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R20",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R21",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R22",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R23",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P1",
+  "num": "R24",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R1",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "identifier_conflict"
+  ],
+  "rules": [
+   "REF001"
+  ]
+ },
+ {
+  "doc": "P2",
+  "num": "R2",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R3",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R4",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R5",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R6",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": [
+   "REF002"
+  ]
+ },
+ {
+  "doc": "P2",
+  "num": "R7",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P2",
+  "num": "R8",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R9",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": [
+   "REF002"
+  ]
+ },
+ {
+  "doc": "P2",
+  "num": "R10",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P2",
+  "num": "R11",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R12",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R13",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "identifier_conflict"
+  ],
+  "rules": [
+   "REF001"
+  ]
+ },
+ {
+  "doc": "P2",
+  "num": "R14",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P2",
+  "num": "R15",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R1",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R2",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R3",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R4",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011",
+   "REF012"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R5",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R6",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R7",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R8",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R9",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R10",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R11",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R12",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R13",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R14",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF012"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R15",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R16",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R17",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R18",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R19",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011",
+   "REF013",
+   "REF014"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R20",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R21",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R22",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R23",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R24",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R25",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "identifier_conflict"
+  ],
+  "rules": [
+   "REF001"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R26",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R27",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R28",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R29",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R30",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R31",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R32",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R33",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R34",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R35",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R36",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R37",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R38",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R39",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R40",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R41",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R42",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R43",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R44",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R45",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R46",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R47",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R48",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R49",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R50",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R51",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R52",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "not_found"
+  ],
+  "rules": [
+   "REF003"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R53",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "identifier_conflict"
+  ],
+  "rules": [
+   "REF001"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R54",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R55",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R56",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R57",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R58",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R59",
+  "label": "problematic",
+  "refs_read": 1,
+  "verdicts": [
+   "metadata_mismatch"
+  ],
+  "rules": [
+   "REF011"
+  ]
+ },
+ {
+  "doc": "P3",
+  "num": "R60",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R61",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "cannot_determine"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R62",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R63",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R64",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ },
+ {
+  "doc": "P3",
+  "num": "R65",
+  "label": "verified",
+  "refs_read": 1,
+  "verdicts": [
+   "verified"
+  ],
+  "rules": []
+ }
+]
