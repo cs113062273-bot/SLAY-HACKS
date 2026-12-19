@@ -1,5 +1,9 @@
 # Production acceptance evidence
 
+## Production acceptance (December 19, deployed `ec89c2a`)
+
+Second release of the day (decision-first claim detail, threads behind text, claim-check invitation). Served bundle `index-B5_EOK0v.js` matches the local build. One run, exit 0, cross-origin isolated, no site 4xx or page errors: all three samples, exports, claim upgrade (56 tasks, 217 s), PDF 50 refs (47 verified, 3 flagged), DOCX, BibTeX, pasted text and arXiv 1706.03762 (40 verified). Privacy audit with claim checks passed: only GET requests, 0 of 5 body-text windows observed. `data/production-e2e-dec19b.json`, `data/production-privacy-dec19b.json`.
+
 ## Production acceptance (December 19, deployed `f18e59d`)
 
 Actions run 50429968959 built and deployed; the served bundle `index-DO7IkMgR.js` matches the local build. Desktop Chrome, fresh profile, cross-origin isolated, no site 4xx or page errors.
