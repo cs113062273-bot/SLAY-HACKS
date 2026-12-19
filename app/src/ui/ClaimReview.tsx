@@ -92,6 +92,7 @@ export function ClaimReview({ i, sourceUrl, sourceName }: { i: number; sourceUrl
   const [selectedEdit, selectEdit] = useState<Edit>();
   const [trying, setTrying] = useState(false);
   const [showChanges, setShowChanges] = useState(false);
+  const [hover, setHover] = useState<string>();
   const ci = doc.citances[c.citanceId];
   const page = doc.sentencePages?.[ci.sentenceIndex];
   const claimText = c.scope?.text ?? ci.claim;
@@ -104,12 +105,14 @@ export function ClaimReview({ i, sourceUrl, sourceName }: { i: number; sourceUrl
   const corrected = useSession((s) => sentenceProposal(s, c));
 
   // what to highlight: the spans a correction changes, else the phrases of the departing facets
-  const phrases = edits.length
+  const phrases: Phrase[] = edits.length
     ? edits.filter((e) => e.end > e.start).map((e) => {
       const text = claimText.slice(e.start, e.end).trim();
       return { text, cls: 'off', from: e.dimension, missing: e.evidence ? undefined : missingLabel(text) };
     })
-    : open.map((f) => ({ text: facetPhrase(f) ?? '', cls: 'off', from: f.dimension, missing: f.evidence ? undefined : missingLabel(facetPhrase(f) ?? '') }));
+    : open.length ? open.map((f) => ({ text: facetPhrase(f) ?? '', cls: 'off', from: f.dimension, missing: f.evidence ? undefined : missingLabel(facetPhrase(f) ?? '') }))
+    // every dimension agrees: tie each phrase to the passage that states it
+    : c.label === 'supported' ? facets.filter((f) => f.evidence).map((f) => ({ text: facetPhrase(f) ?? '', cls: 'agrees', from: f.dimension })) : [];
 
   // source sentences: those that ground a facet or an edit first, then the passages the verifier read
   const tagged = new Map<string, { s: SourceSentence; dims: Set<string>; quotes: Map<string, Set<string>> }>();
@@ -134,6 +137,9 @@ export function ClaimReview({ i, sourceUrl, sourceName }: { i: number; sourceUrl
   const grounding = sourceRows.filter((r) => r.dims.size);
   const shownRows = active && !trying ? (grounding.length ? grounding : sourceRows.slice(0, 1)) : sourceRows;
   const moreRows = sourceRows.filter((r) => !shownRows.includes(r));
+  const agrees = !trying && !edits.length && !open.length && c.label === 'supported' && phrases.length > 0;
+  // the phrase latest in the sentence: its thread leaves below the text
+  const lastPhrase = [...phrases].sort((a, b) => claimText.toLowerCase().indexOf(b.text.toLowerCase()) - claimText.toLowerCase().indexOf(a.text.toLowerCase()))[0]?.from;
   const openThreads = trying ? 0 : phrases.filter((p) => p.missing && claimText.toLowerCase().includes(p.text.toLowerCase())).length;
   const pickThread = (target: EventTarget) => {
     const dim = (target as HTMLElement).closest<HTMLElement>('[data-thread-to]')?.dataset.threadTo?.split(' ')[0];
@@ -160,8 +166,9 @@ export function ClaimReview({ i, sourceUrl, sourceName }: { i: number; sourceUrl
   };
 
   const pair = (
-    <div className={`review-pair${trying ? '' : ' threaded'}`}>
-      {!trying && <Threads active={active && !hasOrigin ? active.dimension : undefined} deps={[active, shownRows.length, edits.length, c.label, i]} />}
+    <div className={`review-pair${trying ? '' : ' threaded'}${agrees ? ' agrees' : ''}`}
+      onMouseOver={agrees ? (e) => { const d = (e.target as HTMLElement).closest<HTMLElement>('[data-thread-from], [data-thread-to]'); const id = d?.dataset.threadFrom ?? d?.dataset.threadTo?.split(' ')[0]; if (id) setHover(id); } : undefined}>
+      {!trying && <Threads active={active && !hasOrigin ? active.dimension : agrees ? hover ?? lastPhrase : undefined} solo={agrees} deps={[active, shownRows.length, edits.length, c.label, i]} />}
       <section className="pane manuscript-pane" aria-label="Manuscript">
         <header>
           <h3>{trying ? 'Your wording' : 'Manuscript'}</h3>
@@ -252,7 +259,18 @@ export function ClaimReview({ i, sourceUrl, sourceName }: { i: number; sourceUrl
           )}
         </section>
       )}
-      {!trying && facets.length > 0 && (
+
+    </div>
+  );
+}
+
+/** Every dimension compared, the claim's wording against the cited source. */
+export function AlignmentTable({ i }: { i: number }) {
+  const c: ClaimCheck = useSession((s) => s.claims[i]);
+  const facets = c.alignment?.facets ?? [];
+  const open = facets.filter((f) => f.status !== 'match');
+  if (!facets.length) return null;
+  return (
         <section className="pane alignment-pane" aria-label="Evidence alignment">
           <header><h3>Evidence alignment</h3><small>{open.length ? `${open.length} of ${facets.length} dimensions depart from the source` : 'Every dimension checked agrees with the source'}</small></header>
           <table>
@@ -269,8 +287,5 @@ export function ClaimReview({ i, sourceUrl, sourceName }: { i: number; sourceUrl
             </tbody>
           </table>
         </section>
-      )}
-
-    </div>
   );
 }

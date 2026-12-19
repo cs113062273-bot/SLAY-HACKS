@@ -1583,3 +1583,48 @@ button.path-label { cursor: pointer; }
 @keyframes thread-end { from { opacity: 0; } }
 .report .topbar .reader-switch[aria-pressed=true] { background: transparent; border-color: var(--rule-2); color: var(--ink); }
 .report .topbar .reader-switch[aria-pressed=true]:hover { background: var(--wash); }
+
+/* Supporting detail stays one click away, under the decision */
+.claim-more { margin: 4px 0 18px; border-top: 1px solid var(--rule); padding-top: 12px; }
+.claim-more > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 10px; font-weight: 600; color: var(--accent); font-size: 15px; }
+.claim-more > summary::-webkit-details-marker { display: none; }
+.claim-more > summary::before { content: '▸'; transition: transform .15s; display: inline-block; }
+.claim-more[open] > summary::before { transform: rotate(90deg); }
+.claim-more > summary span { font-weight: 400; color: var(--ink-3); font-size: var(--t-sm); }
+.claim-more[open] > summary { margin-bottom: 14px; }
+
+/* Audit summary: one quiet line, not a dashboard */
+.ledger.summary { margin: 10px 22px 10px; }
+.ledger.summary > section { padding: 4px 22px; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "score label" "score note"; column-gap: 14px; align-items: center; }
+.ledger.summary > section > .stat-label { grid-area: label; display: flex; gap: 12px; align-items: baseline; font-size: 14px; }
+.ledger.summary > section > .score { grid-area: score; margin: 0; }
+.ledger.summary > section > p { grid-area: note; margin: 0; }
+.ledger.summary > section > .claim-offer { grid-column: 1 / -1; }
+.ledger.summary .score .val, .ledger.summary .score .of { font-size: 26px; }
+.ledger.summary .trail-jump { margin-left: auto; }
+
+/* Threads run behind the words; a paper halo around each glyph keeps every letter whole */
+.review-pair.threaded > .pane { background: transparent; position: relative; z-index: 1; }
+.trail-evidence > div { position: relative; z-index: 1; }
+.threads { z-index: 0; }
+.review-pair.threaded .pane-text, .review-pair.threaded .source-rows p, .review-pair.threaded .source-rows small,
+.review-pair.threaded .edit-focus, .review-pair.threaded .pane > header, .trail-evidence p.cite, .trail-evidence small {
+  text-shadow: 0 0 2px var(--sheet), 0 0 3px var(--sheet), 0 0 4px var(--sheet), 0 0 6px var(--sheet);
+}
+.review-pair.agrees .threads .ink { stroke: #2f8558; }
+.review-pair.agrees .threads circle { fill: #2f8558; }
+.pane mark.agrees { background: transparent; box-shadow: inset 0 -2px 0 #6dbb8e; }
+.review-pair.agrees mark.marker { background: none; color: inherit; box-shadow: none; }
+
+/* After a references-only check, the next question fills the review pane */
+.claim-invite { max-width: 560px; margin: 12vh auto 0; padding: 0 24px; text-align: left; }
+.claim-invite .invite-kicker { font: 500 13px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 10px; }
+.claim-invite h2 { font: 600 40px/1.1 var(--f-cite); letter-spacing: -.02em; color: var(--ink); margin: 0 0 14px; }
+.claim-invite h2 em { font-style: italic; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.claim-invite p { font-size: 17px; line-height: 1.55; color: var(--ink-2); margin: 0 0 22px; }
+.claim-invite .btn { font-size: 16px; padding: 12px 20px; }
+.claim-invite small { display: block; margin-top: 10px; color: var(--ink-3); font-size: var(--t-sm); }
+.ledger.summary > section > .claim-offer { grid-area: note; flex-wrap: nowrap; }
+.ledger.summary > section > .claim-offer small { white-space: nowrap; }
+.review-pair.agrees mark.agrees { cursor: default; transition: background .15s; }
+.review-pair.agrees mark.agrees:hover { background: var(--ok-wash, #dceee1); }

@@ -12,7 +12,7 @@ import { Tabs } from './Tabs';
 import { addedReferences, approvedChangeCount, approvedSentences, bibliographyCorrection, correctedBibtex, correctionLog, download, jsonReport, markdownReport, revisedManuscript } from './exporters';
 import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, VERDICT_ORDER, alertTier, isProblem, shortLabel } from './labels';
 import { buildIssues, claimIssue, reviewLabel, type Issue } from './issues';
-import { ClaimReview } from './ClaimReview';
+import { AlignmentTable, ClaimReview } from './ClaimReview';
 
 type Filter = Verdict | AlertTier | 'problems' | null;
 const isTier = (f: Filter): f is AlertTier => f === 'confirmed' || f === 'possible' || f === 'not_located';
@@ -124,6 +124,7 @@ export function Report() {
     return first ? { kind: 'ref', i: first.i } : null;
   }
   const selection = selected ?? firstAvailable();
+  const inviting = useSession(invitesClaims);
   const detail = useRef<HTMLElement>(null);
   useEffect(() => {
     if (detail.current) detail.current.scrollTop = 0;
@@ -236,7 +237,8 @@ export function Report() {
         }} aria-label={selection?.kind === 'ref' ? 'Reference evidence' : 'Claim evidence'}>
           {selection?.kind === 'ref' && <RefDetail key={selection.i} i={selection.i} onToast={say} onReview={() => reviewAndAdvance(selection.i)} openClaim={(i) => { selectTab('claims'); setSel({ kind: 'claim', i }); }} />}
           {selection?.kind === 'claim' && <ClaimDetail key={selection.i} i={selection.i} openRef={(i) => { selectTab('refs'); setFilter(null); setSel({ kind: 'ref', i }); }} />}
-          {!selection && tab === 'issues' && <div className="detail-placeholder">
+          {!selection && tab === 'issues' && !q && <ClaimInvite open={() => selectTab('claims')} />}
+          {!selection && tab === 'issues' && !(!q && inviting) && <div className="detail-placeholder">
             <h2>{q ? 'No matching issues' : 'Review queue'}</h2>
             <p>{q ? 'Try a different search.' : phase !== 'done' || claimPhase === 'running' || claimPhase === 'loading-model' ? 'Checking references and matching passages…' : 'No issues flagged in the completed checks.'}</p>
           </div>}
@@ -300,7 +302,6 @@ function Ledger({ issues, filter, setFilter, openClaims, openIssues, openTrail }
             <button className="btn primary" disabled={phase !== 'done'} onClick={() => { runClaimAudit(); openClaims(); }} title={phase !== 'done' ? 'Available when the reference check finishes' : undefined}>
               Check {doc.citances.length} citing {doc.citances.length === 1 ? 'sentence' : 'sentences'}
             </button>
-            <small>Proposes fixes for misstated claims · 136 MB model, downloaded once</small>
           </div>
         ) : (
           <>
@@ -733,6 +734,24 @@ function describeFrame(frame: ClaimFrame) {
   return [frame.negated ? 'Negated ' + frame.relation : frame.relation, [quantity, interval].filter(Boolean).join(', '), [count, population].filter(Boolean).join(' '), comparator && 'vs. ' + comparator, time, setting, significance].filter(Boolean).join(' · ');
 }
 
+/** quick mode finished with nothing flagged: the next question is whether the sources say what the text claims */
+const invitesClaims = (s: ReturnType<typeof getState>) => s.phase === 'done' && s.claimPhase === 'idle' && s.mode === 'quick' && !!s.doc?.citances.length;
+function ClaimInvite({ open }: { open: () => void }) {
+  const show = useSession(invitesClaims);
+  const n = useSession((s) => s.doc?.citances.length ?? 0);
+  const refs = useSession((s) => s.doc?.references.length ?? 0);
+  if (!show) return null;
+  return (
+    <div className="claim-invite">
+      <p className="invite-kicker">{refs} references checked</p>
+      <h2>Does each source <em>say that?</em></h2>
+      <p>Your draft cites its references in {n} {n === 1 ? 'sentence' : 'sentences'}. Read each one against the cited paper, see where the wording goes further than the evidence, and get a correction you can approve.</p>
+      <button className="btn primary" onClick={() => { runClaimAudit(); open(); }}>Check {n} citing {n === 1 ? 'sentence' : 'sentences'}</button>
+      <small>136 MB model, downloaded once</small>
+    </div>
+  );
+}
+
 function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void }) {
   const doc = useSession((s) => s.doc)!;
   const c = useSession((s) => s.claims[i]);
@@ -752,17 +771,20 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
         <span className="ref-no">Original claim → [{shortLabel(doc.references[c.refIndex].label, c.refIndex)}]</span>
         {issue && <span className={`chip issue-chip tone-${issue.tone}`}>{issue.label}</span>}
         {issue ? null : lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : c.status === 'done' ? <span className="chip s-none">Evidence only</span> : <span className="skeleton" />}
-        {c.probs && <span className="conf">{c.basis === 'parts' ? 'Model scores for the whole text (not the basis of this label)' : c.scope ? 'Model scores for the cited part' : 'Model scores'} <Gauge probs={c.probs} /></span>}
         {c.basis === 'parts' && <span className="basis">Label from its parts</span>}
       </div>
       <ClaimReview i={i} sourceUrl={sourceUrl} sourceName={sourceName} />
-      <div className="section-h verifier-h">
-        <h3>How the verifier read the original claim</h3>
-        <ManuscriptPage page={manuscriptPage} />
-      </div>
       {c.sourceKind === 'your PDF' && c.sourceIdentity === 'unconfirmed' && (
         <div className="callout warn">Checked against your PDF, which was not confirmed as the cited work. Treat this result with caution.</div>
       )}
+      <details className="claim-more">
+        <summary>Details <span>Dimension table, verifier reading and every passage it read</span></summary>
+      <AlignmentTable i={i} />
+      <div className="section-h verifier-h">
+        <h3>How the verifier read the original claim</h3>
+        {c.probs && <span className="conf">{c.basis === 'parts' ? 'Model scores for the whole text (not the basis of this label)' : c.scope ? 'Model scores for the cited part' : 'Model scores'} <Gauge probs={c.probs} /></span>}
+        <ManuscriptPage page={manuscriptPage} />
+      </div>
       {c.scope && (
         <p className="claim-scope"><span>{c.scope.attribution === 'shared' ? 'Checked for this citation (could also belong to another citation in the sentence):' : 'Checked for this citation:'}</span> <span className="cite">{c.scope.text}</span></p>
       )}
@@ -880,6 +902,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
           </table>
         </section>
       )}
+      </details>
       <div className="section-h">
         <h3>Cited work</h3>
         {r && <span className={`chip v-${r.verdict}`}>{VERDICT[r.verdict].label}</span>}

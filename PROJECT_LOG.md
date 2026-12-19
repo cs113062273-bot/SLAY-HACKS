@@ -472,3 +472,8 @@ Read this first in any new session. Details are in research/competition_and_land
 - Report top bar light paper to match the landing; "Back to audit" neutral, "Review edits" primary. `#sample-claims` opens on the correction with the most edits (coffee claim). Landing: removed the second 136 MB note.
 - Shots 1, 8–12 regenerated. Cover image: 8-claim-repair. Typecheck, build and oxlint pass; checked at 1280×720, 1500×1000, 1920×1080. Not yet published.
 - Pushed `f18e59d`; Pages run 50429968959 success. Production acceptance passed (see VALIDATION.md Dec 19). Devpost Evidence/Limitations condensed to one 3-row table + 4 bullets; details linked to EVALUATION.md. Owner: no user study or video deductions in self-scores (judge-facing criteria only).
+
+### Dec 19 product polish (second pass)
+- Claim detail: decision first (threads, correction, approve); dimension table, verifier reading, model scores and passages moved into one collapsed "Details". Unlabelled model-score bar removed from the header.
+- Threads drawn behind the text with a paper halo on glyphs, leave from a wrapped phrase's last line; supported claims show one green thread (hover a phrase to switch).
+- Quick-mode audit with nothing flagged: review pane invites "Does each source say that? Check N citing sentences" (the judge's own-upload path to the core feature). Summary strip compacted to one line per stat.

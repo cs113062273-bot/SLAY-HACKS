@@ -25,7 +25,7 @@ type Line = { d: string; key: string; active: boolean; open?: { x: number; y: nu
  * A from-word with no target is drawn as an open thread that ends at the
  * `[data-thread-dock]` element, labelled with `data-thread-missing`.
  */
-export function Threads({ active, deps }: { active?: string; deps: unknown[] }) {
+export function Threads({ active, solo, deps }: { active?: string; solo?: boolean; deps: unknown[] }) {
   const svg = useRef<SVGSVGElement>(null);
   const [lines, setLines] = useState<Line[]>([]);
   useLayoutEffect(() => {
@@ -38,12 +38,15 @@ export function Threads({ active, deps }: { active?: string; deps: unknown[] }) 
       let open = 0;
       host.querySelectorAll<HTMLElement>('[data-thread-from]').forEach((from, n) => {
         const id = from.dataset.threadFrom!;
-        const a = from.getBoundingClientRect();
-        if (!a.width) return;
+        // a phrase that wraps leaves from its last line, so the thread never crosses its own words
+        const rects = from.getClientRects();
+        const a = rects[rects.length - 1];
+        if (!a?.width) return;
         const sx = a.left + a.width / 2 - box.left;
         const sy = a.bottom - box.top + 3;
         const targets = [...host.querySelectorAll<HTMLElement>(`[data-thread-to~="${CSS.escape(id)}"]`)].filter((t) => t.getBoundingClientRect().width);
         const on = active === undefined || active === id;
+        if (solo && !on) return;
         for (const [k, t] of targets.entries()) {
           const b = t.getBoundingClientRect();
           // arrive at the passage's margin on the marked line, not across its words
@@ -68,7 +71,7 @@ export function Threads({ active, deps }: { active?: string; deps: unknown[] }) 
     const late = setTimeout(draw, 350); // after fonts and the circle animation settle
     return () => { observer.disconnect(); window.removeEventListener('resize', draw); clearTimeout(late); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [active, ...deps]);
+  }, [active, solo, ...deps]);
   return (
     <svg ref={svg} className="threads" aria-hidden="true">
       {lines.map((l) => (
