@@ -1,5 +1,6 @@
 /** Showcase screenshots for the Devpost gallery (3:2, 1500×1000).
  * Usage: [VERACITE_URL=<site>] [SHOTS_OUT=<dir>] npx tsx scripts/shots.ts (default: preview on 127.0.0.1:4180, ../submission/shots)
+ * Set CLAIMS_ONLY=1 to regenerate the local examples (1 and 8–12) without downloading arXiv PDFs.
  * Rows are found by their reference number or claim text, since the lists sort by what needs action. OpenAlex is blocked. */
 import { mkdirSync } from 'node:fs';
 import puppeteer from 'puppeteer-core';
@@ -16,6 +17,7 @@ const wait = async (ok: (s: any) => boolean, min = 10) => {
   const t0 = Date.now();
   while (Date.now() - t0 < min * 60000) {
     const s = await st();
+    if (s?.phase === 'error') throw new Error(s.error);
     if (s && ok(s)) return s;
     await new Promise((r) => setTimeout(r, 500));
   }
@@ -55,63 +57,94 @@ const open = async (hash: string, mode: 'full' | 'quick') => {
 // 1. landing
 await page.goto(base);
 await page.waitForSelector('.mode input[type="radio"]');
-await page.click('.mode input[value="full"]');
 await pause(800);
 await page.screenshot({ path: `${out}/1-landing.png` });
-
-// 2–3. NeurIPS preprint: a fabricated reference, then a hijacked identifier
-await open('sample-neurips', 'quick');
-let s = await wait((x) => x.phase === 'done');
-const fab = s.results.findIndex((r: any) => r?.verdict === 'fabricated');
-const idm = s.results.findIndex((r: any) => r?.verdict === 'id_mismatch');
-await clickIssue(fab + 1);
+await page.click('.proof-modes button:nth-child(2)');
+await page.click('.proof-toggle');
 await pause(600);
-await page.screenshot({ path: `${out}/2-fabricated.png` });
-await clickIssue(idm + 1);
-await pause(600);
-await page.screenshot({ path: `${out}/3-wrong-identifier.png` });
+await page.screenshot({ path: `${out}/11-direct-citation.png` });
 
-// 4. corrected details for a metadata error
-const md = s.results.findIndex((r: any) => r?.verdict === 'metadata_error');
-await clickIssue(md + 1);
-await pause(600);
-await page.screenshot({ path: `${out}/4-wrong-details.png` });
-
-// 5. planted list: a retracted paper cited as if it were sound
-await open('sample-planted', 'quick');
-s = await wait((x) => x.phase === 'done');
-const ret = s.results.findIndex((r: any) => r?.verdict === 'retracted');
-if (ret >= 0) {
-  await clickIssue(ret + 1);
+if (!process.env.CLAIMS_ONLY) {
+  // 2–3. NeurIPS preprint: a fabricated reference, then a hijacked identifier
+  await open('sample-neurips', 'quick');
+  let s = await wait((x) => x.phase === 'done');
+  const fab = s.results.findIndex((r: any) => r?.verdict === 'fabricated');
+  const idm = s.results.findIndex((r: any) => r?.verdict === 'id_mismatch');
+  await clickIssue(fab + 1);
   await pause(600);
-  await page.screenshot({ path: `${out}/5-retracted.png` });
+  await page.screenshot({ path: `${out}/2-fabricated.png` });
+  await clickIssue(idm + 1);
+  await pause(600);
+  await page.screenshot({ path: `${out}/3-wrong-identifier.png` });
+
+  // 4. corrected details for a metadata error
+  const md = s.results.findIndex((r: any) => r?.verdict === 'metadata_error');
+  await clickIssue(md + 1);
+  await pause(600);
+  await page.screenshot({ path: `${out}/4-wrong-details.png` });
+
+  // 5. planted list: a retracted paper cited as if it were sound
+  await open('sample-planted', 'quick');
+  s = await wait((x) => x.phase === 'done');
+  const ret = s.results.findIndex((r: any) => r?.verdict === 'retracted');
+  if (ret >= 0) {
+    await clickIssue(ret + 1);
+    await pause(600);
+    await page.screenshot({ path: `${out}/5-retracted.png` });
+  }
+
+  // 6–7. claim support on Attention (full audit)
+  await open('sample-attention', 'full');
+  s = await wait((x) => x.claimPhase === 'done', 15);
+  const supported = s.claims.filter((c: any) => c.label === 'supported' && s.doc.citances[c.citanceId].refIndices.length === 1);
+  supported.sort((a: any, b: any) => b.probs.ACCURATE - a.probs.ACCURATE);
+  const claimOf = (c: any) => s.doc.citances[c.citanceId].claim as string;
+  if (process.env.VERBOSE) for (const c of supported) console.log(`SUPPORTED p=${c.probs.ACCURATE.toFixed(2)} | ${claimOf(c).slice(0, 140)}`);
+  await clickClaim(claimOf(supported.find((c: any) => /memory network/i.test(claimOf(c))) ?? supported[0]));
+  await pause(600);
+  await page.screenshot({ path: `${out}/6-claim-supported.png` });
+  const rev = s.claims.find((c: any) => c.label === 'review');
+  if (rev) {
+    await clickClaim(claimOf(rev));
+    await pause(600);
+    await page.screenshot({ path: `${out}/7-claim-review.png` });
+  }
 }
 
-// 6–7. claim support on Attention (full audit)
-await open('sample-attention', 'full');
-s = await wait((x) => x.claimPhase === 'done', 15);
-const supported = s.claims.filter((c: any) => c.label === 'supported' && s.doc.citances[c.citanceId].refIndices.length === 1);
-supported.sort((a: any, b: any) => b.probs.ACCURATE - a.probs.ACCURATE);
-const claimOf = (c: any) => s.doc.citances[c.citanceId].claim as string;
-if (process.env.VERBOSE) for (const c of supported) console.log(`SUPPORTED p=${c.probs.ACCURATE.toFixed(2)} | ${claimOf(c).slice(0, 140)}`);
-await clickClaim(claimOf(supported.find((c: any) => /memory network/i.test(claimOf(c))) ?? supported[0]));
-await pause(600);
-await page.screenshot({ path: `${out}/6-claim-supported.png` });
-const rev = s.claims.find((c: any) => c.label === 'review');
-if (rev) {
-  await clickClaim(claimOf(rev));
-  await pause(600);
-  await page.screenshot({ path: `${out}/7-claim-review.png` });
-}
-
-// 8. claim repair on the claims sample: a misstated claim and the correction copied from the cited source
+// 8. claim repair on the claims sample: a misstated claim and a correction grounded in the cited source
 await open('sample-claims', 'full');
-s = await wait((x) => x.claimPhase === 'done' && x.claims.length && x.claims.every((c: any) => !['queued', 'running'].includes(c.status) && !['queued', 'running'].includes(c.repairState ?? '')), 15);
-const fixed = s.claims.filter((c: any) => c.repair?.status === 'repaired').sort((a: any, b: any) => (b.repair.after - b.repair.before) - (a.repair.after - a.repair.before));
+const s = await wait((x) => x.claimPhase === 'done' && x.claims.length && x.claims.every((c: any) => !['queued', 'running'].includes(c.trailState ?? '') && !['queued', 'running'].includes(c.status) && !['queued', 'running'].includes(c.repairState ?? '')), 15);
+const fixed = s.claims.filter((c: any) => c.repair?.status === 'repaired').sort((a: any, b: any) => b.repair.edits.length - a.repair.edits.length);
 if (fixed.length) {
   await clickIssue(fixed[0].refIndex + 1, true);
   await pause(800);
   await page.screenshot({ path: `${out}/8-claim-repair.png` });
+  await page.click('.try-wording');
+  await page.click('.wording textarea', { clickCount: 3 });
+  await page.keyboard.down('Control');
+  await page.keyboard.press('a');
+  await page.keyboard.up('Control');
+  await page.keyboard.type('Drinking coffee reduces mortality by 80% in all adults.');
+  await page.click('.wording .primary');
+  await page.waitForSelector('.wording-review');
+  await page.screenshot({ path: `${out}/12-wording.png` });
+  await page.click('.try-wording');
+}
+// 9. Follow the credited work from the report itself.
+const trail = await page.$('.trail-jump');
+if (trail) {
+  await trail.click();
+  await page.waitForSelector('.trail-claim');
+  await pause(600);
+  await page.screenshot({ path: `${out}/9-citation-trail.png` });
+}
+// 10. Review all suggestions in context, with no approvals needed for the preview.
+if (fixed.length) {
+  await page.click('.reader-switch');
+  await page.waitForSelector('.page-text .annotated');
+  await page.click('.page-text .annotated');
+  await pause(600);
+  await page.screenshot({ path: `${out}/10-manuscript.png` });
 }
 await browser.close();
 console.log('ok');

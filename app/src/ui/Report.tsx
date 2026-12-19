@@ -6,11 +6,12 @@ import { hasClaimSource } from '../engine/claimConfig';
 import { MAX_TASKS, planClaimChecks } from '../engine/claimPlan';
 import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verify';
 import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, removeSourcePdf, reset, retryClaimModel, retryUnchecked, runClaimAudit, SourceIdentityError, useSession, type ClaimCheck, type SourceIdentity } from '../engine/session';
+import { Manuscript } from './Manuscript';
 import { Brand } from './Brand';
 import { Tabs } from './Tabs';
 import { addedReferences, approvedChangeCount, approvedSentences, bibliographyCorrection, correctedBibtex, correctionLog, download, jsonReport, markdownReport, revisedManuscript } from './exporters';
 import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, VERDICT_ORDER, alertTier, isProblem, shortLabel } from './labels';
-import { buildIssues, claimIssue, type Issue } from './issues';
+import { buildIssues, claimIssue, reviewLabel, type Issue } from './issues';
 import { ClaimReview } from './ClaimReview';
 
 type Filter = Verdict | AlertTier | 'problems' | null;
@@ -35,6 +36,7 @@ export function Report() {
   const [q, setQ] = useState('');
   const [sel, setSel] = useState<Sel>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [reading, setReading] = useState(false);
   const [documentOrder, setDocumentOrder] = useState(false);
 
   function selectTab(next: Tab) {
@@ -81,7 +83,7 @@ export function Report() {
     const rows = claims.map((c, i) => ({ c, i })).filter(({ c }) => !ql || doc!.citances[c.citanceId].claim.toLowerCase().includes(ql));
     // once all claims are checked, list what needs action first (rows stay in document order while checks stream in)
     if (claimPhase !== 'done') return rows;
-    const rank = (c: ClaimCheck) => (c.label ? { review: 0, supported: 1, unclear: 2, mention: 4 }[c.label] : c.status === 'no_source' ? 3 : 2);
+    const rank = (c: ClaimCheck) => ({ review: 0, supported: 1, unclear: 2, none: 3, mention: 4 })[reviewLabel(c) ?? 'unclear'];
     return rows.sort((a, b) => rank(a.c) - rank(b.c) || a.i - b.i);
   }, [claims, q, doc, claimPhase]);
 
@@ -91,32 +93,41 @@ export function Report() {
     return ql ? issues.filter((x) => x.text.toLowerCase().includes(ql) || x.label.toLowerCase().includes(ql)) : issues;
   }, [issues, q]);
 
-  const selection = sel && (tab === 'refs'
+  const selected = sel && (tab === 'refs'
     ? sel.kind === 'ref' && refRows.some((row) => row.i === sel.i)
     : tab === 'claims' ? sel.kind === 'claim' && claimRows.some((row) => row.i === sel.i)
-    : issueRows.some((x) => x.kind === sel.kind && x.i === sel.i) || (sel.kind === 'ref' ? !!results[sel.i] : !!claims[sel.i])) ? sel : null;
+    : issueRows.some((x) => x.kind === sel.kind && x.i === sel.i)) ? sel : null;
 
-  useEffect(() => {
-    if (selection) return;
+  // Show the first available evidence immediately. When a fix arrives it can
+  // take the lead until the reader chooses a row or interacts with the detail.
+  function firstAvailable(): Sel {
     if (tab === 'issues') {
-      // lead with a correction ready to approve; otherwise wait until checks settle, then the most serious issue
-      const settled = phase === 'done' && claimPhase !== 'running' && claimPhase !== 'loading-model' && !claims.some((c) => c.repairState === 'running' || c.repairState === 'queued');
-      const first = issueRows.find((x) => !x.resolved && x.fix) ?? (settled ? issueRows.find((x) => !x.resolved) : undefined);
-      if (first) setSel({ kind: first.kind, i: first.i });
-      return;
+      if (location.hash === '#sample-trail') {
+        const route = issueRows.find(x => x.kind === 'claim' && x.optional);
+        if (route) return { kind: 'claim', i: route.i };
+      }
+      // the sample opens on the claim the landing page showed: the correction with the most edits
+      if (location.hash === '#sample-claims') {
+        const edits = (x: Issue) => x.kind === 'claim' ? claims[x.i]?.repair?.edits?.length ?? 0 : 0;
+        const richest = issueRows.filter((x) => !x.resolved && x.fix).sort((a, b) => edits(b) - edits(a))[0];
+        if (richest && edits(richest) > 1) return { kind: richest.kind, i: richest.i };
+      }
+      const first = issueRows.find((x) => !x.resolved && x.fix) ?? issueRows.find((x) => !x.resolved) ?? issueRows[0];
+      return first ? { kind: first.kind, i: first.i } : null;
     }
     if (tab === 'claims') {
       const first = claimPhase === 'done' ? claimRows[0] : claimRows.find(({ c }) => c.status === 'done' && c.evidence.length);
-      if (first) setSel({ kind: 'claim', i: first.i });
-      return;
+      return first ? { kind: 'claim', i: first.i } : null;
     }
-    if (focusReference !== undefined && refRows.some((row) => row.i === focusReference)) {
-      setSel({ kind: 'ref', i: focusReference });
-      return;
-    }
+    if (focusReference !== undefined && refRows.some((row) => row.i === focusReference)) return { kind: 'ref', i: focusReference };
     const first = refRows.find(({ r }) => r && isProblem(r.verdict)) ?? (phase === 'done' || q ? refRows[0] : undefined);
-    if (first) setSel({ kind: 'ref', i: first.i });
-  }, [tab, phase, claimPhase, claims, refRows, claimRows, issueRows, selection, focusReference, q]);
+    return first ? { kind: 'ref', i: first.i } : null;
+  }
+  const selection = selected ?? firstAvailable();
+  const detail = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (detail.current) detail.current.scrollTop = 0;
+  }, [selection?.kind, selection?.i, reading]);
 
   const listRef = useRef<HTMLDivElement>(null);
   function navigateRows(event: KeyboardEvent<HTMLDivElement>) {
@@ -132,7 +143,7 @@ export function Report() {
   }
   useEffect(() => {
     listRef.current?.querySelector('.row.sel')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-  }, [selection]);
+  }, [selection?.kind, selection?.i, reading]);
 
   if (!doc) return null;
   const done = results.filter(Boolean).length;
@@ -140,6 +151,8 @@ export function Report() {
   const inputName = getState().inputName ?? '';
   const heading = doc.title && doc.title.length >= 8 && doc.title.length <= 220 && !/^arxiv:|^\d+$/i.test(doc.title) ? doc.title : inputName;
   const openIssues = issues.filter((x) => !x.resolved && !x.optional).length;
+  const trail = claims.findIndex(c => c.trail?.outcome === 'origin-supports' || c.trail?.outcome === 'recovered');
+  const editCount = issues.filter(x => x.fix).length;
   const reviewTabs = [
     { value: 'issues', label: <>Issues{issues.length > 0 && <span className="count num">{openIssues}</span>}</> },
     { value: 'refs', label: <>References<span className="count num">{doc.references.length}</span></> },
@@ -150,13 +163,13 @@ export function Report() {
 
   return (
     <div className="report">
-      <a className="skip-link" href="#review-panel-refs" onClick={() => selectTab('refs')}>Skip to reference review</a>
+      <a className="skip-link" href="#review-panel-refs" onClick={() => { setReading(false); selectTab('refs'); }}>Skip to reference review</a>
       <header className="topbar">
         <Brand />
         <div className="docname">
           <h1 title={heading}>{heading}</h1>
           <small>
-            {replayed ? `Sample, index responses replayed from a ${replayed} snapshot · ` : ''}
+            {replayed ? `Index snapshot · ${replayed} · ` : ''}
             {heading !== inputName && inputName && !inputName.toLowerCase().includes(heading.toLowerCase().slice(0, 20)) ? `${inputName} · ` : ''}
             {doc.stats.pages ? `${doc.stats.pages} pages · ` : ''}
             {doc.references.length} {doc.references.length === 1 ? 'reference' : 'references'} · {doc.citances.length} {doc.citances.length === 1 ? 'citing sentence' : 'citing sentences'}
@@ -164,13 +177,19 @@ export function Report() {
           </small>
         </div>
         <div className="spacer" />
+        {(reading || editCount > 0) && <button className="btn reader-switch" aria-pressed={reading} onClick={() => setReading(!reading)}>
+          {reading ? '← Back to audit' : `Review edits (${editCount})`}
+        </button>}
         <SourceStatus />
         <ExportMenu onDone={say} />
         <button className="btn" onClick={reset}>
           <span aria-hidden="true">+</span> New audit
         </button>
       </header>
-      <Ledger issues={issues} filter={filter} setFilter={(f) => { setFilter(f); selectTab('refs'); setQ(''); setSel(null); }} openClaims={() => selectTab('claims')} openIssues={() => selectTab('issues')} />
+      {reading ? <Manuscript initial={selection?.kind === 'claim' ? selection.i : undefined}
+        inspect={(i) => { setReading(false); selectTab('claims'); setQ(''); setSel({ kind: 'claim', i }); }} /> : <>
+      <Ledger issues={issues} filter={filter} setFilter={(f) => { setFilter(f); selectTab('refs'); setQ(''); setSel(null); }} openClaims={() => selectTab('claims')} openIssues={() => selectTab('issues')}
+        openTrail={trail < 0 ? undefined : () => { selectTab('claims'); setQ(''); setSel({ kind: 'claim', i: trail }); }} />
       <main className="work">
         <div className="docket">
           <div className="docket-tabs">
@@ -207,17 +226,19 @@ export function Report() {
                 );
               })}
             {tab === 'refs' && refRows.length === 0 && <p className="queue-empty">{q ? 'No references match your search.' : filter === 'problems' ? 'No references waiting for review.' : 'No references match this filter.'}</p>}
-            {tab === 'issues' && <IssueList rows={issueRows} sel={selection} setSel={setSel} done={phase === 'done' && claimPhase !== 'running' && claimPhase !== 'loading-model'} verified={results.filter((r) => r && (r.verdict === 'verified' || r.verdict === 'verified_minor')).length} supported={claims.filter((c) => c.label === 'supported' && !c.alignment?.facets.some((f) => f.status !== 'match' && f.status !== 'unsupported')).length} onVerified={() => selectTab('refs')} />}
+            {tab === 'issues' && <IssueList rows={issueRows} sel={selection} setSel={setSel} done={phase === 'done' && claimPhase !== 'running' && claimPhase !== 'loading-model'} verified={results.filter((r) => r && (r.verdict === 'verified' || r.verdict === 'verified_minor')).length} supported={claims.filter(c => reviewLabel(c) === 'supported').length} onVerified={() => selectTab('refs')} />}
             {tab === 'claims' && (q && !claimRows.length && claims.length ? <p className="queue-empty">No claims match your search.</p> : <ClaimList rows={claimRows} sel={selection} setSel={setSel} />)}
           </div>
           {(['issues', 'refs', 'claims'] as const).filter((t) => t !== tab).map((t) => <div key={t} role="tabpanel" id={`review-panel-${t}`} aria-labelledby={`review-tab-${t}`} hidden />)}
         </div>
-        <section className="detail" aria-label={selection?.kind === 'ref' ? 'Reference evidence' : 'Claim evidence'}>
+        <section className="detail" ref={detail} onFocusCapture={() => {
+          if (!selected && selection) setSel(selection);
+        }} aria-label={selection?.kind === 'ref' ? 'Reference evidence' : 'Claim evidence'}>
           {selection?.kind === 'ref' && <RefDetail key={selection.i} i={selection.i} onToast={say} onReview={() => reviewAndAdvance(selection.i)} openClaim={(i) => { selectTab('claims'); setSel({ kind: 'claim', i }); }} />}
           {selection?.kind === 'claim' && <ClaimDetail key={selection.i} i={selection.i} openRef={(i) => { selectTab('refs'); setFilter(null); setSel({ kind: 'ref', i }); }} />}
           {!selection && tab === 'issues' && <div className="detail-placeholder">
-            <h2>{issues.length && !openIssues ? 'Every issue is resolved' : 'Review queue'}</h2>
-            <p>{phase !== 'done' || claimPhase === 'running' || claimPhase === 'loading-model' ? 'Issues appear here as references and claims are checked.' : issues.length ? 'Export the revised manuscript or the correction log from Export.' : 'No reference errors or claim distortions were found.'}</p>
+            <h2>{q ? 'No matching issues' : 'Review queue'}</h2>
+            <p>{q ? 'Try a different search.' : phase !== 'done' || claimPhase === 'running' || claimPhase === 'loading-model' ? 'Checking references and matching passages…' : 'No issues flagged in the completed checks.'}</p>
           </div>}
           {!selection && tab !== 'issues' && <div className="detail-placeholder">
             <h2>{tab === 'refs' ? 'Reference evidence' : 'Claim evidence'}</h2>
@@ -227,6 +248,7 @@ export function Report() {
           </div>}
         </section>
       </main>
+      </>}
       {toast && <div className="toast" role="status">{toast}</div>}
     </div>
   );
@@ -234,7 +256,7 @@ export function Report() {
 
 /* ------------------------------ ledger ------------------------------ */
 
-function Ledger({ issues, filter, setFilter, openClaims, openIssues }: { issues: Issue[]; filter: Filter; setFilter: (f: Filter) => void; openClaims: () => void; openIssues: () => void }) {
+function Ledger({ issues, filter, setFilter, openClaims, openIssues, openTrail }: { openTrail?: () => void; issues: Issue[]; filter: Filter; setFilter: (f: Filter) => void; openClaims: () => void; openIssues: () => void }) {
   const claimSelection = useSession((s) => s.claimSelection);
   const doc = useSession((s) => s.doc)!;
   const results = useSession((s) => s.results);
@@ -250,8 +272,9 @@ function Ledger({ issues, filter, setFilter, openClaims, openIssues }: { issues:
   const unchecked = rs.filter((r) => r.verdict === 'unchecked').length;
   const good = rs.filter((r) => r.verdict === 'verified' || r.verdict === 'verified_minor').length;
   const total = doc.references.length;
-  const checked = claims.filter((c) => c.status === 'done' || c.status === 'no_source');
-  const supported = claims.filter((c) => c.label === 'supported').length;
+  const checked = claims.filter((c) => c.status === 'done');
+  const missing = claims.filter((c) => c.status === 'no_source').length;
+  const supported = claims.filter(c => reviewLabel(c) === 'supported').length;
   const open = issues.filter((x) => !x.resolved && !x.optional);
   const fixes = open.filter((x) => x.fix).length;
   const approved = useSession(approvedChangeCount);
@@ -269,7 +292,9 @@ function Ledger({ issues, filter, setFilter, openClaims, openIssues }: { issues:
         </p>
       </section>
       <section>
-        <div className="stat-label">Claims checked</div>
+        <div className="stat-label">Claims checked
+          {openTrail && <button className="trail-jump" onClick={openTrail}>Trace a citation →</button>}
+        </div>
         {claimPhase === 'idle' && mode === 'quick' && doc.citances.length > 0 ? (
           <div className="claim-offer">
             <button className="btn primary" disabled={phase !== 'done'} onClick={() => { runClaimAudit(); openClaims(); }} title={phase !== 'done' ? 'Available when the reference check finishes' : undefined}>
@@ -279,12 +304,12 @@ function Ledger({ issues, filter, setFilter, openClaims, openIssues }: { issues:
           </div>
         ) : (
           <>
-            <div className="score"><span className="val num">{checked.length}</span><span className="of num">/{claims.length || (claimPhase === 'idle' ? doc.citances.length : 0)}</span></div>
+            <div className="score"><span className="val num">{checked.length}</span><span className="of num">/{claims.length || (claimPhase === 'idle' || claimPhase === 'loading-model' ? doc.citances.length : 0)}</span></div>
             <p>
               {claimPhase === 'idle' && (!doc.citances.length ? 'No in-text citations found' : phase === 'checking' ? `Preparing the verifier${modelProgress ? ` · ${Math.round(modelProgress * 100)}%` : '…'}` : 'Starting…')}
               {claimPhase === 'loading-model' && `Loading the verifier · ${Math.round(modelProgress * 100)}%`}
               {claimPhase === 'running' && `Reading cited passages…`}
-              {claimPhase === 'done' && (claims.length ? <button className="linkbtn" onClick={openClaims}>{supported} supported as written</button> : 'No checkable claims')}
+              {claimPhase === 'done' && (claims.length ? <button className="linkbtn" onClick={openClaims}>{supported} supported as written{missing > 0 && ` · ${missing} without a source`}</button> : 'No checkable claims')}
               {claimPhase === 'unavailable' && <>The verifier could not load. <button className="linkbtn" onClick={() => void retryClaimModel()}>Try again</button></>}
             </p>
             {claimPhase === 'loading-model' && <div className="progress"><i style={{ width: `${modelProgress * 100}%` }} /></div>}
@@ -295,7 +320,7 @@ function Ledger({ issues, filter, setFilter, openClaims, openIssues }: { issues:
       <section className="issues-stat">
         <div className="stat-label">Actionable issues</div>
         <div className="score"><button className={`val num linkbtn${open.length ? ' has-issues' : ''}`} onClick={openIssues}>{open.length}</button></div>
-        <p>{searching ? `Searching corrections · ${searching} left` : fixes ? `${fixes} ${fixes === 1 ? 'correction' : 'corrections'} ready to approve` : approved ? `${approved} approved` : open.length ? 'Open the Issues tab to review' : phase === 'done' && claimPhase !== 'running' ? 'Nothing to fix' : 'Checking…'}
+        <p>{searching ? `Searching corrections · ${searching} left` : fixes ? `${fixes} ${fixes === 1 ? 'correction' : 'corrections'} ready to approve` : approved ? `${approved} approved` : open.length ? 'Select an issue to review' : phase === 'done' && claimPhase !== 'running' && claimPhase !== 'loading-model' ? 'No open flags' : 'Checking…'}
           {fixes > 0 && approved > 0 && ` · ${approved} approved`}</p>
       </section>
     </div>
@@ -312,7 +337,7 @@ function IssueList({ rows, sel, setSel, done, verified, supported, onVerified }:
     <>
       {rows.map((x, k) => (
         <div key={`${x.kind}${x.i}`}>
-          {k === firstOptional && <div className="queue-group">Optional · the cited work is fine, an original is available</div>}
+          {k === firstOptional && <div className="queue-group">Optional · cite the earlier study</div>}
           {k === first && <div className="queue-group">Resolved</div>}
           <button className={`row issue-row${sel?.kind === x.kind && sel.i === x.i ? ' sel' : ''}${x.resolved ? ' resolved' : ''}`} aria-pressed={sel?.kind === x.kind && sel.i === x.i} onClick={() => setSel({ kind: x.kind, i: x.i })}>
             <span className={`dot tone-${x.resolved ? 'ok' : x.tone}`} aria-hidden="true" />
@@ -353,7 +378,7 @@ function ClaimList({ rows, sel, setSel }: { rows: { c: ClaimCheck; i: number }[]
     <>
       {rows.map(({ c, i }) => {
         const ci = doc.citances[c.citanceId];
-        const lab = c.label ?? (c.status === 'no_source' ? 'none' : null);
+        const lab = reviewLabel(c);
         const stripe = lab === 'supported' ? 'verified' : lab === 'review' ? 'metadata_error' : 'pending';
         return (
           <button key={i} className={`row${sel?.kind === 'claim' && sel.i === i ? ' sel' : ''}`} aria-pressed={sel?.kind === 'claim' && sel.i === i} onClick={() => setSel({ kind: 'claim', i })}>
@@ -361,7 +386,7 @@ function ClaimList({ rows, sel, setSel }: { rows: { c: ClaimCheck; i: number }[]
             <span className="idx">{shortLabel(doc.references[c.refIndex].label, c.refIndex)}</span>
             <span className="t">
               <b className="cite" style={{ fontWeight: 400 }}>{ci.claim}</b>
-              <small>{c.note ? c.note : c.sourceKind ? `Checked against ${c.sourceKind}` : c.status === 'queued' ? 'Queued' : ''}</small>
+              <small>{claimIssue(c)?.label ?? (c.note ? c.note : c.sourceKind ? `Checked against ${c.sourceKind}` : c.status === 'queued' ? 'Queued' : '')}</small>
             </span>
             {lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : <span className="skeleton" />}
           </button>
@@ -670,7 +695,7 @@ function Gauge({ probs }: { probs?: Record<string, number> }) {
 }
 
 function ClaimCard({ claim, marker, check, onOpen, onCheck, checking }: { claim: string; marker: string; check?: ClaimCheck; onOpen?: () => void; onCheck?: () => void; checking?: boolean }) {
-  const lab = check?.label ?? (check?.status === 'no_source' ? 'none' : null);
+  const lab = check ? reviewLabel(check) : null;
   return (
     <div className="claim">
       <div className="meta">
@@ -715,7 +740,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
   const ci = doc.citances[c.citanceId];
   const manuscriptPage = doc.sentencePages?.[ci.sentenceIndex];
   const sourceUrl = c.sourceUrl && /^(?:https?:\/\/|blob:)/i.test(c.sourceUrl) ? c.sourceUrl : undefined;
-  const lab = c.label ?? (c.status === 'no_source' ? 'none' : null);
+  const lab = reviewLabel(c);
   const refLabel = (ri: number) => `[${shortLabel(doc.references[ri].label, ri)}]`;
   const alignment = c.status === 'done' ? compareClaimEffects(ci.claim, c.evidence).filter(({ observations }) => observations.length) : [];
   const m = r?.match;
@@ -724,7 +749,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
   return (
     <>
       <div className="dhead">
-        <span className="ref-no">claim → [{shortLabel(doc.references[c.refIndex].label, c.refIndex)}]</span>
+        <span className="ref-no">Original claim → [{shortLabel(doc.references[c.refIndex].label, c.refIndex)}]</span>
         {issue && <span className={`chip issue-chip tone-${issue.tone}`}>{issue.label}</span>}
         {issue ? null : lab ? <span className={`chip s-${lab}`}>{SUPPORT[lab].label}</span> : c.status === 'done' ? <span className="chip s-none">Evidence only</span> : <span className="skeleton" />}
         {c.probs && <span className="conf">{c.basis === 'parts' ? 'Model scores for the whole text (not the basis of this label)' : c.scope ? 'Model scores for the cited part' : 'Model scores'} <Gauge probs={c.probs} /></span>}
@@ -732,7 +757,7 @@ function ClaimDetail({ i, openRef }: { i: number; openRef: (ri: number) => void 
       </div>
       <ClaimReview i={i} sourceUrl={sourceUrl} sourceName={sourceName} />
       <div className="section-h verifier-h">
-        <h3>How the verifier read it</h3>
+        <h3>How the verifier read the original claim</h3>
         <ManuscriptPage page={manuscriptPage} />
       </div>
       {c.sourceKind === 'your PDF' && c.sourceIdentity === 'unconfirmed' && (

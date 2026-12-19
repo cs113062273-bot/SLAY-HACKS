@@ -2,6 +2,14 @@
 
 Read this first in any new session. Details are in research/competition_and_landscape.md and research/PLAN.md.
 
+## December 18: interactive claim review and manuscript revision
+
+- Local release candidate. See [product audit](docs/PRODUCT_AUDIT.md). The landing page previews a marked overstatement and a one-hop citation path. In the report, a writer can check their own sentence against the passages on screen. Scratch text never enters the approval plan.
+- Added a manuscript view with linked evidence, suggestion and approved previews, undo, and the same edit plan used for exports. Fixed initial detail selection, inconsistent review labels and a failed swap dropping an earlier bibliography entry.
+- Visual revision after desktop review. Replaced the blue split screen with a warm editorial desk, interactive folder tabs, custom SVG stationery and handwritten annotations. Kept the file, paste and arXiv controls available on the first screen. The report and manuscript share the same paper and ink palette.
+- Local build, UI lint and review workflow passed. Desktop Chrome verified wording changes, approvals, citation replacement and text export. DOCX upload with replayed sample index data produced four tracked sentence fixes and one citation change with its bibliography entry. Refreshed the local screenshots and draft instructions. No model thresholds changed.
+- Next release step is to publish the tested version and recheck the public trial steps. General rewrites remain sparse on natural errors. No human time-saving result or contest ranking is claimed.
+
 ## December 14: HALLMARK v1.2.3 one-shot and paper-preflight on the same data
 
 - HALLMARK v1.2.3 `test_public` ran once from frozen `6b9e7b2` (waiter, 00:10–01:28 UTC, gate 0.0999 USD, no keys): n=831, DR .904, FPR .042, P .973, F1 .937 (`data/hallmark-v1.2.3/test_public_run.txt`, per-entry `data/hallmark_test_public_hallmark-v1.2.3_veracite.jsonl`). 30 hallucinated entries *unchecked* (Semantic Scholar + OpenAlex did not answer even after the 60 s retry pass; 373 entries were retried, 430 in November). On judged entries: 20 misses and 13 false alarms vs 27 and 16 in the November v1.2 run (.959).
@@ -457,3 +465,9 @@ Read this first in any new session. Details are in research/competition_and_land
 - Once finished, inspect actual PDF pages and primary version/publisher records for every flag, all seeded miss samples (3/paper), and independent field samples (5/paper). Fill explicit judgements/evidence; run python app/scripts/summarize-blind3.py from main, then publish unchanged frozen outcomes with completeness, field accuracy, precision, false/all share, coverage, abstentions, misses and timings. Targets remain2% false/all and95% completeness without coverage collapse. No fourth set, training or test-driven tuning.
 - Remaining owner-only items: keep this computer awake for the local continuation; later confirm student/age eligibility and check a private window on a second machine. Video/Devpost submission remain unauthorized. 95/100 completion is NOT claimed while independent review is pending.
 - Tracked working tree is intended clean after final metadata commit. Pre-existing _dbg scripts and demo-video/ retained; spare local regression stdout/stderr and aborted local-e2e-freeze.json also retained untracked, not acceptance evidence. Completed reports and original source snapshots are preserved; do not delete unrelated jobs/files.
+
+### Dec 19 evidence threads and report header
+- New `app/src/ui/Threads.tsx`: ink lines from each questioned claim phrase to the source passage that grounds it (data-thread-from / data-thread-to), routed beneath the text; phrases with no grounding passage end in a cross labelled "No 30% in the source". Active edit bold, others faint; clicking a source mark selects its edit. Citation trail draws green lines between the same quantities in the cited and credited passages. Display-only; no engine or verifier change.
+- Claim review now shows every grounding passage while a correction is open (others under "More passages").
+- Report top bar light paper to match the landing; "Back to audit" neutral, "Review edits" primary. `#sample-claims` opens on the correction with the most edits (coffee claim). Landing: removed the second 136 MB note.
+- Shots 1, 8–12 regenerated. Cover image: 8-claim-repair. Typecheck, build and oxlint pass; checked at 1280×720, 1500×1000, 1920×1080. Not yet published.

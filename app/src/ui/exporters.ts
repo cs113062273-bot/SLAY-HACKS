@@ -1,10 +1,11 @@
 import type { Doc } from '../core/doc';
 import { compareClaimEffects } from '../core/claimAlignment';
-import { wordDiff } from '../core/claimRepair';
+import { applyToSentence, wordDiff } from '../core/claimRepair';
 import type { CitedWork } from '../core/trail';
 import type { FieldCheck, RefResult } from '../core/types';
 import { repairKey, type ClaimCheck, type State } from '../engine/session';
 import { ALERT, ALERT_ORDER, SUPPORT, VERDICT, alertTier, isProblem } from './labels';
+import { reviewLabel } from './issues';
 import { planClaimChecks } from '../engine/claimPlan';
 
 /** links that work outside this browser session (a local PDF's blob URL does not) */
@@ -49,7 +50,7 @@ export function markdownReport(s: State): string {
     lines.push('');
   }
   lines.push(...correctionLog(s));
-  const done = s.claims.filter((c) => c.status === 'done' && c.label === 'review');
+  const done = s.claims.filter((c) => c.status === 'done' && reviewLabel(c) === 'review');
   if (done.length) {
     lines.push('## Citing sentences to review', '');
     for (const c of done) {
@@ -104,7 +105,7 @@ export function jsonReport(s: State): string {
       claims: s.claims.map((c: ClaimCheck) => {
         const ci = s.doc!.citances[c.citanceId];
         return {
-          claim: ci.claim, marker: ci.marker, markerOffset: ci.offset, reference: c.refIndex + 1, status: c.status, label: c.label, basis: c.basis, probs: c.probs,
+          claim: ci.claim, marker: ci.marker, markerOffset: ci.offset, reference: c.refIndex + 1, status: c.status, label: c.label, reviewLabel: reviewLabel(c), basis: c.basis, probs: c.probs,
           scope: c.scope,
           manuscriptPage: s.doc!.sentencePages?.[ci.sentenceIndex], source: c.sourceKind, sourceUrl: publicUrl(c.sourceUrl), sourceIdentity: c.sourceIdentity,
           evidence: c.evidence.map((e) => e.text), evidencePages: c.evidence.map((e) => e.page ?? null),
@@ -116,7 +117,7 @@ export function jsonReport(s: State): string {
             evidence: x.evidence?.map((e) => ({ text: e.text, page: e.page ?? null })),
           })),
           wholeLabel: c.wholeLabel,
-          departures: c.alignment?.facets.map(({ evidence, at, ...f }) => ({ ...f, sourceSentence: evidence?.text ?? null, sourcePage: evidence?.page ?? null })),
+          departures: c.alignment?.facets.map(({ evidence, at: _at, ...f }) => ({ ...f, sourceSentence: evidence?.text ?? null, sourcePage: evidence?.page ?? null })),
           studyDesign: c.alignment?.design,
           correction: c.repair && {
             status: c.repair.status, text: c.repair.text, reason: c.repair.reason, supportBefore: c.repair.before, supportAfter: c.repair.after, candidatesChecked: c.repair.tried,
@@ -353,10 +354,11 @@ interface AddedReference { label: number; text: string }
  * sentences take it), and only the approved sentence's marker changes. Other sentences citing the old work keep it.
  * Numeric citation styles only; an author-year manuscript keeps its changes in the correction log.
  */
-function swapPlan(s: State): { edits: Map<number, { original: string; revisions: string[] }>; added: AddedReference[] } {
+function swapPlan(s: State) {
+  const byKey = new Map<string, { sentence: string; marker: string }>();
   const edits = new Map<number, { original: string; revisions: string[] }>();
   const added: AddedReference[] = [];
-  if (!s.doc || s.doc.style !== 'numeric') return { edits, added };
+  if (!s.doc || s.doc.style !== 'numeric') return { edits, added, byKey };
   const labels = s.doc.references.map((r) => Number(r.label)).filter(Number.isFinite);
   let next = Math.max(s.doc.references.length, ...labels) + 1;
   for (const [key, text] of Object.entries(s.approvedSwaps)) {
@@ -364,17 +366,31 @@ function swapPlan(s: State): { edits: Map<number, { original: string; revisions:
     const from = c && Number(s.doc.references[c.refIndex]?.label);
     if (!c || !Number.isFinite(from)) continue;
     const ci = s.doc.citances[c.citanceId];
-    const ref = added.find((a) => a.text === text) ?? (added.push({ label: next++, text }), added[added.length - 1]);
-    const swapped = swapCitation(ci.sentence, ci.marker, ci.offset, from!, ref.label);
-    if (!swapped) { added.splice(added.indexOf(ref), 1); next--; continue; }
+    const existing = added.find((a) => a.text === text);
+    const label = existing?.label ?? next;
+    const swapped = swapCitation(ci.sentence, ci.marker, ci.offset, from!, label);
+    if (!swapped) continue;
+    if (!existing) added.push({ label: next++, text });
     const entry = edits.get(ci.sentenceIndex) ?? edits.set(ci.sentenceIndex, { original: ci.sentence, revisions: [] }).get(ci.sentenceIndex)!;
     entry.revisions.push(swapped);
+    const start = ci.offset !== undefined && ci.sentence.startsWith(ci.marker, ci.offset) ? ci.offset : ci.sentence.indexOf(ci.marker);
+    byKey.set(key, { sentence: swapped, marker: swapped.slice(start, start + ci.marker.length + swapped.length - ci.sentence.length) });
   }
-  return { edits, added };
+  return { edits, added, byKey };
+}
+
+export const citationRevision = (s: State, key: string) => swapPlan(s).byKey.get(key);
+
+/** The same marker-preserving proposal in the evidence pane and manuscript. */
+export function sentenceProposal(s: State, c: ClaimCheck) {
+  const ci = s.doc?.citances[c.citanceId];
+  const repair = c.repair;
+  if (!ci || repair?.status !== 'repaired' || !repair.text) return;
+  return applyToSentence(ci.sentence, c.scope?.text ?? ci.claim, repair.edits ?? []);
 }
 
 /** Each corrected sentence once: the original with its approved claim corrections and citation changes merged. */
-export function approvedSentences(s: State): { original: string; corrected: string }[] {
+export function approvedSentences(s: State): { sentenceIndex: number; original: string; corrected: string }[] {
   if (!s.doc) return [];
   // corrections grouped by sentence, in approval order; claim corrections first, then citation changes
   const bySentence = new Map<number, { original: string; revisions: string[] }>();
@@ -389,7 +405,7 @@ export function approvedSentences(s: State): { original: string; corrected: stri
     const entry = bySentence.get(i) ?? bySentence.set(i, { original, revisions: [] }).get(i)!;
     entry.revisions.push(...revisions);
   }
-  return [...bySentence.values()].map(({ original, revisions }) => ({ original, corrected: revisions.length === 1 ? revisions[0] : mergeSentenceEdits(original, revisions) }));
+  return [...bySentence].map(([sentenceIndex, { original, revisions }]) => ({ sentenceIndex, original, corrected: revisions.length === 1 ? revisions[0] : mergeSentenceEdits(original, revisions) }));
 }
 
 /** New bibliography entries for approved citation changes, printed in the style of the last entry ("[9] …", "9. …"). */

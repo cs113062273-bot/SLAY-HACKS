@@ -1,6 +1,8 @@
 # SLAY HACKS 2026 submission checklist
 
-The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) closes submissions on **December 25, 2026 at 17:00 EST** (December 26 at 06:00 Taiwan time). It lists judging on December 26–30 and results on December 31, EST. The [rules body](https://slayy-hacks.devpost.com/rules) retains December 7 and refers to the deadline shown on the submission page. Rechecked December 12, 2026.
+The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) closes submissions on **December 25, 2026 at 17:00 EST** (December 26 at 06:00 Taiwan time). It lists judging on December 26–30 and results on December 31, EST. The [rules body](https://slayy-hacks.devpost.com/rules) retains December 7 and refers to the deadline shown on the submission page. Rechecked December 18, 2026.
+
+**Release status, December 18.** The interactive opening, wording check and manuscript review are in the local release candidate. The public URL still serves the previous version. Use the updated trial instructions only after publishing and checking the release. See the [product audit](../docs/PRODUCT_AUDIT.md).
 
 ## Required by the rules
 
@@ -10,8 +12,8 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 | Project name and overview | drafted in `submission/DEVPOST.md` | done |
 | Problem and solution | drafted | done |
 | AI implementation (models, frameworks) | drafted, with model sizes and training data | done |
-| **Working demo link** with access instructions | live at https://cs113062273-bot.github.io/SLAY-HACKS/; production E2E passed; five live inputs passed again on amended source 3e47ac9 (VALIDATION.md) | agent |
-| Screenshots | `submission/shots/` at 1500×1000 (3:2): landing, fabricated reference, wrong identifier, wrong details, retracted work, supported claim, needs-review claim, claim repair (1–8 retaken from the deployed site on December 13); `9-citation-trail.png` (secondary citation in the sample, from `npx tsx scripts/trail-e2e.ts`). Regenerate 1–8 with `VERACITE_URL=<site> npx tsx scripts/shots.ts` | done; pick 4–6 |
+| **Working demo link** with access instructions | [Public build](https://cs113062273-bot.github.io/SLAY-HACKS/) and [previous production checks](VALIDATION.md). Recheck the new build after release. | pending release |
+| Screenshots | Local desktop captures in `submission/shots/`. Use 1 and 8–12 for the new interface. Images 2–7 are historical. Regenerate the new set with `CLAIMS_ONLY=1 npx tsx scripts/shots.ts` from app. | local |
 | **Source repository** with docs and setup steps | README.md; repo `cs113062273-bot/SLAY-HACKS` | public repository confirmed |
 | Disclose significant limitations and external dependencies | README "Responsible use" and DEVPOST "Limitations" | done |
 | Description matches what the product actually does (misrepresentation = disqualification) | every claim is tied to a reproducible script | done |
@@ -23,13 +25,13 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 |---|---|
 | 2–4 minute demo video | script in `submission/DEMO_SCRIPT.md`; **recording needs your approval** (SKILL.md rule) |
 | Built-with tags | listed in DEVPOST.md |
-| Thumbnail / cover image | [Claim repair in the review workspace](shots/8-claim-repair.png) (current interface; the December 2 `desktop-*.png` shots predate the December 12 workspace) |
+| Thumbnail / cover image | [Claim review: each questioned phrase tied to the passage that answers it, the unprinted 30% left hanging](shots/8-claim-repair.png) |
 
 ## Before pressing Submit
 
 1. Run `VERACITE_URL=https://cs113062273-bot.github.io/SLAY-HACKS/ npx tsx scripts/live-e2e.ts` (cross-origin isolation, site asset errors, all five inputs, exports and claim support). A private-window check on a second physical machine is still the owner's final check.
 2. Run `VERACITE_URL=https://cs113062273-bot.github.io/SLAY-HACKS/ npx tsx scripts/privacy-audit.ts ../data/inputs/test.docx` against the live site: no non-GET requests and no body-text windows observed in requests. Reference metadata is expected to leave the device. These environment-variable examples use Bash; PowerShell uses `$env:VERACITE_URL='https://cs113062273-bot.github.io/SLAY-HACKS/'` first.
-3. Check that the Devpost text, README and landing page show the same numbers.
+3. Check that the trial steps and screenshots match the deployed build. Verify the coffee claim, citation trail and approved-only export.
 4. Make the repository public (or confirm judges can access it).
 5. Submit on Devpost **at least a day early**. Devpost lets you edit until the deadline.
 
@@ -37,11 +39,11 @@ The [current Devpost schedule](https://slayy-hacks.devpost.com/details/dates) cl
 
 | Criterion (weight) | Where the evidence is |
 |---|---|
-| Innovation & Creativity (30) / Innovation & Originality (25) | Field-level cross-verification + claim support with evidence in one free in-browser tool; comparison in `COMPARISON.md` |
+| Innovation & Creativity (30) / Innovation & Originality (25) | Follow a review to the study it credits, check both passages and approve a direct citation with its bibliography entry. See `docs/CITATION_TRAIL.md` |
 | Technical Execution & Complexity (30) / Technical Implementation (25) | Layout-aware PDF parsing, scholarly index integrations with failure handling, a fine-tuned 4-bit DeBERTa running in WebAssembly, public benchmarks and eight frozen PDF audits |
-| Design & UX (20) / UX & Presentation (15) | Landing shows a real confirmed error with its correction; flags graded Confirmed / Possible / Not located with the evidence sentence; two audit scopes, streamed results, three-panel review workspace with manuscript and published record side by side, approved bibliography changes, keyboard navigation |
+| Design & UX (20) / UX & Presentation (15) | Clickable example with planted overstatement, source passages, editable wording check and a linked margin note for each manuscript suggestion |
 | Presentation & Impact (20) / Real-World Impact (20) | Fabricated-citation statistics from *The Lancet* and NeurIPS 2025; deployable static site, no account |
-| AI Integration & Responsible Use (15) | Calibrated labels (no verdict where the model is unreliable), evidence shown for every claim, compound claims scored part by part, your own PDF of the cited paper checked locally, private by design, limitations disclosed |
+| AI Integration & Responsible Use (15) | Calibrated support labels, visible excerpts when available, compound claims scored part by part, your own PDF of the cited paper checked locally, private by design, limitations disclosed |
 
 ## Owner decisions still open (December 12)
 

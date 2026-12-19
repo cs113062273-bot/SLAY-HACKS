@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { parseArxivInput } from '../engine/inputs';
 import { analyze, reset, saveMode, savedMode, useSession, type Mode } from '../engine/session';
+import { SampleTrail } from './CitationPath';
+import { SampleProof } from './Proof';
+import { Desk } from './Desk';
 import { Brand } from './Brand';
 import { SettingsButton } from './Settings';
 import { Tabs } from './Tabs';
@@ -14,8 +17,8 @@ const inputs = [
 ] as const;
 
 const modes = [
-  { value: 'quick', label: 'References', detail: 'Compare with scholarly records' },
-  { value: 'full', label: 'References + claims', detail: 'Check claims, propose fixes · 136 MB once' },
+  { value: 'quick', label: 'References', detail: 'Verify published details' },
+  { value: 'full', label: 'References + claims', detail: 'Suggest fixes · 136 MB once' },
 ] as const;
 
 export function Landing() {
@@ -25,6 +28,7 @@ export function Landing() {
   const readProgress = useSession((s) => s.readProgress);
   const [method, setMethod] = useState<(typeof inputs)[number]['value']>('file');
   const [mode, setMode] = useState<Mode>(savedMode);
+  const [trail, setTrail] = useState(false);
   const [over, setOver] = useState(false);
   const [text, setText] = useState('');
   const [arxiv, setArxiv] = useState('');
@@ -82,24 +86,13 @@ export function Landing() {
         </div>
       </header>
       <main>
-        <section className="hero page-width" aria-labelledby="audit-heading">
-          <div className="hero-intro">
-            <h1 id="audit-heading">Make every citation<br />say what the <em>source</em> says.</h1>
-            <p className="lede">BibWarden checks each reference and citing sentence against the cited paper, follows the claim back to the work that paper credits, and proposes a correction built from the source’s own words.</p>
-            <figure className="finding-preview repair-preview" aria-labelledby="finding-caption">
-              <figcaption id="finding-caption"><span className="chip issue-chip tone-warn">Overstated effect</span><span>Sample manuscript, checked against Freedman et al., <i>N Engl J Med</i> 2012</span></figcaption>
-              <p className="cite before">Drinking coffee <mark>reduces</mark> mortality <mark>by 30%</mark> in <mark>all adults</mark> [1].</p>
-              <p className="cite after">Drinking coffee <ins>is associated with lower</ins> mortality in adults <ins>aged 50 to 71 years</ins> [1].</p>
-              <dl>
-                <div><dt>Source says</dt><dd className="cite">“a significant <b>inverse association</b> between coffee consumption and mortality” · “<b>50 to 71 years of age</b>” · no 30% figure</dd></div>
-                <div><dt>Verifier support</dt><dd><span className="num">3%</span> as written → <span className="num ok">82%</span> corrected</dd></div>
-              </dl>
-              <a className="linkbtn" href="#sample-claims">Open the sample manuscript</a>
-            </figure>
-          </div>
+        <section className="hero" aria-labelledby="audit-heading">
           <section className="intake" id="manuscript" aria-labelledby="intake-heading" tabIndex={-1}>
             <header className="intake-header">
-              <h2 id="intake-heading">Audit a manuscript</h2>
+              <h1 id="audit-heading">Does the source<br/><em>say that?<svg viewBox="0 0 340 29" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M3 22Q122 -4 327 9C340 10 337 12 328 12Q174 10 74 25Q192 7 300 10Q168 6 3 24Z" />
+              </svg></em></h1>
+              <p className="lede" id="intake-heading">Check your claims against the papers you cite. Trace the evidence and approve each edit before it reaches your draft.</p>
             </header>
             <fieldset className="mode" disabled={active}>
               <legend>Audit scope</legend>
@@ -119,10 +112,9 @@ export function Landing() {
                   onDragOver={(event) => { event.preventDefault(); setOver(true); }}
                   onDragLeave={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOver(false); }}
                   onDrop={(event) => { event.preventDefault(); setOver(false); onFiles(event.dataTransfer.files); }}>
-                  <div className="upload-illustration" aria-hidden="true"><span /></div>
-                  <strong>Drop your manuscript here</strong>
-                  <span className="file-formats">PDF, DOCX, BibTeX, TXT or Markdown</span>
-                  <button type="button" className="btn primary" onClick={() => file.current?.click()}>Choose a file</button>
+                  <div className="drop-copy"><strong>Drop a manuscript here</strong>
+                    <span className="file-formats">PDF, DOCX, BibTeX, TXT or Markdown</span></div>
+                  <button type="button" className="btn primary" onClick={() => file.current?.click()}>Choose file <span aria-hidden="true">↑</span></button>
                   <input ref={file} id="file-input" type="file" accept=".pdf,.docx,.bib,.txt,.md,application/pdf" hidden
                     onChange={(event) => { onFiles(event.target.files); event.target.value = ''; }} />
                 </div>
@@ -161,14 +153,31 @@ export function Landing() {
                 <p>{error}</p>
               </div>
             )}
-            <footer className="intake-note">Your manuscript stays on this device. Citation details are sent to scholarly indexes.</footer>
+            <footer className="intake-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3M5 10h14v11H5zM12 14v3" stroke="currentColor" strokeWidth="1.8" /></svg>
+              Your draft stays here. Only citation details go to scholarly indexes.</footer>
           </section>
+          <div className="hero-intro">
+            <div className="proof-stage">
+              <div className="proof-modes" role="group" aria-label="Interactive examples">
+                <button aria-pressed={!trail} onClick={() => setTrail(false)}>Correct a claim</button>
+                <button aria-pressed={trail} onClick={() => setTrail(true)}>Trace a citation</button>
+              </div>
+              <div className="case-file">
+                <Desk />
+                {trail ? <SampleTrail /> : <SampleProof />}
+              </div>
+              <div className="run-sample">
+                <a href={trail ? '#sample-trail' : '#sample-claims'}>Open the sample manuscript <span aria-hidden="true">→</span></a>
+                <small>8 references · 6 issues to find</small>
+              </div>
+            </div>
+          </div>
         </section>
         <section className="evaluation" id="benchmarks" aria-labelledby="evaluation-heading">
           <div className="page-width">
             <div className="evaluation-heading">
               <div>
-                <h2 id="evaluation-heading">Measured results</h2>
+                <h2 id="evaluation-heading">Reference checks in practice</h2>
                 <p>Public benchmarks and eight frozen audits of previously unseen PDFs</p>
               </div>
               <a href={`${repo}/blob/main/docs/EVALUATION.md`} target="_blank" rel="noreferrer">Read the evaluation <span aria-hidden="true">↗</span></a>

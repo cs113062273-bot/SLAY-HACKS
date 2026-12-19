@@ -28,7 +28,7 @@ const sampleLinks: Partial<Record<string, Input>> = {
 };
 
 export function runFromHash() {
-  const hash = location.hash.slice(1);
+  const hash = location.hash === '#sample-trail' ? 'sample-claims' : location.hash.slice(1);
   const arxiv = hash.match(/^arxiv-(\d{4}\.\d{4,5}(?:v\d+)?)$/);
   if (arxiv) {
     analyze({ kind: 'arxiv', id: arxiv[1] });

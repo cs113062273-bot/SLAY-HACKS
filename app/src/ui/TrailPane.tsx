@@ -1,9 +1,12 @@
 import { useState } from 'react';
+import { Threads } from './Threads';
+import { CitationPath } from './CitationPath';
+import { citationRevision } from './exporters';
 import type { CitedWork } from '../core/trail';
 import { approveSwap, repairKey, traceClaimNow, useSession, type ClaimCheck, type TrailOrigin } from '../engine/session';
 
 /** "Smith 2010", else a shortened title */
-export function workName(w: CitedWork) {
+function workName(w: CitedWork) {
   if (w.first) return `${w.first}${w.year ? ` ${w.year}` : ''}`;
   const t = w.title ?? w.text;
   return t.length > 48 ? `${t.slice(0, 46)}…` : t;
@@ -14,13 +17,13 @@ function verdict(o: TrailOrigin) {
   if (o.status !== 'done') return { label: 'Not readable', tone: 'muted' };
   if (o.label === 'supported' && o.same) return { label: 'Supports the claim', tone: 'ok' };
   if (o.label === 'supported') return { label: 'Related, not the same finding', tone: 'muted' };
-  return { label: 'Does not support it', tone: 'warn' };
+  return { label: o.label === 'review' ? 'Needs review' : 'Inconclusive', tone: 'warn' };
 }
 
 const HEADLINE = {
-  'origin-supports': (o: string) => <><b>Your source repeats this finding from {o}.</b> {o} supports the claim on its own, so it can be cited directly.</>,
-  recovered: (o: string) => <><b>The cited work does not support this claim, but {o}, which it credits for the closest passage, does.</b> Citing {o} keeps the sentence as written.</>,
-  'source-own': () => <><b>None of the works your source credits here states this claim.</b> The finding appears to be your source's own, so citing it directly is appropriate.</>,
+  'origin-supports': (o: string) => <><b>Both papers support this claim.</b> Your source credits {o} for the finding. You can cite it directly.</>,
+  recovered: (o: string) => <><b>{o} supports this claim.</b> Your citation points to a paper that credits this work.</>,
+  'source-own': () => <>The other works checked here did not establish a closer source for this claim.</>,
   unresolved: () => <>The works your source credits for this passage could not be read, or none of them settles the claim.</>,
 };
 
@@ -32,7 +35,12 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
   const swapped = useSession((s) => s.approvedSwaps[key]);
   const [copied, setCopied] = useState(false);
   const t = c.trail;
-  const marker = doc.citances[c.citanceId].marker;
+  const [chosen, setChosen] = useState<number>();
+  const ci = doc.citances[c.citanceId];
+  const marker = ci.marker;
+  const changed = useSession((s) => swapped ? citationRevision(s, key)?.sentence : undefined);
+
+  const changedMarker = useSession(s => swapped ? citationRevision(s, key)?.marker : undefined);
 
   if (c.trailState === 'queued' && !t) {
     return (
@@ -52,12 +60,24 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
   }
   if (!t || (t.outcome === 'unresolved' && !t.origins.length)) return null;
 
-  const backing = t.origins.find((o) => o.label === 'supported' && o.same);
-  const lead = backing ?? t.origins[0];
+  const approvedOrigin = swapped ? t.origins.find(o => o.work.text === swapped) : undefined;
+  const firstMatch = t.origins.find(o => o.label === 'supported' && o.same);
+  const lead = chosen === undefined ? approvedOrigin ?? firstMatch ?? t.origins[0] : t.origins[chosen];
+  const backing = approvedOrigin ?? (lead?.label === 'supported' && lead.same ? lead : undefined);
+  // Highlight the same quantities in the claim and both passages. A textual
+  // match is a reading aid only and never changes the verifier's result.
+  const quantity = /(\b\d+(?:[.,]\d+)?(?:%| (?:years?|months?|days?|weeks?)\b))/gi;
+  const anchors = new Set((c.scope?.text ?? ci.claim).match(quantity));
+  const marked = (text: string, end?: 'from' | 'to') => text.split(quantity).map((part, k) =>
+    k % 2 && anchors.has(part) ? <mark key={k} data-thread-from={end === 'from' ? part.replace(/\s/g, '_') : undefined}
+      data-thread-to={end === 'to' ? part.replace(/\s/g, '_') : undefined}>{part}</mark> : part);
+
+  const hits = (text: string) => (text.match(quantity) ?? []).filter(q => anchors.has(q)).length;
+  const evidence = [...(lead?.evidence ?? [])].sort((a, b) => hits(b.text) - hits(a.text));
   const name = backing ? workName(backing.work) : '';
   const copy = async (text: string) => {
-    await navigator.clipboard.writeText(text).catch(() => undefined);
-    setCopied(true);
+    const ok = await navigator.clipboard.writeText(text).then(() => true, () => false);
+    setCopied(ok);
     setTimeout(() => setCopied(false), 1500);
   };
 
@@ -65,7 +85,7 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
     <section className={`pane trail-pane outcome-${t.outcome}${swapped ? ' approved' : ''}`} aria-label="Citation trail">
       <header>
         <h3>Citation trail</h3>
-        <small>{t.origins.length} {t.origins.length === 1 ? 'work' : 'works'} credited by your source · each read and checked against the claim</small>
+        <small>{t.origins.filter(o => o.status === 'done').length} of {t.origins.length} credited {t.origins.length === 1 ? 'work' : 'works'} checked</small>
         {backing && <span className="correction-actions">
           <button className="btn ghost" onClick={() => void copy(backing.work.text)}>{copied ? 'Copied' : 'Copy reference'}</button>
           {swapped
@@ -74,41 +94,51 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
         </span>}
       </header>
 
-      <ol className="trail-chain" aria-label="Who the claim is attributed to">
+      {firstMatch && <p className="cite trail-claim" aria-live="polite">{marked(changed || ci.sentence)}</p>}
+      {changed && <div className="direct-link" role="status">Approved · This sentence now cites <b>{name}</b> directly.</div>}
+      {backing && t.origins.length === 1 && t.outcome === 'origin-supports' ? (
+        <CitationPath marker={changedMarker ?? marker}
+          source={sourceName} origin={name} direct={!!changed} />
+      ) : <ol className="trail-chain" aria-label="Who the claim is attributed to">
         <li className="node manuscript">
-          <span className="role">Your manuscript</span>
+          <span className="role">Original draft</span>
           <span className="name">cites {marker}</span>
         </li>
         <li className={`node relay tone-${c.label === 'supported' ? 'ok' : 'warn'}`}>
           <span className="role">Cited source</span>
           <span className="name" title={sourceName}>{sourceName.length > 40 ? `${sourceName.slice(0, 38)}…` : sourceName}</span>
-          <span className={`pill tone-${c.label === 'supported' ? 'ok' : 'warn'}`}>{c.label === 'supported' ? 'Supports' : 'Does not support'}</span>
+          <span className={`pill tone-${c.label === 'supported' ? 'ok' : 'warn'}`}>{c.label === 'supported' ? 'Supports' : 'Support unclear'}</span>
         </li>
-        {t.origins.map((o, k) => {
-          const v = verdict(o);
-          return (
-            <li key={k} className={`node origin tone-${v.tone}${o === backing ? ' lead' : ''}`}>
-              <span className="role">{o.relays ? 'Credited · cites further' : 'Credited work'}</span>
-              <span className="name" title={o.work.title ?? o.work.text}>{workName(o.work)}</span>
-              <span className={`pill tone-${v.tone}`}>{v.label}</span>
-            </li>
-          );
-        })}
-      </ol>
+        <li className="branches">
+          {t.origins.map((o, k) => {
+            const v = verdict(o);
+            return (
+              <button key={k} disabled={t.origins.length === 1} aria-pressed={o === lead} onClick={() => setChosen(k)} className={`node origin tone-${v.tone}${o === backing ? ' lead' : ''}`}>
+                <span className="role">{o.relays ? 'Credited · cites further' : 'Credited work'}</span>
+                <span className="name" title={o.work.title ?? o.work.text}>{workName(o.work)}</span>
+                <span className={`pill tone-${v.tone}`}>{v.label}</span>
+              </button>
+            );
+          })}
+        </li>
+      </ol>}
 
-      <p className="trail-headline">{HEADLINE[t.outcome](name)}</p>
+      {!swapped && <p className="trail-headline">{firstMatch && !backing
+        ? <>This passage does not establish the same finding. Select <b>{workName(firstMatch.work)}</b> to compare a supporting source.</>
+        : HEADLINE[t.outcome](name)}</p>}
 
       <div className="trail-evidence">
+        {lead?.status === 'done' && <Threads deps={[lead, swapped, i]} />}
         <div>
           <h4>Your source's passage</h4>
-          <p className="cite">{t.passage.text}</p>
+          <p className="cite">{marked(t.passage.text, 'from')}</p>
           <small>credits {t.origins.map((o) => workName(o.work)).join(', ')}{t.passage.page ? ` · page ${t.passage.page}` : ''}</small>
         </div>
         {lead && (
           <div>
             <h4>{lead.status === 'done' ? `What ${workName(lead.work)} says` : workName(lead.work)}</h4>
             {lead.status === 'done' && lead.evidence?.length
-              ? lead.evidence.slice(0, 2).map((e) => <p key={e.text} className="cite">{e.text}</p>)
+              ? evidence.slice(0, 2).map((e) => <p key={e.text} className="cite">{marked(e.text, 'to')}</p>)
               : <p className="pane-empty">No abstract or open full text could be read.</p>}
             {lead.status === 'done' && <FindingCheck o={lead} />}
             <small>
@@ -118,8 +148,8 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
           </div>
         )}
       </div>
-      {swapped && <p className="approved-note">{doc.style === 'numeric'
-        ? <>Approved. The revised manuscript cites {name} in this sentence and adds it to the reference list; other sentences citing {sourceName} keep it.</>
+      {swapped && !changed && <p className="approved-note">{doc.style === 'numeric'
+        ? <>Saved in the correction log. Check the citation marker manually.</>
         : <>Approved. The correction log lists this citation change: cite {name} for this sentence.</>}</p>}
     </section>
   );
