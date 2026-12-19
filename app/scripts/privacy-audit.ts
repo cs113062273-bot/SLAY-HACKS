@@ -25,6 +25,7 @@ await page.goto(process.env.VERACITE_URL ?? 'http://127.0.0.1:4180/');
 await page.waitForSelector('#file-input');
 await new Promise((r) => setTimeout(r, 1500)); // service worker registration + one-time reload
 await page.waitForSelector('#file-input');
+await page.click('.mode input[value="full"]'); // quick mode is the default; the audit covers claim checks too
 const tUpload = Date.now();
 await ((await page.$('#file-input')) as any).uploadFile(file);
 const marks: Record<string, number> = {};

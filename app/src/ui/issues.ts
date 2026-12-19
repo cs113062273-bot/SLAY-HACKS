@@ -45,6 +45,13 @@ export function claimIssue(c: ClaimCheck): { label: string; tone: Tone } | undef
   return undefined;
 }
 
+/** Model support can be overturned by a specific mismatch in the study details. */
+export function reviewLabel(c: ClaimCheck) {
+  const issue = claimIssue(c);
+  if (issue && issue.label !== 'Secondary citation') return 'review';
+  return c.label ?? (c.status === 'no_source' ? 'none' : null);
+}
+
 export function refIssue(r: RefResult): { label: string; tone: Tone } | undefined {
   if (!isProblem(r.verdict)) return undefined;
   if (r.verdict === 'id_mismatch') {

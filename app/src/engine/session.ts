@@ -251,8 +251,13 @@ const HOST_SOURCE: Record<string, SourceName> = {
 export const cache = new IdbCache();
 // Recorded sample responses belong to that audit only. Live inputs use the persistent live-response cache.
 let activeCache: Cache = cache;
-/** date the bundled sample snapshots were recorded (scripts/build-seeds.ts) */
-export const SNAPSHOT_DATE = '2026-11-22';
+/** Version dates of the bundled index snapshots (build-seeds.ts and seed-add.ts). */
+const snapshotDates: Record<string, string> = {
+  'claims.seed.json': '2026-12-13',
+  'attention.seed.json': '2026-11-22',
+  'neurips.seed.json': '2026-11-22',
+  'planted.seed.json': '2026-11-22',
+};
 let pendingEvents: HttpEvent[] = [];
 let flushTimer: number | undefined;
 function onHttp(e: HttpEvent) {
@@ -348,7 +353,7 @@ export async function analyze(input: Input, mode: Mode = savedMode()) {
           if (r.ok) {
             const entries = await r.json();
             await Promise.all(Object.entries(entries).map(([key, value]) => runCache.set(key, value)));
-            if (my === runId) set({ replayed: SNAPSHOT_DATE });
+            if (my === runId) set({ replayed: snapshotDates[input.seed.split('/').pop()!] ?? 'bundled' });
           }
         } catch {
           /* seed is an optimization only */
