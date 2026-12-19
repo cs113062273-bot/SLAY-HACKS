@@ -1,0 +1,19 @@
+{
+ "base": "https://cs113062273-bot.github.io/SLAY-HACKS/",
+ "crossOriginIsolated": true,
+ "results": [
+  {
+   "name": "upload-pdf",
+   "sec": 113,
+   "phase": "done",
+   "mode": "quick",
+   "refs": 50,
+   "verdicts": {
+    "verified": 47,
+    "metadata_error": 3
+   }
+  }
+ ],
+ "http4xx": [],
+ "pageErrors": []
+}

@@ -70,30 +70,15 @@ Drop in a paper (PDF, DOCX, BibTeX, pasted text or an arXiv ID). BibWarden check
 - **Privacy is by design, and it has been audited.** A production audit found zero non-GET requests, and no request contained any of five sampled seven-word body passages. The audit's scope is documented in `VALIDATION.md`.
 - **The evaluation is honest.** Rules were committed before each experiment. Frozen audits are never edited, later fixes are labelled as development results, and a model that failed its preset selection rule was withdrawn even though it looked better on dev.
 
-## Evidence (all reproducible from the repository)
+## Evidence
 
-| Benchmark | BibWarden | Best comparison |
+| What we measured | BibWarden | Comparison |
 |---|---|---|
-| 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971**, 2 of 71 genuine references flagged | paper-preflight F1 .806 (7 of 71 flagged), run by us; best of the five checkers in the benchmark paper .644 |
-| HALLMARK v1.2.3 test, 831 citations, held-out run at the eighth freeze | F1 .937, no LLM (earlier v1.2 run .959) | paper-preflight, run the same day on the same entries: .949, with fewer false alarms (1.9% vs 4.2%) |
-| Eighth frozen PDF audit, 14 previously unseen papers | 772/778 bibliography entries recovered, 716/772 verified, 1 real error and 35 false alarms (4.5% of extracted references); 0/42 sampled misses, one more real error found afterwards by paper-preflight | paper-preflight on the same papers: 58–65% verified, 4.9–10.4 false alarms per 100 references read, 1 real error |
-| Claim effect direction, 2,020 held-out assertions | Supported precision 76.8%; 331 of 335 Supported entailments kept | 69.5% from the same model and passages before the direction probe |
-| Manuscript review with 50 references | Same publisher-confirmed correction, all 50 entries preserved, 8 actions | 52 actions checking record by record |
+| 104 hand-verified references (Badalova & Mayr 2026) | **F1 .971** | best of five published checkers .644; paper-preflight .806 (run by us) |
+| 831 held-out citations (HALLMARK v1.2.3) | F1 .937, no LLM | paper-preflight .949 on the same entries |
+| 14 unseen PDFs, frozen before opening | 772 of 778 entries read, 93% verified | paper-preflight on the same papers: 58–65% verified |
 
-Eight frozen audits, each on 14 newly selected PDFs, track how the full pipeline behaves on papers nobody had looked at:
-
-| Audit | Entries recovered | Verified | False alarms ÷ extracted |
-|---|---:|---:|---:|
-| 1 | n/a | 79.7% | 13.7% |
-| 2 | n/a | 77.8% | 11.6% |
-| 3 (Nov 21) | 964/969 | 81.1% | 10.2% |
-| 4 (Dec 1) | 469/589 | 79.5% | 3.8% |
-| 5 (Dec 2, stopped after 10 papers) | 503 extracted | 77.1% | 11.7% |
-| 6 (Dec 4) | 783/786 | 90.2% | 3.3% |
-| 7 (Dec 12) | 717/727 | 87.3% | 5.4% |
-| 8 (Dec 13) | 772/778 | 92.7% | 4.5% |
-
-The registered false-alarm target is 2%. No round has met it yet.
+Every number is reproducible from the repository. Method, all eight frozen audits and per-flag reviews: [EVALUATION.md](https://github.com/cs113062273-bot/SLAY-HACKS/blob/main/docs/EVALUATION.md).
 
 ## Challenges we ran into
 
@@ -113,15 +98,12 @@ Precision matters more than recall for a tool like this: one wrong accusation co
 - A reviewer mode that audits a batch of submissions and exports one table.
 - A browser extension for Overleaf and Google Docs.
 
-## Limitations (disclosed)
+## Limitations
 
-- Claim support is weakest on subtle misrepresentation ("not substantiated"), a class where GPT-4 also fails. That is why the interface never states that verdict.
-- The eighth frozen audit recorded 4.5% false alarms (35 of 772 extracted references), above the 2% target, and only 1 of its 36 flags was a real error. Half the false alarms were works no index held or could be reached for (mostly bare arXiv numbers in one physics paper); the rest were PDF reading errors and 2026 papers accepted but not yet indexed as published. Both flags in the *confirmed* tier were false alarms, so that tier is not yet a reliable signal on unseen papers. Fixes made after an audit are measured only on development data until a new frozen audit runs.
-- On HALLMARK v1.2.3, run side by side with paper-preflight (an open checker, also without a paid model), BibWarden scored lower: F1 .937 against .949, with 4.2% false positives against 1.9%. Thirty of its misses were entries left *unchecked* while Semantic Scholar and OpenAlex did not answer. On the eighth audit's papers BibWarden read and verified more references with fewer false alarms, and each tool found one real error the other missed. BibWarden's miss was an author list with the first author moved to last place: it flags a wrong first author only when a cited name is missing from the record.
-- Separately numbered supplementary bibliographies are not included in the main-bibliography audit.
-- Superscript citations are read only when the paper uses no other citation style and the numbers form a citation sequence. On development PDFs this added claim checks for 5 papers without changing others. It has not yet been tested on independent papers.
-- Coverage depends on public indexes. Archival, regional and very old literature is often *unverifiable* and is reported that way. Free-tier rate limits slow long bibliographies.
-- Training uses SciFact as auxiliary data. SciFact lists CC BY 4.0 for its annotations and ODC-By 1.0 for corpus abstracts. [Upstream license](https://github.com/allenai/scifact/blob/master/LICENSE.md)
+- False alarms on unseen PDFs are 4.5% of references, above our 2% target. Most come from reading references out of PDF layouts and from works no free index holds. An unanswered lookup is shown as *unchecked*, never as fabricated.
+- Claim repair is conservative on natural citations. It rewrites a claim only when the cited text supports a specific edit, and it is tuned on clinical and trial abstracts.
+- Claim checks read the abstract unless open full text is available. You can attach your own PDF of the cited paper.
+- Coverage depends on public indexes, and free rate limits slow long bibliographies. Training uses SciFact (CC BY 4.0 / ODC-By 1.0) and Citation-Integrity.
 
 ## Built with
 typescript, react, vite, pdf.js, onnxruntime-web, transformers.js, webassembly, deberta-v3, e5-small-v2, pytorch, hugging-face, crossref, openalex, semantic-scholar, datacite, europe-pmc, github-pages

@@ -1,0 +1,39 @@
+{
+ "passed": true,
+ "file": "test.docx",
+ "throttle": 0,
+ "offline": false,
+ "marks": {
+  "parsed": 1.018,
+  "model": 14.096,
+  "refs": 30.17,
+  "claimsStart": 110.542,
+  "claims": 116.595
+ },
+ "final": {
+  "phase": "done",
+  "claimPhase": "done",
+  "verdicts": {
+   "verified": 2,
+   "unchecked": 1
+  },
+  "claims": {
+   "supported": 2
+  },
+  "refs": 3
+ },
+ "hosts": {
+  "cs113062273-bot.github.io": 44,
+  "": 1,
+  "api.crossref.org": 5,
+  "api.semanticscholar.org": 17,
+  "api.openalex.org": 4,
+  "api.datacite.org": 2,
+  "www.ebi.ac.uk": 2,
+  "arxiv.org": 1
+ },
+ "nonGet": [],
+ "windowsChecked": 5,
+ "bodySentencesLeaked": 0,
+ "leakSamples": []
+}

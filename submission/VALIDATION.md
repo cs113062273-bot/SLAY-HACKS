@@ -1,5 +1,19 @@
 # Production acceptance evidence
 
+## Production acceptance (December 19, deployed `f18e59d`)
+
+Actions run 50429968959 built and deployed; the served bundle `index-DO7IkMgR.js` matches the local build. Desktop Chrome, fresh profile, cross-origin isolated, no site 4xx or page errors.
+
+| Check | Result |
+|---|---|
+| Samples | planted list 12 refs in 23 s (3 fabricated, 1 retracted, 1 wrong ID, 2 metadata); NeurIPS 65 refs in 38 s; Attention 40 refs in 11 s, then claim upgrade done in 236 s (56 claim tasks) |
+| Exports | JSON, Markdown and BibTeX downloaded |
+| Inputs, no sample seed | PDF 50 refs (47 verified, 3 flagged) in 113 s; DOCX 3; BibTeX 3 (verified, wrong ID, fabricated); pasted text 2; arXiv 1706.03762 40 refs, all verified |
+| Claims sample | landing, claim repair with evidence threads, wording check, citation trail, direct citation and manuscript review captured from production |
+| Privacy (DOCX, References + claims) | passed: references and 2 claims done, only GET requests, 0 of 5 body-text windows observed in any request |
+
+`data/production-e2e-dec19.json`, `production-e2e-dec19-pdf.json` (the first PDF case failed because the local fixture was missing; restored from arXiv and rerun), `production-privacy-dec19.json`. The privacy script now selects **References + claims** before upload, since quick mode became the default. Timings are observations under concurrent runs, not benchmarks.
+
 ## Production acceptance (December 13, deployed `90aa98b`)
 
 The served bundle is `index-DMied_He.js`, built from application source `e45e937`. Later commits change only docs and test scripts. The anonymous OpenAlex allowance was spent for the day, so live lookups ran without OpenAlex.
