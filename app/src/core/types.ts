@@ -129,6 +129,8 @@ export interface RefResult {
   candidates: WorkRecord[];
   sourcesQueried: SourceName[];
   sourcesFailed: SourceName[];
+  /** sources that answered at least one lookup (a source can also appear in sourcesFailed when a later lookup failed) */
+  sourcesAnswered?: SourceName[];
   suggestedFix?: string; // corrected reference / BibTeX
 }
 

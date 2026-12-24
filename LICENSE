@@ -1,0 +1,31 @@
+BibWarden
+Copyright (c) 2026 the author of BibWarden (https://github.com/cs113062273-bot).
+All rights reserved.
+
+You are welcome to:
+
+  1. Use the hosted app at https://cs113062273-bot.github.io/SLAY-HACKS/ to
+     check your own work, free of charge.
+  2. Read this source code, and download, build and run it unmodified to
+     evaluate it, to judge it for SLAY HACKS 2026, or to reproduce the results
+     reported in this repository.
+  3. Cite this repository and quote short excerpts with attribution.
+
+Any other use needs prior written permission from the author. This includes
+copying, modifying, redistributing, hosting or selling the software or parts of
+it, using it in another product or service, and using the fine-tuned verifier
+weights (app/public/models/veracite-verifier) to build, train or operate
+another system.
+
+Nothing here limits the permission given to the SLAY HACKS 2026 organizers in
+section 6 of the official rules, or the rights GitHub's Terms of Service give
+to its users.
+
+Third-party material keeps its own license, and this notice claims no rights
+over it. That covers the upstream models, runtime, fonts and libraries (see
+app/public/THIRD-PARTY-NOTICES.txt) and the benchmark datasets, publication
+metadata and quoted source passages under data/ and app/public/samples/.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM THE SOFTWARE OR ITS USE.

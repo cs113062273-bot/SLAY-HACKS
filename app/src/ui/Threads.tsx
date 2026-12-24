@@ -17,7 +17,13 @@ function route(sx: number, sy: number, y: number, ex: number, ey: number) {
   return `M${sx} ${sy} V${y - r} Q${sx} ${y} ${sx + r} ${y} H${turn} C${(turn + ex) / 2 + 10} ${y} ${(turn + ex) / 2 - 10} ${ey} ${ex} ${ey}`;
 }
 
-type Line = { d: string; key: string; active: boolean; open?: { x: number; y: number; label: string } };
+/** margin to margin across the gutter: for side-by-side passages, so the thread never cuts or underlines a word */
+function gutterRoute(sx: number, sy: number, ex: number, ey: number) {
+  const k = Math.max(8, (ex - sx) / 2);
+  return `M${sx} ${sy} C${sx + k} ${sy} ${ex - k} ${ey} ${ex} ${ey}`;
+}
+
+type Line = { d: string; key: string; active: boolean; start?: boolean; open?: { x: number; y: number; label: string } };
 
 /**
  * Ink threads between words, drawn over the parent element. Every element in it with
@@ -25,7 +31,7 @@ type Line = { d: string; key: string; active: boolean; open?: { x: number; y: nu
  * A from-word with no target is drawn as an open thread that ends at the
  * `[data-thread-dock]` element, labelled with `data-thread-missing`.
  */
-export function Threads({ active, solo, deps }: { active?: string; solo?: boolean; deps: unknown[] }) {
+export function Threads({ active, solo, hug, deps }: { active?: string; solo?: boolean; hug?: boolean; deps: unknown[] }) {
   const svg = useRef<SVGSVGElement>(null);
   const [lines, setLines] = useState<Line[]>([]);
   useLayoutEffect(() => {
@@ -52,7 +58,11 @@ export function Threads({ active, solo, deps }: { active?: string; solo?: boolea
           // arrive at the passage's margin on the marked line, not across its words
           const ex = (t.closest('li, p') ?? t).getBoundingClientRect().left - box.left - 4;
           const ey = Math.min(b.top + 13, b.top + b.height / 2) - box.top;
-          out.push({ key: `${n}-${k}`, active: on, d: route(sx, sy, lane(from, box, n), ex, ey) });
+          // hug: leave from the margin of the marked line, as threads arrive at the target's margin
+          const d = hug
+            ? gutterRoute((from.closest('p') ?? from).getBoundingClientRect().right - box.left + 4, a.top + a.height / 2 - box.top, ex, ey)
+            : route(sx, sy, lane(from, box, n), ex, ey);
+          out.push({ key: `${n}-${k}`, active: on, d, start: hug });
         }
         if (!targets.length && dock && from.dataset.threadMissing) {
           const ex = dock.left - box.left + 22;
@@ -71,13 +81,14 @@ export function Threads({ active, solo, deps }: { active?: string; solo?: boolea
     const late = setTimeout(draw, 350); // after fonts and the circle animation settle
     return () => { observer.disconnect(); window.removeEventListener('resize', draw); clearTimeout(late); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [active, solo, ...deps]);
+  }, [active, solo, hug, ...deps]);
   return (
     <svg ref={svg} className="threads" aria-hidden="true">
       {lines.map((l) => (
         <g key={l.key + l.d.length} className={l.active ? 'on' : 'off'}>
           <path className="halo" d={l.d} />
           <path className="ink" d={l.d} pathLength={1} />
+          {l.start && <circle r={3.2} cx={l.d.split(' ')[0].slice(1)} cy={l.d.split(' ')[1]} />}
           {l.open ? <g transform={`translate(${l.open.x},${l.open.y})`} className="open-end">
             <path d="M-6 -6L6 6M6 -6L-6 6" />
             <text x={14} y={6}>{l.open.label}</text>

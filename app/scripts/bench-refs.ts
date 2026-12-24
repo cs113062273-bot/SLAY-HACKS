@@ -1,6 +1,6 @@
 /**
  * Benchmark: Badalova & Mayr (2026) manual reference verification set (Zenodo 10.5281/zenodo.21457492).
- * 104 references, 33 problematic. Compares Veracite with the five tools' published outputs.
+ * 104 references, 33 problematic. Compares BibWarden with the five tools' published outputs.
  * Usage: npx tsx scripts/bench-refs.ts [--verbose] [--only P3]
  */
 import { writeFileSync } from 'node:fs';
@@ -60,7 +60,7 @@ async function main() {
   const ours = results.map((r) => FLAGGED_VERDICTS.includes(r.verdict));
   const table: Record<string, ReturnType<typeof metrics>> = {};
   for (const t of ['checkifexist', 'hallucitechecker', 'hallucinator', 'halref', 'refchecker']) table[t] = metrics(rows.map((r) => r.tools[t]), gold);
-  table['VERACITE'] = metrics(ours, gold);
+  table['BibWarden'] = metrics(ours, gold);
 
   const fmt = (x: number) => x.toFixed(3);
   console.log('\nTool               TP  FN  FP  TN   Recall  Spec   Prec   F1     Acc');

@@ -1,5 +1,5 @@
 /**
- * Frozen blind test on the papers in data/blind/manifest.json (selected by scripts/pick-blind.ts before any run).
+ * Frozen blind test on the papers in data/blind/manifest.json (selected before any run).
  * Same core and settings as the browser (6 workers, 40 s budget per reference), with an EMPTY cache so every
  * lookup is live and timings are cold. Run once; results are reported as they come out.
  * Output: data/blind/results.json (per paper: counts, coverage, timing, every flag with evidence) and

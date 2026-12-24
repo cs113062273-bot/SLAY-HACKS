@@ -1,6 +1,6 @@
 /**
  * Evidence ranking and verifier-input selection, shared by the browser (claims.ts, ml.worker.ts) and the parity
- * harness (scripts/parity-node.ts), so that offline checks run the product's own logic.
+ * harness (scripts/eval-trail.ts, scripts/eval-repair.ts), so that offline checks run the product's own logic.
  */
 import { bm25, rrf } from '../core/bm25';
 import { CLAIM_CONFIG } from './claimConfig';

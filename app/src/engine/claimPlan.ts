@@ -10,7 +10,7 @@ export type SelectedClaim = { refIndex: number; citanceId?: number };
 export const MAX_TASKS = 400;
 
 /** Prose sentences only: equations, table rows and figure text extracted from PDFs are not claims. */
-function isProse(s: string): boolean {
+export function isProse(s: string): boolean {
   const letters = (s.match(/\p{L}/gu) ?? []).length;
   const nonSpace = s.replace(/\s/g, '').length || 1;
   const math = (s.match(/[=|∑∏∫√≤≥≈∈∀∃⊂⊆⊠θλμσπ^_{}]/gu) ?? []).length;

@@ -3,7 +3,7 @@ import type { AlertTier, FieldCheck, RefResult, Verdict } from '../core/types';
 import { titleSim } from '../core/text';
 import { compareClaimEffects, type ClaimFrame } from '../core/claimAlignment';
 import { hasClaimSource } from '../engine/claimConfig';
-import { MAX_TASKS, planClaimChecks } from '../engine/claimPlan';
+import { MAX_TASKS, isProse, planClaimChecks } from '../engine/claimPlan';
 import { formatReference, kindLabel, sourceLabel, toBibtex } from '../core/verify';
 import { approveBibliographyField, attachSourcePdf, getState, markReferenceReviewed, removeSourcePdf, reset, retryClaimModel, retryUnchecked, runClaimAudit, SourceIdentityError, useSession, type ClaimCheck, type SourceIdentity } from '../engine/session';
 import { Manuscript } from './Manuscript';
@@ -279,6 +279,8 @@ function Ledger({ issues, filter, setFilter, openClaims, openIssues, openTrail }
   const supported = claims.filter(c => reviewLabel(c) === 'supported').length;
   const open = issues.filter((x) => !x.resolved && !x.optional);
   const fixes = open.filter((x) => x.fix).length;
+  // optional suggestions (a direct citation) are edits too, so the count matches "Review edits (n)"
+  const optionalFixes = issues.filter((x) => !x.resolved && x.optional && x.fix).length;
   const approved = useSession(approvedChangeCount);
   const searching = claims.filter((c) => c.repairState === 'running' || c.repairState === 'queued').length;
 
@@ -322,6 +324,7 @@ function Ledger({ issues, filter, setFilter, openClaims, openIssues, openTrail }
         <div className="stat-label">Actionable issues</div>
         <div className="score"><button className={`val num linkbtn${open.length ? ' has-issues' : ''}`} onClick={openIssues}>{open.length}</button></div>
         <p>{searching ? `Searching corrections · ${searching} left` : fixes ? `${fixes} ${fixes === 1 ? 'correction' : 'corrections'} ready to approve` : approved ? `${approved} approved` : open.length ? 'Select an issue to review' : phase === 'done' && claimPhase !== 'running' && claimPhase !== 'loading-model' ? 'No open flags' : 'Checking…'}
+          {fixes > 0 && optionalFixes > 0 && ` · ${optionalFixes} optional`}
           {fixes > 0 && approved > 0 && ` · ${approved} approved`}</p>
       </section>
     </div>
@@ -468,6 +471,19 @@ function OwnSource({ i, onToast }: { i: number; onToast: (m: string) => void }) 
   );
 }
 
+/** the reference detail's title says what was found, in words */
+const HEADLINE: Record<Verdict, string> = {
+  verified: 'Matches the published record',
+  verified_minor: 'Matches the published record, with small differences',
+  metadata_error: 'The published record has different details',
+  id_mismatch: 'This identifier points to another work',
+  fabricated: 'No published work matches this reference',
+  not_found: 'Not found in the scholarly indexes',
+  unverifiable: 'The indexes cannot confirm this work',
+  retracted: 'This work has been retracted',
+  unchecked: 'The indexes did not answer',
+};
+
 function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m: string) => void; onReview: () => void; openClaim: (ci: number) => void }) {
   const doc = useSession((s) => s.doc)!;
   const r = useSession((s) => s.results[i]);
@@ -478,7 +494,11 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
   const approved = useSession((s) => s.approvedFields[i]);
   const p = doc.references[i];
   const myClaims = claims.map((c, ci) => ({ c, ci })).filter(({ c }) => c.refIndex === i);
-  const citing = doc.citances.filter((c) => c.refIndices.includes(i));
+  // prose first: equations and table text the PDF layer attached to a marker go last, behind "Show all"
+  const citing = doc.citances.filter((c) => c.refIndices.includes(i))
+    .sort((a, b) => Number(isProse(b.sentence)) - Number(isProse(a.sentence)));
+  const [expandedRef, setExpandedRef] = useState<number>();
+  const shownCiting = expandedRef === i ? citing : citing.slice(0, 3);
 
   const copy = async (text: string, what: string) => {
     try {
@@ -522,7 +542,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
         <ManuscriptPage page={doc.refPages?.[i]} />
       </div>
       <div className="detail-heading">
-        <h2 className="detail-title">{conflict ? 'This identifier points to another work' : 'Citation evidence'}</h2>
+        <h2 className="detail-title">{conflict ? 'This identifier points to another work' : r.verdict === 'fabricated' && r.issues.some((x) => /placeholder|template/i.test(x)) ? 'This reference contains placeholder text' : HEADLINE[r.verdict]}</h2>
         {isProblem(r.verdict) && (
           <button className={reviewed ? 'btn' : 'btn primary'} onClick={() => reviewed ? markReferenceReviewed(i, false) : onReview()}>
             {reviewed ? 'Return to review queue' : 'Mark reviewed and continue'}
@@ -536,7 +556,7 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
         </section>
         <section>
           <h3>{conflict ? 'Identifier resolves to' : showMatch ? 'Matched publication' : 'Scholarly record'}</h3>
-          <p className="cite">{conflict?.found ?? (showMatch && r.match ? formatReference(r.match) : 'No confirmed match')}</p>
+          <p className="cite">{conflict?.found ?? (showMatch && r.match ? formatReference(r.match) : r.verdict === 'unchecked' ? 'No answer from the indexes yet' : 'No matching publication found')}</p>
           {citedIdentifier
             ? <a href={citedIdentifier} target="_blank" rel="noreferrer">Open cited identifier ↗</a>
             : publishedUrl ? <a href={publishedUrl} target="_blank" rel="noreferrer">Open published record ↗</a>
@@ -633,13 +653,14 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
             </small>
           </div>
           {citing.some((c) => c.kind === 'claim') && hasClaimSource(r) && <OwnSource i={i} onToast={onToast} />}
-          {citing.map((c) => {
+          {shownCiting.map((c) => {
             const cc = myClaims.find((x) => doc.citances[x.c.citanceId].id === c.id);
             const canCheck = c.kind === 'claim' && hasClaimSource(r);
             const canStart = phase === 'done' && claimPhase !== 'loading-model' && claimPhase !== 'running';
             return <ClaimCard key={c.id} claim={c.sentence} marker={c.marker} check={cc?.c} onOpen={cc ? () => openClaim(cc.ci) : undefined}
               onCheck={!cc && canCheck ? () => runClaimAudit({ citanceId: c.id, refIndex: i }) : undefined} checking={!canStart} />;
           })}
+          {citing.length > shownCiting.length && <button className="linkbtn show-all-citing" onClick={() => setExpandedRef(i)}>Show all {citing.length} sentences</button>}
         </>
       )}
 
@@ -658,12 +679,16 @@ function RefDetail({ i, onToast, onReview, openClaim }: { i: number; onToast: (m
         <h3>Sources consulted</h3>
       </div>
       <div className="sources">
-        {r.sourcesQueried.map((s) => (
-          <span key={s} className={r.sourcesFailed.includes(s) ? 'failed' : ''} title={r.sourcesFailed.includes(s) ? 'Did not respond' : 'Answered'}>
-            {sourceLabel(s)}
-            {r.sourcesFailed.includes(s) ? ' (no response)' : ''}
-          </span>
-        ))}
+        {r.sourcesQueried.map((s) => {
+          // a source that answered one lookup and timed out on a later one still informed the result
+          const silent = r.sourcesFailed.includes(s) && !r.sourcesAnswered?.includes(s);
+          return (
+            <span key={s} className={silent ? 'failed' : ''} title={silent ? 'Did not respond' : 'Answered'}>
+              {sourceLabel(s)}
+              {silent ? ' (no response)' : ''}
+            </span>
+          );
+        })}
       </div>
     </>
   );

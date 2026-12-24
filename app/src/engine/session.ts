@@ -10,7 +10,7 @@ import type { Repair } from './repair';
 import type { CitedWork } from '../core/trail';
 import { docFromBibtex, docFromDocx, docFromPdf, docFromText, fetchArxivPdf, parseArxivInput } from './inputs';
 
-/** Calibrated triage (precision on Citation-Integrity dev: supported .83, review .76); see ml/calib.py */
+/** Calibrated triage (precision on Citation-Integrity dev: supported .83, review .76) */
 export type SupportLabel = 'supported' | 'review' | 'unclear' | 'mention';
 
 export interface Evidence {
@@ -233,7 +233,7 @@ export async function repairClaimNow(claimIndex: number) {
   const mod = await import('./claims').catch(() => null);
   await mod?.repairClaim(claimIndex);
 }
-// read-only handle for diagnostics (scripts/e2e.ts)
+// read-only handle for the browser tests in app/scripts
 (globalThis as Record<string, unknown>).__veracite = getState;
 
 const HOST_SOURCE: Record<string, SourceName> = {
@@ -254,9 +254,9 @@ let activeCache: Cache = cache;
 /** Version dates of the bundled index snapshots (build-seeds.ts and seed-add.ts). */
 const snapshotDates: Record<string, string> = {
   'claims.seed.json': '2026-12-13',
-  'attention.seed.json': '2026-11-22',
-  'neurips.seed.json': '2026-11-22',
-  'planted.seed.json': '2026-11-22',
+  'attention.seed.json': '2026-12-23',
+  'neurips.seed.json': '2026-12-23',
+  'planted.seed.json': '2026-12-23',
 };
 let pendingEvents: HttpEvent[] = [];
 let flushTimer: number | undefined;

@@ -395,6 +395,9 @@ export interface VerifyContext {
   budgetMs?: number;
 }
 
+/** per reference, the sources that answered at least once; display only, verdicts read `failed` */
+const answeredBy = new WeakMap<Set<SourceName>, Set<SourceName>>();
+
 async function safe<T>(name: SourceName, fn: () => Promise<T>, failed: Set<SourceName>, queried: Set<SourceName>, until = Infinity): Promise<T | null> {
   queried.add(name);
   const left = until - Date.now();
@@ -404,11 +407,13 @@ async function safe<T>(name: SourceName, fn: () => Promise<T>, failed: Set<Sourc
   }
   let timeout: ReturnType<typeof setTimeout> | undefined;
   try {
-    if (left === Infinity) return await fn();
-    const timer = new Promise<never>((_, reject) => {
+    const timer = left === Infinity ? undefined : new Promise<never>((_, reject) => {
       timeout = setTimeout(() => reject(new Error('time budget')), Math.min(left, 2 ** 31 - 1));
     });
-    return await Promise.race([fn(), timer]);
+    const out = await (timer ? Promise.race([fn(), timer]) : fn());
+    if (!answeredBy.has(failed)) answeredBy.set(failed, new Set());
+    answeredBy.get(failed)!.add(name);
+    return out;
   } catch {
     failed.add(name);
     return null;
@@ -1161,6 +1166,7 @@ export async function verifyReference(input: string | ParsedRef, ctx: VerifyCont
     candidates: all.slice(0, 5),
     sourcesQueried: [...queried],
     sourcesFailed: [...failed],
+    sourcesAnswered: [...(answeredBy.get(failed) ?? [])],
     suggestedFix: best && best.title >= 0.85 && verdict !== 'verified' && !review ? formatReference(best.rec) : undefined,
   };
 }

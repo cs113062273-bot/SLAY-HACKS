@@ -5,7 +5,7 @@ import type { SupportLabel } from './session';
 /** Claim-verification settings. Thresholds are tuned on the Citation-Integrity dev split (see ml/). */
 export const CLAIM_CONFIG = {
   topK: 5,
-  // calibrated with the shipped model (ml/calib.py on Citation-Integrity dev, ml/calib_sc.py on SemanticCite):
+  // calibrated with the shipped model (Citation-Integrity dev and SemanticCite):
   // supported: P(acc) ≥ .5 → precision .75 (biomedical CI) / .93 (SemanticCite, 8 fields)
   // review: P(not accurate or unrelated) ≥ .98 → flags 8% of supported vs 41% of unsupported citations across fields
   thresholds: { supported: 0.5, review: 0.98, unrelatedMulti: 0.98 },
@@ -40,7 +40,7 @@ export function assessClaim(probs: number[], count: number, claim: string, passa
  *   (never over a quantitative mismatch found by the effect alignment, `locked`, and never while a part is unchecked).
  * A part may carry its own label (after its quantitative and direction checks); otherwise it is read from its scores.
  * `total` is the number of parts the sentence has; fewer scored parts means some could not be checked.
- * Pre-registered in data/claim_v2/ATOMIC_PROTOCOL.md; the combined rule passed both outcomes on HealthVer dev.
+ * Pre-registered; the combined rule passed both outcomes on HealthVer dev.
  */
 export function combineParts(label: SupportLabel, parts: { probs: number[]; label?: SupportLabel }[], nRefs = 1, locked = false, upgrade = true, total = parts.length): { label: SupportLabel; weakest?: number } {
   if (total < 2 || !parts.length || label === 'mention') return { label };

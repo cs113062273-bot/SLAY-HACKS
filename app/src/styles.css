@@ -1415,7 +1415,7 @@ a:hover {
 .trail-chain .manuscript { background: var(--sheet); border-style: dashed; }
 .trail-headline { margin: 0 0 12px; font-size: 15px; line-height: 1.5; color: var(--ink-2); max-width: 86ch; }
 .trail-headline b { color: var(--ink); font-weight: 600; }
-.trail-evidence { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.trail-evidence { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 44px; padding-top: 12px; border-top: 1px solid var(--rule); }
 .trail-evidence h4 { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--ink-3); }
 .trail-evidence p.cite { margin: 0 0 6px; padding-left: 12px; border-left: 3px solid var(--rule); font-size: 16px; line-height: 1.5; color: var(--ink); }
 .trail-evidence > div:last-child p.cite { border-left-color: #6dbb8e; }
@@ -1628,3 +1628,4 @@ button.path-label { cursor: pointer; }
 .ledger.summary > section > .claim-offer small { white-space: nowrap; }
 .review-pair.agrees mark.agrees { cursor: default; transition: background .15s; }
 .review-pair.agrees mark.agrees:hover { background: var(--ok-wash, #dceee1); }
+.show-all-citing { display: block; margin: 4px 0 14px; font-weight: 500; }

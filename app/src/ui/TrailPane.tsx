@@ -128,7 +128,7 @@ export function TrailPane({ i, sourceName }: { i: number; sourceName: string }) 
         : HEADLINE[t.outcome](name)}</p>}
 
       <div className="trail-evidence">
-        {lead?.status === 'done' && <Threads deps={[lead, swapped, i]} />}
+        {lead?.status === 'done' && <Threads hug deps={[lead, swapped, i]} />}
         <div>
           <h4>Your source's passage</h4>
           <p className="cite">{marked(t.passage.text, 'from')}</p>
